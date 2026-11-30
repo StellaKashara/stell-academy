@@ -2,6 +2,59 @@
   "nos_nouvelles": [],
   "semaines": [
     {
+      "semaine": "2026-11-30",
+      "articles": [
+        {
+          "pole": 1,
+          "titre": "Wallonie : la formation continue simplifiée à partir de 2027",
+          "resume": "La réforme « Wallonie Formation Continue » a été adoptée par le Parlement wallon. Elle remplace le congé-éducation payé, le chèque-formation, le crédit-adaptation et le Fonds de l’expérience professionnelle par deux dispositifs : « Mon Capital Formation » et « Capital Formation Entreprise », accessibles à partir du 1er septembre 2027.",
+          "date": "2026-11-30",
+          "source": "UO-FWB – Formation continue en Wallonie",
+          "url": "https://www.uo-fwb.be/formation-continue-wallonie/"
+        },
+        {
+          "pole": 2,
+          "titre": "La Bulle : deux rencontres d’entrepreneurs début décembre",
+          "resume": "Le réseau d’entrepreneurs La Bulle organise un petit-déjeuner à Nivelles le 1er décembre et un afterwork de réseautage à Bruxelles le 3 décembre. Sa dernière rencontre de l’année est prévue le 16 décembre.",
+          "date": "2026-11-30",
+          "source": "La Bulle Networking",
+          "url": "https://labulle-networking.pro/"
+        },
+        {
+          "pole": 3,
+          "titre": "Fisc : un projet de loi pour une nouvelle direction d’enquête",
+          "resume": "Le gouvernement fédéral a déposé le 17 novembre un projet de loi créant une Direction d’investigations fiscales au sein de l’Inspection spéciale des impôts. L’intelligence artificielle fait partie des outils envisagés pour détecter la fraude. Le texte doit encore être examiné par la Chambre.",
+          "date": "2026-11-26",
+          "source": "Tinynews (d’après L’Echo)",
+          "url": "https://www.tinynews.be/fisc-belge-intelligence-artificielle-fraude-fiscale/"
+        },
+        {
+          "pole": 4,
+          "titre": "Projets en facility management : garder tout le monde sur la même ligne",
+          "resume": "Le magazine américain FacilitiesNet explique que les projets de bâtiment déraillent souvent quand chacun comprend les priorités à sa façon. Il recommande de clarifier dès le départ les objectifs et les rôles de chaque partie.",
+          "date": "2026-11-23",
+          "source": "FacilitiesNet (États-Unis)",
+          "url": "https://www.facilitiesnet.com/maintenanceoperations/tip/How-Facility-Managers-Can-Keep-Projects-38mdash-and-People-38mdash-on-Track--57340"
+        },
+        {
+          "pole": 5,
+          "titre": "Instagram : une Story peut désormais être modifiée après publication",
+          "resume": "Instagram permet maintenant de corriger une Story déjà publiée, sans devoir la supprimer et la republier. Pratique pour rectifier une faute ou une information sans perdre les vues déjà obtenues.",
+          "date": "2026-11-19",
+          "source": "Blog du Modérateur",
+          "url": "https://www.blogdumoderateur.com/social/"
+        },
+        {
+          "pole": 6,
+          "titre": "Plus d’un Belge sur deux utilise l’IA",
+          "resume": "Selon Statbel, l’office belge de statistique, plus de la moitié des 16-74 ans ont utilisé l’intelligence artificielle en 2026, surtout à titre privé. Chez les 75-89 ans, seuls 10 % y ont recours.",
+          "date": "2026-11-25",
+          "source": "La Libre (d’après Statbel)",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/11/25/plus-dun-belge-sur-deux-utilise-lintelligence-artificielle-FJFVS4HR7BEKRM7OXBZM7EVF7E/"
+        }
+      ]
+    },
+    {
       "semaine": "2026-11-23",
       "articles": [
         {
