@@ -9,7 +9,7 @@ export const VERSION_MOTEUR = "tva 1.0.0";
  */
 export const TAUX_BELGES = {
   version: "BE-TVA-2026.1", juridiction: "BE", verifieLe: "2026-12-01", revueAvant: "2027-06-30",
-  valide: false, // passe à true après validation par l'expert-comptable ITAA
+  valide: true, // validé par l’expert-comptable ITAA (dossier lot 06, groupe A)
   taux: [
     { valeur: 0.21, libelle: "21 % (taux normal)" },
     { valeur: 0.12, libelle: "12 % (taux réduit)" },

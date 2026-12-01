@@ -733,11 +733,16 @@
       ],
       "niveau": "Débutant",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "moyenne",
       "version": "1.0.0",
       "description": "Les étapes pour lancer votre activité en Belgique, en personne physique ou en société : préparation, choix à examiner, formalités, assurances, liens officiels et questions à poser à vos professionnels.",
-      "mots_cles": "lancer activité indépendant société formalités guichet entreprises BCE TVA caisse assurances sociales checklist démarrer"
+      "mots_cles": "lancer activité indépendant société formalités guichet entreprises BCE TVA caisse assurances sociales checklist démarrer",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 06, groupe A : validé"
+      }
     },
     {
       "id": "H4",
@@ -754,11 +759,16 @@
       ],
       "niveau": "Débutant",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "elevee",
       "version": "1.0.0",
       "description": "Les échéances générales en Belgique (TVA, cotisations sociales, versements anticipés, comptes annuels, précompte professionnel), avec leurs sources officielles, en liste ou en calendrier, et un export vers votre agenda.",
-      "mots_cles": "calendrier échéances dates TVA cotisations sociales versements anticipés comptes annuels précompte agenda ICS rappel"
+      "mots_cles": "calendrier échéances dates TVA cotisations sociales versements anticipés comptes annuels précompte agenda ICS rappel",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 06, groupe A : validé"
+      }
     },
     {
       "id": "D3",
@@ -776,11 +786,16 @@
       ],
       "niveau": "Débutant à intermédiaire",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "moyenne",
       "version": "1.0.0",
       "description": "Passez du hors TVA au TVA comprise et inversement, sur plusieurs lignes et plusieurs taux, avec remises, solde de TVA sur un cas fictif et exercices corrigés.",
-      "mots_cles": "TVA HTVA TVAC hors taxe toutes taxes taux 21 12 6 remise collectée déductible exercices"
+      "mots_cles": "TVA HTVA TVAC hors taxe toutes taxes taux 21 12 6 remise collectée déductible exercices",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 06, groupe A : validé"
+      }
     },
     {
       "id": "D7",
