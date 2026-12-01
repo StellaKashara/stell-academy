@@ -1,0 +1,76 @@
+chemin: outils/social/
+titre: Stell’ Social — comprendre ses cotisations d’indépendant — Stell’ A-cademy
+description: Simulation pédagogique des cotisations sociales d’un indépendant en Belgique (principal, complémentaire, étudiant-indépendant) : montant trimestriel et annuel, régularisation des cotisations provisoires et réserve à prévoir.
+menu: outils
+outil: social
+---
+{{outil-hero:social}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Simulation pédagogique.</strong> Le montant réel de vos cotisations est fixé par votre caisse d’assurances sociales, à partir des revenus communiqués par l’administration. Les cas particuliers (début d’activité, conjoint aidant, pension, dispense…) ne sont pas simulés.</p>
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos hypothèses</h2>
+        <fieldset class="groupe">
+          <legend>Profil et revenu</legend>
+          <div class="champs-duo">
+            <label class="champ">Profil<select name="profil" aria-describedby="err-profil"></select><span class="champ__erreur" id="err-profil" hidden></span></label>
+            <label class="champ">Revenu professionnel net de l’année
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="revenu" aria-describedby="err-revenu" autocomplete="off"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-revenu" hidden></span></label>
+          </div>
+          <label class="case"><input type="checkbox" name="comparer"> Comparer les trois profils pour ce revenu</label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Barème</legend>
+          <label class="champ">Barème utilisé<select name="bareme" aria-describedby="err-bareme"></select><span class="champ__erreur" id="err-bareme" hidden></span></label>
+          <div id="perso" hidden>
+            <p class="champ__aide">Barème personnalisé : toutes les valeurs sont des hypothèses.</p>
+            <div class="champs-duo">
+              <label class="champ">Taux 1<span class="champ__unite"><input type="text" inputmode="decimal" name="taux1" autocomplete="off"><span aria-hidden="true">%</span></span></label>
+              <label class="champ">Plafond 1<span class="champ__unite"><input type="text" inputmode="decimal" name="plafond1" autocomplete="off"><span aria-hidden="true">€</span></span></label>
+              <label class="champ">Taux 2<span class="champ__unite"><input type="text" inputmode="decimal" name="taux2" autocomplete="off"><span aria-hidden="true">%</span></span></label>
+              <label class="champ">Plafond 2<span class="champ__unite"><input type="text" inputmode="decimal" name="plafond2" autocomplete="off"><span aria-hidden="true">€</span></span></label>
+              <label class="champ">Revenu minimum (principal)<span class="champ__unite"><input type="text" inputmode="decimal" name="revenuMinimum" autocomplete="off"><span aria-hidden="true">€</span></span></label>
+              <label class="champ">Seuil complémentaire<span class="champ__unite"><input type="text" inputmode="decimal" name="seuilComplementaire" autocomplete="off"><span aria-hidden="true">€</span></span></label>
+              <label class="champ">Seuil étudiant<span class="champ__unite"><input type="text" inputmode="decimal" name="seuilEtudiant" autocomplete="off"><span aria-hidden="true">€</span></span></label>
+              <label class="champ">Plafond étudiant<span class="champ__unite"><input type="text" inputmode="decimal" name="plafondEtudiant" autocomplete="off"><span aria-hidden="true">€</span></span></label>
+            </div>
+          </div>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Cotisations provisoires et frais (facultatif)</legend>
+          <div class="champs-duo">
+            <label class="champ">Provisoires payées
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="provisoires" aria-describedby="err-provisoiresPayes" autocomplete="off"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-provisoiresPayes" hidden></span></label>
+            <label class="champ">Montant indiqué<select name="periodeProv"><option value="trimestre">par trimestre</option><option value="an">pour l’année</option></select></label>
+            <label class="champ">Frais de gestion de la caisse <span class="champ__aide">selon votre caisse</span>
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="frais" aria-describedby="err-fraisGestion" autocomplete="off"><span aria-hidden="true">%</span></span><span class="champ__erreur" id="err-fraisGestion" hidden></span></label>
+          </div>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:social}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Provisoires, <em>puis régularisation.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Chaque trimestre</h3><p>Vous payez des cotisations provisoires, calculées sur une estimation. Exemple fictif : 4&nbsp;000&nbsp;€ par an, soit 1&nbsp;000&nbsp;€ par trimestre.</p></article>
+      <article class="guide__bloc"><h3>Plus tard, la régularisation</h3><p>Quand vos revenus réels sont connus, la caisse calcule la cotisation définitive. Si vous avez payé 3&nbsp;200&nbsp;€ pour 4&nbsp;000&nbsp;€ dus, 800&nbsp;€ restent à payer.</p></article>
+      <article class="guide__bloc"><h3>La réserve</h3><p>Si vos revenus augmentent, mettez de côté la différence dès maintenant : la régularisation peut arriver un ou deux ans plus tard.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/social.js"></script>

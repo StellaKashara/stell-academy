@@ -1,0 +1,47 @@
+chemin: outils/salary/
+titre: Stell’ Salary — du brut au net, pour comprendre — Stell’ A-cademy
+description: Estimation pédagogique du salaire net à partir du brut (et inversement), avec cotisations, précompte hypothétique, avantages, temps partiel et coût employeur. Ce n’est pas une fiche de paie.
+menu: outils
+outil: salary
+---
+{{outil-hero:salary}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Estimation pédagogique, pas une fiche de paie.</strong> Le précompte professionnel réel suit un barème officiel et dépend de votre situation familiale : ici, c’est un taux hypothétique que vous choisissez. Pour un calcul exact, adressez-vous à votre employeur ou à un secrétariat social.</p>
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos hypothèses</h2>
+        <fieldset class="groupe">
+          <legend>Jusqu’à trois hypothèses</legend>
+          <p class="champ__aide">En choisissant le profil, des repères sont proposés pour les cotisations : modifiez-les si besoin. Le taux de précompte est toujours le vôtre.</p>
+          <div class="produits" id="hypotheses"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter une hypothèse</button>
+          <p class="zone-erreurs" id="err-hypotheses" hidden></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:salary}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Du coût employeur <em>au net.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Le brut</h3><p>C’est le salaire du contrat. L’employeur paie en plus des charges patronales : exemple fictif, 3&nbsp;000&nbsp;€ brut + 600&nbsp;€ de charges = 3&nbsp;600&nbsp;€ de coût.</p></article>
+      <article class="guide__bloc"><h3>Les retenues</h3><p>Du brut, on retire les cotisations personnelles et le précompte professionnel (une avance sur l’impôt). Exemple : 3&nbsp;000&nbsp;€ − 600&nbsp;€ = 2&nbsp;400&nbsp;€ net.</p></article>
+      <article class="guide__bloc"><h3>Les avantages</h3><p>Chèques-repas, voiture, frais propres : certains s’ajoutent au net, d’autres augmentent le revenu imposable. Votre fiche de paie les détaille.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/salary.js"></script>

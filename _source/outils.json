@@ -869,6 +869,115 @@
       "version": "1.0.0",
       "description": "Comparez le coût total de 1 à 5 véhicules sur 1 à 10 ans : achat, crédit, leasing ou renting, énergie, entretien, assurance, taxes et revente, avec trois scénarios. Sans calcul fiscal.",
       "mots_cles": "voiture véhicule coût total TCO leasing renting crédit auto électrique essence diesel hybride consommation énergie revente utilitaire"
+    },
+    {
+      "id": "E2",
+      "slug": "status",
+      "nom": "Stell’ Status",
+      "accroche": "Comprendre les formes d’entreprise",
+      "categorie": "entrepreneuriat",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants"
+      ],
+      "niveau": "Débutant à intermédiaire",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "elevee",
+      "version": "1.0.0",
+      "description": "Personne physique, SRL, SA, SC, SNC ou SComm : responsabilité, formalités, gestion et fiscalité générale côte à côte, vos coûts hypothétiques, et les questions à poser au notaire et au comptable. Sans recommandation.",
+      "mots_cles": "statut forme juridique société SRL SA SC SNC SComm personne physique indépendant responsabilité notaire plan financier passage en société"
+    },
+    {
+      "id": "D6",
+      "slug": "social",
+      "nom": "Stell’ Social",
+      "accroche": "Comprendre ses cotisations d’indépendant",
+      "categorie": "compta-fiscalite",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Étudiants",
+        "Indépendants"
+      ],
+      "niveau": "Débutant à intermédiaire",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "elevee",
+      "version": "1.0.0",
+      "description": "Estimez vos cotisations sociales d’indépendant (principal, complémentaire, étudiant-indépendant), par trimestre et par an, la régularisation des cotisations provisoires et la réserve à prévoir.",
+      "mots_cles": "cotisations sociales indépendant INASTI caisse d'assurances sociales trimestre provisoires régularisation complémentaire étudiant-indépendant réserve"
+    },
+    {
+      "id": "D4",
+      "slug": "salary",
+      "nom": "Stell’ Salary",
+      "accroche": "Du brut au net, pour comprendre",
+      "categorie": "compta-fiscalite",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "elevee",
+      "version": "1.0.0",
+      "description": "Comprenez le passage du brut au net (et du net au brut) : cotisations, précompte hypothétique, avantages, temps partiel et coût employeur, sur trois hypothèses au maximum. Ce n’est pas une fiche de paie.",
+      "mots_cles": "salaire brut net coût employeur ONSS précompte professionnel temps partiel chèques-repas étudiant fiche de paie"
+    },
+    {
+      "id": "D2",
+      "slug": "tax",
+      "nom": "Stell’ Tax",
+      "accroche": "Comprendre l’impôt progressif",
+      "categorie": "compta-fiscalite",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants"
+      ],
+      "niveau": "Débutant à intermédiaire",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "elevee",
+      "version": "1.0.0",
+      "description": "Comprenez l’impôt progressif sur des cas fictifs : tranches, taux moyen et taux marginal, avec graphiques, barème fictif ou libre, et liens vers les outils officiels. Pas de déclaration ni d’optimisation.",
+      "mots_cles": "impôt IPP ISOC impôt des sociétés barème progressif tranche taux moyen taux marginal quotité exemptée additionnels communaux Tax-Calc"
+    },
+    {
+      "id": "D5",
+      "slug": "dividend",
+      "nom": "Stell’ Dividend",
+      "accroche": "Dividendes et rémunération, sur cas fictifs",
+      "categorie": "compta-fiscalite",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Étudiants",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Intermédiaire",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "elevee",
+      "version": "1.0.0",
+      "description": "Sur des sociétés fictives, comparez ce qui arrive au dirigeant selon la voie : rémunération, dividende ordinaire, VVPR-bis ou réserve de liquidation, avec des taux hypothétiques expliqués étape par étape.",
+      "mots_cles": "dividende précompte mobilier VVPR-bis réserve de liquidation rémunération dirigeant société impôt des sociétés cas fictif"
     }
   ],
   "statuts_apercu": [

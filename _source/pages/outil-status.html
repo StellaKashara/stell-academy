@@ -1,0 +1,52 @@
+chemin: outils/status/
+titre: Stell’ Status — comprendre les formes d’entreprise — Stell’ A-cademy
+description: Comparaison pédagogique des formes d’entreprise en Belgique (personne physique, SRL, SA, SC, SNC, SComm) : responsabilité, formalités, gestion, fiscalité générale, coûts saisis, questions pour le notaire et le comptable.
+menu: outils
+outil: status
+---
+{{outil-hero:status}}
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Information générale, sans recommandation.</strong> Ce tableau décrit les formes d’entreprise de façon simplifiée. Il ne dit pas laquelle choisir : ce choix dépend de votre situation et se prépare avec un notaire et un expert-comptable ou conseiller fiscal certifié ITAA.</p>
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre comparaison</h2>
+        <fieldset class="groupe">
+          <legend>Formes à comparer</legend>
+          <div id="formes"></div>
+          <span class="champ__erreur" id="err-formes" hidden></span>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Coûts hypothétiques (facultatif)</legend>
+          <p class="champ__aide">Saisissez les montants que vos professionnels vous ont indiqués. L’outil n’en propose aucun.</p>
+          <label class="champ">Période
+            <span class="champ__unite"><input type="text" inputmode="numeric" name="annees" aria-describedby="err-annees" autocomplete="off"><span aria-hidden="true">ans</span></span><span class="champ__erreur" id="err-annees" hidden></span></label>
+          <div id="couts"></div>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Réinitialiser</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:status}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Trois questions <em>avant de choisir.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Qui répond des dettes&nbsp;?</h3><p>En personne physique, en SNC ou comme commandité, votre patrimoine personnel peut être engagé. En SRL, SA ou SC, la responsabilité est en principe limitée à l’apport.</p></article>
+      <article class="guide__bloc"><h3>Combien ça coûte&nbsp;?</h3><p>Une société demande un acte, des comptes annuels publiés et des frais réguliers. Demandez ces montants à vos professionnels et comparez-les ici.</p></article>
+      <article class="guide__bloc"><h3>Qui décide&nbsp;?</h3><p>Seul, à deux ou en collectif : la forme et les statuts organisent les pouvoirs, les apports et la sortie des associés.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/status.js"></script>

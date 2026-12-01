@@ -370,3 +370,177 @@ test("Auto Finance : cinq véhicules, scénarios ordonnés, module fiscal bloqu�
   assert.equal(AF.calculer(A([V()], { annees: 11 })).ok, false);
   assert.equal(AF.calculer(A([V({ prix: 0 })])).ok, false);
 });
+
+// ---------- Status ----------
+import * as ST from "../assets/outils/moteurs/status.js";
+
+test("Status : six formes visibles, chaque critère renseigné, sources https", () => {
+  const r = ST.comparer({ annees: 3, aujourdhui: J });
+  assert.deepEqual(r.output.formes, ["pp", "srl", "sa", "sc", "snc", "scomm"]);
+  for (const l of r.output.tableau) assert.ok(l.valeurs.every((v) => typeof v === "string" && v.length > 0), l.critere);
+  for (const s of Object.values(ST.SOURCES)) assert.match(s.url, /^https:\/\//);
+});
+
+test("Status : aucune mention « meilleur statut » ni recommandation", () => {
+  const texte = JSON.stringify([ST.FORMES, ST.PROFILS_FICTIFS, ST.QUESTIONS, ST.ETAPES_PASSAGE]).toLowerCase();
+  for (const mot of ["meilleur", "nous recommandons", "vous devez choisir", "idéal pour vous"]) assert.ok(!texte.includes(mot), mot);
+});
+
+test("Status : coûts hypothétiques additionnés par catégorie ; saisies invalides", () => {
+  const r = ST.comparer({ formes: ["pp", "srl"], annees: 3, aujourdhui: J, couts: { srl: { creation: 1500, comptabilite: 2000, cotisation: 350 } } });
+  const srl = r.output.couts.find((c) => c.forme === "srl");
+  proche(srl.total, 1500 + 3 * 2350);
+  assert.equal(r.output.couts.find((c) => c.forme === "pp").saisi, false);
+  assert.equal(ST.comparer({ formes: ["srl"], annees: 0, aujourdhui: J }).ok, false);
+  assert.equal(ST.comparer({ formes: ["srl"], annees: 2, aujourdhui: J, couts: { srl: { creation: -1 } } }).ok, false);
+});
+
+test("Status : contenu juridique non revérifié → indisponible", () => {
+  const r = ST.comparer({ annees: 3, aujourdhui: "2027-07-01" });
+  assert.equal(r.ok, false);
+  assert.equal(r.suspendu, true);
+  assert.equal(ST.CONTENU.valide, false);
+});
+
+// ---------- Social ----------
+import * as SO from "../assets/outils/moteurs/social.js";
+const PERSO = { taux1: 0.2, plafond1: 100000, taux2: 0, plafond2: 100000, revenuMinimumPrincipal: 0, seuilComplementaire: 0, seuilEtudiant: 0, plafondEtudiant: 0 };
+
+test("Social : 4 000 par an → 1 000 par trimestre ; 3 200 payés → régularisation 800", () => {
+  const r = SO.calculer({ profil: "principal", revenu: 20000, bareme: PERSO, provisoiresPayes: 3200, aujourdhui: J });
+  proche(r.output.resultat.annuel, 4000);
+  proche(r.output.resultat.trimestre, 1000);
+  proche(r.output.regularisation, 800);
+  proche(r.output.reserve, 800);
+  sansNaN(r);
+});
+
+test("Social : barème INASTI 2026 (repère) — minimum, tranches, plafond", () => {
+  const b = SO.BAREME_2026;
+  proche(SO.cotisationAnnuelle(10000, "principal", b).montant, 0.205 * 17374.08);
+  proche(SO.cotisationAnnuelle(50000, "principal", b).montant, 0.205 * 50000);
+  proche(SO.cotisationAnnuelle(90000, "principal", b).montant, 0.205 * 75024.54 + 0.1416 * (90000 - 75024.54));
+  proche(SO.cotisationAnnuelle(200000, "principal", b).montant, 0.205 * 75024.54 + 0.1416 * (110562.42 - 75024.54));
+});
+
+test("Social : seuils exacts complémentaire et étudiant-indépendant", () => {
+  const b = SO.BAREME_2026;
+  assert.equal(SO.cotisationAnnuelle(1922.15, "complementaire", b).montant, 0);
+  proche(SO.cotisationAnnuelle(1922.16, "complementaire", b).montant, 0.205 * 1922.16);
+  assert.equal(SO.cotisationAnnuelle(8687.03, "etudiant", b).montant, 0);
+  proche(SO.cotisationAnnuelle(8687.04, "etudiant", b).montant, 0);
+  proche(SO.cotisationAnnuelle(12000, "etudiant", b).montant, 0.205 * (12000 - 8687.04));
+  proche(SO.cotisationAnnuelle(20000, "etudiant", b).montant, 0.205 * 20000);
+});
+
+test("Social : frais de gestion, comparaison des profils, barème expiré bloqué, saisies invalides", () => {
+  const r = SO.calculer({ profil: "principal", revenu: 20000, bareme: PERSO, fraisGestion: 0.04, comparer: true, aujourdhui: J });
+  proche(r.output.resultat.annuel, 4160);
+  assert.equal(r.output.comparaison.length, 3);
+  assert.equal(SO.calculer({ profil: "principal", revenu: 20000, bareme: "officiel", aujourdhui: "2027-04-01" }).ok, false);
+  assert.equal(SO.calculer({ profil: "principal", revenu: -1, bareme: PERSO, aujourdhui: J }).ok, false);
+  assert.equal(SO.calculer({ profil: "principal", revenu: 1, bareme: { ...PERSO, taux1: 2 }, aujourdhui: J }).ok, false);
+});
+
+// ---------- Salary ----------
+import * as SA from "../assets/outils/moteurs/salary.js";
+const HS = (x) => ({ nom: "A", profil: "employe", sens: "brut", montant: 3000, fraction: 1, onss: 0.2, precompte: 0, patronal: 0.2, autresRetenues: 0, elementsNets: 0, avantagesImposables: 0, avantagesEmployeur: 0, ...x });
+
+test("Salary : brut 3 000 − 600 de retenues = 2 400 ; coût 3 600 si charges 600", () => {
+  const r = SA.calculer({ hypotheses: [HS()] });
+  const h = r.output.hypotheses[0];
+  proche(h.net, 2400); proche(h.coutEmployeur, 3600);
+  sansNaN(r);
+});
+
+test("Salary : précompte sur le revenu imposable (avantages compris), temps partiel, éléments nets", () => {
+  const h = SA.calculer({ hypotheses: [HS({ onss: 0.1307, precompte: 0.25, avantagesImposables: 100, elementsNets: 50, autresRetenues: 10, fraction: 0.8 })] }).output.hypotheses[0];
+  const brut = 2400, onss = brut * 0.1307, pp = (brut - onss + 100) * 0.25;
+  proche(h.brut, brut); proche(h.net, brut - onss - pp - 10 + 50);
+});
+
+test("Salary : inversion net → brut cohérente ; net inatteignable signalé", () => {
+  const p = HS({ onss: 0.1307, precompte: 0.3, autresRetenues: 20, elementsNets: 40 });
+  const b = SA.brutDepuisNet(2500, p);
+  proche(SA.netDepuisBrut(b, p).net, 2500, 1e-6);
+  const r = SA.calculer({ hypotheses: [HS({ sens: "net", montant: 2500, onss: 0.1307, precompte: 0.3 })] });
+  proche(r.output.hypotheses[0].net, 2500, 1e-6);
+  assert.equal(SA.brutDepuisNet(10, HS({ elementsNets: 50 })), null);
+  assert.ok(SA.calculer({ hypotheses: [HS({ sens: "net", montant: 10, elementsNets: 50 })] }).output.hypotheses[0].impossible);
+});
+
+test("Salary : profils, repères marqués à valider, saisies invalides", () => {
+  assert.equal(SA.REPERES.valide, false);
+  assert.equal(SA.REPERES.profils.employe.onssPersonnel, 0.1307);
+  const r = SA.calculer({ hypotheses: [HS({ profil: "dirigeant", onss: 0, patronal: 0 })] });
+  assert.ok(r.warnings.some((w) => w.includes("Stell’ Social")));
+  assert.equal(SA.calculer({ hypotheses: [HS({ montant: 0 })] }).ok, false);
+  assert.equal(SA.calculer({ hypotheses: [HS({ onss: 1 })] }).ok, false);
+  assert.equal(SA.calculer({ hypotheses: [HS({ fraction: 0 })] }).ok, false);
+  assert.equal(SA.calculer({ hypotheses: Array(4).fill(HS()) }).ok, false);
+});
+
+// ---------- Tax ----------
+import * as TX from "../assets/outils/moteurs/tax.js";
+const BT = { id: "t", nom: "test", tranches: [{ jusqua: 10000, taux: 0.1 }, { jusqua: null, taux: 0.2 }] };
+
+test("Tax : 10 000 à 10 % + 5 000 à 20 % = 2 000 ; taux moyen et marginal", () => {
+  const r = TX.calculer({ base: 15000, bareme: BT, aujourdhui: J });
+  proche(r.output.total, 2000);
+  proche(r.output.tauxMoyen, 2000 / 15000);
+  proche(r.output.tauxMarginal, 0.2);
+  sansNaN(r);
+});
+
+test("Tax : base nulle et seuil exact", () => {
+  const z = TX.calculer({ base: 0, bareme: BT, aujourdhui: J });
+  assert.equal(z.output.total, 0);
+  assert.equal(z.output.tauxMoyen, null);
+  const s = TX.calculer({ base: 10000, bareme: BT, aujourdhui: J });
+  proche(s.output.total, 1000);
+  proche(s.output.tauxMarginal, 0.1);
+  proche(TX.calculer({ base: 10001, bareme: BT, aujourdhui: J }).output.total, 1000.2);
+});
+
+test("Tax : règle expirée bloquée ; barème incohérent refusé ; aucun barème officiel non validé", () => {
+  assert.equal(TX.calculer({ base: 1000, bareme: { ...BT, revueAvant: "2026-01-01" }, aujourdhui: J }).ok, false);
+  assert.equal(TX.calculer({ base: 1000, bareme: { tranches: [{ jusqua: 5000, taux: 0.1 }, { jusqua: 4000, taux: 0.2 }, { jusqua: null, taux: 0.3 }] }, aujourdhui: J }).ok, false);
+  assert.equal(TX.calculer({ base: 1000, bareme: { tranches: [{ jusqua: 5000, taux: 0.1 }] }, aujourdhui: J }).ok, false);
+  assert.equal(TX.BAREMES_OFFICIELS.length, 0);
+});
+
+test("Tax : montant exonéré, additionnels et barème fictif", () => {
+  const r = TX.calculer({ base: 15000, bareme: BT, exonere: 5000, additionnel: 0.07, aujourdhui: J });
+  proche(r.output.reduction, 500);
+  proche(r.output.total, 1500 * 1.07);
+  proche(TX.calculer({ base: 35000, bareme: TX.BAREME_FICTIF, aujourdhui: J }).output.total, 1000 + 4000 + 5000 * 0.35);
+  for (const c of TX.CAS_FICTIFS) assert.equal(TX.calculer({ base: c.base, bareme: TX.BAREME_FICTIF, aujourdhui: J }).ok, true);
+});
+
+// ---------- Dividend ----------
+import * as DV from "../assets/outils/moteurs/dividend.js";
+const TD = { isoc: 0.2, ordinaire: 0.3, vvprbis: 0.18, cotisationLiquidation: 0.1, liquidation: 0.098, social: 0.2, ipp: 0.4 };
+
+test("Dividend : 1 000 à 30 % → 700", () => {
+  proche(DV.dividendeNet(1000, 0.3), 700);
+});
+
+test("Dividend : impôt de la société distinct de la retenue ; quatre voies sur cas fictif", () => {
+  const r = DV.calculer({ cas: "moyen", taux: TD, aujourdhui: J });
+  const v = Object.fromEntries(r.output.voies.map((x) => [x.nom, x]));
+  proche(v["Dividende ordinaire"].impotSociete, 10000);
+  proche(v["Dividende ordinaire"].net, 40000 * 0.7);
+  proche(v["Dividende VVPR-bis"].net, 40000 * 0.82);
+  proche(v["Réserve de liquidation"].net, 40000 * 0.9 * (1 - 0.098));
+  proche(v["Rémunération"].net, 50000 - 10000 - 40000 * 0.4);
+  sansNaN(r);
+});
+
+test("Dividend : cas prédéfinis uniquement, aucune recommandation, taux invalides refusés", () => {
+  assert.equal(DV.calculer({ cas: "libre", taux: TD, aujourdhui: J }).ok, false);
+  assert.equal(DV.calculer({ cas: "petit", taux: { ...TD, ipp: 1 }, aujourdhui: J }).ok, false);
+  const r = DV.calculer({ cas: "grand", taux: TD, aujourdhui: J });
+  assert.ok(r.warnings[0].includes("ne dit pas quelle solution choisir"));
+  assert.ok(!JSON.stringify(r).toLowerCase().includes("meilleur"));
+  assert.equal(DV.REGIMES.valide, false);
+});

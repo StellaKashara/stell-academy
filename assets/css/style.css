@@ -1154,3 +1154,12 @@ a:hover { color: var(--texte); }
 .cal-annee__mois { display: flex; flex-direction: column; gap: 4px; border: 1px solid var(--filet-clair); padding: 10px; font-size: 14px; }
 
 .exercice .champ { max-width: 320px; }
+
+/* Stell’ Status : tableau sur grand écran, fiches dépliables sur téléphone */
+.status-fiches { display: none; }
+@media (max-width: 720px) {
+  .status-tableau { display: none; }
+  .status-fiches { display: flex; flex-direction: column; gap: 8px; }
+}
+.status-fiche { display: flex; flex-direction: column; gap: 10px; padding-top: 8px; font-size: 15px; }
+.status-fiche dt { font-weight: 700; }

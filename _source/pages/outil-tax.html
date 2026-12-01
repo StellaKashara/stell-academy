@@ -1,0 +1,68 @@
+chemin: outils/tax/
+titre: Stell’ Tax — comprendre l’impôt progressif — Stell’ A-cademy
+description: Outil pédagogique pour comprendre l’impôt progressif (personnes physiques et sociétés) sur des cas fictifs : tranches, taux moyen, taux marginal, graphiques, et liens vers les outils officiels du SPF Finances.
+menu: outils
+outil: tax
+---
+{{outil-hero:tax}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Pour comprendre, pas pour déclarer.</strong> Cet outil explique le mécanisme de l’impôt sur des cas fictifs et des barèmes que vous choisissez. Il ne calcule pas votre impôt, ne prépare aucune déclaration et ne propose aucune optimisation. Pour une estimation officielle, utilisez Tax-Calc du SPF Finances.</p>
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Le cas étudié</h2>
+        <fieldset class="groupe">
+          <legend>Cas fictif ou base libre</legend>
+          <label class="champ">Cas<select name="cas"></select></label>
+          <div id="zone-base" hidden>
+            <label class="champ">Base imposable (hypothèse)
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="base" aria-describedby="err-base" autocomplete="off"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-base" hidden></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Barème</legend>
+          <label class="champ">Barème utilisé<select name="bareme" aria-describedby="err-bareme"></select><span class="champ__erreur" id="err-bareme" hidden></span></label>
+          <p class="note" id="officiel-note"></p>
+          <div id="zone-tranches" hidden>
+            <p class="champ__aide">Tranches successives : chaque taux ne s’applique qu’à la part de la base située dans sa tranche.</p>
+            <div class="produits" id="tranches"></div>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter une tranche</button>
+            <p class="zone-erreurs" id="err-tranches" hidden></p>
+          </div>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Options (hypothèses)</legend>
+          <div class="champs-duo">
+            <label class="champ">Montant exonéré <span class="champ__aide">mécanisme simplifié</span>
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="exonere" aria-describedby="err-exonere" autocomplete="off"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-exonere" hidden></span></label>
+            <label class="champ">Taxes additionnelles <span class="champ__aide">par exemple communales</span>
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="additionnel" aria-describedby="err-additionnel" autocomplete="off"><span aria-hidden="true">%</span></span><span class="champ__erreur" id="err-additionnel" hidden></span></label>
+          </div>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:tax}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Tranches, taux moyen, <em>taux marginal.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Les tranches</h3><p>Exemple fictif : 10&nbsp;% jusqu’à 10&nbsp;000&nbsp;€, puis 20&nbsp;%. Pour 15&nbsp;000&nbsp;€ : 10&nbsp;000 × 10&nbsp;% + 5&nbsp;000 × 20&nbsp;% = 2&nbsp;000&nbsp;€.</p></article>
+      <article class="guide__bloc"><h3>Taux moyen</h3><p>2&nbsp;000 ÷ 15&nbsp;000 = 13,3&nbsp;% : c’est la part du revenu payée en impôt, au total.</p></article>
+      <article class="guide__bloc"><h3>Taux marginal</h3><p>20&nbsp;% : c’est l’impôt sur un euro de plus. Changer de tranche ne fait pas payer plus sur tout le revenu, seulement sur la part au-dessus du seuil.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/tax.js"></script>
