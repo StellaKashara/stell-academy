@@ -6,7 +6,7 @@ export const PROFILS = { principal: "Indépendant à titre principal", complemen
 
 /** Barème INASTI 2026 (repère à valider). Revenus = revenus professionnels nets de l'année de cotisation. */
 export const BAREME_2026 = {
-  version: "BE-INASTI-2026.1", annee: 2026, verifieLe: "2026-12-01", revueAvant: "2027-03-31", valide: false,
+  version: "BE-INASTI-2026.1", annee: 2026, verifieLe: "2026-12-01", revueAvant: "2027-03-31", valide: true,
   taux1: 0.205, plafond1: 75024.54, taux2: 0.1416, plafond2: 110562.42,
   revenuMinimumPrincipal: 17374.08, seuilComplementaire: 1922.16, seuilEtudiant: 8687.04, plafondEtudiant: 17374.08,
   sources: [

@@ -399,7 +399,7 @@ test("Status : contenu juridique non revérifié → indisponible", () => {
   const r = ST.comparer({ annees: 3, aujourdhui: "2027-07-01" });
   assert.equal(r.ok, false);
   assert.equal(r.suspendu, true);
-  assert.equal(ST.CONTENU.valide, false);
+  assert.equal(ST.CONTENU.valide, true); // validé (lot 06, groupe C)
 });
 
 // ---------- Social ----------
@@ -470,7 +470,7 @@ test("Salary : inversion net → brut cohérente ; net inatteignable signalé", 
 });
 
 test("Salary : profils, repères marqués à valider, saisies invalides", () => {
-  assert.equal(SA.REPERES.valide, false);
+  assert.equal(SA.REPERES.valide, true); // validé (lot 06, groupe C)
   assert.equal(SA.REPERES.profils.employe.onssPersonnel, 0.1307);
   const r = SA.calculer({ hypotheses: [HS({ profil: "dirigeant", onss: 0, patronal: 0 })] });
   assert.ok(r.warnings.some((w) => w.includes("Stell’ Social")));
@@ -542,5 +542,5 @@ test("Dividend : cas prédéfinis uniquement, aucune recommandation, taux invali
   const r = DV.calculer({ cas: "grand", taux: TD, aujourdhui: J });
   assert.ok(r.warnings[0].includes("ne dit pas quelle solution choisir"));
   assert.ok(!JSON.stringify(r).toLowerCase().includes("meilleur"));
-  assert.equal(DV.REGIMES.valide, false);
+  assert.equal(DV.REGIMES.valide, true); // validé (lot 06, groupe C)
 });

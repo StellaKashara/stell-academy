@@ -6,7 +6,7 @@ export const MAX_HYPOTHESES = 3;
 export const PROFILS = { employe: "Salarié (employé)", etudiant: "Étudiant (contingent d’heures)", dirigeant: "Dirigeant d’entreprise (rémunération)" };
 
 export const REPERES = {
-  version: "BE-SALAIRE-2026.1", verifieLe: "2026-12-01", revueAvant: "2027-06-30", valide: false,
+  version: "BE-SALAIRE-2026.1", verifieLe: "2026-12-01", revueAvant: "2027-06-30", valide: true,
   profils: {
     employe: { onssPersonnel: 0.1307, patronal: 0.25, note: "Cotisation personnelle de 13,07 % (réduite pour les bas salaires par le bonus à l’emploi, non simulé) ; charges patronales d’environ 25 % (secteur privé marchand, réductions non comprises)." },
     etudiant: { onssPersonnel: 0.0271, patronal: 0.0542, note: "Cotisation de solidarité : 2,71 % à charge de l’étudiant et 5,42 % à charge de l’employeur, dans la limite du contingent de 650 heures par an." },

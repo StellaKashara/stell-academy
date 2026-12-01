@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stell’ Status — comprendre les formes d’entreprise — Stell’ A-cademy</title>
+<meta name="description" content="Comparaison pédagogique des formes d’entreprise en Belgique (personne physique, SRL, SA, SC, SNC, SComm) : responsabilité, formalités, gestion, fiscalité générale, coûts saisis, questions pour le notaire et le comptable.">
+<meta name="theme-color" content="#2E211A" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F0A07" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:site_name" content="Stell’ A-cademy">
+<meta property="og:title" content="Stell’ Status — comprendre les formes d’entreprise — Stell’ A-cademy">
+<meta property="og:description" content="Comparaison pédagogique des formes d’entreprise en Belgique (personne physique, SRL, SA, SC, SNC, SComm) : responsabilité, formalités, gestion, fiscalité générale, coûts saisis, questions pour le notaire et le comptable.">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bodoni-moda-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script>document.documentElement.classList.add("js");</script>
+<script src="../../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <div class="conteneur entete__inner">
+    <!-- [À FOURNIR : fichier du logo officiel]
+         En attendant, le nom est écrit en simple texte. Ne jamais le remplacer par un logo recréé. -->
+    <a class="marque" href="../../">
+      <span class="marque__nom">Stell’ A-cademy</span>
+      <span class="marque__devise" lang="en">Exception is you</span>
+    </a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-bouton__trait" aria-hidden="true"></span>Menu
+    </button>
+    <nav class="menu" id="menu" aria-label="Menu principal">
+      <ul class="menu__liens">
+        <li><a href="../../poles/">Nos 6 pôles</a></li>
+        <li><a href="../../services-phares/">Services phares</a></li>
+        <li><a href="../../outils/" aria-current="page">Simulateurs &amp; Outils</a></li>
+        <li><a href="../../consultation-decouverte/">Consultation découverte</a></li>
+        <li><a href="../../nos-partenaires/">Nos partenaires</a></li>
+        <li><a href="../../actualites/">Actualités</a></li>
+        <li><a href="../../a-propos/">À propos</a></li>
+      </ul>
+      <a class="bouton bouton--nude menu__contact" href="../../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="sombre hero hero--page" aria-labelledby="titre-outil">
+  <div class="conteneur">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="../../">Accueil</a></li>
+        <li><a href="../../outils/">Simulateurs &amp; Outils</a></li>
+        <li aria-current="page">Stell’ Status</li>
+      </ol>
+    </nav>
+    <div class="hero__grille hero__grille--bas">
+      <div class="hero__texte">
+        <p class="surtitre">Entrepreneuriat · Version de test</p>
+        <h1 id="titre-outil" class="titre-outil">Stell’ Status</h1>
+      </div>
+      <div class="empile">
+        <p class="chapeau">Personne physique, SRL, SA, SC, SNC ou SComm : responsabilité, formalités, gestion et fiscalité générale côte à côte, vos coûts hypothétiques, et les questions à poser au notaire et au comptable. Sans recommandation.</p>
+        <p class="note">Gratuit · sans compte · calcul sur votre appareil, rien n’est envoyé ni enregistré.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    <p class="avertissement" role="note"><strong>Outil pédagogique et informatif.</strong> Résultats indicatifs fondés sur les hypothèses saisies ; ils ne constituent ni certification, ni avis professionnel personnalisé. Stell’ A-cademy n’exécute pas de missions réservées. Consultez un professionnel habilité pour votre situation.</p>
+    <p class="avertissement"><strong>Information générale, sans recommandation.</strong> Ce tableau décrit les formes d’entreprise de façon simplifiée. Il ne dit pas laquelle choisir : ce choix dépend de votre situation et se prépare avec un notaire et un expert-comptable ou conseiller fiscal certifié ITAA.</p>
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre comparaison</h2>
+        <fieldset class="groupe">
+          <legend>Formes à comparer</legend>
+          <div id="formes"></div>
+          <span class="champ__erreur" id="err-formes" hidden></span>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Coûts hypothétiques (facultatif)</legend>
+          <p class="champ__aide">Saisissez les montants que vos professionnels vous ont indiqués. L’outil n’en propose aucun.</p>
+          <label class="champ">Période
+            <span class="champ__unite"><input type="text" inputmode="numeric" name="annees" aria-describedby="err-annees" autocomplete="off"><span aria-hidden="true">ans</span></span><span class="champ__erreur" id="err-annees" hidden></span></label>
+          <div id="couts"></div>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Réinitialiser</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      <div class="outil__resultats" aria-labelledby="titre-resultats">
+        <div class="impression-entete" aria-hidden="true">
+          <p class="impression-entete__nom">Stell’ A-cademy · Stell’ Status</p>
+          <p data-impression-date></p>
+        </div>
+        <h2 id="titre-resultats" class="outil__titre">Résultats</h2>
+        <p class="visuellement-cache" role="status" aria-live="polite" id="annonce"></p>
+        <div id="res"><p class="note">Les résultats s’affichent ici dès que vos hypothèses sont complètes.</p></div>
+        <p class="avertissement" role="note"><strong>Outil pédagogique et informatif.</strong> Résultats indicatifs fondés sur les hypothèses saisies ; ils ne constituent ni certification, ni avis professionnel personnalisé. Stell’ A-cademy n’exécute pas de missions réservées. Consultez un professionnel habilité pour votre situation.</p>
+        <div class="actions outil__actions sans-impression">
+          <button type="button" class="bouton bouton--plein" id="pdf">Enregistrer en PDF</button>
+          <a class="bouton bouton--trait" href="../../contact/?pole=3">Signaler une erreur</a>
+        </div>
+        <p class="note sans-impression">Le PDF se crée avec la fonction « Imprimer » de votre appareil : choisissez « Enregistrer au format PDF ».</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Trois questions <em>avant de choisir.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Qui répond des dettes&nbsp;?</h3><p>En personne physique, en SNC ou comme commandité, votre patrimoine personnel peut être engagé. En SRL, SA ou SC, la responsabilité est en principe limitée à l’apport.</p></article>
+      <article class="guide__bloc"><h3>Combien ça coûte&nbsp;?</h3><p>Une société demande un acte, des comptes annuels publiés et des frais réguliers. Demandez ces montants à vos professionnels et comparez-les ici.</p></article>
+      <article class="guide__bloc"><h3>Qui décide&nbsp;?</h3><p>Seul, à deux ou en collectif : la forme et les statuts organisent les pouvoirs, les apports et la sortie des associés.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Besoin d’un regard<br><em>sur vos chiffres&nbsp;?</em></h2>
+      <p>Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="../../consultation-decouverte/">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="../../outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="../../assets/outils/status.js"></script>
+</main>
+
+<footer class="pied">
+  <div class="conteneur pied__grille">
+    <div class="pied__marque">
+      <p class="pied__nom">Stell’ A-cademy</p>
+      <p class="pied__devise" lang="en">Exception is you</p>
+      <p>Accompagnement, formation, mise en relation et solutions pratiques, en Belgique.</p>
+      <p><a href="../../contact/">Prendre rendez-vous</a></p>
+    </div>
+
+    <nav class="pied__colonne" aria-label="Nos 6 pôles">
+      <h2>Nos 6 pôles</h2>
+      <ul>
+        <li><a href="../../poles/formation-coaching/">Formation &amp; Coaching</a></li>
+        <li><a href="../../poles/reseautage-mise-en-relation/">Réseautage &amp; Mise en relation</a></li>
+        <li><a href="../../poles/comptabilite-fiscalite-entrepreneuriat/">Comptabilité, Fiscalité &amp; Entrepreneuriat</a></li>
+        <li><a href="../../poles/project-facility-management/">Project &amp; Facility Management</a></li>
+        <li><a href="../../poles/image-creativite/">Image &amp; Créativité</a></li>
+        <li><a href="../../poles/innovation-intelligence-artificielle/">Innovation &amp; Intelligence Artificielle</a></li>
+      </ul>
+    </nav>
+
+    <nav class="pied__colonne" aria-label="Stell’ A-cademy">
+      <h2>Stell’ A-cademy</h2>
+      <ul>
+        <li><a href="../../services-phares/">Services phares</a></li>
+        <li><a href="../../outils/">Simulateurs &amp; Outils</a></li>
+        <li><a href="../../consultation-decouverte/">Consultation découverte</a></li>
+        <li><a href="../../demander-un-devis/">Demander un devis</a></li>
+        <li><a href="../../nos-partenaires/">Nos partenaires</a></li>
+        <li><a href="../../actualites/">Actualités</a></li>
+        <li><a href="../../a-propos/">À propos</a></li>
+        <li><a href="../../contact/">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="pied__colonne">
+      <h2>Informations légales</h2>
+      <dl class="pied__legal">
+        <div><dt>Nom légal</dt><dd><span class="a-completer">[À COMPLÉTER : nom légal et forme juridique]</span></dd></div>
+        <div><dt>Adresse</dt><dd><span class="a-completer">[À COMPLÉTER : adresse]</span></dd></div>
+        <div><dt>E-mail</dt><dd><span class="a-completer">[À COMPLÉTER : e-mail professionnel]</span></dd></div>
+        <div><dt>Téléphone</dt><dd><span class="a-completer">[À COMPLÉTER : téléphone]</span></dd></div>
+        <div><dt>N° d’entreprise (BCE)</dt><dd><span class="a-completer">[À COMPLÉTER : numéro BCE]</span></dd></div>
+        <div><dt>TVA</dt><dd><span class="a-completer">[À COMPLÉTER : numéro de TVA, si assujettie]</span></dd></div>
+        <div><dt>Instagram</dt><dd><span class="a-completer">[À COMPLÉTER : lien Instagram]</span></dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="conteneur pied__bas">
+    <p>© 2026 Stell’ A-cademy</p>
+    <ul>
+      <li><a href="../../mentions-legales/">Mentions légales</a></li>
+      <li><a href="../../confidentialite/">Confidentialité</a></li>
+      <li><a href="../../conditions-generales/">Conditions générales</a></li>
+      <li><a href="../../cookies/">Cookies</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

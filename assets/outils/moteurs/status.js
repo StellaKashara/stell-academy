@@ -2,7 +2,7 @@
 // Aucune recommandation de forme, aucune décision d'éligibilité : information générale à valider par un juriste et un expert ITAA.
 
 export const VERSION_MOTEUR = "status 1.0.0";
-export const CONTENU = { version: "BE-CSA-2026.1", verifieLe: "2026-12-01", revueAvant: "2027-06-30", valide: false };
+export const CONTENU = { version: "BE-CSA-2026.1", verifieLe: "2026-12-01", revueAvant: "2027-06-30", valide: true };
 
 export const SOURCES = {
   business: { titre: "Belgium.be (business) — Choisir la forme de votre entreprise", url: "https://business.belgium.be/fr/9" },

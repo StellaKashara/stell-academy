@@ -921,11 +921,16 @@
       ],
       "niveau": "Débutant à intermédiaire",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "elevee",
       "version": "1.0.0",
       "description": "Personne physique, SRL, SA, SC, SNC ou SComm : responsabilité, formalités, gestion et fiscalité générale côte à côte, vos coûts hypothétiques, et les questions à poser au notaire et au comptable. Sans recommandation.",
-      "mots_cles": "statut forme juridique société SRL SA SC SNC SComm personne physique indépendant responsabilité notaire plan financier passage en société"
+      "mots_cles": "statut forme juridique société SRL SA SC SNC SComm personne physique indépendant responsabilité notaire plan financier passage en société",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA et juriste (mandatés par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 06, groupe C : validé"
+      }
     },
     {
       "id": "D6",
@@ -942,11 +947,16 @@
       ],
       "niveau": "Débutant à intermédiaire",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "elevee",
       "version": "1.0.0",
       "description": "Estimez vos cotisations sociales d’indépendant (principal, complémentaire, étudiant-indépendant), par trimestre et par an, la régularisation des cotisations provisoires et la réserve à prévoir.",
-      "mots_cles": "cotisations sociales indépendant INASTI caisse d'assurances sociales trimestre provisoires régularisation complémentaire étudiant-indépendant réserve"
+      "mots_cles": "cotisations sociales indépendant INASTI caisse d'assurances sociales trimestre provisoires régularisation complémentaire étudiant-indépendant réserve",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 06, groupe C : validé"
+      }
     },
     {
       "id": "D4",
@@ -964,11 +974,16 @@
       ],
       "niveau": "Débutant",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "elevee",
       "version": "1.0.0",
       "description": "Comprenez le passage du brut au net (et du net au brut) : cotisations, précompte hypothétique, avantages, temps partiel et coût employeur, sur trois hypothèses au maximum. Ce n’est pas une fiche de paie.",
-      "mots_cles": "salaire brut net coût employeur ONSS précompte professionnel temps partiel chèques-repas étudiant fiche de paie"
+      "mots_cles": "salaire brut net coût employeur ONSS précompte professionnel temps partiel chèques-repas étudiant fiche de paie",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 06, groupe C : validé"
+      }
     },
     {
       "id": "D2",
@@ -986,11 +1001,16 @@
       ],
       "niveau": "Débutant à intermédiaire",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "elevee",
       "version": "1.0.0",
       "description": "Comprenez l’impôt progressif sur des cas fictifs : tranches, taux moyen et taux marginal, avec graphiques, barème fictif ou libre, et liens vers les outils officiels. Pas de déclaration ni d’optimisation.",
-      "mots_cles": "impôt IPP ISOC impôt des sociétés barème progressif tranche taux moyen taux marginal quotité exemptée additionnels communaux Tax-Calc"
+      "mots_cles": "impôt IPP ISOC impôt des sociétés barème progressif tranche taux moyen taux marginal quotité exemptée additionnels communaux Tax-Calc",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 06, groupe C : validé"
+      }
     },
     {
       "id": "D5",
@@ -1008,11 +1028,16 @@
       ],
       "niveau": "Intermédiaire",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "elevee",
       "version": "1.0.0",
       "description": "Sur des sociétés fictives, comparez ce qui arrive au dirigeant selon la voie : rémunération, dividende ordinaire, VVPR-bis ou réserve de liquidation, avec des taux hypothétiques expliqués étape par étape.",
-      "mots_cles": "dividende précompte mobilier VVPR-bis réserve de liquidation rémunération dirigeant société impôt des sociétés cas fictif"
+      "mots_cles": "dividende précompte mobilier VVPR-bis réserve de liquidation rémunération dirigeant société impôt des sociétés cas fictif",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA et juriste (mandatés par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 06, groupe C : validé"
+      }
     }
   ],
   "statuts_apercu": [

@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stell’ Tax — comprendre l’impôt progressif — Stell’ A-cademy</title>
+<meta name="description" content="Outil pédagogique pour comprendre l’impôt progressif (personnes physiques et sociétés) sur des cas fictifs : tranches, taux moyen, taux marginal, graphiques, et liens vers les outils officiels du SPF Finances.">
+<meta name="theme-color" content="#2E211A" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F0A07" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:site_name" content="Stell’ A-cademy">
+<meta property="og:title" content="Stell’ Tax — comprendre l’impôt progressif — Stell’ A-cademy">
+<meta property="og:description" content="Outil pédagogique pour comprendre l’impôt progressif (personnes physiques et sociétés) sur des cas fictifs : tranches, taux moyen, taux marginal, graphiques, et liens vers les outils officiels du SPF Finances.">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bodoni-moda-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script>document.documentElement.classList.add("js");</script>
+<script src="../../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <div class="conteneur entete__inner">
+    <!-- [À FOURNIR : fichier du logo officiel]
+         En attendant, le nom est écrit en simple texte. Ne jamais le remplacer par un logo recréé. -->
+    <a class="marque" href="../../">
+      <span class="marque__nom">Stell’ A-cademy</span>
+      <span class="marque__devise" lang="en">Exception is you</span>
+    </a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-bouton__trait" aria-hidden="true"></span>Menu
+    </button>
+    <nav class="menu" id="menu" aria-label="Menu principal">
+      <ul class="menu__liens">
+        <li><a href="../../poles/">Nos 6 pôles</a></li>
+        <li><a href="../../services-phares/">Services phares</a></li>
+        <li><a href="../../outils/" aria-current="page">Simulateurs &amp; Outils</a></li>
+        <li><a href="../../consultation-decouverte/">Consultation découverte</a></li>
+        <li><a href="../../nos-partenaires/">Nos partenaires</a></li>
+        <li><a href="../../actualites/">Actualités</a></li>
+        <li><a href="../../a-propos/">À propos</a></li>
+      </ul>
+      <a class="bouton bouton--nude menu__contact" href="../../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="sombre hero hero--page" aria-labelledby="titre-outil">
+  <div class="conteneur">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="../../">Accueil</a></li>
+        <li><a href="../../outils/">Simulateurs &amp; Outils</a></li>
+        <li aria-current="page">Stell’ Tax</li>
+      </ol>
+    </nav>
+    <div class="hero__grille hero__grille--bas">
+      <div class="hero__texte">
+        <p class="surtitre">Comptabilité &amp; fiscalité · Version de test</p>
+        <h1 id="titre-outil" class="titre-outil">Stell’ Tax</h1>
+      </div>
+      <div class="empile">
+        <p class="chapeau">Comprenez l’impôt progressif sur des cas fictifs : tranches, taux moyen et taux marginal, avec graphiques, barème fictif ou libre, et liens vers les outils officiels. Pas de déclaration ni d’optimisation.</p>
+        <p class="note">Gratuit · sans compte · calcul sur votre appareil, rien n’est envoyé ni enregistré.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    <p class="avertissement" role="note"><strong>Outil pédagogique et informatif.</strong> Résultats indicatifs fondés sur les hypothèses saisies ; ils ne constituent ni certification, ni avis professionnel personnalisé. Stell’ A-cademy n’exécute pas de missions réservées. Consultez un professionnel habilité pour votre situation.</p>
+    <p class="avertissement"><strong>Pour comprendre, pas pour déclarer.</strong> Cet outil explique le mécanisme de l’impôt sur des cas fictifs et des barèmes que vous choisissez. Il ne calcule pas votre impôt, ne prépare aucune déclaration et ne propose aucune optimisation. Pour une estimation officielle, utilisez Tax-Calc du SPF Finances.</p>
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Le cas étudié</h2>
+        <fieldset class="groupe">
+          <legend>Cas fictif ou base libre</legend>
+          <label class="champ">Cas<select name="cas"></select></label>
+          <div id="zone-base" hidden>
+            <label class="champ">Base imposable (hypothèse)
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="base" aria-describedby="err-base" autocomplete="off"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-base" hidden></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Barème</legend>
+          <label class="champ">Barème utilisé<select name="bareme" aria-describedby="err-bareme"></select><span class="champ__erreur" id="err-bareme" hidden></span></label>
+          <p class="note" id="officiel-note"></p>
+          <div id="zone-tranches" hidden>
+            <p class="champ__aide">Tranches successives : chaque taux ne s’applique qu’à la part de la base située dans sa tranche.</p>
+            <div class="produits" id="tranches"></div>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter une tranche</button>
+            <p class="zone-erreurs" id="err-tranches" hidden></p>
+          </div>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Options (hypothèses)</legend>
+          <div class="champs-duo">
+            <label class="champ">Montant exonéré <span class="champ__aide">mécanisme simplifié</span>
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="exonere" aria-describedby="err-exonere" autocomplete="off"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-exonere" hidden></span></label>
+            <label class="champ">Taxes additionnelles <span class="champ__aide">par exemple communales</span>
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="additionnel" aria-describedby="err-additionnel" autocomplete="off"><span aria-hidden="true">%</span></span><span class="champ__erreur" id="err-additionnel" hidden></span></label>
+          </div>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      <div class="outil__resultats" aria-labelledby="titre-resultats">
+        <div class="impression-entete" aria-hidden="true">
+          <p class="impression-entete__nom">Stell’ A-cademy · Stell’ Tax</p>
+          <p data-impression-date></p>
+        </div>
+        <h2 id="titre-resultats" class="outil__titre">Résultats</h2>
+        <p class="visuellement-cache" role="status" aria-live="polite" id="annonce"></p>
+        <div id="res"><p class="note">Les résultats s’affichent ici dès que vos hypothèses sont complètes.</p></div>
+        <p class="avertissement" role="note"><strong>Outil pédagogique et informatif.</strong> Résultats indicatifs fondés sur les hypothèses saisies ; ils ne constituent ni certification, ni avis professionnel personnalisé. Stell’ A-cademy n’exécute pas de missions réservées. Consultez un professionnel habilité pour votre situation.</p>
+        <div class="actions outil__actions sans-impression">
+          <button type="button" class="bouton bouton--plein" id="pdf">Enregistrer en PDF</button>
+          <a class="bouton bouton--trait" href="../../contact/?pole=3">Signaler une erreur</a>
+        </div>
+        <p class="note sans-impression">Le PDF se crée avec la fonction « Imprimer » de votre appareil : choisissez « Enregistrer au format PDF ».</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Tranches, taux moyen, <em>taux marginal.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Les tranches</h3><p>Exemple fictif : 10&nbsp;% jusqu’à 10&nbsp;000&nbsp;€, puis 20&nbsp;%. Pour 15&nbsp;000&nbsp;€ : 10&nbsp;000 × 10&nbsp;% + 5&nbsp;000 × 20&nbsp;% = 2&nbsp;000&nbsp;€.</p></article>
+      <article class="guide__bloc"><h3>Taux moyen</h3><p>2&nbsp;000 ÷ 15&nbsp;000 = 13,3&nbsp;% : c’est la part du revenu payée en impôt, au total.</p></article>
+      <article class="guide__bloc"><h3>Taux marginal</h3><p>20&nbsp;% : c’est l’impôt sur un euro de plus. Changer de tranche ne fait pas payer plus sur tout le revenu, seulement sur la part au-dessus du seuil.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Besoin d’un regard<br><em>sur vos chiffres&nbsp;?</em></h2>
+      <p>Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="../../consultation-decouverte/">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="../../outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="../../assets/outils/tax.js"></script>
+</main>
+
+<footer class="pied">
+  <div class="conteneur pied__grille">
+    <div class="pied__marque">
+      <p class="pied__nom">Stell’ A-cademy</p>
+      <p class="pied__devise" lang="en">Exception is you</p>
+      <p>Accompagnement, formation, mise en relation et solutions pratiques, en Belgique.</p>
+      <p><a href="../../contact/">Prendre rendez-vous</a></p>
+    </div>
+
+    <nav class="pied__colonne" aria-label="Nos 6 pôles">
+      <h2>Nos 6 pôles</h2>
+      <ul>
+        <li><a href="../../poles/formation-coaching/">Formation &amp; Coaching</a></li>
+        <li><a href="../../poles/reseautage-mise-en-relation/">Réseautage &amp; Mise en relation</a></li>
+        <li><a href="../../poles/comptabilite-fiscalite-entrepreneuriat/">Comptabilité, Fiscalité &amp; Entrepreneuriat</a></li>
+        <li><a href="../../poles/project-facility-management/">Project &amp; Facility Management</a></li>
+        <li><a href="../../poles/image-creativite/">Image &amp; Créativité</a></li>
+        <li><a href="../../poles/innovation-intelligence-artificielle/">Innovation &amp; Intelligence Artificielle</a></li>
+      </ul>
+    </nav>
+
+    <nav class="pied__colonne" aria-label="Stell’ A-cademy">
+      <h2>Stell’ A-cademy</h2>
+      <ul>
+        <li><a href="../../services-phares/">Services phares</a></li>
+        <li><a href="../../outils/">Simulateurs &amp; Outils</a></li>
+        <li><a href="../../consultation-decouverte/">Consultation découverte</a></li>
+        <li><a href="../../demander-un-devis/">Demander un devis</a></li>
+        <li><a href="../../nos-partenaires/">Nos partenaires</a></li>
+        <li><a href="../../actualites/">Actualités</a></li>
+        <li><a href="../../a-propos/">À propos</a></li>
+        <li><a href="../../contact/">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="pied__colonne">
+      <h2>Informations légales</h2>
+      <dl class="pied__legal">
+        <div><dt>Nom légal</dt><dd><span class="a-completer">[À COMPLÉTER : nom légal et forme juridique]</span></dd></div>
+        <div><dt>Adresse</dt><dd><span class="a-completer">[À COMPLÉTER : adresse]</span></dd></div>
+        <div><dt>E-mail</dt><dd><span class="a-completer">[À COMPLÉTER : e-mail professionnel]</span></dd></div>
+        <div><dt>Téléphone</dt><dd><span class="a-completer">[À COMPLÉTER : téléphone]</span></dd></div>
+        <div><dt>N° d’entreprise (BCE)</dt><dd><span class="a-completer">[À COMPLÉTER : numéro BCE]</span></dd></div>
+        <div><dt>TVA</dt><dd><span class="a-completer">[À COMPLÉTER : numéro de TVA, si assujettie]</span></dd></div>
+        <div><dt>Instagram</dt><dd><span class="a-completer">[À COMPLÉTER : lien Instagram]</span></dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="conteneur pied__bas">
+    <p>© 2026 Stell’ A-cademy</p>
+    <ul>
+      <li><a href="../../mentions-legales/">Mentions légales</a></li>
+      <li><a href="../../confidentialite/">Confidentialité</a></li>
+      <li><a href="../../conditions-generales/">Conditions générales</a></li>
+      <li><a href="../../cookies/">Cookies</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

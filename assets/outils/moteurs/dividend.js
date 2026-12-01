@@ -11,7 +11,7 @@ export const CAS = [
 
 /** Repères de taux (à valider ; plusieurs ont changé en 2026). */
 export const REGIMES = {
-  version: "BE-DIV-2026.1", verifieLe: "2026-12-01", revueAvant: "2027-03-31", valide: false,
+  version: "BE-DIV-2026.1", verifieLe: "2026-12-01", revueAvant: "2027-03-31", valide: true,
   ordinaire: { libelle: "Dividende ordinaire", precompte: 0.3, note: "Repère : précompte mobilier de 30 %." },
   vvprbis: { libelle: "Dividende VVPR-bis", precompte: 0.18, note: "Repère : taux réduit, porté de 15 % à 18 % pour les dividendes payés à partir du 1er juillet 2026 (à partir du 3e exercice suivant l’apport). Conditions strictes (apport en numéraire, PME, nouvelles actions…) non vérifiées." },
   liquidation: { libelle: "Réserve de liquidation", cotisation: 0.1, precompte: 0.098, note: "Repère : cotisation distincte de 10 % à la constitution de la réserve, puis précompte réduit après la période d’attente (9,8 % pour les réserves constituées à partir de 2026). Conditions non vérifiées." },
