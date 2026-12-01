@@ -1,0 +1,71 @@
+chemin: outils/tva/
+titre: Stell’ TVA — calculer et comprendre la TVA — Stell’ A-cademy
+description: Calculatrice pédagogique de TVA : hors TVA vers TVA comprise et inversement, plusieurs lignes et taux, remises, TVA collectée et déductible sur un cas fictif, exercices corrigés.
+menu: outils
+outil: tva
+---
+{{outil-hero:tva}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Calculs pédagogiques.</strong> L’outil calcule avec le taux que vous choisissez : il ne dit pas quel taux s’applique à un bien ou à un service, et il ne prépare aucune déclaration. Pour votre situation, consultez votre comptable.</p>
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos montants</h2>
+        <fieldset class="groupe">
+          <legend>Lignes (ventes ou prix à calculer)</legend>
+          <p class="champ__aide">Pour chaque ligne, dites si le prix saisi est hors TVA ou TVA comprise. Taux « libre » : saisissez votre propre taux, à titre d’hypothèse.</p>
+          <div class="produits" id="lignes"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-lignes">Ajouter une ligne</button>
+          <p class="zone-erreurs" id="err-lignes" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Cas fictif : achats et TVA déductible (facultatif)</legend>
+          <p class="champ__aide">Pour comprendre le solde de TVA : la part déductible est une hypothèse que vous saisissez.</p>
+          <div class="produits" id="achats"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-achats">Ajouter un achat</button>
+          <p class="zone-erreurs" id="err-achats" hidden></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:tva}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc" aria-labelledby="titre-exercices">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">S’entraîner</p><h2 id="titre-exercices">Exercices <em>corrigés.</em></h2></div></div>
+    <div class="exercice" id="exercice">
+      <p id="ex-enonce"></p>
+      <label class="champ">Votre réponse <span class="champ__unite"><input type="text" inputmode="decimal" id="ex-reponse" autocomplete="off"><span aria-hidden="true">€</span></span></label>
+      <div class="actions">
+        <button type="button" class="bouton bouton--plein bouton--petit" id="ex-verifier">Vérifier</button>
+        <button type="button" class="bouton bouton--trait bouton--petit" id="ex-solution">Voir la correction</button>
+        <button type="button" class="bouton bouton--trait bouton--petit" id="ex-nouveau">Nouvel exercice</button>
+      </div>
+      <p id="ex-resultat" role="status" aria-live="polite"></p>
+      <p class="note" id="ex-score"></p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">La TVA <em>en trois idées.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Hors TVA, TVA comprise</h3><p>100&nbsp;€ hors TVA à 21&nbsp;% font 121&nbsp;€ TVA comprise. Pour revenir en arrière, on divise par 1,21 : on ne retire pas 21&nbsp;%.</p></article>
+      <article class="guide__bloc"><h3>Collectée et déductible</h3><p>L’entreprise assujettie collecte la TVA sur ses ventes et, sous conditions, déduit celle payée sur ses achats. Elle verse la différence à l’État.</p></article>
+      <article class="guide__bloc"><h3>Quel taux&nbsp;?</h3><p>En Belgique, il existe un taux normal et des taux réduits. Le bon taux dépend du bien ou du service et de conditions précises, qui changent parfois : vérifiez-le avec votre comptable.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/tva.js"></script>

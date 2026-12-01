@@ -904,6 +904,8 @@ a:hover { color: var(--texte); }
   align-items: end;
 }
 .produit__titre { grid-column: 1 / -1; font-weight: 700; font-size: 14px; }
+.produit__plein { grid-column: 1 / -1; }
+.produit__plein a { overflow-wrap: anywhere; }
 .bouton--petit { min-height: 44px; padding: 8px 18px; align-self: flex-start; }
 .bouton-lien {
   background: none; border: 0; padding: 10px 0; min-height: 44px;
@@ -1133,3 +1135,22 @@ a:hover { color: var(--texte); }
   .canvas { grid-template-columns: repeat(10, 1fr); }
   .kanban { grid-template-columns: repeat(3, 1fr); }
 }
+
+/* Stell’ Calendar : liste d’échéances, calendrier mensuel et vue annuelle */
+.echeances { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.echeance { border-left: 3px solid var(--texte); padding: 4px 0 4px 14px; }
+.echeance--passee { opacity: .7; border-left-style: dashed; }
+.echeance__date { font-size: 13px; font-weight: 700; }
+.echeance__date::first-letter, .cal-annee__mois strong::first-letter { text-transform: uppercase; }
+.echeance__titre { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
+.pastille--regle { background: var(--surface); }
+.pastille--en-attente { background: transparent; border-style: dashed; }
+.cal-mois { width: 100%; border-collapse: collapse; table-layout: fixed; margin-bottom: 16px; }
+.cal-mois th { font-size: 12px; padding: 4px 0; }
+.cal-mois abbr { text-decoration: none; }
+.cal-mois td { border: 1px solid var(--filet-clair); height: 44px; vertical-align: top; padding: 4px; font-size: 13px; }
+.cal-mois__jour--echeance { background: var(--fond-alt); font-weight: 700; }
+.cal-mois__nb { display: block; font-size: 11px; color: var(--lien); }
+.cal-annee__mois { display: flex; flex-direction: column; gap: 4px; border: 1px solid var(--filet-clair); padding: 10px; font-size: 14px; }
+
+.exercice .champ { max-width: 320px; }

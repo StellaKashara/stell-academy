@@ -716,6 +716,71 @@
       "version": "1.0.0",
       "description": "Douze méthodes expliquées simplement, avec avantages, limites et un petit outil pour chacune : minuteur, matrice d’Eisenhower, Pareto, 5 pourquoi…",
       "mots_cles": "méthodes productivité apprentissage eisenhower pareto pdca smart feynman 5s design thinking"
+    },
+    {
+      "id": "H6",
+      "slug": "launch",
+      "nom": "Stell’ Launch",
+      "accroche": "Les étapes pour se lancer",
+      "categorie": "methodes",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "moyenne",
+      "version": "1.0.0",
+      "description": "Les étapes pour lancer votre activité en Belgique, en personne physique ou en société : préparation, choix à examiner, formalités, assurances, liens officiels et questions à poser à vos professionnels.",
+      "mots_cles": "lancer activité indépendant société formalités guichet entreprises BCE TVA caisse assurances sociales checklist démarrer"
+    },
+    {
+      "id": "H4",
+      "slug": "calendar",
+      "nom": "Stell’ Calendar",
+      "accroche": "Les échéances administratives",
+      "categorie": "methodes",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "elevee",
+      "version": "1.0.0",
+      "description": "Les échéances générales en Belgique (TVA, cotisations sociales, versements anticipés, comptes annuels, précompte professionnel), avec leurs sources officielles, en liste ou en calendrier, et un export vers votre agenda.",
+      "mots_cles": "calendrier échéances dates TVA cotisations sociales versements anticipés comptes annuels précompte agenda ICS rappel"
+    },
+    {
+      "id": "D3",
+      "slug": "tva",
+      "nom": "Stell’ TVA",
+      "accroche": "Calculer et comprendre la TVA",
+      "categorie": "compta-fiscalite",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Étudiants",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant à intermédiaire",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "moyenne",
+      "version": "1.0.0",
+      "description": "Passez du hors TVA au TVA comprise et inversement, sur plusieurs lignes et plusieurs taux, avec remises, solde de TVA sur un cas fictif et exercices corrigés.",
+      "mots_cles": "TVA HTVA TVAC hors taxe toutes taxes taux 21 12 6 remise collectée déductible exercices"
     }
   ],
   "statuts_apercu": [

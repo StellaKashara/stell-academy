@@ -1,0 +1,73 @@
+chemin: outils/calendar/
+titre: Stell’ Calendar — les échéances administratives en Belgique — Stell’ A-cademy
+description: Calendrier informatif des échéances générales en Belgique (TVA, cotisations sociales, versements anticipés, comptes annuels, précompte professionnel), avec sources officielles et export vers votre agenda.
+menu: outils
+outil: calendar
+---
+{{outil-hero:calendar}}
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Information générale.</strong> Ces échéances sont générales : l’outil ne détermine pas lesquelles vous concernent, ni si une démarche est obligatoire dans votre cas. Faites confirmer vos échéances par votre comptable, votre caisse d’assurances sociales ou votre secrétariat social. En cas de doute, la date publiée par l’administration fait foi.</p>
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos filtres</h2>
+        <fieldset class="groupe" aria-describedby="err-profils">
+          <legend>Profils à afficher</legend>
+          <p class="champ__aide">Cochez ceux qui vous intéressent : c’est un filtre, pas un diagnostic.</p>
+          <div id="profils"></div>
+          <span class="champ__erreur" id="err-profils" hidden></span>
+        </fieldset>
+        <fieldset class="groupe" aria-describedby="err-categories">
+          <legend>Catégories</legend>
+          <div id="categories"></div>
+          <span class="champ__erreur" id="err-categories" hidden></span>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Période et affichage</legend>
+          <div class="champs-duo">
+            <label class="champ">Du<input type="date" name="depuis" aria-describedby="err-periode"></label>
+            <label class="champ">Au<input type="date" name="jusqua" aria-describedby="err-periode"></label>
+          </div>
+          <span class="champ__erreur" id="err-periode" hidden></span>
+          <label class="case"><input type="checkbox" name="inclurePassees"> Afficher aussi les dates passées</label>
+          <div class="champs-duo">
+            <label class="champ">Vue<select name="vue"><option value="liste">Liste</option><option value="mois">Mois</option><option value="annee">Année</option></select></label>
+            <label class="champ">Mois affiché <span class="champ__aide">vue « Mois »</span><select name="mois"></select></label>
+          </div>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Ajouter à mon agenda</legend>
+          <p class="champ__aide">Le fichier contient les échéances affichées. Le rappel est réglé par votre agenda ; rien n’est envoyé par Stell’&nbsp;A-cademy.</p>
+          <label class="champ">Rappel<select name="rappel"><option value="">Aucun</option><option value="0">Le jour même</option><option value="1">1 jour avant</option><option value="3">3 jours avant</option><option value="7" selected>7 jours avant</option><option value="14">14 jours avant</option></select></label>
+          <div class="actions">
+            <button type="button" class="bouton bouton--trait bouton--petit" id="ics">Télécharger pour mon agenda (ICS)</button>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="csv">Liste en Excel (CSV)</button>
+          </div>
+          <p class="note" id="export-info" role="status"></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple</button>
+        </div>
+      </form>
+      {{outil-resultats:calendar}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Lire <em>le calendrier.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Trois statuts</h3><p><strong>Confirmée</strong> : date reprise du calendrier officiel. <strong>Règle générale</strong> : date calculée d’après la règle officielle (par exemple « le 20 du mois suivant »). <strong>En attente</strong> : date pas encore publiée, jamais devinée.</p></article>
+      <article class="guide__bloc"><h3>Week-ends et jours fériés</h3><p>L’outil affiche la date de la règle. Quand elle tombe un week-end ou un jour férié, vérifiez la date limite effective sur le site officiel.</p></article>
+      <article class="guide__bloc"><h3>Vos dates à vous</h3><p>Régime TVA, date de clôture, secrétariat social : vos échéances dépendent de votre situation. Demandez à votre comptable de les confirmer.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/calendar.js"></script>

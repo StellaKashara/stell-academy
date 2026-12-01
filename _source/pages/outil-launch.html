@@ -1,0 +1,72 @@
+chemin: outils/launch/
+titre: Stell’ Launch — les étapes pour lancer son activité — Stell’ A-cademy
+description: Liste pédagogique des étapes pour se lancer en Belgique, en personne physique ou en société : préparation, choix à examiner, formalités, assurances, liens officiels et questions à poser aux professionnels.
+menu: outils
+outil: launch
+---
+{{outil-hero:launch}}
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Information et orientation uniquement.</strong> Cette liste est générale : elle ne détermine pas vos obligations et Stell’&nbsp;A-cademy n’effectue aucune démarche à votre place. Vérifiez chaque point auprès des organismes officiels et de vos professionnels (guichet d’entreprises, comptable, notaire, caisse d’assurances sociales).</p>
+    <p class="avertissement">Vos saisies restent sur votre appareil : téléchargez votre brouillon pour reprendre plus tard.</p>
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre projet</h2>
+        <fieldset class="groupe">
+          <legend>Votre profil</legend>
+          <p class="champ__aide">Il sert seulement à masquer les étapes qui ne vous concernent pas.</p>
+          <div class="champs-duo">
+            <label class="champ">Forme envisagée<select name="forme" aria-describedby="err-forme"></select><span class="champ__erreur" id="err-forme" hidden></span></label>
+            <label class="champ">Activité<select name="activite" aria-describedby="err-activite"></select><span class="champ__erreur" id="err-activite" hidden></span></label>
+            <label class="champ">Région du siège<select name="region" aria-describedby="err-region"></select><span class="champ__erreur" id="err-region" hidden></span></label>
+            <label class="champ">Secteur<select name="secteur" aria-describedby="err-secteur"></select><span class="champ__erreur" id="err-secteur" hidden></span></label>
+            <label class="champ">Activité soumise à la TVA&nbsp;?<select name="tva" aria-describedby="err-tva"></select><span class="champ__erreur" id="err-tva" hidden></span></label>
+            <label class="champ">Activité réglementée&nbsp;?<select name="reglementee" aria-describedby="err-reglementee"></select><span class="champ__erreur" id="err-reglementee" hidden></span></label>
+          </div>
+          <label class="case"><input type="checkbox" name="personnel"> J’envisage d’engager du personnel</label>
+          <label class="case"><input type="checkbox" name="local"> J’aurai un local (magasin, atelier, bureau…)</label>
+          <label class="case"><input type="checkbox" name="enfants"> Je perçois des allocations familiales</label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Les étapes</legend>
+          <p class="champ__aide">Cochez ce qui est fait. « Ne me concerne pas » retire l’étape du calcul. Les notes restent sur votre appareil.</p>
+          <div id="etapes"></div>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Brouillon et exports</legend>
+          <div class="actions">
+            <button type="button" class="bouton bouton--trait bouton--petit" id="telecharger">Télécharger mon brouillon</button>
+            <label class="bouton bouton--trait bouton--petit">Reprendre un brouillon <input type="file" id="reprendre" accept="application/json,.json" class="visuellement-cache"></label>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="word">Dossier de préparation (Word)</button>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="csv">Liste en Excel (CSV)</button>
+          </div>
+          <p class="note" id="brouillon-info" role="status"></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:launch}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Se lancer, <em>étape par étape.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Le guichet d’entreprises</h3><p>C’est le point de passage pour l’inscription à la Banque-Carrefour des Entreprises. Il peut aussi activer votre numéro de TVA et vérifier les conditions d’accès à votre activité.</p></article>
+      <article class="guide__bloc"><h3>Avant le premier jour</h3><p>Plusieurs démarches doivent être faites avant de commencer : affiliation à une caisse d’assurances sociales, TVA si elle s’applique, autorisations éventuelles.</p></article>
+      <article class="guide__bloc"><h3>Bien s’entourer</h3><p>Comptable, notaire, caisse d’assurances sociales : apportez votre dossier de préparation et la liste de questions produite par l’outil.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+{{outils-visibles}}
+
+<script type="module" src="{{racine}}assets/outils/launch.js"></script>

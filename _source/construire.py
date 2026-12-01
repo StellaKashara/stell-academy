@@ -24,6 +24,7 @@ Dans les contenus :
     {{catalogue-outils}}  -> catalogue « Simulateurs & Outils » (registre _source/outils.json)
     {{outils-lies:3}}     -> outils liés au pôle 3 (rien si aucun outil publié)
     {{avertissement-outil}} -> avertissement pédagogique standard des outils
+    {{outils-visibles}}   -> liste JSON des outils visibles {slug: nom} (liens entre outils)
 
 Utilisation :
     python3 _source/construire.py              # écrit le site à la racine du dépôt
@@ -439,6 +440,9 @@ def construire_page(gabarit, page):
     html = re.sub(r"\{\{outil-hero:([a-z-]+)\}\}", outil_hero, html)
     html = re.sub(r"\{\{outil-resultats:([a-z-]+)\}\}", outil_resultats, html)
     html = html.replace("{{outil-appel}}", OUTIL_APPEL)
+    if "{{outils-visibles}}" in html:
+        visibles = {o["slug"]: o["nom"] for o in registre_outils()[1]}
+        html = html.replace("{{outils-visibles}}", f'<script type="application/json" id="outils-visibles">{json.dumps(visibles, ensure_ascii=False)}</script>')
     html = html.replace("{{avertissement-outil}}", AVERTISSEMENT_OUTIL)
     html = re.sub(r"\{\{photo:(\d\d)([^}]*)\}\}", photo, html)
     html = re.sub(r"\{\{autres-poles:(\d)\}\}", autres_poles, html)

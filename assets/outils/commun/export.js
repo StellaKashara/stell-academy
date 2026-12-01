@@ -27,7 +27,8 @@ function plier(ligne) {
 
 /**
  * Calendrier ICS d'événements « journée entière » (pas de fuseau : la date reste la même partout).
- * evenements : [{ date: 'AAAA-MM-JJ', titre, description? }]
+ * evenements : [{ date: 'AAAA-MM-JJ', titre, description?, rappelJours? }]
+ * rappelJours (entier de 0 à 60) : rappel facultatif choisi par l'utilisateur, n jours avant (alarme de l'agenda).
  */
 export function ics(evenements, produit = "Stell’ A-cademy") {
   const L = ["BEGIN:VCALENDAR", "VERSION:2.0", `PRODID:-//Stell’ A-cademy//${echapperICS(produit)}//FR`, "CALSCALE:GREGORIAN"];
@@ -38,6 +39,9 @@ export function ics(evenements, produit = "Stell’ A-cademy") {
     const lendemain = new Date(Date.UTC(+e.date.slice(0, 4), +e.date.slice(5, 7) - 1, +e.date.slice(8, 10) + 1)).toISOString().slice(0, 10).replace(/-/g, "");
     L.push("BEGIN:VEVENT", `UID:stell-${d}-${i}@stell-academy`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${lendemain}`, `SUMMARY:${echapperICS(e.titre)}`);
     if (e.description) L.push(`DESCRIPTION:${echapperICS(e.description)}`);
+    if (Number.isInteger(e.rappelJours) && e.rappelJours >= 0 && e.rappelJours <= 60) {
+      L.push("BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${echapperICS(e.titre)}`, `TRIGGER:-P${e.rappelJours}D`, "END:VALARM");
+    }
     L.push("END:VEVENT");
   });
   L.push("END:VCALENDAR");
