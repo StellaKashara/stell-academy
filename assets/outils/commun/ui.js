@@ -185,16 +185,23 @@ export function brancherPDF(bouton, nomOutil, version, { zones = ["res"], imprim
     const fichier = new Blob([octets], { type: "application/pdf" });
     const url = URL.createObjectURL(fichier);
     const annonce = document.getElementById("annonce");
-    // iPad / iPhone : on ouvre le PDF dans un nouvel onglet (bouton Partager pour l'enregistrer).
-    const ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-    let ouvert = null;
-    if (ios) ouvert = window.open(url, "_blank");
-    if (!ouvert) {
+    const telechargerLien = () => {
       const a = Object.assign(document.createElement("a"), { href: url, download: nomFichier, rel: "noopener" });
       document.body.appendChild(a); a.click(); a.remove();
-    }
+      if (annonce) annonce.textContent = "PDF téléchargé.";
+    };
     setTimeout(() => URL.revokeObjectURL(url), 120000);
-    if (annonce) annonce.textContent = ouvert ? "PDF ouvert dans un nouvel onglet." : "PDF téléchargé.";
+    // iPad / iPhone (et tablettes) : menu « Partager » du système (Enregistrer dans Fichiers, Mail, AirDrop…).
+    const ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    const pdfFichier = typeof File === "function" ? new File([fichier], nomFichier, { type: "application/pdf" }) : null;
+    if (ios && pdfFichier && navigator.canShare && navigator.canShare({ files: [pdfFichier] })) {
+      navigator.share({ files: [pdfFichier], title: nomOutil })
+        .then(() => { if (annonce) annonce.textContent = "PDF partagé."; })
+        .catch((e) => { if (e && e.name !== "AbortError") { const o = window.open(url, "_blank"); if (!o) telechargerLien(); } });
+      return;
+    }
+    if (ios) { const o = window.open(url, "_blank"); if (o) { if (annonce) annonce.textContent = "PDF ouvert dans un nouvel onglet."; return; } }
+    telechargerLien();
   });
   const imprimer = document.getElementById(idImprimer);
   if (imprimer) imprimer.addEventListener("click", () => {
