@@ -1,4 +1,4 @@
-# À compléter — site Stell’A-cademy
+# À compléter — site Stell’ A-cademy
 
 Sur le site, chaque emplacement à remplir apparaît en jaune : **[À COMPLÉTER : …]**.
 Envoyez simplement les informations ; elles seront intégrées puis le site sera reconstruit.
@@ -84,7 +84,7 @@ Vos propres nouvelles (atelier, offre, événement) : envoyez-les, elles passent
 
 ## 9. Formulaires (contact, devis, consultation) — configuration technique, une seule fois
 Le site n’a pas de serveur : les formulaires passent par le service gratuit Formspree.
-1. Créer un compte sur formspree.io avec l’e-mail de Stell’A-cademy et créer un formulaire.
+1. Créer un compte sur formspree.io avec l’e-mail de Stell’ A-cademy et créer un formulaire.
 2. Copier son identifiant (ex. `xyzabcd`) et le remplacer dans `_source/construire.py`, ligne `FORMULAIRE_ACTION`.
 3. Reconstruire le site.
 Tant que ce n’est pas fait, le formulaire affiche le message de remerciement avec la mention « Aperçu : rien n’a été envoyé ».

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Construit les pages du site Stell'A-cademy.
+"""Construit les pages du site Stell’ A-cademy.
 
 Chaque page est décrite dans _source/pages/*.html :
     chemin: poles/formation-coaching/
@@ -21,6 +21,9 @@ Dans les contenus :
     {{formulaire:contact}} -> formulaire de demande (contact, devis ou consultation)
     {{actualites}}        -> actualités, lues dans _source/actualites.json
     {{partenaires}}       -> partenaires, lus dans _source/partenaires.json
+    {{catalogue-outils}}  -> catalogue « Simulateurs & Outils » (registre _source/outils.json)
+    {{outils-lies:3}}     -> outils liés au pôle 3 (rien si aucun outil publié)
+    {{avertissement-outil}} -> avertissement pédagogique standard des outils
 
 Utilisation :
     python3 _source/construire.py              # écrit le site à la racine du dépôt
@@ -50,7 +53,7 @@ PHOTOS = {
     "07": ("07-mains-planning", "Rendez-vous de travail", "Une conseillère présente des documents à deux personnes autour d’un bureau.", "#DCC6B2"),
     "08": ("08-ordinateur-strategie", "Ordinateur et stratégie", "Ordinateur portable ouvert, tasse et documents posés sur un bureau épuré.", "#E5D3C1"),
     "09": ("09-ombres-plantes", "Ombres et plantes", "Ombre de feuillage sur un mur beige.", "#EADFD0"),
-    "10": ("10-portrait-fondatrice", "Portrait de la fondatrice", "Portrait de la fondatrice de Stell’A-cademy, assise, sur fond crème.", "#6B4A36"),
+    "10": ("10-portrait-fondatrice", "Portrait de la fondatrice", "Portrait de la fondatrice de Stell’ A-cademy, assise, sur fond crème.", "#6B4A36"),
     "11": ("11-texture-lin", "Texture lin", "Gros plan d’une texture de lin beige.", "#F3ECE1"),
     "12": ("12-details-bureau", "Détails de bureau", "Tasse en céramique, fleurs séchées et livres empilés sur un bureau.", "#CFB59E"),
 }
@@ -67,7 +70,7 @@ POLES = {
 
 # Adresse d'envoi du formulaire.
 # TODO (à configurer une fois) : créer un formulaire gratuit sur https://formspree.io avec
-# l'adresse e-mail de Stell’A-cademy, puis remplacer VOTRE-IDENTIFIANT par le code fourni.
+# l'adresse e-mail de Stell’ A-cademy, puis remplacer VOTRE-IDENTIFIANT par le code fourni.
 # Tant que ce n'est pas fait, le formulaire affiche un message d'aperçu sans rien envoyer.
 FORMULAIRE_ACTION = "https://formspree.io/f/VOTRE-IDENTIFIANT"
 
@@ -187,7 +190,7 @@ def actualites(_m):
       </article>''')
         blocs.append('''<section class="bloc sombre" aria-labelledby="titre-nos-nouvelles">
   <div class="conteneur">
-    <h2 id="titre-nos-nouvelles">Les nouvelles <em>de Stell’A-cademy.</em></h2>
+    <h2 id="titre-nos-nouvelles">Les nouvelles <em>de Stell’ A-cademy.</em></h2>
     <div class="actus">
       ''' + "\n      ".join(cartes) + '''
     </div>
@@ -249,6 +252,81 @@ def partenaires(_m):
     return '<div class="partenaires">\n      ' + "\n      ".join(cartes) + "\n    </div>"
 
 
+def registre_outils():
+    donnees = json.loads((SOURCE / "outils.json").read_text(encoding="utf-8"))
+    visibles = [o for o in donnees["outils"] if o["statut"] in donnees["statuts_publies"]]
+    return donnees, visibles
+
+
+def carte_outil(o, categories):
+    badge = '<span class="badge-test">Version de test</span>' if o["statut"] == "test" else ""
+    poles = " ".join(f"pole-{n}" for n in o["poles"])
+    return f'''<li class="carte-outil" data-categorie="{o["categorie"]}" data-publics="{e(" ".join(o["publics"]))}" data-poles="{poles}" data-texte="{e((o["nom"] + " " + o["accroche"] + " " + o["description"] + " " + o["mots_cles"]).lower())}">
+        <p class="carte-outil__cat">{e(categories[o["categorie"]])} {badge}</p>
+        <h3><a href="{{{{racine}}}}outils/{o["slug"]}/">{e(o["nom"])}</a></h3>
+        <p class="carte-outil__accroche">{e(o["accroche"])}</p>
+        <p>{e(o["description"])}</p>
+        <p class="carte-outil__meta">{e(o["acces"])} · {e(o["niveau"])} · {e(", ".join(o["publics"]))}</p>
+      </li>'''
+
+
+def catalogue_outils(_m):
+    donnees, visibles = registre_outils()
+    categories = donnees["categories"]
+    options = "".join(f'<option value="{k}">{e(v)}</option>' for k, v in categories.items())
+    publics = sorted({p for o in visibles for p in o["publics"]})
+    options_publics = "".join(f'<option value="{e(p)}">{e(p)}</option>' for p in publics)
+    sections = []
+    for cle, libelle in categories.items():
+        outils = [o for o in visibles if o["categorie"] == cle]
+        if not outils:
+            continue
+        cartes = "\n      ".join(carte_outil(o, categories) for o in outils)
+        sections.append(f'''<section class="catalogue__categorie" data-categorie-section="{cle}" aria-labelledby="cat-{cle}">
+    <h2 id="cat-{cle}" class="catalogue__titre">{e(libelle)}</h2>
+    <ul class="cartes-outils">
+      {cartes}
+    </ul>
+  </section>''')
+    return f'''<form class="filtres" role="search" aria-label="Rechercher un outil" data-filtres>
+    <label class="champ">Rechercher
+      <input type="search" name="q" placeholder="Nom, objectif, mot-clé…" autocomplete="off">
+    </label>
+    <label class="champ">Catégorie
+      <select name="categorie"><option value="">Toutes</option>{options}</select>
+    </label>
+    <label class="champ">Profil
+      <select name="public"><option value="">Tous</option>{options_publics}</select>
+    </label>
+  </form>
+  <p class="filtres__compte" role="status" data-filtres-compte></p>
+  {"".join(sections)}
+  <p class="filtres__vide" data-filtres-vide hidden>Aucun outil ne correspond à votre recherche pour le moment.</p>'''
+
+
+def outils_lies(m):
+    numero = int(m.group(1))
+    donnees, visibles = registre_outils()
+    lies = [o for o in visibles if numero in o["poles"]]
+    if not lies:
+        return ""
+    cartes = "\n      ".join(carte_outil(o, donnees["categories"]) for o in lies)
+    return f'''<section class="bloc" aria-labelledby="titre-outils-lies">
+  <div class="conteneur">
+    <div class="tete">
+      <h2 id="titre-outils-lies">Outils <em>liés.</em></h2>
+      <p>Des simulateurs gratuits et pédagogiques pour avancer par vous-même.</p>
+    </div>
+    <ul class="cartes-outils">
+      {cartes}
+    </ul>
+  </div>
+</section>'''
+
+
+AVERTISSEMENT_OUTIL = '''<p class="avertissement" role="note"><strong>Outil pédagogique et informatif.</strong> Résultats indicatifs fondés sur les hypothèses saisies ; ils ne constituent ni certification, ni avis professionnel personnalisé. Stell’\u00a0A-cademy n’exécute pas de missions réservées. Consultez un professionnel habilité pour votre situation.</p>'''
+
+
 def lire_page(fichier):
     texte = fichier.read_text(encoding="utf-8")
     entete, contenu = texte.split("\n---\n", 1)
@@ -276,6 +354,9 @@ def construire_page(gabarit, page):
     html = re.sub(r"\{\{formulaire:([a-z]+)\}\}", formulaire, html)
     html = re.sub(r"\{\{actualites\}\}", actualites, html)
     html = re.sub(r"\{\{partenaires\}\}", partenaires, html)
+    html = re.sub(r"\{\{catalogue-outils\}\}", catalogue_outils, html)
+    html = re.sub(r"\{\{outils-lies:(\d)\}\}", outils_lies, html)
+    html = html.replace("{{avertissement-outil}}", AVERTISSEMENT_OUTIL)
     html = re.sub(r"\{\{photo:(\d\d)([^}]*)\}\}", photo, html)
     html = re.sub(r"\{\{autres-poles:(\d)\}\}", autres_poles, html)
     html = html.replace("{{titre}}", page["titre"])

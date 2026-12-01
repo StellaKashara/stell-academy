@@ -1,0 +1,55 @@
+chemin: outils/
+titre: Simulateurs & Outils — Stell’ A-cademy
+description: Des simulateurs et outils pédagogiques gratuits pour étudiants, particuliers, indépendants et entreprises : seuil de rentabilité et bientôt d’autres outils.
+menu: outils
+---
+<section class="sombre hero hero--page" aria-labelledby="titre-outils">
+  <div class="conteneur">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="{{racine}}">Accueil</a></li>
+        <li aria-current="page">Simulateurs &amp; Outils</li>
+      </ol>
+    </nav>
+    <div class="hero__grille hero__grille--bas">
+      <div class="hero__texte">
+        <p class="surtitre">Apprendre en simulant</p>
+        <h1 id="titre-outils" class="grand">Simulateurs <em>&amp; Outils.</em></h1>
+      </div>
+      <div class="empile">
+        <p class="chapeau">Des outils gratuits pour comprendre, simuler et décider avec méthode. Les calculs se font sur votre appareil : sans compte, et sans qu’aucune donnée ne nous soit envoyée.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" aria-label="Catalogue des outils">
+  <div class="conteneur catalogue">
+    {{catalogue-outils}}
+    <p class="note">D’autres outils arrivent progressivement. Chaque outil est testé avant publication ; les outils touchant à des règles fiscales ou sociales ne seront publiés qu’après validation par un professionnel habilité.</p>
+  </div>
+</section>
+
+<section class="bloc beige" aria-labelledby="titre-engagements">
+  <div class="conteneur">
+    <h2 id="titre-engagements">Nos <em>engagements.</em></h2>
+    <div class="colonnes">
+      <div class="filet"><strong>Pédagogique</strong><p>Chaque résultat est accompagné de ses formules, de ses hypothèses et de ses limites. Les exemples sont fictifs.</p></div>
+      <div class="filet"><strong>Confidentiel</strong><p>Vos saisies restent sur votre appareil. Rien n’est enregistré ni transmis, et aucun compte n’est nécessaire.</p></div>
+      <div class="filet"><strong>Dans les règles</strong><p>Ces outils ne remplacent pas un expert-comptable, un conseiller fiscal ou un autre professionnel habilité.</p></div>
+    </div>
+    {{avertissement-outil}}
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Besoin d’aller<br><em>plus loin&nbsp;?</em></h2>
+      <p>Un résultat vous interroge&nbsp;? Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
+    </div>
+    <a class="bouton bouton--nude" href="{{racine}}consultation-decouverte/">Réserver une consultation</a>
+  </div>
+</section>
+
+<script src="{{racine}}assets/outils/catalogue.js" defer></script>

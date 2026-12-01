@@ -1,0 +1,9 @@
+{
+  "name": "stell-academy-site",
+  "private": true,
+  "type": "module",
+  "description": "Outils de développement du site Stell’ A-cademy (tests des moteurs de calcul). Aucune dépendance externe.",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}

@@ -1,5 +1,5 @@
 # stell-academy
-    Site officiel de Stell’A-cademy.
+    Site officiel de Stell’ A-cademy.
 
 ## Modifier le site
 Les pages se modifient dans `_source/` (gabarit commun + une page par fichier dans `_source/pages/`), puis :

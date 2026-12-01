@@ -1,4 +1,4 @@
-# Site Stell’A-cademy — consignes de travail
+# Site Stell’ A-cademy — consignes de travail
 
 - Site statique publié par GitHub Pages depuis la branche `main` (dossier racine).
 - Les pages se modifient dans `_source/` (gabarit commun + une page par fichier dans `_source/pages/`),
@@ -7,9 +7,17 @@
   coordonnées, numéros légaux, logo, témoignages ou références clients.
 - Le logo officiel n’est pas encore fourni : le nom reste en texte, ne pas recréer de logo.
 - Git : Claude gère les branches, commits, fusions et envois. Travail sur `version-test`,
-  aperçu privé (Artifact « Aperçu Stell’A-cademy ») envoyé à la fondatrice, puis fusion dans `main`.
+  aperçu privé (Artifact « Aperçu Stell’ A-cademy ») envoyé à la fondatrice, puis fusion dans `main`.
 - Préprod : le site GitHub Pages (branche `main`) sert de préproduction depuis le 11/11/2026 :
   https://stellakashara.github.io/stell-academy/ — chaque fusion dans `main` le met à jour.
   La mise en production (vrai nom de domaine / hébergement final) reste à décider avec la fondatrice.
 - Ne jamais ajouter au dépôt (public) le cahier des charges ou toute information interne.
 - Explications à la fondatrice : en français, simples, groupées, sans jargon (elle travaille sur iPad).
+- Nom : toujours « Stell’ A-cademy » (apostrophe courbe + espace insécable dans le HTML).
+- Thème sombre sur tout le site (suit le réglage de l’appareil) : utiliser les variables de rôle
+  (--fond, --fond-alt, --surface, --fond-sombre, --texte, --lien), pas les couleurs de la palette en dur.
+- Simulateurs & Outils : voir `_source/OUTILS.md`. Calculs dans le navigateur, sans compte ni stockage
+  (pas de serveur tant que la fondatrice ne l’a pas décidé). `npm test` avant chaque envoi.
+  Aucune mission réservée (loi du 17 mars 2019) : les outils fiscaux/sociaux restent hors ligne
+  jusqu’à validation par son expert ITAA et son juriste. Le cahier des charges des outils reste hors du dépôt.
+  Pilote en français ; NL/EN après validation du pilote. Pas de mascotte pour l’instant.

@@ -1,0 +1,234 @@
+chemin: outils/break-even/
+titre: Stell’ Break Even — seuil de rentabilité — Stell’ A-cademy
+description: Simulateur gratuit du seuil de rentabilité : combien vendre pour couvrir vos charges, marge de sécurité, objectif, capacité, plusieurs produits, scénarios et graphique. Outil pédagogique.
+menu: outils
+---
+<section class="sombre hero hero--page" aria-labelledby="titre-outil">
+  <div class="conteneur">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="{{racine}}">Accueil</a></li>
+        <li><a href="{{racine}}outils/">Simulateurs &amp; Outils</a></li>
+        <li aria-current="page">Stell’&nbsp;Break Even</li>
+      </ol>
+    </nav>
+    <div class="hero__grille hero__grille--bas">
+      <div class="hero__texte">
+        <p class="surtitre">Entrepreneuriat · Version de test</p>
+        <h1 id="titre-outil" class="grand">Stell’&nbsp;Break <em>Even.</em></h1>
+      </div>
+      <div class="empile">
+        <p class="chapeau">Combien vendre pour couvrir vos charges&nbsp;? Calculez votre seuil de rentabilité, votre marge de sécurité et le volume nécessaire pour atteindre votre objectif.</p>
+        <p class="note">Gratuit · sans compte · calcul sur votre appareil, rien n’est envoyé ni enregistré.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer. Activez-le dans votre navigateur, ou consultez le guide plus bas.</p></noscript>
+
+    <div class="outil" data-outil="break-even">
+      <form class="outil__saisie" id="be-form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos hypothèses</h2>
+
+        <fieldset class="segment">
+          <legend>Mode</legend>
+          <label><input type="radio" name="mode" value="simple" checked><span>Simple</span></label>
+          <label><input type="radio" name="mode" value="avance"><span>Avancé</span></label>
+        </fieldset>
+
+        <fieldset class="groupe">
+          <legend>Votre activité</legend>
+          <div class="champs-duo">
+            <label class="champ">Période
+              <select name="periode">
+                <option value="mois">Par mois</option>
+                <option value="trimestre">Par trimestre</option>
+                <option value="annee">Par an</option>
+              </select>
+            </label>
+            <label class="champ">Vous vendez
+              <select name="unite">
+                <option value="unites">des produits (unités)</option>
+                <option value="prestations">des prestations</option>
+                <option value="clients">à des clients (par client)</option>
+                <option value="heures">des heures facturées</option>
+              </select>
+            </label>
+          </div>
+          <label class="champ">Charges fixes de la période (HT)
+            <span class="champ__aide">Loyer, assurances, abonnements, salaire que vous vous versez… tout ce qui ne dépend pas du volume vendu.</span>
+            <span class="champ__unite"><input type="text" inputmode="decimal" name="chargesFixes" aria-describedby="err-chargesFixes" autocomplete="off"><span aria-hidden="true">€</span></span>
+            <span class="champ__erreur" id="err-chargesFixes" hidden></span>
+          </label>
+        </fieldset>
+
+        <fieldset class="groupe" data-simple>
+          <legend>Votre produit ou prestation</legend>
+          <div class="champs-trio">
+            <label class="champ">Prix de vente HT <span class="champ__aide" data-libelle-unite>par unité</span>
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="prix" aria-describedby="err-produits-0-prix" autocomplete="off"><span aria-hidden="true">€</span></span>
+              <span class="champ__erreur" id="err-produits-0-prix" hidden></span>
+            </label>
+            <label class="champ">Coût variable HT <span class="champ__aide" data-libelle-unite>par unité</span>
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="coutVariable" aria-describedby="err-produits-0-coutVariable" autocomplete="off"><span aria-hidden="true">€</span></span>
+              <span class="champ__erreur" id="err-produits-0-coutVariable" hidden></span>
+            </label>
+            <label class="champ">Volume prévu <span class="champ__aide">sur la période</span>
+              <input type="text" inputmode="decimal" name="volumePrevu" aria-describedby="err-produits-0-volumePrevu" autocomplete="off">
+              <span class="champ__erreur" id="err-produits-0-volumePrevu" hidden></span>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="groupe" data-avance hidden>
+          <legend>Vos produits ou prestations (10 maximum)</legend>
+          <p class="champ__aide">Les volumes prévus servent aussi à calculer la répartition des ventes entre produits.</p>
+          <div class="produits" id="be-produits"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="be-ajouter">Ajouter un produit</button>
+          <span class="champ__erreur" id="err-produits" hidden></span>
+        </fieldset>
+
+        <fieldset class="groupe">
+          <legend>Objectif et capacité <span class="champ__aide">(facultatif)</span></legend>
+          <div class="champs-duo">
+            <label class="champ">Résultat visé avant impôt
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="objectif" aria-describedby="err-objectif" autocomplete="off"><span aria-hidden="true">€</span></span>
+              <span class="champ__erreur" id="err-objectif" hidden></span>
+            </label>
+            <label class="champ">Capacité maximale <span class="champ__aide">volume possible sur la période</span>
+              <input type="text" inputmode="decimal" name="capacite" aria-describedby="err-capacite" autocomplete="off">
+              <span class="champ__erreur" id="err-capacite" hidden></span>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="groupe" data-avance hidden>
+          <legend>Scénarios</legend>
+          <p class="champ__aide">Variations appliquées au scénario intermédiaire (vos hypothèses), en %.</p>
+          <table class="tableau-saisie">
+            <thead><tr><th scope="col">Scénario</th><th scope="col">Volume</th><th scope="col">Prix</th><th scope="col">Coût variable</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Pessimiste</th>
+                <td><input type="text" inputmode="decimal" name="pess-volume" aria-label="Pessimiste, variation du volume en %"></td>
+                <td><input type="text" inputmode="decimal" name="pess-prix" aria-label="Pessimiste, variation du prix en %"></td>
+                <td><input type="text" inputmode="decimal" name="pess-cout" aria-label="Pessimiste, variation du coût variable en %"></td></tr>
+              <tr><th scope="row">Optimiste</th>
+                <td><input type="text" inputmode="decimal" name="opt-volume" aria-label="Optimiste, variation du volume en %"></td>
+                <td><input type="text" inputmode="decimal" name="opt-prix" aria-label="Optimiste, variation du prix en %"></td>
+                <td><input type="text" inputmode="decimal" name="opt-cout" aria-label="Optimiste, variation du coût variable en %"></td></tr>
+            </tbody>
+          </table>
+        </fieldset>
+
+        <fieldset class="groupe" data-avance hidden>
+          <legend>Ventes selon les mois</legend>
+          <label class="case"><input type="checkbox" name="saison"> Répartir les ventes de l’année mois par mois</label>
+          <p class="champ__aide" data-saison-info>Disponible avec la période « Par an ». Indiquez un poids par mois : 1 = mois normal, 2 = mois deux fois plus fort, 0 = aucune vente.</p>
+          <div class="mois-grille" data-saison-grille hidden></div>
+          <span class="champ__erreur" id="err-saisonnalite" hidden></span>
+        </fieldset>
+
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="be-exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="be-effacer">Tout effacer</button>
+        </div>
+      </form>
+
+      <div class="outil__resultats" aria-labelledby="titre-resultats">
+        <div class="impression-entete" aria-hidden="true">
+          <p class="impression-entete__nom">Stell’&nbsp;A-cademy · Stell’&nbsp;Break Even</p>
+          <p data-impression-date></p>
+        </div>
+        <h2 id="titre-resultats" class="outil__titre">Résultats</h2>
+        <p class="visuellement-cache" role="status" aria-live="polite" id="be-annonce"></p>
+        <div id="be-resultats">
+          <p class="note">Les résultats s’affichent ici dès que vos hypothèses sont complètes.</p>
+        </div>
+        {{avertissement-outil}}
+        <div class="actions outil__actions sans-impression">
+          <button type="button" class="bouton bouton--plein" id="be-pdf">Enregistrer en PDF</button>
+          <a class="bouton bouton--trait" href="{{racine}}contact/?pole=3">Signaler une erreur</a>
+        </div>
+        <p class="note sans-impression">Le PDF se crée avec la fonction « Imprimer » de votre appareil : choisissez « Enregistrer au format PDF ».</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" id="guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete">
+      <div class="empile">
+        <p class="surtitre">Guide essentiel</p>
+        <h2 id="titre-guide">Comprendre le <em>seuil de rentabilité.</em></h2>
+      </div>
+      <p>À lire en 5 minutes, avec un exemple fictif.</p>
+    </div>
+
+    <div class="guide__grille">
+      <article class="guide__bloc">
+        <h3>1. À quoi ça sert&nbsp;?</h3>
+        <p>Le seuil de rentabilité, aussi appelé « point mort », est le niveau de ventes à partir duquel votre activité ne perd plus d’argent : les ventes couvrent exactement toutes vos charges. Au-delà, chaque vente supplémentaire crée un bénéfice.</p>
+      </article>
+      <article class="guide__bloc">
+        <h3>2. Les mots à connaître</h3>
+        <dl class="glossaire">
+          <div><dt>Charges fixes (F)</dt><dd>Ce que vous payez quel que soit le volume vendu : loyer, assurances, abonnements…</dd></div>
+          <div><dt>Coût variable (v)</dt><dd>Ce que coûte chaque unité vendue : matières, emballage, commission…</dd></div>
+          <div><dt>Contribution (c = p − v)</dt><dd>Ce que chaque vente rapporte pour couvrir les charges fixes.</dd></div>
+          <div><dt>Marge de sécurité</dt><dd>De combien vos ventes prévues peuvent baisser avant de passer en perte.</dd></div>
+        </dl>
+      </article>
+      <article class="guide__bloc">
+        <h3>3. Un exemple fictif</h3>
+        <p>Une créatrice fictive vend des bougies 100&nbsp;€ HT le lot. Chaque lot lui coûte 30&nbsp;€ de matières, et ses charges fixes sont de 2&nbsp;500&nbsp;€ par mois.</p>
+        <ul>
+          <li>Contribution&nbsp;: 100 − 30 = <strong>70&nbsp;€</strong> par lot.</li>
+          <li>Seuil&nbsp;: 2&nbsp;500 ÷ 70 = 35,7, soit <strong>36 lots</strong> par mois.</li>
+          <li>En chiffre d’affaires&nbsp;: 2&nbsp;500 ÷ 70&nbsp;% = <strong>3&nbsp;571,43&nbsp;€</strong>.</li>
+          <li>Si elle en vend 60&nbsp;: résultat = 60 × 70 − 2&nbsp;500 = <strong>1&nbsp;700&nbsp;€</strong>.</li>
+        </ul>
+      </article>
+      <article class="guide__bloc">
+        <h3>4. Bien interpréter</h3>
+        <ul>
+          <li>Plus la marge de sécurité est grande, plus l’activité supporte une baisse des ventes.</li>
+          <li>Si le seuil dépasse votre capacité maximale, l’activité ne peut pas être rentable telle quelle : il faut revoir prix, coûts ou organisation.</li>
+          <li>Avec plusieurs produits, le seuil dépend de la répartition des ventes : si elle change, le seuil change aussi.</li>
+        </ul>
+      </article>
+      <article class="guide__bloc">
+        <h3>5. Erreurs fréquentes et limites</h3>
+        <ul>
+          <li>Mélanger HT et TVAC : tout doit être saisi hors TVA.</li>
+          <li>Mélanger les périodes, par exemple un loyer annuel et des ventes mensuelles.</li>
+          <li>Oublier de vous rémunérer dans les charges fixes.</li>
+          <li>Le calcul suppose des prix et des coûts constants. Il ne tient compte ni de l’impôt, ni des délais de paiement, ni de la trésorerie.</li>
+        </ul>
+      </article>
+      <article class="guide__bloc">
+        <h3>6. Pour aller plus loin</h3>
+        <p>Un résultat vous surprend&nbsp;? Notre <a href="{{racine}}consultation-decouverte/">consultation découverte</a> gratuite permet d’en parler. Pour votre situation comptable ou fiscale réelle, adressez-vous à un expert-comptable ou à un conseiller fiscal certifié.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Et maintenant,<br><em>on passe à l’action&nbsp;?</em></h2>
+      <p>Prix, organisation, communication&nbsp;: nos pôles vous accompagnent pour atteindre votre seuil plus vite.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="{{racine}}consultation-decouverte/">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="{{racine}}outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/break-even.js"></script>

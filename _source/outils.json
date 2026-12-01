@@ -1,0 +1,28 @@
+{
+  "categories": {
+    "compta-fiscalite": "Comptabilité & fiscalité",
+    "entrepreneuriat": "Entrepreneuriat",
+    "finance": "Finance & gestion financière",
+    "formation": "Formation & pédagogie",
+    "methodes": "Générateurs, méthodes & processus"
+  },
+  "statuts_publies": ["test", "publie"],
+  "outils": [
+    {
+      "id": "E4",
+      "slug": "break-even",
+      "nom": "Stell’ Break Even",
+      "accroche": "Le seuil de rentabilité",
+      "categorie": "entrepreneuriat",
+      "poles": [3, 4],
+      "publics": ["Étudiants", "Particuliers", "Indépendants", "Entreprises"],
+      "niveau": "Débutant à avancé",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Combien vendre pour couvrir vos charges ? Calculez votre seuil de rentabilité, votre marge de sécurité et le volume nécessaire pour atteindre un objectif, avec graphique et scénarios.",
+      "mots_cles": "seuil de rentabilité point mort marge de sécurité prix coûts fixes variables objectif volume"
+    }
+  ]
+}
