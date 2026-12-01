@@ -363,11 +363,16 @@
       ],
       "niveau": "Débutant à intermédiaire",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "moyenne",
       "version": "1.0.0",
       "description": "Prévoyez votre trésorerie de 3 à 36 mois : recettes et dépenses, délais de paiement, retards simulés, seuil d’alerte, trois scénarios et manque de trésorerie estimé.",
-      "mots_cles": "trésorerie cash flow prévisionnel encaissements décaissements délais retard solde"
+      "mots_cles": "trésorerie cash flow prévisionnel encaissements décaissements délais retard solde",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 04 : validé sans correction"
+      }
     },
     {
       "id": "F2",
@@ -385,11 +390,16 @@
       ],
       "niveau": "Débutant à avancé",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "moyenne",
       "version": "1.0.0",
       "description": "Mensualités, intérêts, coût total et échéancier de jusqu’à 5 crédits fictifs, avec frais, assurance, révision de taux, remboursement anticipé et TAEG indicatif.",
-      "mots_cles": "crédit prêt emprunt mensualité intérêts TAEG échéancier remboursement anticipé"
+      "mots_cles": "crédit prêt emprunt mensualité intérêts TAEG échéancier remboursement anticipé",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 04 : validé sans correction"
+      }
     },
     {
       "id": "F3",
@@ -409,11 +419,16 @@
       ],
       "niveau": "Intermédiaire à avancé",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "moyenne",
       "version": "1.0.0",
       "description": "VAN, TRI, ROI et délai de récupération de jusqu’à 5 projets fictifs, avec scénarios et sensibilité au taux, et l’évolution d’un placement fictif en euros d’aujourd’hui.",
-      "mots_cles": "investissement VAN TRI ROI délai récupération placement rendement réel inflation"
+      "mots_cles": "investissement VAN TRI ROI délai récupération placement rendement réel inflation",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 04 : validé sans correction"
+      }
     },
     {
       "id": "F7",
@@ -431,11 +446,16 @@
       ],
       "niveau": "Intermédiaire",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "moyenne",
       "version": "1.0.0",
       "description": "Comparez jusqu’à 5 offres pour un équipement (achat comptant, crédit, leasing, renting) : coût total, coût mensuel, valeur actuelle et flux cumulés.",
-      "mots_cles": "leasing renting location achat crédit équipement option d'achat valeur résiduelle"
+      "mots_cles": "leasing renting location achat crédit équipement option d'achat valeur résiduelle",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 04 : validé sans correction"
+      }
     },
     {
       "id": "E5",
@@ -454,11 +474,16 @@
       ],
       "niveau": "Débutant à intermédiaire",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "moyenne",
       "version": "1.0.0",
       "description": "Un assistant pas à pas pour structurer votre projet : modèle économique, clientèle, prix, atelier budgétaire, SWOT et plan d’action, avec un document de travail en PDF ou Word.",
-      "mots_cles": "business plan projet canvas proposition de valeur SWOT budget plan d'action"
+      "mots_cles": "business plan projet canvas proposition de valeur SWOT budget plan d'action",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 04 : validé sans correction"
+      }
     },
     {
       "id": "F8",
