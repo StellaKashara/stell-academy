@@ -43,7 +43,7 @@ export function listeDynamique({ conteneur, boutonAjouter, champs, max = 10, min
       if (c.type === "case") {
         return `<label class="case"><input type="checkbox" name="${c.nom}"${v === true || v === "1" ? " checked" : ""}> ${esc(c.libelle)}</label>`;
       }
-      const input = `<input type="text" ${c.type === "nombre" ? 'inputmode="decimal"' : ""} name="${c.nom}" value="${esc(v)}" aria-describedby="${idErr}" autocomplete="off">`;
+      const input = `<input type="${c.type === "date" ? "date" : "text"}" ${c.type === "nombre" ? 'inputmode="decimal"' : ""} name="${c.nom}" value="${esc(v)}" aria-describedby="${idErr}" autocomplete="off">`;
       return `<label class="champ">${esc(c.libelle)}${c.aide ? ` <span class="champ__aide">${esc(c.aide)}</span>` : ""}
         ${c.suffixe ? `<span class="champ__unite">${input}<span aria-hidden="true">${esc(c.suffixe)}</span></span>` : input}
         <span class="champ__erreur" id="${idErr}" hidden></span></label>`;

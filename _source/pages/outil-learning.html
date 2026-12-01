@@ -1,0 +1,101 @@
+chemin: outils/learning/
+titre: Stell’ Learning — planifier ses révisions — Stell’ A-cademy
+description: Planificateur de révisions gratuit : planning selon vos échéances, difficultés et disponibilités, export vers votre agenda, minuteur Pomodoro et fiches de révision. Outil pédagogique.
+menu: outils
+outil: learning
+---
+{{outil-hero:learning}}
+
+<section class="bloc outil-bloc" aria-label="Planificateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos révisions</h2>
+        <fieldset class="groupe">
+          <legend>Vos disponibilités</legend>
+          <label class="champ">Date de début <input type="date" name="debut" aria-describedby="err-debut"><span class="champ__erreur" id="err-debut" hidden></span></label>
+          <div class="mois-grille">
+            <label class="champ champ--mini">Lundi <input type="text" inputmode="decimal" name="d0"></label>
+            <label class="champ champ--mini">Mardi <input type="text" inputmode="decimal" name="d1"></label>
+            <label class="champ champ--mini">Mercredi <input type="text" inputmode="decimal" name="d2"></label>
+            <label class="champ champ--mini">Jeudi <input type="text" inputmode="decimal" name="d3"></label>
+            <label class="champ champ--mini">Vendredi <input type="text" inputmode="decimal" name="d4"></label>
+            <label class="champ champ--mini">Samedi <input type="text" inputmode="decimal" name="d5"></label>
+            <label class="champ champ--mini">Dimanche <input type="text" inputmode="decimal" name="d6"></label>
+          </div>
+          <p class="champ__aide">Heures disponibles par jour (0 = jour libre).</p>
+          <span class="champ__erreur" id="err-disponibilites" hidden></span>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Ce que vous devez réviser</legend>
+          <div class="produits" id="taches"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter une révision</button>
+          <p class="zone-erreurs" id="err-taches" hidden></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:learning}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige" aria-labelledby="titre-minuteur">
+  <div class="conteneur">
+    <div class="duo">
+      <div class="guide__bloc minuteur" id="minuteur">
+        <p class="surtitre">Méthode Pomodoro</p>
+        <h2 id="titre-minuteur" class="catalogue__titre">Minuteur</h2>
+        <div class="champs-duo">
+          <label class="champ">Travail <span class="champ__unite"><input type="text" inputmode="numeric" id="m-travail" value="25"><span aria-hidden="true">min</span></span></label>
+          <label class="champ">Pause <span class="champ__unite"><input type="text" inputmode="numeric" id="m-pause" value="5"><span aria-hidden="true">min</span></span></label>
+        </div>
+        <p class="minuteur__phase" id="m-phase">Prêt</p>
+        <p class="minuteur__temps" id="m-temps" aria-live="off">25:00</p>
+        <p class="visuellement-cache" role="status" id="m-annonce"></p>
+        <div class="actions">
+          <button type="button" class="bouton bouton--plein" id="m-demarrer">Démarrer</button>
+          <button type="button" class="bouton bouton--trait" id="m-reinit">Réinitialiser</button>
+        </div>
+        <p class="note">Séances de travail terminées : <strong id="m-compte">0</strong> · temps de travail : <strong id="m-total">0 min</strong></p>
+      </div>
+      <div class="guide__bloc" id="fiches">
+        <p class="surtitre">Rappel actif</p>
+        <h2 class="catalogue__titre">Fiches de révision</h2>
+        <div class="champs-duo">
+          <label class="champ">Question (recto) <input type="text" id="f-recto" autocomplete="off"></label>
+          <label class="champ">Réponse (verso) <input type="text" id="f-verso" autocomplete="off"></label>
+        </div>
+        <button type="button" class="bouton bouton--trait bouton--petit" id="f-ajouter">Ajouter la fiche</button>
+        <div class="fiche" id="f-carte" hidden>
+          <p class="fiche__face" id="f-face"></p>
+          <div class="actions">
+            <button type="button" class="bouton bouton--plein bouton--petit" id="f-retourner">Voir la réponse</button>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="f-suivante">Fiche suivante</button>
+          </div>
+        </div>
+        <p class="note" id="f-compte">Aucune fiche pour l’instant. Les fiches restent sur cette page et disparaissent quand vous la fermez.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Quatre méthodes <em>qui marchent.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Pomodoro</h3><p>25 minutes de concentration, 5 minutes de pause. Après quatre séances, une pause plus longue. Les durées sont modifiables.</p></article>
+      <article class="guide__bloc"><h3>Répétition espacée</h3><p>Revoir une matière plusieurs fois, à intervalles de plus en plus longs, plutôt qu’en une seule fois la veille.</p></article>
+      <article class="guide__bloc"><h3>Rappel actif</h3><p>Se poser la question et chercher la réponse de mémoire avant de la regarder : c’est le principe des fiches.</p></article>
+      <article class="guide__bloc"><h3>Méthode Feynman</h3><p>Expliquer la notion avec des mots simples, comme à un enfant. Là où l’on bloque, on sait ce qu’il reste à revoir.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/learning.js"></script>

@@ -252,14 +252,24 @@ def partenaires(_m):
     return '<div class="partenaires">\n      ' + "\n      ".join(cartes) + "\n    </div>"
 
 
+# En mode aperçu privé, les outils « en relecture » sont aussi construits (jamais sur le site public).
+MODE_APERCU = False
+
+
 def registre_outils():
     donnees = json.loads((SOURCE / "outils.json").read_text(encoding="utf-8"))
-    visibles = [o for o in donnees["outils"] if o["statut"] in donnees["statuts_publies"]]
+    statuts = set(donnees["statuts_publies"]) | (set(donnees.get("statuts_apercu", [])) if MODE_APERCU else set())
+    visibles = [o for o in donnees["outils"] if o["statut"] in statuts]
     return donnees, visibles
 
 
+def outil_visible(slug):
+    return any(o["slug"] == slug for o in registre_outils()[1])
+
+
 def carte_outil(o, categories):
-    badge = '<span class="badge-test">Version de test</span>' if o["statut"] == "test" else ""
+    badge = {"test": '<span class="badge-test">Version de test</span>',
+             "revue": '<span class="badge-test badge-test--revue">En relecture · aperçu privé</span>'}.get(o["statut"], "")
     poles = " ".join(f"pole-{n}" for n in o["poles"])
     return f'''<li class="carte-outil" data-categorie="{o["categorie"]}" data-publics="{e(" ".join(o["publics"]))}" data-poles="{poles}" data-texte="{e((o["nom"] + " " + o["accroche"] + " " + o["description"] + " " + o["mots_cles"]).lower())}">
         <p class="carte-outil__cat">{e(categories[o["categorie"]])} {badge}</p>
@@ -337,8 +347,8 @@ def outil_par_slug(slug):
 
 def outil_hero(m):
     o, categories = outil_par_slug(m.group(1))
-    nom = e(o["nom"]).replace("’ ", "’\u00a0")
-    test = " · Version de test" if o["statut"] == "test" else ""
+    nom = e(o["nom"])  # espace normale : le titre peut passer à la ligne sur téléphone
+    test = {"test": " · Version de test", "revue": " · En relecture (aperçu privé)"}.get(o["statut"], "")
     return f'''<section class="sombre hero hero--page" aria-labelledby="titre-outil">
   <div class="conteneur">
     <nav class="fil-ariane" aria-label="Fil d’Ariane">
@@ -474,8 +484,13 @@ def main():
         shutil.copytree(RACINE_DEPOT / "assets", apercu / "assets")
         if (RACINE_DEPOT / "images").exists():
             shutil.copytree(RACINE_DEPOT / "images", apercu / "images")
+    global MODE_APERCU
+    MODE_APERCU = apercu is not None
     for fichier in sorted((SOURCE / "pages").glob("*.html")):
-        chemin, html = construire_page(gabarit, lire_page(fichier))
+        page = lire_page(fichier)
+        if page.get("outil") and not outil_visible(page["outil"]):
+            continue  # outil non publié (brouillon, relecture…)
+        chemin, html = construire_page(gabarit, page)
         if apercu:
             html = vers_apercu(html, est_accueil=(chemin == ""))
         cible = sortie / chemin / "index.html" if chemin else sortie / "index.html"

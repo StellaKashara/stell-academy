@@ -1,0 +1,78 @@
+chemin: outils/accounting-lab/
+titre: Stell’ Accounting Lab — s’entraîner en comptabilité — Stell’ A-cademy
+description: Laboratoire pédagogique de comptabilité : écritures sur une entreprise fictive avec le plan comptable belge (PCMN), correction expliquée, indices, journal, balance et résultat.
+menu: outils
+outil: accounting-lab
+---
+{{outil-hero:accounting-lab}}
+
+<section class="bloc outil-bloc" aria-label="Laboratoire">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Entreprise fictive uniquement.</strong> Ce laboratoire sert à apprendre la partie double. Il n’accepte aucune donnée réelle et ne tient la comptabilité de personne. Le taux de TVA de 21 % est utilisé comme hypothèse d’exercice.</p>
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">L’opération</h2>
+        <label class="champ">Exercice <select id="exercice"></select></label>
+        <p class="fiche__face" id="enonce"></p>
+        <div class="actions">
+          <button type="button" class="bouton-lien" id="indice">Un indice</button>
+        </div>
+        <ul class="messages" id="indices"></ul>
+        <fieldset class="groupe">
+          <legend>Votre écriture</legend>
+          <div class="tableau-defile">
+            <table class="tableau-saisie" id="ecriture">
+              <thead><tr><th scope="col">Compte</th><th scope="col">Débit</th><th scope="col">Crédit</th><th scope="col"><span class="visuellement-cache">Retirer</span></th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-ligne">Ajouter une ligne</button>
+          <p class="note" id="totaux" aria-live="polite"></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--plein" id="verifier">Vérifier l’écriture</button>
+          <button type="button" class="bouton bouton--trait" id="solution">Voir la solution</button>
+        </div>
+        <div id="retour" role="status"></div>
+      </form>
+      <div class="outil__resultats" aria-labelledby="titre-dossier">
+        <div class="impression-entete" aria-hidden="true">
+          <p class="impression-entete__nom">Stell’&nbsp;A-cademy · Stell’&nbsp;Accounting Lab</p>
+          <p data-impression-date></p>
+        </div>
+        <h2 id="titre-dossier" class="outil__titre">Le dossier fictif</h2>
+        <p class="note">Les écritures validées s’ajoutent ici pendant la séance (rien n’est enregistré).</p>
+        <div id="dossier"></div>
+        {{avertissement-outil}}
+        <div class="actions outil__actions sans-impression">
+          <button type="button" class="bouton bouton--plein" id="pdf">Enregistrer en PDF</button>
+          <button type="button" class="bouton bouton--trait" id="recommencer">Recommencer le dossier</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige" aria-labelledby="titre-comptes">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Bibliothèque</p><h2 id="titre-comptes">Les comptes <em>utilisés.</em></h2></div><p>Extrait simplifié du plan comptable minimum normalisé (PCMN).</p></div>
+    <div id="comptes"></div>
+  </div>
+</section>
+
+<section class="bloc guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">La partie double, <em>simplement.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Le principe</h3><p>Chaque opération touche au moins deux comptes. Le total au débit est toujours égal au total au crédit.</p></article>
+      <article class="guide__bloc"><h3>Débit ou crédit&nbsp;?</h3><ul><li>Un actif qui augmente (banque, clients) : au débit.</li><li>Un passif qui augmente (fournisseurs, capital) : au crédit.</li><li>Une charge (classe 6) : au débit. Un produit (classe 7) : au crédit.</li></ul></article>
+      <article class="guide__bloc"><h3>Pour aller plus loin</h3><p>Les règles réelles (TVA, déductibilité, clôture…) demandent l’aide d’un expert-comptable. Notre pôle Formation &amp; Coaching propose aussi un accompagnement.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/accounting-lab.js"></script>

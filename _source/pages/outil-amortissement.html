@@ -1,0 +1,65 @@
+chemin: outils/amortissement/
+titre: Stell’ Amortissement — comprendre l’amortissement — Stell’ A-cademy
+description: Outil pédagogique : amortissement linéaire, dégressif et par unités de production sur un bien fictif, prorata temporis, tableau, graphique et exercices corrigés.
+menu: outils
+outil: amortissement
+---
+{{outil-hero:amortissement}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Calcul théorique.</strong> Cet outil explique les méthodes d’amortissement sur un bien fictif. Il ne produit pas de tableau destiné à une comptabilité réelle et n’applique aucune règle fiscale.</p>
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Le bien fictif</h2>
+        <fieldset class="groupe">
+          <legend>Le bien</legend>
+          <div class="champs-duo">
+            <label class="champ">Coût du bien <span class="champ__unite"><input type="text" inputmode="decimal" name="cout" aria-describedby="err-cout"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-cout" hidden></span></label>
+            <label class="champ">Valeur résiduelle <span class="champ__unite"><input type="text" inputmode="decimal" name="residuel" aria-describedby="err-residuel"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-residuel" hidden></span></label>
+            <label class="champ">Durée <span class="champ__unite"><input type="text" inputmode="numeric" name="duree" aria-describedby="err-duree"><span aria-hidden="true">ans</span></span><span class="champ__erreur" id="err-duree" hidden></span></label>
+            <label class="champ">Mois d’utilisation la 1re année <span class="champ__aide">12 = année complète</span><input type="text" inputmode="numeric" name="moisPremiereAnnee" aria-describedby="err-moisPremiereAnnee"><span class="champ__erreur" id="err-moisPremiereAnnee" hidden></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Dégressif <span class="champ__aide">(théorique)</span></legend>
+          <label class="champ">Coefficient <span class="champ__aide">taux = coefficient ÷ durée</span><input type="text" inputmode="decimal" name="coefficient" aria-describedby="err-coefficient"><span class="champ__erreur" id="err-coefficient" hidden></span></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Unités de production <span class="champ__aide">(facultatif)</span></legend>
+          <label class="champ">Total d’unités prévu sur la vie du bien <input type="text" inputmode="decimal" name="unitesTotales" aria-describedby="err-unitesTotales"><span class="champ__erreur" id="err-unitesTotales" hidden></span></label>
+          <label class="champ">Unités par année <span class="champ__aide">séparées par un point-virgule, par exemple 30000 ; 50000 ; 20000</span><input type="text" name="unites" aria-describedby="err-unites"><span class="champ__erreur" id="err-unites" hidden></span></label>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:amortissement}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige" id="exercices" aria-labelledby="titre-exercices">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Entraînement</p><h2 id="titre-exercices">Exercices <em>corrigés.</em></h2></div><p>Sur des biens fictifs. Réponse en euros, sans le symbole.</p></div>
+    <div class="guide__grille" id="liste-exercices"></div>
+  </div>
+</section>
+
+<section class="bloc guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">L’amortissement, <em>en clair.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Pourquoi amortir&nbsp;?</h3><p>Un bien utilisé plusieurs années (machine, véhicule, ordinateur) perd de la valeur. L’amortissement répartit son coût sur sa durée d’utilisation au lieu de tout compter l’année de l’achat.</p></article>
+      <article class="guide__bloc"><h3>Trois méthodes</h3><ul><li><strong>Linéaire</strong> : le même montant chaque année.</li><li><strong>Dégressif</strong> : plus au début, moins ensuite.</li><li><strong>Unités de production</strong> : selon l’usage réel.</li></ul></article>
+      <article class="guide__bloc"><h3>Dans la réalité</h3><p>Les durées, méthodes et taux admis dépendent de règles comptables et fiscales précises. Pour votre situation, adressez-vous à un expert-comptable.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/amortissement.js"></script>

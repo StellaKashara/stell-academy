@@ -1,0 +1,92 @@
+chemin: outils/finance-lab/
+titre: Stell’ Finance Lab — s’entraîner en finance — Stell’ A-cademy
+description: Laboratoire pédagogique de finance : intérêts simples et composés, actualisation, annuités, VAN, TRI, délai de récupération et ratios, avec exercices corrigés sur des entreprises fictives.
+menu: outils
+outil: finance-lab
+---
+{{outil-hero:finance-lab}}
+
+<section class="bloc outil-bloc" aria-label="Calculatrices">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Cas fictifs uniquement.</strong> Ce laboratoire sert à apprendre. Il ne recommande aucun placement, financement ou investissement.</p>
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Calculatrices</h2>
+        <label class="champ">Je veux calculer
+          <select name="calcul">
+            <option value="interets">des intérêts (simples et composés)</option>
+            <option value="actualisation">une valeur actuelle</option>
+            <option value="emprunt">une annuité d’emprunt et son tableau</option>
+            <option value="projet">la VAN, le TRI et le délai de récupération</option>
+            <option value="ratios">des ratios d’une entreprise fictive</option>
+          </select>
+        </label>
+        <fieldset class="groupe" data-calc="interets actualisation emprunt">
+          <legend>Données</legend>
+          <div class="champs-trio">
+            <label class="champ" data-calc="interets emprunt"><span data-lib-capital>Capital</span> <span class="champ__unite"><input type="text" inputmode="decimal" name="P"><span aria-hidden="true">€</span></span></label>
+            <label class="champ" data-calc="actualisation">Somme future <span class="champ__unite"><input type="text" inputmode="decimal" name="C"><span aria-hidden="true">€</span></span></label>
+            <label class="champ">Taux annuel <span class="champ__unite"><input type="text" inputmode="decimal" name="r"><span aria-hidden="true">%</span></span></label>
+            <label class="champ">Durée <span class="champ__unite"><input type="text" inputmode="decimal" name="t"><span aria-hidden="true">ans</span></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="groupe" data-calc="projet">
+          <legend>Projet fictif</legend>
+          <label class="champ">Flux par année, en commençant par aujourd’hui <span class="champ__aide">séparés par un point-virgule ; l’investissement est négatif, par exemple −1000 ; 400 ; 500 ; 400</span><input type="text" name="flux" autocomplete="off"></label>
+          <label class="champ">Taux d’actualisation <span class="champ__unite"><input type="text" inputmode="decimal" name="taux"><span aria-hidden="true">%</span></span></label>
+        </fieldset>
+        <fieldset class="groupe" data-calc="ratios">
+          <legend>Entreprise fictive</legend>
+          <div class="champs-duo">
+            <label class="champ">Actif courant <span class="champ__unite"><input type="text" inputmode="decimal" name="ac"><span aria-hidden="true">€</span></span></label>
+            <label class="champ">Passif courant <span class="champ__unite"><input type="text" inputmode="decimal" name="pc"><span aria-hidden="true">€</span></span></label>
+            <label class="champ">Résultat <span class="champ__unite"><input type="text" inputmode="decimal" name="resultat"><span aria-hidden="true">€</span></span></label>
+            <label class="champ">Chiffre d’affaires <span class="champ__unite"><input type="text" inputmode="decimal" name="ca"><span aria-hidden="true">€</span></span></label>
+            <label class="champ">Dettes <span class="champ__unite"><input type="text" inputmode="decimal" name="dettes"><span aria-hidden="true">€</span></span></label>
+            <label class="champ">Capitaux propres <span class="champ__unite"><input type="text" inputmode="decimal" name="cp"><span aria-hidden="true">€</span></span></label>
+          </div>
+        </fieldset>
+        <p class="zone-erreurs" id="err-general" hidden></p>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+        </div>
+      </form>
+      {{outil-resultats:finance-lab}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige" id="exercices" aria-labelledby="titre-exercices">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Entraînement</p><h2 id="titre-exercices">Exercices <em>corrigés.</em></h2></div><p>Un nouvel énoncé à chaque fois, sur des cas fictifs. Arrondissez au centime.</p></div>
+    <div class="guide__bloc exercice">
+      <div class="champs-duo">
+        <label class="champ">Thème <select id="ex-modele"></select></label>
+        <div class="actions"><button type="button" class="bouton bouton--plein" id="ex-nouveau">Nouvel exercice</button></div>
+      </div>
+      <p class="note" id="ex-niveau"></p>
+      <p id="ex-enonce" class="fiche__face"></p>
+      <label class="champ">Votre réponse <input type="text" inputmode="decimal" id="ex-reponse" autocomplete="off"></label>
+      <div class="actions">
+        <button type="button" class="bouton bouton--trait" id="ex-verifier">Vérifier</button>
+        <button type="button" class="bouton-lien" id="ex-solution">Voir la correction pas à pas</button>
+      </div>
+      <p class="message" id="ex-retour" role="status" hidden></p>
+      <ol class="etapes" id="ex-etapes" hidden></ol>
+      <p class="note">Score de la séance : <strong id="ex-score">0 / 0</strong> (non enregistré).</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc guide" aria-labelledby="titre-formules">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Bibliothèque</p><h2 id="titre-formules">Les formules <em>expliquées.</em></h2></div></div>
+    <dl class="formules guide__bloc" id="bibliotheque"></dl>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/finance-lab.js"></script>

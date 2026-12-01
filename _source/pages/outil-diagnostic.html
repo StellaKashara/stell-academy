@@ -1,0 +1,84 @@
+chemin: outils/diagnostic/
+titre: Stell’ Diagnostic — évaluer ses connaissances — Stell’ A-cademy
+description: Auto-évaluation gratuite en comptabilité, finance, fiscalité, gestion, économie et entrepreneuriat : test rapide ou complet, difficulté adaptée, résultats par compétence et corrections détaillées.
+menu: outils
+outil: diagnostic
+---
+{{outil-hero:diagnostic}}
+
+<section class="bloc outil-bloc" aria-label="Diagnostic">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript.</p></noscript>
+
+    <form class="outil__saisie diagnostic" id="reglages" novalidate aria-labelledby="titre-reglages">
+      <h2 id="titre-reglages" class="outil__titre">Votre test</h2>
+      <fieldset class="segment">
+        <legend>Type de test</legend>
+        <label><input type="radio" name="mode" value="rapide" checked><span>Rapide (8 questions)</span></label>
+        <label><input type="radio" name="mode" value="complet"><span>Complet</span></label>
+        <label><input type="radio" name="mode" value="perso"><span>Personnalisé</span></label>
+      </fieldset>
+      <div class="champs-duo">
+        <label class="champ">Votre niveau
+          <select name="niveau"><option value="">Tous niveaux</option><option value="secondaire">Secondaire</option><option value="bachelier">Bachelier</option><option value="master">Master</option><option value="pro">Formation professionnelle</option></select></label>
+        <label class="champ" data-perso hidden>Nombre de questions <input type="text" inputmode="numeric" name="nombre" value="10"></label>
+      </div>
+      <fieldset class="groupe" data-perso hidden>
+        <legend>Domaines</legend>
+        <div class="choix-grille" id="domaines"></div>
+      </fieldset>
+      <label class="case"><input type="checkbox" name="chrono"> Afficher un chronomètre (facultatif)</label>
+      <p class="zone-erreurs" id="err-reglages" hidden></p>
+      <div class="actions"><button type="button" class="bouton bouton--plein" id="commencer">Commencer le test</button></div>
+    </form>
+
+    <section class="outil__saisie diagnostic" id="quiz" hidden aria-labelledby="titre-question">
+      <p class="note" id="progression"></p>
+      <p class="note" id="chrono" hidden></p>
+      <h2 class="outil__titre" id="titre-question">Question</h2>
+      <p class="note" id="meta"></p>
+      <p class="fiche__face" id="question"></p>
+      <div id="reponse"></div>
+      <div class="actions">
+        <button type="button" class="bouton bouton--plein" id="valider">Valider</button>
+        <button type="button" class="bouton bouton--trait" id="suivante" hidden>Question suivante</button>
+        <button type="button" class="bouton-lien" id="arreter">Arrêter et voir mes résultats</button>
+      </div>
+      <div id="retour" role="status"></div>
+    </section>
+
+    <section class="outil__resultats" id="resultats" hidden aria-labelledby="titre-resultats">
+      <div class="impression-entete" aria-hidden="true">
+        <p class="impression-entete__nom">Stell’&nbsp;A-cademy · Stell’&nbsp;Diagnostic</p>
+        <p data-impression-date></p>
+      </div>
+      <h2 id="titre-resultats" class="outil__titre">Vos résultats</h2>
+      <div id="res"></div>
+      <div class="attestation" id="attestation" hidden></div>
+      {{avertissement-outil}}
+      <div class="actions sans-impression">
+        <label class="champ">Votre nom pour l’attestation (facultatif) <input type="text" id="nom-attestation" autocomplete="name"></label>
+      </div>
+      <div class="actions sans-impression">
+        <button type="button" class="bouton bouton--plein" id="pdf">Enregistrer en PDF (avec attestation)</button>
+        <button type="button" class="bouton bouton--trait" id="refaire">Refaire un test</button>
+      </div>
+    </section>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Comment lire <em>vos résultats.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Le score par compétence</h3><p>Chaque question rapporte de 1 à 3 points selon sa difficulté. Le score d’une compétence = points obtenus ÷ points possibles. Une compétence sans question n’a pas de score.</p></article>
+      <article class="guide__bloc"><h3>Une difficulté adaptée</h3><p>Après une bonne réponse, la question suivante est un peu plus difficile ; après une erreur, un peu plus facile. Deux tests ne sont donc pas directement comparables.</p></article>
+      <article class="guide__bloc"><h3>L’attestation</h3><p>Elle atteste votre participation : elle n’est ni un diplôme, ni une certification, et n’a aucune valeur officielle.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/diagnostic.js"></script>

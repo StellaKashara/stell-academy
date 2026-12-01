@@ -214,6 +214,121 @@
       "version": "1.0.0",
       "description": "Nombre de séances, durée et prix de votre formation, avec l’économie réalisée grâce aux packs.",
       "mots_cles": "formation séances pack prix"
+    },
+    {
+      "id": "D8",
+      "slug": "amortissement",
+      "nom": "Stell’ Amortissement",
+      "accroche": "Comprendre l’amortissement",
+      "categorie": "compta-fiscalite",
+      "poles": [
+        3,
+        1
+      ],
+      "publics": [
+        "Étudiants",
+        "Indépendants",
+        "Particuliers"
+      ],
+      "niveau": "Débutant à intermédiaire",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "moyenne",
+      "version": "1.0.0",
+      "description": "Calculez et comparez, sur un bien fictif, l’amortissement linéaire, dégressif et par unités de production, avec prorata, tableau, graphique et exercices corrigés.",
+      "mots_cles": "amortissement linéaire dégressif unités prorata valeur résiduelle VNC tableau"
+    },
+    {
+      "id": "G6",
+      "slug": "finance-lab",
+      "nom": "Stell’ Finance Lab",
+      "accroche": "S’entraîner en finance",
+      "categorie": "formation",
+      "poles": [
+        1,
+        3
+      ],
+      "publics": [
+        "Étudiants",
+        "Indépendants",
+        "Particuliers"
+      ],
+      "niveau": "Débutant à avancé",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "moyenne",
+      "version": "1.0.0",
+      "description": "Intérêts, actualisation, annuités, VAN, TRI et ratios : des calculatrices pas à pas et des exercices corrigés sur des entreprises fictives.",
+      "mots_cles": "finance intérêts composés actualisation annuité emprunt VAN TRI délai récupération ratios exercices"
+    },
+    {
+      "id": "G5",
+      "slug": "accounting-lab",
+      "nom": "Stell’ Accounting Lab",
+      "accroche": "S’entraîner en comptabilité",
+      "categorie": "formation",
+      "poles": [
+        1,
+        3
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers"
+      ],
+      "niveau": "Débutant à avancé",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "moyenne",
+      "version": "1.0.0",
+      "description": "Passez des écritures comptables sur une entreprise fictive avec le plan comptable belge : correction expliquée, indices, journal, balance et résultat.",
+      "mots_cles": "comptabilité écritures journal PCMN débit crédit balance TVA exercices partie double"
+    },
+    {
+      "id": "G1",
+      "slug": "diagnostic",
+      "nom": "Stell’ Diagnostic",
+      "accroche": "Évaluer ses connaissances",
+      "categorie": "formation",
+      "poles": [
+        1
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants"
+      ],
+      "niveau": "Secondaire à master",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "moyenne",
+      "version": "1.0.0",
+      "description": "Un test rapide ou complet en comptabilité, finance, fiscalité, gestion, économie et entrepreneuriat, avec des résultats par compétence et des corrections détaillées.",
+      "mots_cles": "test quiz QCM connaissances compétences évaluation diagnostic attestation"
+    },
+    {
+      "id": "G3",
+      "slug": "learning",
+      "nom": "Stell’ Learning",
+      "accroche": "Planifier ses révisions",
+      "categorie": "formation",
+      "poles": [
+        1
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Organisez vos révisions selon vos échéances et vos disponibilités, exportez le planning dans votre agenda, et travaillez avec le minuteur Pomodoro et des fiches.",
+      "mots_cles": "révisions planning étude examen pomodoro flashcards fiches agenda méthode"
     }
+  ],
+  "statuts_apercu": [
+    "revue"
   ]
 }

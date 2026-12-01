@@ -778,6 +778,7 @@ a:hover { color: var(--texte); }
   color: var(--texte-2);
 }
 
+.badge-test--revue { border-style: dashed; }
 .badge-test {
   display: inline-block;
   margin-left: 6px;
@@ -1020,4 +1021,18 @@ a:hover { color: var(--texte); }
 .liste-cases { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 4px; }
 .rang { font-family: var(--police-titre); font-size: 22px; }
 .tableau tfoot th, .tableau tfoot td { font-weight: 700; border-top: 2px solid var(--texte); padding-top: 10px; }
-.hero h1.titre-outil { font-size: clamp(44px, 5vw, 72px); line-height: 1; }
+.hero h1.titre-outil { font-size: clamp(38px, 5vw, 72px); line-height: 1; overflow-wrap: break-word; }
+.minuteur__phase { font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; font-size: 13px; color: var(--lien); }
+.minuteur__temps { font-family: var(--police-titre); font-size: clamp(56px, 8vw, 88px); line-height: 1; font-variant-numeric: tabular-nums; }
+.fiche { border: 1px solid var(--texte); padding: 24px; display: flex; flex-direction: column; gap: 16px; }
+.fiche__face { font-family: var(--police-titre); font-size: 24px; min-height: 2.5em; }
+.exercice .message { font-size: 15px; }
+.diagnostic { max-width: 860px; }
+.attestation { border: 2px solid var(--texte); padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+#ecriture { table-layout: fixed; width: 100%; }
+#ecriture th:nth-child(1) { width: 52%; }
+#ecriture th:nth-child(2), #ecriture th:nth-child(3) { width: 19%; }
+#ecriture th:nth-child(4) { width: 10%; }
+#ecriture select { width: 100%; min-height: 44px; border: 0; border-bottom: 1px solid var(--taupe); background: transparent; color: var(--texte); font: 400 14px var(--police-texte); text-overflow: ellipsis; }
+#ecriture select option { background: var(--surface); color: var(--texte); }
+#ecriture td { vertical-align: middle; }
