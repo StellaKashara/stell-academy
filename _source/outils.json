@@ -346,6 +346,164 @@
       "version": "1.0.0",
       "description": "Organisez vos révisions selon vos échéances et vos disponibilités, exportez le planning dans votre agenda, et travaillez avec le minuteur Pomodoro et des fiches.",
       "mots_cles": "révisions planning étude examen pomodoro flashcards fiches agenda méthode"
+    },
+    {
+      "id": "F1",
+      "slug": "cash-flow",
+      "nom": "Stell’ Cash Flow",
+      "accroche": "Prévoir sa trésorerie",
+      "categorie": "finance",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant à intermédiaire",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "moyenne",
+      "version": "1.0.0",
+      "description": "Prévoyez votre trésorerie de 3 à 36 mois : recettes et dépenses, délais de paiement, retards simulés, seuil d’alerte, trois scénarios et manque de trésorerie estimé.",
+      "mots_cles": "trésorerie cash flow prévisionnel encaissements décaissements délais retard solde"
+    },
+    {
+      "id": "F2",
+      "slug": "credit",
+      "nom": "Stell’ Credit",
+      "accroche": "Comprendre un crédit",
+      "categorie": "finance",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant à avancé",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "moyenne",
+      "version": "1.0.0",
+      "description": "Mensualités, intérêts, coût total et échéancier de jusqu’à 5 crédits fictifs, avec frais, assurance, révision de taux, remboursement anticipé et TAEG indicatif.",
+      "mots_cles": "crédit prêt emprunt mensualité intérêts TAEG échéancier remboursement anticipé"
+    },
+    {
+      "id": "F3",
+      "slug": "invest",
+      "nom": "Stell’ Invest",
+      "accroche": "Évaluer un projet fictif",
+      "categorie": "finance",
+      "poles": [
+        3,
+        6
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Intermédiaire à avancé",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "moyenne",
+      "version": "1.0.0",
+      "description": "VAN, TRI, ROI et délai de récupération de jusqu’à 5 projets fictifs, avec scénarios et sensibilité au taux, et l’évolution d’un placement fictif en euros d’aujourd’hui.",
+      "mots_cles": "investissement VAN TRI ROI délai récupération placement rendement réel inflation"
+    },
+    {
+      "id": "F7",
+      "slug": "leasing",
+      "nom": "Stell’ Leasing",
+      "accroche": "Acheter, emprunter ou louer ?",
+      "categorie": "finance",
+      "poles": [
+        3,
+        4
+      ],
+      "publics": [
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Intermédiaire",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "moyenne",
+      "version": "1.0.0",
+      "description": "Comparez jusqu’à 5 offres pour un équipement (achat comptant, crédit, leasing, renting) : coût total, coût mensuel, valeur actuelle et flux cumulés.",
+      "mots_cles": "leasing renting location achat crédit équipement option d'achat valeur résiduelle"
+    },
+    {
+      "id": "E5",
+      "slug": "business-plan",
+      "nom": "Stell’ Business Plan",
+      "accroche": "Structurer son projet",
+      "categorie": "entrepreneuriat",
+      "poles": [
+        3,
+        4
+      ],
+      "publics": [
+        "Étudiants",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant à intermédiaire",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "moyenne",
+      "version": "1.0.0",
+      "description": "Un assistant pas à pas pour structurer votre projet : modèle économique, clientèle, prix, atelier budgétaire, SWOT et plan d’action, avec un document de travail en PDF ou Word.",
+      "mots_cles": "business plan projet canvas proposition de valeur SWOT budget plan d'action"
+    },
+    {
+      "id": "F8",
+      "slug": "business-check",
+      "nom": "Stell’ Business Check",
+      "accroche": "Faire le point sur son activité",
+      "categorie": "finance",
+      "poles": [
+        4,
+        3
+      ],
+      "publics": [
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Une auto-évaluation de votre organisation, de votre clientèle, de votre stratégie, de votre communication, de votre temps et de votre préparation budgétaire, avec un radar et des pistes.",
+      "mots_cles": "auto-évaluation diagnostic organisation clientèle stratégie marketing temps radar"
+    },
+    {
+      "id": "H5",
+      "slug": "entrepreneur",
+      "nom": "Stell’ Entrepreneur",
+      "accroche": "Êtes-vous prêt·e à vous lancer ?",
+      "categorie": "methodes",
+      "poles": [
+        3,
+        1
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Faites le point sur votre préparation : motivation, compétences, organisation, ressources et connaissance du marché, avec un radar et une liste de préparation.",
+      "mots_cles": "entrepreneur création préparation auto-évaluation motivation compétences marché radar"
     }
   ],
   "statuts_apercu": [

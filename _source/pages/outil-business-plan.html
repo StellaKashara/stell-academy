@@ -1,0 +1,57 @@
+chemin: outils/business-plan/
+titre: Stell’ Business Plan — structurer son projet — Stell’ A-cademy
+description: Assistant gratuit pour structurer son projet : modèle économique, clientèle, prix, atelier budgétaire, SWOT, objectifs, avec un document de travail en PDF ou Word et un brouillon à télécharger.
+menu: outils
+outil: business-plan
+---
+{{outil-hero:business-plan}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Document de travail.</strong> Ce n’est pas le plan financier exigé pour constituer une société, et il ne certifie pas la viabilité du projet. Vos textes restent sur votre appareil : téléchargez votre brouillon pour le reprendre plus tard.</p>
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre projet</h2>
+        <div id="chapitres"></div>
+        <fieldset class="groupe" id="atelier">
+          <legend>5. Atelier budgétaire (année 1)</legend>
+          <p class="champ__aide">Ventes : volume × prix. Dépenses : montants annuels estimés.</p>
+          <div class="produits" id="ventes"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-vente">Ajouter une vente</button>
+          <div class="produits" id="depenses"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-depense">Ajouter une dépense</button>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Brouillon</legend>
+          <div class="actions">
+            <button type="button" class="bouton bouton--trait bouton--petit" id="telecharger">Télécharger mon brouillon</button>
+            <label class="bouton bouton--trait bouton--petit">Reprendre un brouillon <input type="file" id="reprendre" accept="application/json,.json" class="visuellement-cache"></label>
+          </div>
+          <p class="note" id="brouillon-info" role="status"></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:business-plan}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Un plan, <em>pas à pas.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Pourquoi l’écrire&nbsp;?</h3><p>Mettre son projet par écrit oblige à répondre aux bonnes questions : pour qui, à quel prix, avec quels moyens, et avec quels risques.</p></article>
+      <article class="guide__bloc"><h3>Les outils liés</h3><p>Pour aller plus loin : Stell’ Start pour le budget de lancement, Stell’ Pricing pour vos prix, Stell’ Break Even pour le seuil de rentabilité.</p></article>
+      <article class="guide__bloc"><h3>Les limites</h3><p>Ce document vous sert à réfléchir et à préparer vos rendez-vous. Pour une création de société, le plan financier légal se prépare avec un professionnel.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/business-plan.js"></script>

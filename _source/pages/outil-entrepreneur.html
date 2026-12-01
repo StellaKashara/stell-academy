@@ -1,0 +1,44 @@
+chemin: outils/entrepreneur/
+titre: Stell’ Entrepreneur — êtes-vous prêt·e à vous lancer ? — Stell’ A-cademy
+description: Auto-évaluation gratuite avant de créer son activité : motivation, compétences, organisation, ressources et connaissance du marché, avec radar et liste de préparation.
+menu: outils
+outil: entrepreneur
+---
+{{outil-hero:entrepreneur}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos réponses</h2>
+        <label class="champ">Où en êtes-vous&nbsp;?
+          <select name="stade"><option value="idee">J’ai une idée</option><option value="projet" selected>Je prépare mon projet</option><option value="lancement">Je me lance bientôt</option></select></label>
+        <div id="questions" data-questionnaire="entrepreneur"></div>
+        <p class="note">Vos réponses restent sur votre appareil.</p>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:entrepreneur}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Prêt·e à vous <em>lancer&nbsp;?</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Pour qui&nbsp;?</h3><p>Pour celles et ceux qui préparent un lancement. Une fois l’activité lancée, Stell’ Business Check prend le relais.</p></article>
+      <article class="guide__bloc"><h3>Lire le radar</h3><p>Plus la forme est grande, plus vous vous sentez prêt·e. Les creux montrent ce qu’il reste à travailler.</p></article>
+      <article class="guide__bloc"><h3>Aucun verdict</h3><p>Il n’existe pas de « bon profil » d’entrepreneur. Cet outil vous aide seulement à faire le point.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/entrepreneur.js"></script>

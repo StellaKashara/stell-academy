@@ -1,0 +1,42 @@
+chemin: outils/business-check/
+titre: Stell’ Business Check — faire le point sur son activité — Stell’ A-cademy
+description: Auto-évaluation gratuite de votre activité : organisation, clientèle, stratégie, marketing, gestion du temps et préparation budgétaire, avec radar, points forts et pistes de progrès.
+menu: outils
+outil: business-check
+---
+{{outil-hero:business-check}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos réponses</h2>
+        <div id="questions" data-questionnaire="business-check"></div>
+        <p class="note">Vos réponses restent sur votre appareil.</p>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:business-check}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Faire le point, <em>thème par thème.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Comment ça marche</h3><p>Pour chaque affirmation, indiquez si elle vous correspond, de 1 (pas du tout) à 5 (tout à fait). L’indicateur d’un thème est la moyenne de vos réponses divisée par 5.</p></article>
+      <article class="guide__bloc"><h3>Un indicateur, pas une note</h3><p>Il mesure votre préparation sur le plan de l’organisation, selon vos propres réponses. Ce n’est ni une note financière, ni un diagnostic de vos comptes.</p></article>
+      <article class="guide__bloc"><h3>Et ensuite&nbsp;?</h3><p>Pour chaque thème à approfondir, l’outil vous propose des ressources : outils, pôles, consultation découverte.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/business-check.js"></script>
