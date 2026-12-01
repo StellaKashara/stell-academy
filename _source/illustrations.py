@@ -99,7 +99,7 @@ SCENES = {
         + f'<path d="M42 46 L104 52" stroke="{BLEUF}" stroke-width="3.2" stroke-linecap="round"/>'
         + f'<circle cx="74.5" cy="49" r="5" fill="{OR}" {SW}/>' + pile(124, 98, 3) + etoile(132, 30) + point(22, 30)),
     "pricing": (TERRA, f'<path d="M58 22 H96 a5 5 0 0 1 5 5 V60 L64 97 L28 61 Z" fill="{OR}" {SW}/>'
-        + f'<circle cx="88" cy="35" r="5" fill="{C}" {SW}/><path d="M88 30 C96 12 112 14 116 22" stroke="{M}" stroke-width="2" fill="none"/>'
+        + f'<circle cx="88" cy="35" r="5" fill="{C}" {SW}/>'
         + f'<text x="64" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="bold" fill="{E}" transform="rotate(-45 64 64)">€</text>'
         + f'<path d="M104 70 H124 a3 3 0 0 1 3 3 V92 L114 100 L100 86 Z" fill="{SAUGE}" {SW}/><circle cx="120" cy="78" r="2.5" fill="{C}" {SW}/>'
         + etoile(126, 40) + point(30, 32)),
@@ -115,7 +115,7 @@ SCENES = {
         + plante(122, 86, 1.1) + etoile(30, 34) + point(120, 30)),
     "freelance": (BLEU, ecran(38, 30, 64, 44, f'<path d="M48 44 h26 M48 52 h40 M48 60 h18" stroke="{SAUGEF}" stroke-width="3" stroke-linecap="round"/><circle cx="84" cy="60" r="5" fill="{OR}"/>')
         + f'<path d="M110 74 h16 l-2 20 h-12 Z" fill="{TERRA}" {SW}/><path d="M126 78 a5 5 0 0 1 0 10" stroke="{E}" stroke-width="2" fill="none"/><path d="M114 68 c0-4 4-4 4-8 M120 68 c0-4 4-4 4-8" stroke="{C}" stroke-width="1.6" fill="none" stroke-linecap="round"/>'
-        + horloge(28, 40, 11, SAUGE) + etoile(128, 28)),
+        + horloge(22, 50, 10, SAUGE) + etoile(128, 28)),
     "exam": (TERRA, papier(42, 16, 58, 80)
         + lignes(52, 36, [30, 36, 24, 34, 28], 8)
         + f'<circle cx="94" cy="78" r="16" fill="{TERRA}" {SW}/><text x="94" y="84" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="15" fill="{C}">A+</text>'
@@ -139,7 +139,7 @@ SCENES = {
     "amortissement": (SAUGE, ecran(28, 34, 44, 32, f'<circle cx="50" cy="50" r="7" fill="{BLEU}"/>')
         + f'<path d="M84 96 H134" stroke="{E}" stroke-width="2"/>'
         + f'<rect x="86" y="44" width="12" height="52" fill="{SAUGEF}" {SW}/><rect x="102" y="60" width="12" height="36" fill="{SAUGE}" {SW}/><rect x="118" y="76" width="12" height="20" fill="{B}" {SW}/>'
-        + f'<path d="M88 30 Q112 34 128 62" stroke="{TERRA}" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M122 60 l6 3 1-7" stroke="{TERRA}" stroke-width="2.6" fill="none" stroke-linecap="round"/>'
+        + f'<path d="M84 30 Q104 28 114 42" stroke="{TERRA}" stroke-width="2.8" fill="none" stroke-linecap="round"/><path d="M108 43 L118 50 L119 39 Z" fill="{TERRA}" {SW}/>'
         + etoile(30, 26) + point(140, 30)),
     "finance-lab": (BLEU, f'<path d="M68 16 H92 M72 16 V44 L48 88 a6 6 0 0 0 5 9 H107 a6 6 0 0 0 5-9 L88 44 V16" fill="{C}" {SW}/>'
         + f'<path d="M58 70 H102 L111 88 a5 5 0 0 1-4 7 H53 a5 5 0 0 1-4-7 Z" fill="{SAUGE}" {SW}/>'
@@ -162,7 +162,7 @@ SCENES = {
         + f'<path d="M116 74 A38 38 0 0 1 48 80" stroke="{TERRA}" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M56 90 L46 78 L60 74 Z" fill="{TERRA}" {SW}/>'
         + piece(80, 60, 17) + etoile(132, 96, 0.8) + point(28, 30)),
     "credit": (TERRA, f'<rect x="30" y="34" width="84" height="54" rx="6" fill="{BLEU}" {SW} transform="rotate(-8 72 61)"/>'
-        + f'<g transform="rotate(-8 72 61)"><rect x="30" y="44" width="84" height="9" fill="{E}"/><rect x="40" y="60" width="15" height="11" rx="2" fill="{OR}" {SW}/><path d="M40 80 h34" stroke="{C}" stroke-width="3" stroke-linecap="round"/></g>'
+        + f'<g transform="rotate(-8 72 61)"><rect x="31.2" y="44" width="81.6" height="9" fill="{E}"/><rect x="40" y="60" width="15" height="11" rx="2" fill="{OR}" {SW}/><path d="M40 80 h34" stroke="{C}" stroke-width="3" stroke-linecap="round"/></g>'
         + pile(124, 98, 3, 11) + piece(126, 58, 9) + etoile(132, 28) + point(26, 30)),
     "invest": (SAUGE, f'<path d="M30 92 H130" stroke="{E}" stroke-width="2"/>'
         + f'<rect x="38" y="72" width="14" height="20" fill="{BLEU}" {SW}/><rect x="58" y="60" width="14" height="32" fill="{SAUGE}" {SW}/><rect x="78" y="48" width="14" height="44" fill="{OR}" {SW}/>'
@@ -194,11 +194,12 @@ SCENES = {
         + f'<path d="M50 66 h40" stroke="{E}" stroke-width="1.4" stroke-dasharray="3 3"/><path d="M50 76 h18 M78 76 h12" stroke="{M}" stroke-width="3" stroke-linecap="round"/>'
         + piece(104, 82, 15) + crayon(118, 36, 120, 36) + etoile(30, 32) + point(132, 28)),
     "action": (TERRA, f'<circle cx="74" cy="62" r="34" fill="{C}" {SW}/><circle cx="74" cy="62" r="24" fill="{TERRA}" {SW}/><circle cx="74" cy="62" r="14" fill="{C}" {SW}/><circle cx="74" cy="62" r="6" fill="{TERRA}" {SW}/>'
-        + f'<path d="M76 60 L120 22" stroke="{E}" stroke-width="3.2" stroke-linecap="round"/><path d="M114 20 L126 14 L122 28 Z" fill="{OR}" {SW}/><path d="M118 30 L130 30 M120 18 L120 8" stroke="{OR}" stroke-width="2.4" stroke-linecap="round"/>'
+        + f'<path d="M80 56 L120 20" stroke="{E}" stroke-width="3.4" stroke-linecap="round"/><path d="M74.5 61.5 L79 50 L86 57 Z" fill="{E}" {SW}/>'
+        + f'<path d="M116 24 L118 12 L124 18 Z M116 24 L128 22 L122 16 Z" fill="{OR}" {SW}/>'
         + etoile(30, 30) + point(130, 92)),
     "templates": (SAUGE, f'<g transform="rotate(-12 60 60)">{papier(36, 22, 50, 66)}</g>'
         + f'<rect x="56" y="20" width="50" height="66" rx="2" fill="{BLEU}" {SW} transform="rotate(-2 80 54)"/>'
-        + f'<g transform="rotate(9 100 60)">{papier(74, 24, 50, 66)}{lignes(82, 42, [30, 34, 22, 30], 8, TERRA)}</g>'
+        + f'<g transform="rotate(9 100 60)"><rect x="74" y="24" width="50" height="66" rx="2" fill="{C}" {SW}/>{lignes(82, 40, [30, 34, 22, 30, 26], 8, TERRA)}</g>'
         + etoile(28, 30) + point(138, 98)),
     "project": (BLEU, f'<rect x="22" y="20" width="116" height="74" rx="4" fill="{C}" {SW}/><path d="M60.7 20 V94 M99.3 20 V94" stroke="{T}" stroke-width="1.6"/><path d="M22 32 H138" stroke="{T}" stroke-width="1.6"/>'
         + "".join(f'<rect x="{x}" y="{y}" width="28" height="14" rx="2" fill="{c}" {SW}/>' for x, y, c in [(27, 38, TERRA), (27, 58, OR), (66, 38, BLEU), (66, 58, OR), (105, 38, SAUGE), (105, 58, SAUGE), (105, 76, SAUGE)])
@@ -209,7 +210,7 @@ SCENES = {
         + f'<g transform="translate(118 78)"><circle r="13" fill="{SAUGE}" {SW}/><circle r="5" fill="{C}" {SW}/>'
         + "".join(f'<rect x="-3" y="-18" width="6" height="7" rx="1" fill="{SAUGE}" {SW} transform="rotate({a})"/>' for a in range(0, 360, 60))
         + '</g>' + etoile(130, 30) + point(28, 92)),
-    "launch": (SAUGE, f'<path d="M20 100 C50 90 40 70 70 66 S110 60 112 30" stroke="{C}" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="1 11"/>'
+    "launch": (SAUGE, f'<path d="M40 90 C52 82 50 70 66 67 M78 65 C100 60 110 52 112 40" stroke="{C}" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="0.1 9"/>'
         + f'<circle cx="34" cy="92" r="6" fill="{SAUGE}" {SW}/><circle cx="72" cy="66" r="6" fill="{OR}" {SW}/>'
         + f'<path d="M112 34 V8" stroke="{E}" stroke-width="2.6"/><path d="M112 8 L136 14 L128 20 L136 26 L112 26 Z" fill="{TERRA}" {SW}/><ellipse cx="112" cy="36" rx="9" ry="3" fill="{M}" {SW}/>'
         + etoile(30, 30) + point(140, 60)),
