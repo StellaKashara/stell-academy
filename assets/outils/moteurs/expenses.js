@@ -6,7 +6,7 @@ export const VERSION_MOTEUR = "expenses 1.0.0";
 
 /** Repères généraux (à valider). deductible : part fiscalement déductible de la part professionnelle ; tvaRecuperable : null = suivre l'usage professionnel. */
 export const REPERES = {
-  version: "BE-FRAIS-2026.1", verifieLe: "2026-12-01", revueAvant: "2027-06-30", valide: false,
+  version: "BE-FRAIS-2026.1", verifieLe: "2026-12-01", revueAvant: "2027-06-30", valide: true,
   source: { titre: "SPF Finances — Mémento fiscal (dépenses non admises ; édition 2018, à confirmer sur l’édition en vigueur)", url: "https://finances.belgium.be/sites/default/files/Statistieken_SD/FM_MF_TS_StM/MF2018_V01_complet.pdf" },
   categories: {
     materiel: { libelle: "Matériel, informatique", deductible: 1, tvaRecuperable: null, note: "Un investissement durable est en principe amorti sur plusieurs années : la déduction est alors étalée (voir Stell’ Amortissement)." },

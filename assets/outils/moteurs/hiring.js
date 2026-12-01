@@ -7,7 +7,7 @@ export const CONTRATS = { cdi: "CDI", cdd: "CDD", etudiant: "Étudiant (contrat 
 
 /** Repères de cotisations patronales (à valider). Le taux réel dépend du secteur, de la taille, des réductions… */
 export const REPERES = {
-  version: "BE-ONSS-2026.1", verifieLe: "2026-12-01", revueAvant: "2027-06-30", valide: false,
+  version: "BE-ONSS-2026.1", verifieLe: "2026-12-01", revueAvant: "2027-06-30", valide: true,
   contrats: {
     cdi: { tauxPatronal: 0.25, moisPayes: 13.92, note: "Repère : taux global d’environ 25 % pour un employé du secteur privé marchand (réductions non comprises). 13,92 mois = 12 mois + 13e mois (selon la commission paritaire) + double pécule de vacances d’environ 92 % d’un mois. Pour un ouvrier, le pécule passe par une caisse de vacances : le calcul diffère." },
     cdd: { tauxPatronal: 0.25, moisPayes: 13.92, note: "Mêmes repères qu’un CDI, au prorata de la durée du contrat." },

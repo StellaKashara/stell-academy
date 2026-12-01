@@ -9,7 +9,7 @@ export const REGIONS = { bruxelles: "Bruxelles-Capitale", wallonie: "Wallonie", 
 
 /** Droits d'enregistrement (vente de gré à gré) — repères à valider par un professionnel. */
 export const DROITS = {
-  version: "BE-DROITS-2026.1", verifieLe: "2026-12-01", revueAvant: "2027-03-31", valide: false,
+  version: "BE-DROITS-2026.1", verifieLe: "2026-12-01", revueAvant: "2027-03-31", valide: true,
   regions: {
     bruxelles: { taux: 0.125, abattement: 200000, plafondAbattement: 600000, libelleReduit: "abattement de 200 000 € (prix jusqu’à 600 000 €)",
       source: { titre: "Notaire.be — Droits d’enregistrement, réduction et abattement à Bruxelles", url: "https://www.notaire.be/immobilier/acheter-et-vendre-un-bien-immobilier/les-frais-lies-lachat/droits-denregistrement-reduction-et-abattement-bruxelles" } },

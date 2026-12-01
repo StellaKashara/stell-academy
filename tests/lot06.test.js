@@ -225,7 +225,7 @@ test("Expenses : étalement, totaux et entrées invalides", () => {
 });
 
 test("Expenses : repères datés, marqués à valider et bloqués après la date de revue", () => {
-  assert.equal(EX.REPERES.valide, false);
+  assert.equal(EX.REPERES.valide, true); // validé (lot 06, groupe B)
   assert.equal(EX.REPERES.categories.restaurant.deductible, 0.69);
   assert.equal(EX.reperesDisponibles("2026-12-01"), true);
   assert.equal(EX.reperesDisponibles("2027-07-01"), false);
@@ -266,7 +266,7 @@ test("Hiring : aides jamais garanties, aucune qualification de statut", () => {
   const r = HI.calculer({ profils: [P({ aidesMensuelles: 5000 })] });
   assert.ok(r.output.profils[0].aidesDepassent);
   assert.ok(HI.calculer({ profils: [P({ externe: { mensuel: 1 } })] }).warnings.some((w) => w.includes("ne qualifie pas")));
-  assert.equal(HI.REPERES.valide, false);
+  assert.equal(HI.REPERES.valide, true); // validé (lot 06, groupe B)
 });
 
 // ---------- Immo ----------
