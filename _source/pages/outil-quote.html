@@ -1,0 +1,82 @@
+chemin: outils/quote/
+titre: Stell’ Quote — préparer un devis — Stell’ A-cademy
+description: Générateur de devis commercial gratuit : produits et services, remises, TVA indiquée par vous, acompte, validité et conditions. Export PDF et Word. Ce n’est pas une facture.
+menu: outils
+outil: quote
+---
+{{outil-hero:quote}}
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Devis commercial uniquement.</strong> Ce n’est pas une facture et l’outil ne tient aucune comptabilité. Les taux de TVA, mentions et conditions sont ceux que vous indiquez : vérifiez-les avec votre comptable. Rien n’est envoyé : votre logo et vos saisies restent sur votre appareil.</p>
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre devis</h2>
+        <fieldset class="groupe">
+          <legend>Vous</legend>
+          <label class="champ">Nom ou société
+              <input type="text" name="em-nom" value="" aria-describedby="err-em-nom" autocomplete="off"><span class="champ__erreur" id="err-em-nom" hidden></span></label><label class="champ">Adresse<textarea name="em-adresse" rows="2" maxlength="5000"></textarea></label><label class="champ">Numéro d’entreprise et de TVA <span class="champ__aide">tels qu’ils doivent figurer sur vos documents</span>
+              <input type="text" name="em-numero" value="" aria-describedby="err-em-numero" autocomplete="off"><span class="champ__erreur" id="err-em-numero" hidden></span></label><label class="champ">E-mail et téléphone
+              <input type="text" name="em-contact" value="" aria-describedby="err-em-contact" autocomplete="off"><span class="champ__erreur" id="err-em-contact" hidden></span></label><label class="champ">Logo <span class="champ__aide">image sur votre appareil, jamais envoyée</span><input type="file" id="logo" accept="image/png,image/jpeg,image/webp"></label><button type="button" class="bouton-lien" id="retirer-logo" hidden>Retirer le logo</button>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Votre client</legend>
+          <label class="champ">Nom ou société
+              <input type="text" name="cl-nom" value="" aria-describedby="err-cl-nom" autocomplete="off"><span class="champ__erreur" id="err-cl-nom" hidden></span></label><label class="champ">Adresse<textarea name="cl-adresse" rows="2" maxlength="5000"></textarea></label><label class="champ">Numéro d’entreprise (si client professionnel)
+              <input type="text" name="cl-numero" value="" aria-describedby="err-cl-numero" autocomplete="off"><span class="champ__erreur" id="err-cl-numero" hidden></span></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Référence</legend>
+          <label class="champ">Numérotation<select name="num-mode"><option value="auto">Automatique (préfixe-année-numéro)</option><option value="manuel">Manuelle</option></select></label><label class="champ">Préfixe
+              <input type="text" name="prefixe" value="DEV" aria-describedby="err-prefixe" autocomplete="off"><span class="champ__erreur" id="err-prefixe" hidden></span></label><label class="champ">Numéro suivant
+              <input type="text" inputmode="numeric" name="sequence" value="1" aria-describedby="err-sequence" autocomplete="off"><span class="champ__erreur" id="err-sequence" hidden></span></label><label class="champ">Numéro du devis
+              <input type="text" name="numero" value="" aria-describedby="err-numero" autocomplete="off"><span class="champ__erreur" id="err-numero" hidden></span></label><label class="champ">Date du devis
+              <input type="date" name="date" value="" aria-describedby="err-date" autocomplete="off"><span class="champ__erreur" id="err-date" hidden></span></label><label class="champ">Valable jusqu’au
+              <input type="date" name="validite" value="" aria-describedby="err-validite" autocomplete="off"><span class="champ__erreur" id="err-validite" hidden></span></label><label class="champ">Statut<select name="statut"><option value="brouillon">Brouillon</option><option value="envoye">Envoyé</option><option value="accepte">Accepté</option><option value="refuse">Refusé</option><option value="expire">Expiré</option></select></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Produits et services</legend>
+          <div class="produits" id="lignes"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-lignes">Ajouter une ligne</button>
+          <p class="zone-erreurs" id="err-lignes" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Paiement et conditions</legend>
+          <label class="champ">Acompte demandé
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="acompte" value="" aria-describedby="err-acompte" autocomplete="off"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-acompte" hidden></span></label><label class="champ">Délais de réalisation ou de livraison<textarea name="delais" rows="2" maxlength="5000"></textarea></label><label class="champ">Conditions (paiement, validité, autres) <span class="champ__aide">vos propres conditions</span><textarea name="conditions" rows="3" maxlength="5000"></textarea></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Brouillon et exports</legend>
+          <div class="actions">
+            <button type="button" class="bouton bouton--trait bouton--petit" id="telecharger">Télécharger mon brouillon</button>
+            <label class="bouton bouton--trait bouton--petit">Reprendre un brouillon <input type="file" id="reprendre" accept="application/json,.json" class="visuellement-cache"></label>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="word">Télécharger en Word</button>
+          </div>
+          <p class="note" id="brouillon-info" role="status"></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:quote}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Un devis <em>clair et complet.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Le calcul</h3><p>Pour chaque ligne : quantité × prix × (1 − remise). Exemple fictif : 2 × 100 € avec 10 % de remise = 180 € HT ; avec une TVA de 21 % : <strong>217,80 €</strong> ; après un acompte de 50 € : 167,80 € restent dus.</p></article>
+      <article class="guide__bloc"><h3>Les mentions</h3><p>Les mentions obligatoires et les taux de TVA dépendent de votre situation : faites-les vérifier par votre comptable. L’outil ne les invente pas.</p></article>
+      <article class="guide__bloc"><h3>Les outils liés</h3><p>Stell’ Pricing pour fixer vos prix, Stell’ Freelance pour votre tarif journalier.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/quote.js"></script>

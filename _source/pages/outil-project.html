@@ -1,0 +1,61 @@
+chemin: outils/project/
+titre: Stell’ Project — organiser un projet (Kanban, Gantt) — Stell’ A-cademy
+description: Gestion de projet gratuite : tâches, dépendances, jalons, vue liste, Kanban et Gantt, suivi du budget et du temps, export Excel (CSV) et calendrier.
+menu: outils
+outil: project
+---
+{{outil-hero:project}}
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Suivi budgétaire manuel, non comptable.</strong> Vos saisies restent sur votre appareil : téléchargez votre brouillon pour reprendre plus tard.</p>
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre projet</h2>
+        <fieldset class="groupe">
+          <legend>Projet</legend>
+          <label class="champ">Nom du projet
+              <input type="text" name="projet" value="" aria-describedby="err-projet" autocomplete="off"><span class="champ__erreur" id="err-projet" hidden></span></label><label class="champ">Affichage<select name="vue"><option value="gantt">Planning (Gantt)</option><option value="kanban">Colonnes (Kanban)</option><option value="liste">Liste</option></select></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Tâches</legend><p class="champ__aide">Dépendances : numéros des tâches qui doivent être finies avant, séparés par des virgules (ex. 1, 3).</p>
+          <div class="produits" id="taches"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-taches">Ajouter une tâche</button>
+          <p class="zone-erreurs" id="err-taches" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Brouillon et exports</legend>
+          <div class="actions">
+            <button type="button" class="bouton bouton--trait bouton--petit" id="telecharger">Télécharger mon brouillon</button>
+            <label class="bouton bouton--trait bouton--petit">Reprendre un brouillon <input type="file" id="reprendre" accept="application/json,.json" class="visuellement-cache"></label>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="csv">Télécharger en Excel (CSV)</button>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="ics">Ajouter au calendrier</button>
+          </div>
+          <p class="note" id="brouillon-info" role="status"></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:project}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Un projet <em>sous contrôle.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Les dépendances</h3><p>Une tâche peut attendre la fin d’autres tâches. Les boucles (A attend B qui attend A) sont refusées, et les dates incohérentes signalées.</p></article>
+      <article class="guide__bloc"><h3>Trois vues</h3><p>La liste pour tout voir, les colonnes (à faire, en cours, terminé) pour avancer, le planning pour les dates et les jalons.</p></article>
+      <article class="guide__bloc"><h3>Budget et temps</h3><p>Écart = réalisé − prévu : c’est un suivi personnel, pas de la comptabilité. Pour fixer les objectifs : Stell’ Action.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/project.js"></script>

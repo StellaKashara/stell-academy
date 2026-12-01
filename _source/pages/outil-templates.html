@@ -1,0 +1,41 @@
+chemin: outils/templates/
+titre: Stell’ Templates — modèles Word et Excel gratuits — Stell’ A-cademy
+description: Modèles pédagogiques gratuits à télécharger : budget, plan de trésorerie, planning, persona, compte rendu, calendrier éditorial… avec notice et exemple fictif.
+menu: outils
+outil: templates
+---
+{{outil-hero:templates}}
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Modèles pédagogiques.</strong> Aucun modèle de déclaration, de comptes annuels ni de document officiel : adaptez chaque modèle à votre situation.</p>
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Trouver un modèle</h2>
+        <fieldset class="groupe">
+          <legend>Recherche</legend>
+          <label class="champ">Mot-clé
+              <input type="text" name="recherche" value="" aria-describedby="err-recherche" autocomplete="off"><span class="champ__erreur" id="err-recherche" hidden></span></label><label class="champ">Thème<select name="categorie"><option value="">Tous les thèmes</option><option value="entrepreneuriat">Entrepreneuriat</option><option value="organisation">Organisation</option><option value="formation">Formation</option><option value="budget">Gestion budgétaire</option><option value="communication">Communication</option></select></label><label class="champ">Format<select name="format"><option value="">Tous les formats</option><option value="word">Word</option><option value="excel">Excel (CSV)</option></select></label>
+        </fieldset>
+      </form>
+      {{outil-resultats:templates}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Des modèles <em>prêts à l’emploi.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Vierge ou exemple</h3><p>Chaque modèle existe en version vierge et en version complétée avec un exemple fictif, pour voir comment le remplir.</p></article>
+      <article class="guide__bloc"><h3>Les formats</h3><p>Les fichiers Word s’ouvrent dans Word, Pages ou LibreOffice. Les fichiers Excel sont au format CSV, lisible par Excel, Numbers et Google Sheets.</p></article>
+      <article class="guide__bloc"><h3>Aller plus loin</h3><p>Pour calculer plutôt que remplir : Stell’ Budget, Stell’ Cash Flow, Stell’ Action ou Stell’ Project.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/templates.js"></script>

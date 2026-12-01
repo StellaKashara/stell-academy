@@ -1,0 +1,82 @@
+chemin: outils/swot/
+titre: Stell’ SWOT — matrice SWOT et TOWS — Stell’ A-cademy
+description: Matrice SWOT gratuite avec questions guidées, priorités (importance × impact) et croisement TOWS pour dégager des pistes d’action. Export Word et PDF.
+menu: outils
+outil: swot
+---
+{{outil-hero:swot}}
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Outil de réflexion.</strong> Ce n’est ni un audit ni un conseil stratégique personnalisé. Vos saisies restent sur votre appareil : téléchargez votre brouillon pour reprendre plus tard.</p>
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre SWOT</h2>
+        <fieldset class="groupe">
+          <legend>Point de départ</legend>
+          <label class="champ">Modèle <span class="champ__aide">remplace vos facteurs actuels</span><select name="modele"><option value="vierge">Vierge</option><option value="commerce">Commerce de proximité (exemple fictif)</option><option value="service">Indépendant·e de services (exemple fictif)</option><option value="formation">Projet d’études ou de carrière (exemple fictif)</option></select></label><button type="button" class="bouton bouton--trait bouton--petit" id="charger-modele">Charger ce modèle</button><label class="champ">Sujet de l’analyse
+              <input type="text" name="sujet" value="" aria-describedby="err-sujet" autocomplete="off"><span class="champ__erreur" id="err-sujet" hidden></span></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Forces (interne, positif)</legend>
+          <div class="produits" id="forces"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-forces">Ajouter un facteur</button>
+          <p class="zone-erreurs" id="err-forces" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Faiblesses (interne, négatif)</legend>
+          <div class="produits" id="faiblesses"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-faiblesses">Ajouter un facteur</button>
+          <p class="zone-erreurs" id="err-faiblesses" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Opportunités (externe, positif)</legend>
+          <div class="produits" id="opportunites"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-opportunites">Ajouter un facteur</button>
+          <p class="zone-erreurs" id="err-opportunites" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Menaces (externe, négatif)</legend>
+          <div class="produits" id="menaces"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-menaces">Ajouter un facteur</button>
+          <p class="zone-erreurs" id="err-menaces" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Vos stratégies (TOWS)</legend>
+          <p class="champ__aide">Les pistes proposées à droite croisent vos facteurs les plus prioritaires. Écrivez ici vos propres stratégies.</p><label class="champ">SO : utiliser une force pour saisir une opportunité<textarea name="SO" rows="3" maxlength="5000"></textarea></label><label class="champ">ST : utiliser une force contre une menace<textarea name="ST" rows="3" maxlength="5000"></textarea></label><label class="champ">WO : corriger une faiblesse grâce à une opportunité<textarea name="WO" rows="3" maxlength="5000"></textarea></label><label class="champ">WT : limiter une faiblesse face à une menace<textarea name="WT" rows="3" maxlength="5000"></textarea></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Brouillon et exports</legend>
+          <div class="actions">
+            <button type="button" class="bouton bouton--trait bouton--petit" id="telecharger">Télécharger mon brouillon</button>
+            <label class="bouton bouton--trait bouton--petit">Reprendre un brouillon <input type="file" id="reprendre" accept="application/json,.json" class="visuellement-cache"></label>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="word">Télécharger en Word</button>
+          </div>
+          <p class="note" id="brouillon-info" role="status"></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:swot}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Analyser <em>pour agir.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Le principe</h3><p>Les forces et faiblesses viennent de l’intérieur (vous, votre projet). Les opportunités et menaces viennent de l’extérieur (marché, concurrence, règles).</p></article>
+      <article class="guide__bloc"><h3>Prioriser</h3><p>Notez l’importance et l’impact de 1 à 5 : la priorité est leur produit. Exemple : importance 5 × impact 4 = <strong>20</strong> sur 25.</p></article>
+      <article class="guide__bloc"><h3>Passer à l’action</h3><p>Le croisement TOWS transforme le diagnostic en pistes. Ensuite : Stell’ Action pour planifier, Stell’ Business Plan pour structurer.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/swot.js"></script>

@@ -1,0 +1,94 @@
+chemin: outils/market/
+titre: Stell’ Market — préparer une étude de marché — Stell’ A-cademy
+description: Préparez gratuitement votre étude de marché : questions guidées, générateur de questionnaire, statistiques sur vos réponses, comparaison des concurrents et sources officielles.
+menu: outils
+outil: market
+---
+{{outil-hero:market}}
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Aucune donnée de marché n’est inventée.</strong> Les chiffres sont ceux que vous avez collectés ; distinguez bien vos hypothèses des données sourcées. Vos saisies restent sur votre appareil : téléchargez votre brouillon pour reprendre plus tard.</p>
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre étude</h2>
+        <fieldset class="groupe">
+          <legend>1. Votre marché</legend>
+          <label class="champ">Clientèle cible <span class="champ__aide">qui, où, combien ?</span><textarea name="cible" rows="3" maxlength="5000"></textarea></label><label class="champ">Besoins et habitudes d’achat<textarea name="besoins" rows="3" maxlength="5000"></textarea></label><label class="champ">Tendances <span class="champ__aide">avec la source pour chaque chiffre</span><textarea name="tendances" rows="3" maxlength="5000"></textarea></label><label class="champ">L’offre existante<textarea name="offre" rows="3" maxlength="5000"></textarea></label><label class="champ">La demande <span class="champ__aide">avec la source pour chaque chiffre</span><textarea name="demande" rows="3" maxlength="5000"></textarea></label><label class="champ">Vos hypothèses à vérifier<textarea name="hypotheses" rows="3" maxlength="5000"></textarea></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>2. Concurrents et alternatives</legend>
+          <div class="produits" id="concurrents"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-concurrents">Ajouter un concurrent</button>
+          <p class="zone-erreurs" id="err-concurrents" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>3. Profils clients hypothétiques</legend>
+          <label class="champ">Deux ou trois profils imaginaires mais réalistes<textarea name="personas" rows="4" maxlength="5000"></textarea></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>4. Questionnaire</legend>
+          <label class="champ">Titre
+              <input type="text" name="q-titre" value="" aria-describedby="err-q-titre" autocomplete="off"><span class="champ__erreur" id="err-q-titre" hidden></span></label><label class="champ">Introduction <span class="champ__aide">but de l’enquête, durée, anonymat</span><textarea name="q-intro" rows="2" maxlength="5000"></textarea></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Questions</legend><p class="champ__aide">Options : séparées par des points-virgules.</p>
+          <div class="produits" id="questions"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-questions">Ajouter une question</button>
+          <p class="zone-erreurs" id="err-questions" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>5. Résultats d’une question</legend>
+          <label class="champ">Question analysée
+              <input type="text" name="r-question" value="" aria-describedby="err-r-question" autocomplete="off"><span class="champ__erreur" id="err-r-question" hidden></span></label><label class="champ">Nombre de répondants
+              <input type="text" inputmode="numeric" name="r-total" value="" aria-describedby="err-r-total" autocomplete="off"><span class="champ__erreur" id="err-r-total" hidden></span></label><label class="champ">Type<select name="r-type"><option value="unique">Choix unique</option><option value="multiple">Choix multiples</option></select></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Réponses et effectifs</legend>
+          <div class="produits" id="reponses"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-reponses">Ajouter une réponse</button>
+          <p class="zone-erreurs" id="err-reponses" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Question chiffrée (facultatif)</legend><p class="champ__aide">Par exemple : prix que les répondants trouvent acceptable, et combien de personnes l’ont donné.</p>
+          <div class="produits" id="valeurs"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-valeurs">Ajouter une valeur</button>
+          <p class="zone-erreurs" id="err-valeurs" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Brouillon et exports</legend>
+          <div class="actions">
+            <button type="button" class="bouton bouton--trait bouton--petit" id="telecharger">Télécharger mon brouillon</button>
+            <label class="bouton bouton--trait bouton--petit">Reprendre un brouillon <input type="file" id="reprendre" accept="application/json,.json" class="visuellement-cache"></label>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="word">Rapport en Word</button>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="txt">Questionnaire à imprimer</button>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="csv">Tableaux en Excel (CSV)</button>
+          </div>
+          <p class="note" id="brouillon-info" role="status"></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:market}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Connaître <em>son marché.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Hypothèse ou donnée ?</h3><p>Une hypothèse est ce que vous pensez ; une donnée vient d’une source (statistique officielle, enquête). Notez toujours la source.</p></article>
+      <article class="guide__bloc"><h3>Lire les résultats</h3><p>Fréquence = effectif ÷ répondants. Exemple : 20 sur 50 = <strong>40 %</strong>. Un petit échantillon de proches n’est pas représentatif.</p></article>
+      <article class="guide__bloc"><h3>Les outils liés</h3><p>Stell’ SWOT, Stell’ Canvas, Stell’ Pricing et Stell’ Business Plan.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/market.js"></script>

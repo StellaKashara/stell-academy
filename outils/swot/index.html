@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stell’ SWOT — matrice SWOT et TOWS — Stell’ A-cademy</title>
+<meta name="description" content="Matrice SWOT gratuite avec questions guidées, priorités (importance × impact) et croisement TOWS pour dégager des pistes d’action. Export Word et PDF.">
+<meta name="theme-color" content="#2E211A" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F0A07" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:site_name" content="Stell’ A-cademy">
+<meta property="og:title" content="Stell’ SWOT — matrice SWOT et TOWS — Stell’ A-cademy">
+<meta property="og:description" content="Matrice SWOT gratuite avec questions guidées, priorités (importance × impact) et croisement TOWS pour dégager des pistes d’action. Export Word et PDF.">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bodoni-moda-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script>document.documentElement.classList.add("js");</script>
+<script src="../../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <div class="conteneur entete__inner">
+    <!-- [À FOURNIR : fichier du logo officiel]
+         En attendant, le nom est écrit en simple texte. Ne jamais le remplacer par un logo recréé. -->
+    <a class="marque" href="../../">
+      <span class="marque__nom">Stell’ A-cademy</span>
+      <span class="marque__devise" lang="en">Exception is you</span>
+    </a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-bouton__trait" aria-hidden="true"></span>Menu
+    </button>
+    <nav class="menu" id="menu" aria-label="Menu principal">
+      <ul class="menu__liens">
+        <li><a href="../../poles/">Nos 6 pôles</a></li>
+        <li><a href="../../services-phares/">Services phares</a></li>
+        <li><a href="../../outils/" aria-current="page">Simulateurs &amp; Outils</a></li>
+        <li><a href="../../consultation-decouverte/">Consultation découverte</a></li>
+        <li><a href="../../nos-partenaires/">Nos partenaires</a></li>
+        <li><a href="../../actualites/">Actualités</a></li>
+        <li><a href="../../a-propos/">À propos</a></li>
+      </ul>
+      <a class="bouton bouton--nude menu__contact" href="../../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="sombre hero hero--page" aria-labelledby="titre-outil">
+  <div class="conteneur">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="../../">Accueil</a></li>
+        <li><a href="../../outils/">Simulateurs &amp; Outils</a></li>
+        <li aria-current="page">Stell’ SWOT</li>
+      </ol>
+    </nav>
+    <div class="hero__grille hero__grille--bas">
+      <div class="hero__texte">
+        <p class="surtitre">Générateurs, méthodes &amp; processus · Version de test</p>
+        <h1 id="titre-outil" class="titre-outil">Stell’ SWOT</h1>
+      </div>
+      <div class="empile">
+        <p class="chapeau">Construisez votre matrice SWOT avec des questions guidées, classez les facteurs par priorité et croisez-les (TOWS) pour en tirer des pistes d’action.</p>
+        <p class="note">Gratuit · sans compte · calcul sur votre appareil, rien n’est envoyé ni enregistré.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    <p class="avertissement" role="note"><strong>Outil pédagogique et informatif.</strong> Résultats indicatifs fondés sur les hypothèses saisies ; ils ne constituent ni certification, ni avis professionnel personnalisé. Stell’ A-cademy n’exécute pas de missions réservées. Consultez un professionnel habilité pour votre situation.</p>
+    <p class="avertissement"><strong>Outil de réflexion.</strong> Ce n’est ni un audit ni un conseil stratégique personnalisé. Vos saisies restent sur votre appareil : téléchargez votre brouillon pour reprendre plus tard.</p>
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre SWOT</h2>
+        <fieldset class="groupe">
+          <legend>Point de départ</legend>
+          <label class="champ">Modèle <span class="champ__aide">remplace vos facteurs actuels</span><select name="modele"><option value="vierge">Vierge</option><option value="commerce">Commerce de proximité (exemple fictif)</option><option value="service">Indépendant·e de services (exemple fictif)</option><option value="formation">Projet d’études ou de carrière (exemple fictif)</option></select></label><button type="button" class="bouton bouton--trait bouton--petit" id="charger-modele">Charger ce modèle</button><label class="champ">Sujet de l’analyse
+              <input type="text" name="sujet" value="" aria-describedby="err-sujet" autocomplete="off"><span class="champ__erreur" id="err-sujet" hidden></span></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Forces (interne, positif)</legend>
+          <div class="produits" id="forces"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-forces">Ajouter un facteur</button>
+          <p class="zone-erreurs" id="err-forces" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Faiblesses (interne, négatif)</legend>
+          <div class="produits" id="faiblesses"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-faiblesses">Ajouter un facteur</button>
+          <p class="zone-erreurs" id="err-faiblesses" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Opportunités (externe, positif)</legend>
+          <div class="produits" id="opportunites"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-opportunites">Ajouter un facteur</button>
+          <p class="zone-erreurs" id="err-opportunites" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Menaces (externe, négatif)</legend>
+          <div class="produits" id="menaces"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-menaces">Ajouter un facteur</button>
+          <p class="zone-erreurs" id="err-menaces" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Vos stratégies (TOWS)</legend>
+          <p class="champ__aide">Les pistes proposées à droite croisent vos facteurs les plus prioritaires. Écrivez ici vos propres stratégies.</p><label class="champ">SO : utiliser une force pour saisir une opportunité<textarea name="SO" rows="3" maxlength="5000"></textarea></label><label class="champ">ST : utiliser une force contre une menace<textarea name="ST" rows="3" maxlength="5000"></textarea></label><label class="champ">WO : corriger une faiblesse grâce à une opportunité<textarea name="WO" rows="3" maxlength="5000"></textarea></label><label class="champ">WT : limiter une faiblesse face à une menace<textarea name="WT" rows="3" maxlength="5000"></textarea></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Brouillon et exports</legend>
+          <div class="actions">
+            <button type="button" class="bouton bouton--trait bouton--petit" id="telecharger">Télécharger mon brouillon</button>
+            <label class="bouton bouton--trait bouton--petit">Reprendre un brouillon <input type="file" id="reprendre" accept="application/json,.json" class="visuellement-cache"></label>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="word">Télécharger en Word</button>
+          </div>
+          <p class="note" id="brouillon-info" role="status"></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      <div class="outil__resultats" aria-labelledby="titre-resultats">
+        <div class="impression-entete" aria-hidden="true">
+          <p class="impression-entete__nom">Stell’ A-cademy · Stell’ SWOT</p>
+          <p data-impression-date></p>
+        </div>
+        <h2 id="titre-resultats" class="outil__titre">Résultats</h2>
+        <p class="visuellement-cache" role="status" aria-live="polite" id="annonce"></p>
+        <div id="res"><p class="note">Les résultats s’affichent ici dès que vos hypothèses sont complètes.</p></div>
+        <p class="avertissement" role="note"><strong>Outil pédagogique et informatif.</strong> Résultats indicatifs fondés sur les hypothèses saisies ; ils ne constituent ni certification, ni avis professionnel personnalisé. Stell’ A-cademy n’exécute pas de missions réservées. Consultez un professionnel habilité pour votre situation.</p>
+        <div class="actions outil__actions sans-impression">
+          <button type="button" class="bouton bouton--plein" id="pdf">Enregistrer en PDF</button>
+          <a class="bouton bouton--trait" href="../../contact/?pole=4">Signaler une erreur</a>
+        </div>
+        <p class="note sans-impression">Le PDF se crée avec la fonction « Imprimer » de votre appareil : choisissez « Enregistrer au format PDF ».</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Analyser <em>pour agir.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Le principe</h3><p>Les forces et faiblesses viennent de l’intérieur (vous, votre projet). Les opportunités et menaces viennent de l’extérieur (marché, concurrence, règles).</p></article>
+      <article class="guide__bloc"><h3>Prioriser</h3><p>Notez l’importance et l’impact de 1 à 5 : la priorité est leur produit. Exemple : importance 5 × impact 4 = <strong>20</strong> sur 25.</p></article>
+      <article class="guide__bloc"><h3>Passer à l’action</h3><p>Le croisement TOWS transforme le diagnostic en pistes. Ensuite : Stell’ Action pour planifier, Stell’ Business Plan pour structurer.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Besoin d’un regard<br><em>sur vos chiffres&nbsp;?</em></h2>
+      <p>Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="../../consultation-decouverte/">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="../../outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="../../assets/outils/swot.js"></script>
+</main>
+
+<footer class="pied">
+  <div class="conteneur pied__grille">
+    <div class="pied__marque">
+      <p class="pied__nom">Stell’ A-cademy</p>
+      <p class="pied__devise" lang="en">Exception is you</p>
+      <p>Accompagnement, formation, mise en relation et solutions pratiques, en Belgique.</p>
+      <p><a href="../../contact/">Prendre rendez-vous</a></p>
+    </div>
+
+    <nav class="pied__colonne" aria-label="Nos 6 pôles">
+      <h2>Nos 6 pôles</h2>
+      <ul>
+        <li><a href="../../poles/formation-coaching/">Formation &amp; Coaching</a></li>
+        <li><a href="../../poles/reseautage-mise-en-relation/">Réseautage &amp; Mise en relation</a></li>
+        <li><a href="../../poles/comptabilite-fiscalite-entrepreneuriat/">Comptabilité, Fiscalité &amp; Entrepreneuriat</a></li>
+        <li><a href="../../poles/project-facility-management/">Project &amp; Facility Management</a></li>
+        <li><a href="../../poles/image-creativite/">Image &amp; Créativité</a></li>
+        <li><a href="../../poles/innovation-intelligence-artificielle/">Innovation &amp; Intelligence Artificielle</a></li>
+      </ul>
+    </nav>
+
+    <nav class="pied__colonne" aria-label="Stell’ A-cademy">
+      <h2>Stell’ A-cademy</h2>
+      <ul>
+        <li><a href="../../services-phares/">Services phares</a></li>
+        <li><a href="../../outils/">Simulateurs &amp; Outils</a></li>
+        <li><a href="../../consultation-decouverte/">Consultation découverte</a></li>
+        <li><a href="../../demander-un-devis/">Demander un devis</a></li>
+        <li><a href="../../nos-partenaires/">Nos partenaires</a></li>
+        <li><a href="../../actualites/">Actualités</a></li>
+        <li><a href="../../a-propos/">À propos</a></li>
+        <li><a href="../../contact/">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="pied__colonne">
+      <h2>Informations légales</h2>
+      <dl class="pied__legal">
+        <div><dt>Nom légal</dt><dd><span class="a-completer">[À COMPLÉTER : nom légal et forme juridique]</span></dd></div>
+        <div><dt>Adresse</dt><dd><span class="a-completer">[À COMPLÉTER : adresse]</span></dd></div>
+        <div><dt>E-mail</dt><dd><span class="a-completer">[À COMPLÉTER : e-mail professionnel]</span></dd></div>
+        <div><dt>Téléphone</dt><dd><span class="a-completer">[À COMPLÉTER : téléphone]</span></dd></div>
+        <div><dt>N° d’entreprise (BCE)</dt><dd><span class="a-completer">[À COMPLÉTER : numéro BCE]</span></dd></div>
+        <div><dt>TVA</dt><dd><span class="a-completer">[À COMPLÉTER : numéro de TVA, si assujettie]</span></dd></div>
+        <div><dt>Instagram</dt><dd><span class="a-completer">[À COMPLÉTER : lien Instagram]</span></dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="conteneur pied__bas">
+    <p>© 2026 Stell’ A-cademy</p>
+    <ul>
+      <li><a href="../../mentions-legales/">Mentions légales</a></li>
+      <li><a href="../../confidentialite/">Confidentialité</a></li>
+      <li><a href="../../conditions-generales/">Conditions générales</a></li>
+      <li><a href="../../cookies/">Cookies</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

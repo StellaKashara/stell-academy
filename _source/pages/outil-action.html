@@ -1,0 +1,68 @@
+chemin: outils/action/
+titre: Stell’ Action — objectifs SMART, OKR et plan d’action — Stell’ A-cademy
+description: Planificateur d’objectifs gratuit : objectifs SMART ou OKR, tâches, matrice d’Eisenhower, progression, export Excel (CSV) et calendrier.
+menu: outils
+outil: action
+---
+{{outil-hero:action}}
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement">Vos saisies restent sur votre appareil : téléchargez votre brouillon pour reprendre plus tard.</p>
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos objectifs</h2>
+        <fieldset class="groupe">
+          <legend>Objectifs</legend><p class="champ__aide">Chaque objectif a un numéro : utilisez-le pour y rattacher des tâches et des résultats clés.</p>
+          <div class="produits" id="objectifs"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-objectifs">Ajouter un objectif</button>
+          <p class="zone-erreurs" id="err-objectifs" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Tâches</legend><p class="champ__aide">Urgent et important : ils placent la tâche dans la matrice d’Eisenhower.</p>
+          <div class="produits" id="taches"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-taches">Ajouter une tâche</button>
+          <p class="zone-erreurs" id="err-taches" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Résultats clés (OKR)</legend><p class="champ__aide">Départ, cible et valeur actuelle : la cible peut être plus basse que le départ (réduire un délai…).</p>
+          <div class="produits" id="resultats"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-resultats">Ajouter un résultat clé</button>
+          <p class="zone-erreurs" id="err-resultats" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Brouillon et exports</legend>
+          <div class="actions">
+            <button type="button" class="bouton bouton--trait bouton--petit" id="telecharger">Télécharger mon brouillon</button>
+            <label class="bouton bouton--trait bouton--petit">Reprendre un brouillon <input type="file" id="reprendre" accept="application/json,.json" class="visuellement-cache"></label>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="csv">Télécharger en Excel (CSV)</button>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="ics">Ajouter les échéances au calendrier</button>
+          </div>
+          <p class="note" id="brouillon-info" role="status"></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:action}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Du but <em>à l’action.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>SMART</h3><p>Spécifique, Mesurable, Atteignable, Pertinent, Temporellement défini : cochez ce qui est vérifié pour chaque objectif.</p></article>
+      <article class="guide__bloc"><h3>OKR</h3><p>Un objectif et quelques résultats clés chiffrés. Progression = (actuel − départ) ÷ (cible − départ). Exemple : départ 0, cible 10, actuel 5 → 50 %.</p></article>
+      <article class="guide__bloc"><h3>Eisenhower</h3><p>Urgent et important : faire. Important : planifier. Urgent seulement : déléguer ou simplifier. Ni l’un ni l’autre : abandonner.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/action.js"></script>

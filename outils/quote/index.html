@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stell’ Quote — préparer un devis — Stell’ A-cademy</title>
+<meta name="description" content="Générateur de devis commercial gratuit : produits et services, remises, TVA indiquée par vous, acompte, validité et conditions. Export PDF et Word. Ce n’est pas une facture.">
+<meta name="theme-color" content="#2E211A" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F0A07" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:site_name" content="Stell’ A-cademy">
+<meta property="og:title" content="Stell’ Quote — préparer un devis — Stell’ A-cademy">
+<meta property="og:description" content="Générateur de devis commercial gratuit : produits et services, remises, TVA indiquée par vous, acompte, validité et conditions. Export PDF et Word. Ce n’est pas une facture.">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/bodoni-moda-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script>document.documentElement.classList.add("js");</script>
+<script src="../../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <div class="conteneur entete__inner">
+    <!-- [À FOURNIR : fichier du logo officiel]
+         En attendant, le nom est écrit en simple texte. Ne jamais le remplacer par un logo recréé. -->
+    <a class="marque" href="../../">
+      <span class="marque__nom">Stell’ A-cademy</span>
+      <span class="marque__devise" lang="en">Exception is you</span>
+    </a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-bouton__trait" aria-hidden="true"></span>Menu
+    </button>
+    <nav class="menu" id="menu" aria-label="Menu principal">
+      <ul class="menu__liens">
+        <li><a href="../../poles/">Nos 6 pôles</a></li>
+        <li><a href="../../services-phares/">Services phares</a></li>
+        <li><a href="../../outils/" aria-current="page">Simulateurs &amp; Outils</a></li>
+        <li><a href="../../consultation-decouverte/">Consultation découverte</a></li>
+        <li><a href="../../nos-partenaires/">Nos partenaires</a></li>
+        <li><a href="../../actualites/">Actualités</a></li>
+        <li><a href="../../a-propos/">À propos</a></li>
+      </ul>
+      <a class="bouton bouton--nude menu__contact" href="../../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="sombre hero hero--page" aria-labelledby="titre-outil">
+  <div class="conteneur">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="../../">Accueil</a></li>
+        <li><a href="../../outils/">Simulateurs &amp; Outils</a></li>
+        <li aria-current="page">Stell’ Quote</li>
+      </ol>
+    </nav>
+    <div class="hero__grille hero__grille--bas">
+      <div class="hero__texte">
+        <p class="surtitre">Générateurs, méthodes &amp; processus · Version de test</p>
+        <h1 id="titre-outil" class="titre-outil">Stell’ Quote</h1>
+      </div>
+      <div class="empile">
+        <p class="chapeau">Préparez un devis clair : produits et services, remises, TVA que vous indiquez, acompte, validité et conditions. Export PDF et Word. Ce n’est pas une facture.</p>
+        <p class="note">Gratuit · sans compte · calcul sur votre appareil, rien n’est envoyé ni enregistré.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    <p class="avertissement" role="note"><strong>Outil pédagogique et informatif.</strong> Résultats indicatifs fondés sur les hypothèses saisies ; ils ne constituent ni certification, ni avis professionnel personnalisé. Stell’ A-cademy n’exécute pas de missions réservées. Consultez un professionnel habilité pour votre situation.</p>
+    <p class="avertissement"><strong>Devis commercial uniquement.</strong> Ce n’est pas une facture et l’outil ne tient aucune comptabilité. Les taux de TVA, mentions et conditions sont ceux que vous indiquez : vérifiez-les avec votre comptable. Rien n’est envoyé : votre logo et vos saisies restent sur votre appareil.</p>
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre devis</h2>
+        <fieldset class="groupe">
+          <legend>Vous</legend>
+          <label class="champ">Nom ou société
+              <input type="text" name="em-nom" value="" aria-describedby="err-em-nom" autocomplete="off"><span class="champ__erreur" id="err-em-nom" hidden></span></label><label class="champ">Adresse<textarea name="em-adresse" rows="2" maxlength="5000"></textarea></label><label class="champ">Numéro d’entreprise et de TVA <span class="champ__aide">tels qu’ils doivent figurer sur vos documents</span>
+              <input type="text" name="em-numero" value="" aria-describedby="err-em-numero" autocomplete="off"><span class="champ__erreur" id="err-em-numero" hidden></span></label><label class="champ">E-mail et téléphone
+              <input type="text" name="em-contact" value="" aria-describedby="err-em-contact" autocomplete="off"><span class="champ__erreur" id="err-em-contact" hidden></span></label><label class="champ">Logo <span class="champ__aide">image sur votre appareil, jamais envoyée</span><input type="file" id="logo" accept="image/png,image/jpeg,image/webp"></label><button type="button" class="bouton-lien" id="retirer-logo" hidden>Retirer le logo</button>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Votre client</legend>
+          <label class="champ">Nom ou société
+              <input type="text" name="cl-nom" value="" aria-describedby="err-cl-nom" autocomplete="off"><span class="champ__erreur" id="err-cl-nom" hidden></span></label><label class="champ">Adresse<textarea name="cl-adresse" rows="2" maxlength="5000"></textarea></label><label class="champ">Numéro d’entreprise (si client professionnel)
+              <input type="text" name="cl-numero" value="" aria-describedby="err-cl-numero" autocomplete="off"><span class="champ__erreur" id="err-cl-numero" hidden></span></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Référence</legend>
+          <label class="champ">Numérotation<select name="num-mode"><option value="auto">Automatique (préfixe-année-numéro)</option><option value="manuel">Manuelle</option></select></label><label class="champ">Préfixe
+              <input type="text" name="prefixe" value="DEV" aria-describedby="err-prefixe" autocomplete="off"><span class="champ__erreur" id="err-prefixe" hidden></span></label><label class="champ">Numéro suivant
+              <input type="text" inputmode="numeric" name="sequence" value="1" aria-describedby="err-sequence" autocomplete="off"><span class="champ__erreur" id="err-sequence" hidden></span></label><label class="champ">Numéro du devis
+              <input type="text" name="numero" value="" aria-describedby="err-numero" autocomplete="off"><span class="champ__erreur" id="err-numero" hidden></span></label><label class="champ">Date du devis
+              <input type="date" name="date" value="" aria-describedby="err-date" autocomplete="off"><span class="champ__erreur" id="err-date" hidden></span></label><label class="champ">Valable jusqu’au
+              <input type="date" name="validite" value="" aria-describedby="err-validite" autocomplete="off"><span class="champ__erreur" id="err-validite" hidden></span></label><label class="champ">Statut<select name="statut"><option value="brouillon">Brouillon</option><option value="envoye">Envoyé</option><option value="accepte">Accepté</option><option value="refuse">Refusé</option><option value="expire">Expiré</option></select></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Produits et services</legend>
+          <div class="produits" id="lignes"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-lignes">Ajouter une ligne</button>
+          <p class="zone-erreurs" id="err-lignes" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Paiement et conditions</legend>
+          <label class="champ">Acompte demandé
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="acompte" value="" aria-describedby="err-acompte" autocomplete="off"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-acompte" hidden></span></label><label class="champ">Délais de réalisation ou de livraison<textarea name="delais" rows="2" maxlength="5000"></textarea></label><label class="champ">Conditions (paiement, validité, autres) <span class="champ__aide">vos propres conditions</span><textarea name="conditions" rows="3" maxlength="5000"></textarea></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Brouillon et exports</legend>
+          <div class="actions">
+            <button type="button" class="bouton bouton--trait bouton--petit" id="telecharger">Télécharger mon brouillon</button>
+            <label class="bouton bouton--trait bouton--petit">Reprendre un brouillon <input type="file" id="reprendre" accept="application/json,.json" class="visuellement-cache"></label>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="word">Télécharger en Word</button>
+          </div>
+          <p class="note" id="brouillon-info" role="status"></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      <div class="outil__resultats" aria-labelledby="titre-resultats">
+        <div class="impression-entete" aria-hidden="true">
+          <p class="impression-entete__nom">Stell’ A-cademy · Stell’ Quote</p>
+          <p data-impression-date></p>
+        </div>
+        <h2 id="titre-resultats" class="outil__titre">Résultats</h2>
+        <p class="visuellement-cache" role="status" aria-live="polite" id="annonce"></p>
+        <div id="res"><p class="note">Les résultats s’affichent ici dès que vos hypothèses sont complètes.</p></div>
+        <p class="avertissement" role="note"><strong>Outil pédagogique et informatif.</strong> Résultats indicatifs fondés sur les hypothèses saisies ; ils ne constituent ni certification, ni avis professionnel personnalisé. Stell’ A-cademy n’exécute pas de missions réservées. Consultez un professionnel habilité pour votre situation.</p>
+        <div class="actions outil__actions sans-impression">
+          <button type="button" class="bouton bouton--plein" id="pdf">Enregistrer en PDF</button>
+          <a class="bouton bouton--trait" href="../../contact/?pole=4">Signaler une erreur</a>
+        </div>
+        <p class="note sans-impression">Le PDF se crée avec la fonction « Imprimer » de votre appareil : choisissez « Enregistrer au format PDF ».</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Un devis <em>clair et complet.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Le calcul</h3><p>Pour chaque ligne : quantité × prix × (1 − remise). Exemple fictif : 2 × 100 € avec 10 % de remise = 180 € HT ; avec une TVA de 21 % : <strong>217,80 €</strong> ; après un acompte de 50 € : 167,80 € restent dus.</p></article>
+      <article class="guide__bloc"><h3>Les mentions</h3><p>Les mentions obligatoires et les taux de TVA dépendent de votre situation : faites-les vérifier par votre comptable. L’outil ne les invente pas.</p></article>
+      <article class="guide__bloc"><h3>Les outils liés</h3><p>Stell’ Pricing pour fixer vos prix, Stell’ Freelance pour votre tarif journalier.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Besoin d’un regard<br><em>sur vos chiffres&nbsp;?</em></h2>
+      <p>Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="../../consultation-decouverte/">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="../../outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="../../assets/outils/quote.js"></script>
+</main>
+
+<footer class="pied">
+  <div class="conteneur pied__grille">
+    <div class="pied__marque">
+      <p class="pied__nom">Stell’ A-cademy</p>
+      <p class="pied__devise" lang="en">Exception is you</p>
+      <p>Accompagnement, formation, mise en relation et solutions pratiques, en Belgique.</p>
+      <p><a href="../../contact/">Prendre rendez-vous</a></p>
+    </div>
+
+    <nav class="pied__colonne" aria-label="Nos 6 pôles">
+      <h2>Nos 6 pôles</h2>
+      <ul>
+        <li><a href="../../poles/formation-coaching/">Formation &amp; Coaching</a></li>
+        <li><a href="../../poles/reseautage-mise-en-relation/">Réseautage &amp; Mise en relation</a></li>
+        <li><a href="../../poles/comptabilite-fiscalite-entrepreneuriat/">Comptabilité, Fiscalité &amp; Entrepreneuriat</a></li>
+        <li><a href="../../poles/project-facility-management/">Project &amp; Facility Management</a></li>
+        <li><a href="../../poles/image-creativite/">Image &amp; Créativité</a></li>
+        <li><a href="../../poles/innovation-intelligence-artificielle/">Innovation &amp; Intelligence Artificielle</a></li>
+      </ul>
+    </nav>
+
+    <nav class="pied__colonne" aria-label="Stell’ A-cademy">
+      <h2>Stell’ A-cademy</h2>
+      <ul>
+        <li><a href="../../services-phares/">Services phares</a></li>
+        <li><a href="../../outils/">Simulateurs &amp; Outils</a></li>
+        <li><a href="../../consultation-decouverte/">Consultation découverte</a></li>
+        <li><a href="../../demander-un-devis/">Demander un devis</a></li>
+        <li><a href="../../nos-partenaires/">Nos partenaires</a></li>
+        <li><a href="../../actualites/">Actualités</a></li>
+        <li><a href="../../a-propos/">À propos</a></li>
+        <li><a href="../../contact/">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="pied__colonne">
+      <h2>Informations légales</h2>
+      <dl class="pied__legal">
+        <div><dt>Nom légal</dt><dd><span class="a-completer">[À COMPLÉTER : nom légal et forme juridique]</span></dd></div>
+        <div><dt>Adresse</dt><dd><span class="a-completer">[À COMPLÉTER : adresse]</span></dd></div>
+        <div><dt>E-mail</dt><dd><span class="a-completer">[À COMPLÉTER : e-mail professionnel]</span></dd></div>
+        <div><dt>Téléphone</dt><dd><span class="a-completer">[À COMPLÉTER : téléphone]</span></dd></div>
+        <div><dt>N° d’entreprise (BCE)</dt><dd><span class="a-completer">[À COMPLÉTER : numéro BCE]</span></dd></div>
+        <div><dt>TVA</dt><dd><span class="a-completer">[À COMPLÉTER : numéro de TVA, si assujettie]</span></dd></div>
+        <div><dt>Instagram</dt><dd><span class="a-completer">[À COMPLÉTER : lien Instagram]</span></dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="conteneur pied__bas">
+    <p>© 2026 Stell’ A-cademy</p>
+    <ul>
+      <li><a href="../../mentions-legales/">Mentions légales</a></li>
+      <li><a href="../../confidentialite/">Confidentialité</a></li>
+      <li><a href="../../conditions-generales/">Conditions générales</a></li>
+      <li><a href="../../cookies/">Cookies</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

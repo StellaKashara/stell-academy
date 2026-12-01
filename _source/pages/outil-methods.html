@@ -1,0 +1,41 @@
+chemin: outils/methods/
+titre: Stell’ Methods — méthodes pour apprendre et s’organiser — Stell’ A-cademy
+description: Douze méthodes expliquées simplement (Eisenhower, Pareto, SMART, PDCA, 5 pourquoi, QQOQCCP, 5S…) avec avantages, limites et un petit outil interactif pour chacune.
+menu: outils
+outil: methods
+---
+{{outil-hero:methods}}
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Trouver une méthode</h2>
+        <fieldset class="groupe">
+          <legend>Recherche</legend>
+          <label class="champ">Objectif ou mot-clé
+              <input type="text" name="recherche" value="" aria-describedby="err-recherche" autocomplete="off"><span class="champ__erreur" id="err-recherche" hidden></span></label><label class="champ">Catégorie<select name="categorie"><option value="">Toutes</option><option value="apprentissage">Apprentissage</option><option value="productivite">Productivité</option><option value="strategie">Stratégie</option><option value="organisation">Organisation</option><option value="entrepreneuriat">Entrepreneuriat</option></select></label><label class="champ">Niveau<select name="niveau"><option value="">Tous</option><option value="Débutant">Débutant</option><option value="Intermédiaire">Intermédiaire</option><option value="Avancé">Avancé</option></select></label>
+        </fieldset>
+      </form>
+      {{outil-resultats:methods}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">La bonne méthode <em>au bon moment.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Comment choisir</h3><p>Partez de votre objectif : se concentrer, prioriser, comprendre, trouver une cause, innover. Chaque fiche dit quand l’utiliser et ses limites.</p></article>
+      <article class="guide__bloc"><h3>Essayer tout de suite</h3><p>Chaque méthode a un petit outil : minuteur, matrice, tri de Pareto, fiche à compléter. Rien n’est enregistré.</p></article>
+      <article class="guide__bloc"><h3>Aller plus loin</h3><p>Stell’ Action pour vos objectifs, Stell’ Project pour vos projets, Stell’ Learning pour vos révisions.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/methods.js"></script>

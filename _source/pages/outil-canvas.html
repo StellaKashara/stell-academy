@@ -1,0 +1,58 @@
+chemin: outils/canvas/
+titre: Stell’ Canvas — Business Model Canvas et Lean Canvas — Stell’ A-cademy
+description: Remplissez gratuitement un Business Model Canvas ou un Lean Canvas, comparez jusqu’à 5 versions de votre modèle économique et exportez en Word ou PDF.
+menu: outils
+outil: canvas
+---
+{{outil-hero:canvas}}
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Outil de réflexion.</strong> Vos saisies restent sur votre appareil : téléchargez votre brouillon pour reprendre plus tard.</p>
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre modèle économique</h2>
+        <fieldset class="groupe">
+          <legend>Version</legend>
+          <div class="actions"><label class="champ">Version affichée<select name="version"></select></label></div><label class="champ">Nom de la version
+              <input type="text" name="nom-version" value="" aria-describedby="err-nom-version" autocomplete="off"><span class="champ__erreur" id="err-nom-version" hidden></span></label><label class="champ">Modèle <span class="champ__aide">changer de modèle garde les blocs communs</span><select name="modele"><option value="bmc">Business Model Canvas</option><option value="lean">Lean Canvas</option></select></label><div class="actions"><button type="button" class="bouton bouton--trait bouton--petit" id="dupliquer">Dupliquer cette version</button><button type="button" class="bouton bouton--trait bouton--petit" id="nouvelle">Nouvelle version vierge</button><button type="button" class="bouton-lien" id="supprimer">Supprimer cette version</button></div><p class="note" id="info-version" role="status"></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Les blocs</legend>
+          <div id="blocs"></div>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Brouillon et exports</legend>
+          <div class="actions">
+            <button type="button" class="bouton bouton--trait bouton--petit" id="telecharger">Télécharger mon brouillon</button>
+            <label class="bouton bouton--trait bouton--petit">Reprendre un brouillon <input type="file" id="reprendre" accept="application/json,.json" class="visuellement-cache"></label>
+            <button type="button" class="bouton bouton--trait bouton--petit" id="word">Télécharger en Word</button>
+          </div>
+          <p class="note" id="brouillon-info" role="status"></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:canvas}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Un modèle <em>sur une page.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Business Model Canvas</h3><p>Neuf blocs pour décrire comment une activité crée, délivre et capte de la valeur. Idéal pour une activité qui existe ou se précise.</p></article>
+      <article class="guide__bloc"><h3>Lean Canvas</h3><p>Une variante centrée sur le problème, la solution et l’avantage difficile à copier : utile au tout début d’un projet.</p></article>
+      <article class="guide__bloc"><h3>Plusieurs versions</h3><p>Dupliquez une version pour tester une autre clientèle ou un autre prix, puis comparez. Ensuite : Stell’ SWOT, Stell’ Market et Stell’ Business Plan.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/canvas.js"></script>

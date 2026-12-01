@@ -529,6 +529,193 @@
       "version": "1.0.0",
       "description": "Faites le point sur votre préparation : motivation, compétences, organisation, ressources et connaissance du marché, avec un radar et une liste de préparation.",
       "mots_cles": "entrepreneur création préparation auto-évaluation motivation compétences marché radar"
+    },
+    {
+      "id": "H1",
+      "slug": "swot",
+      "nom": "Stell’ SWOT",
+      "accroche": "Forces, faiblesses, opportunités, menaces",
+      "categorie": "methodes",
+      "poles": [
+        4,
+        5
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Construisez votre matrice SWOT avec des questions guidées, classez les facteurs par priorité et croisez-les (TOWS) pour en tirer des pistes d’action.",
+      "mots_cles": "swot tows forces faiblesses opportunités menaces stratégie analyse"
+    },
+    {
+      "id": "H2",
+      "slug": "canvas",
+      "nom": "Stell’ Canvas",
+      "accroche": "Votre modèle économique sur une page",
+      "categorie": "methodes",
+      "poles": [
+        4,
+        5
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Remplissez un Business Model Canvas ou un Lean Canvas, comparez plusieurs versions de votre modèle économique et exportez-les.",
+      "mots_cles": "canvas business model lean modèle économique proposition de valeur"
+    },
+    {
+      "id": "H3",
+      "slug": "quote",
+      "nom": "Stell’ Quote",
+      "accroche": "Préparer un devis commercial",
+      "categorie": "methodes",
+      "poles": [
+        4
+      ],
+      "publics": [
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "moyen",
+      "version": "1.0.0",
+      "description": "Préparez un devis clair : produits et services, remises, TVA que vous indiquez, acompte, validité et conditions. Export PDF et Word. Ce n’est pas une facture.",
+      "mots_cles": "devis offre prix remise acompte tva commercial"
+    },
+    {
+      "id": "H7",
+      "slug": "action",
+      "nom": "Stell’ Action",
+      "accroche": "Objectifs et plan d’action",
+      "categorie": "methodes",
+      "poles": [
+        4
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Fixez des objectifs SMART ou des OKR, découpez-les en tâches, priorisez avec la matrice d’Eisenhower et suivez votre progression.",
+      "mots_cles": "objectifs smart okr plan d action tâches eisenhower priorités"
+    },
+    {
+      "id": "H8",
+      "slug": "templates",
+      "nom": "Stell’ Templates",
+      "accroche": "Modèles prêts à remplir",
+      "categorie": "methodes",
+      "poles": [
+        4,
+        5
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Des modèles Word et Excel à télécharger, avec une notice et un exemple fictif complété : budget, trésorerie, planning, persona, compte rendu…",
+      "mots_cles": "modèles templates word excel budget planning persona calendrier éditorial"
+    },
+    {
+      "id": "H10",
+      "slug": "project",
+      "nom": "Stell’ Project",
+      "accroche": "Organiser un projet",
+      "categorie": "methodes",
+      "poles": [
+        4
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Intermédiaire",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Listez vos tâches, dépendances et jalons, suivez-les en liste, en colonnes (Kanban) ou en planning (Gantt), avec un suivi de budget et de temps.",
+      "mots_cles": "projet gestion de projet tâches gantt kanban jalons dépendances budget"
+    },
+    {
+      "id": "H11",
+      "slug": "market",
+      "nom": "Stell’ Market",
+      "accroche": "Préparer une étude de marché",
+      "categorie": "methodes",
+      "poles": [
+        5,
+        2
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Intermédiaire",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Préparez votre étude de marché : questions guidées, questionnaire à diffuser, statistiques sur vos réponses, comparaison des concurrents et sources officielles.",
+      "mots_cles": "étude de marché questionnaire enquête concurrence clientèle statistiques"
+    },
+    {
+      "id": "H12",
+      "slug": "methods",
+      "nom": "Stell’ Methods",
+      "accroche": "Méthodes pour apprendre et s’organiser",
+      "categorie": "methodes",
+      "poles": [
+        1,
+        4
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Douze méthodes expliquées simplement, avec avantages, limites et un petit outil pour chacune : minuteur, matrice d’Eisenhower, Pareto, 5 pourquoi…",
+      "mots_cles": "méthodes productivité apprentissage eisenhower pareto pdca smart feynman 5s design thinking"
     }
   ],
   "statuts_apercu": [
