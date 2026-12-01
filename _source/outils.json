@@ -232,11 +232,16 @@
       ],
       "niveau": "Débutant à intermédiaire",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "moyenne",
       "version": "1.0.0",
       "description": "Calculez et comparez, sur un bien fictif, l’amortissement linéaire, dégressif et par unités de production, avec prorata, tableau, graphique et exercices corrigés.",
-      "mots_cles": "amortissement linéaire dégressif unités prorata valeur résiduelle VNC tableau"
+      "mots_cles": "amortissement linéaire dégressif unités prorata valeur résiduelle VNC tableau",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 03 : validé sans correction"
+      }
     },
     {
       "id": "G6",
@@ -255,11 +260,16 @@
       ],
       "niveau": "Débutant à avancé",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "moyenne",
       "version": "1.0.0",
       "description": "Intérêts, actualisation, annuités, VAN, TRI et ratios : des calculatrices pas à pas et des exercices corrigés sur des entreprises fictives.",
-      "mots_cles": "finance intérêts composés actualisation annuité emprunt VAN TRI délai récupération ratios exercices"
+      "mots_cles": "finance intérêts composés actualisation annuité emprunt VAN TRI délai récupération ratios exercices",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 03 : validé sans correction"
+      }
     },
     {
       "id": "G5",
@@ -277,11 +287,16 @@
       ],
       "niveau": "Débutant à avancé",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "moyenne",
       "version": "1.0.0",
       "description": "Passez des écritures comptables sur une entreprise fictive avec le plan comptable belge : correction expliquée, indices, journal, balance et résultat.",
-      "mots_cles": "comptabilité écritures journal PCMN débit crédit balance TVA exercices partie double"
+      "mots_cles": "comptabilité écritures journal PCMN débit crédit balance TVA exercices partie double",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 03 : validé sans correction"
+      }
     },
     {
       "id": "G1",
@@ -299,11 +314,16 @@
       ],
       "niveau": "Secondaire à master",
       "acces": "Gratuit",
-      "statut": "revue",
+      "statut": "test",
       "sensibilite": "moyenne",
       "version": "1.0.0",
       "description": "Un test rapide ou complet en comptabilité, finance, fiscalité, gestion, économie et entrepreneuriat, avec des résultats par compétence et des corrections détaillées.",
-      "mots_cles": "test quiz QCM connaissances compétences évaluation diagnostic attestation"
+      "mots_cles": "test quiz QCM connaissances compétences évaluation diagnostic attestation",
+      "validation": {
+        "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
+        "date": "2026-12-01",
+        "objet": "Dossier de relecture du lot 03 : validé sans correction"
+      }
     },
     {
       "id": "G3",
