@@ -67,60 +67,165 @@ export function couper(s, taille, max, gras = false) {
 
 const echapper = (s) => s.replace(/\\/g, "\\\\").replace(/\(/g, "\\(").replace(/\)/g, "\\)");
 
-const STYLES = {
-  titre: { taille: 18, gras: true, avant: 0, apres: 6 },
-  intertitre: { taille: 12.5, gras: true, avant: 10, apres: 4 },
-  texte: { taille: 10, gras: false, avant: 0, apres: 4 },
-  fort: { taille: 10, gras: true, avant: 0, apres: 2 },
-  puce: { taille: 10, gras: false, avant: 0, apres: 2, retrait: 12 },
-  note: { taille: 8.5, gras: false, avant: 0, apres: 3 },
-  ligne: { taille: 9, gras: false, avant: 0, apres: 1 },
+// Couleurs de la charte Stell’ A-cademy (RVB 0–1).
+const C = {
+  espresso: [0.18, 0.13, 0.102], marron: [0.42, 0.29, 0.212], taupe: [0.659, 0.545, 0.455],
+  nude: [0.851, 0.725, 0.627], beige: [0.91, 0.863, 0.796], creme: [0.965, 0.941, 0.902], blanc: [1, 1, 1],
 };
+const rvb = (c) => c.map((x) => x.toFixed(3)).join(" ");
+// Polices : F1 Helvetica, F2 Helvetica gras, F3 Times (titres), F4 Times italique (accents des titres).
+const POLICES = { F1: "Helvetica", F2: "Helvetica-Bold", F3: "Times-Roman", F4: "Times-Italic" };
+const facteur = (f) => (f === "F2" ? 1.06 : f === "F3" || f === "F4" ? 0.92 : 1);
+const larg = (s, taille, f) => largeur(s, taille) * facteur(f);
+const decouper = (texte, taille, max, f = "F1") => couper(versWinAnsi(texte), taille * facteur(f), max);
 
 /**
- * Crée un PDF.
- * doc : { titre, entete: [lignes], blocs: [{ type: 'intertitre'|'texte'|'fort'|'puce'|'note'|'ligne'|'filet', texte }], pied }
+ * Crée un PDF aux couleurs de la charte.
+ * doc : { titre, entete: [lignes], blocs: [...], pied }
+ * Blocs : { type: 'intertitre'|'texte'|'fort'|'puce'|'note'|'ligne'|'encadre', texte } · { type: 'filet' }
+ *         { type: 'chiffres', items: [{ titre, valeur, detail, principal }] } · { type: 'table', entetes, lignes, pied }
  * Renvoie un Uint8Array (fichier PDF complet).
  */
 export function creerPDF(doc) {
+  const W = A4.l, H = A4.h, M = MARGE, U = W - 2 * M;
+  const BAS = M + 34; // zone réservée au pied de page
   const pages = [];
-  let flux = [];
-  let y = A4.h - MARGE;
-  const largeurUtile = A4.l - 2 * MARGE;
-  const nouvellePage = () => { if (flux.length) pages.push(flux); flux = []; y = A4.h - MARGE; };
-  const ecrire = (type, texte) => {
-    const st = STYLES[type] || STYLES.texte;
-    const retrait = st.retrait || 0;
-    const lignes = couper(versWinAnsi(texte), st.taille, largeurUtile - retrait, st.gras);
-    const hl = st.taille * 1.35;
-    y -= st.avant;
-    if (type === "intertitre" && y - hl * Math.min(lignes.length + 2, 4) < MARGE + 20) nouvellePage(); // pas de titre orphelin en bas de page
-    lignes.forEach((l, i) => {
-      if (y - hl < MARGE + 20) nouvellePage();
-      y -= hl;
-      const x = MARGE + retrait;
-      if (type === "puce" && i === 0) flux.push(`BT /F1 ${st.taille} Tf ${MARGE + 2} ${y.toFixed(2)} Td (${echapper(String.fromCharCode(0x95))}) Tj ET`);
-      flux.push(`BT /${st.gras ? "F2" : "F1"} ${st.taille} Tf ${x.toFixed(2)} ${y.toFixed(2)} Td (${echapper(l)}) Tj ET`);
-    });
-    y -= st.apres;
-  };
-  ecrire("titre", doc.titre || "Stell’ A-cademy");
-  for (const l of doc.entete || []) ecrire("note", l);
-  flux.push(`0.35 w ${MARGE} ${(y - 2).toFixed(2)} m ${A4.l - MARGE} ${(y - 2).toFixed(2)} l S`);
-  y -= 10;
-  for (const b of doc.blocs || []) {
-    if (b.type === "filet") { if (y < MARGE + 40) nouvellePage(); flux.push(`0.25 w ${MARGE} ${y.toFixed(2)} m ${A4.l - MARGE} ${y.toFixed(2)} l S`); y -= 8; continue; }
-    if (String(b.texte ?? "").trim()) ecrire(b.type, b.texte);
-  }
-  pages.push(flux);
+  let ops = [], y = 0;
+  const texte = (x, yy, f, t, s, couleur = C.espresso) => ops.push(`BT ${rvb(couleur)} rg /${f} ${t} Tf ${x.toFixed(2)} ${yy.toFixed(2)} Td (${echapper(s)}) Tj ET`);
+  const rect = (x, yy, w, h, couleur) => ops.push(`${rvb(couleur)} rg ${x.toFixed(2)} ${yy.toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)} re f`);
+  const trait = (x1, y1, x2, y2, couleur = C.taupe, e = 0.5) => ops.push(`${rvb(couleur)} RG ${e} w ${x1.toFixed(2)} ${y1.toFixed(2)} m ${x2.toFixed(2)} ${y2.toFixed(2)} l S`);
 
-  // Pied de page sur chaque page
+  const bandeau = (premiere) => {
+    if (premiere) {
+      rect(0, H - 118, W, 118, C.espresso);
+      texte(M, H - 40, "F3", 10.5, versWinAnsi("STELL’ A-CADEMY"), C.nude);
+      const lignes = decouper(doc.titre || "Stell’ A-cademy", 26, U, "F4");
+      lignes.slice(0, 2).forEach((l, i) => texte(M, H - 72 - i * 28, "F4", 26, l, C.creme));
+      trait(M, H - 118 + 14, M + 60, H - 118 + 14, C.nude, 1.2);
+      y = H - 118 - 22;
+      for (const l of doc.entete || []) for (const ll of decouper(l, 8.5, U)) { texte(M, y, "F1", 8.5, ll, C.marron); y -= 12; }
+      y -= 8;
+    } else {
+      rect(0, H - 34, W, 34, C.espresso);
+      texte(M, H - 22, "F3", 9, versWinAnsi("STELL’ A-CADEMY"), C.nude);
+      const t = versWinAnsi(doc.titre || "");
+      texte(W - M - larg(t, 10, "F4"), H - 22, "F4", 10, t, C.creme);
+      y = H - 34 - 26;
+    }
+  };
+  const nouvellePage = () => { pages.push(ops); ops = []; bandeau(false); };
+  const place = (h) => { if (y - h < BAS) nouvellePage(); };
+
+  bandeau(true);
+  const blocs = doc.blocs || [];
+  for (let k = 0; k < blocs.length; k++) {
+    const b = blocs[k];
+    if (b.type === "filet") { place(10); trait(M, y, W - M, y, C.beige, 0.6); y -= 10; continue; }
+
+    if (b.type === "chiffres") {
+      const items = (b.items || []).filter((i) => i.valeur);
+      const cols = 2, gap = 10, cw = (U - gap) / cols;
+      for (let i = 0; i < items.length; i += cols) {
+        const rang = items.slice(i, i + cols).map((it) => ({ it, t: decouper(it.titre, 8, cw - 20, "F2"), v: decouper(it.valeur, 15, cw - 20, "F2"), d: it.detail ? decouper(it.detail, 7.5, cw - 20) : [] }));
+        const h = Math.max(...rang.map((r) => 14 + r.t.length * 10 + r.v.length * 18 + r.d.length * 9.5 + 8));
+        place(h + gap);
+        rang.forEach((r, j) => {
+          const x = M + j * (cw + gap), fond = r.it.principal ? C.espresso : C.creme;
+          rect(x, y - h, cw, h, fond);
+          rect(x, y - h, 3, h, r.it.principal ? C.nude : C.taupe);
+          let yy = y - 16;
+          r.t.forEach((l) => { texte(x + 12, yy, "F2", 8, l, r.it.principal ? C.nude : C.marron); yy -= 10; });
+          yy -= 6;
+          r.v.forEach((l) => { texte(x + 12, yy, "F2", 15, l, r.it.principal ? C.creme : C.espresso); yy -= 18; });
+          r.d.forEach((l) => { texte(x + 12, yy + 3, "F1", 7.5, l, r.it.principal ? C.beige : C.marron); yy -= 9.5; });
+        });
+        y -= h + gap;
+      }
+      y -= 4;
+      continue;
+    }
+
+    if (b.type === "table") {
+      const n = Math.max(b.entetes?.length || 0, ...b.lignes.map((l) => l.length));
+      if (!n) continue;
+      const tous = [b.entetes || [], ...b.lignes, ...(b.pied ? [b.pied] : [])];
+      const naturel = Array.from({ length: n }, (_, c) => Math.min(170, Math.max(28, ...tous.map((l) => larg(versWinAnsi(l[c] ?? ""), 8.3, "F1") + 12))));
+      const somme = naturel.reduce((a, x) => a + x, 0);
+      const cw = naturel.map((x) => (x / somme) * U);
+      const ligneTable = (cells, f, taille) => cells.map((c, j) => decouper(c ?? "", taille, Math.max(10, cw[j] - 10), f));
+      const dessiner = (cells, style) => {
+        const f = style === "tete" || style === "pied" ? "F2" : "F1";
+        const taille = style === "tete" ? 7.6 : 8.3;
+        const lignes = ligneTable(cells, f, taille);
+        const h = Math.max(...lignes.map((l) => l.length)) * (taille * 1.3) + 8;
+        return { lignes, h, f, taille, style };
+      };
+      const entete = b.entetes && b.entetes.some(Boolean) ? dessiner(b.entetes, "tete") : null;
+      const peindre = (r, zebre) => {
+        const fond = r.style === "tete" ? C.espresso : r.style === "pied" ? C.beige : zebre ? C.creme : null;
+        if (fond) rect(M, y - r.h, U, r.h, fond);
+        let x = M;
+        r.lignes.forEach((ls, j) => {
+          ls.forEach((l, i) => texte(x + 5, y - 5 - r.taille - i * r.taille * 1.3 + 1, r.f, r.taille, r.style === "tete" ? l.toUpperCase() : l, r.style === "tete" ? C.creme : j === 0 ? C.espresso : C.espresso));
+          x += cw[j];
+        });
+        if (r.style !== "tete") trait(M, y - r.h, W - M, y - r.h, C.beige, 0.5);
+        y -= r.h;
+      };
+      if (entete) { place(entete.h + 20); peindre(entete, false); }
+      b.lignes.forEach((l, i) => {
+        const r = dessiner(l, "corps");
+        if (y - r.h < BAS) { nouvellePage(); if (entete) peindre(entete, false); }
+        peindre(r, i % 2 === 1);
+      });
+      if (b.pied) { const r = dessiner(b.pied, "pied"); place(r.h); peindre(r, false); }
+      y -= 12;
+      continue;
+    }
+
+    const t = String(b.texte ?? "").trim();
+    if (!t) continue;
+    if (b.type === "intertitre") {
+      const ls = decouper(t, 13.5, U, "F3");
+      const suivant = blocs[k + 1];
+      place(ls.length * 17 + 14 + (suivant && suivant.type === "chiffres" ? 70 : suivant && suivant.type === "table" ? 40 : 14));
+      y -= 8;
+      ls.forEach((l) => { y -= 15; texte(M, y, "F3", 13.5, l, C.espresso); });
+      y -= 5; trait(M, y, M + 36, y, C.nude, 1.2); y -= 9;
+      continue;
+    }
+    if (b.type === "encadre") {
+      const ls = decouper(t, 8.8, U - 24);
+      const h = ls.length * 11.5 + 12;
+      place(h + 6);
+      rect(M, y - h, U, h, C.beige); rect(M, y - h, 3, h, C.marron);
+      ls.forEach((l, i) => texte(M + 12, y - 15 - i * 11.5, "F1", 8.8, l, C.espresso));
+      y -= h + 7;
+      continue;
+    }
+    const st = { texte: ["F1", 9.6, C.espresso, 0, 5], fort: ["F2", 9.6, C.espresso, 0, 3], puce: ["F1", 9.3, C.espresso, 13, 3], note: ["F1", 8.2, C.marron, 0, 4], ligne: ["F1", 8.6, C.espresso, 0, 1] }[b.type] || ["F1", 9.6, C.espresso, 0, 5];
+    const [f, taille, couleur, retrait, apres] = st;
+    const ls = decouper(t, taille, U - retrait, f);
+    const lh = taille * 1.38;
+    ls.forEach((l, i) => {
+      place(lh);
+      y -= lh;
+      if (b.type === "puce" && i === 0) rect(M + 2, y + taille * 0.28, 4, 4, C.nude);
+      texte(M + retrait, y, f, taille, l, couleur);
+    });
+    y -= apres;
+  }
+  pages.push(ops);
+
+  // Pied de page : filet, avertissement, numéro de page
   const total = pages.length;
   const pied = versWinAnsi(doc.pied || "");
   pages.forEach((p, i) => {
+    ops = p;
+    trait(M, M + 24, W - M, M + 24, C.taupe, 0.4);
+    if (pied) couper(pied, 6.8, U - 70).slice(0, 4).forEach((l, k) => texte(M, M + 14 - k * 8, "F1", 6.8, l, C.marron));
     const num = versWinAnsi(`Page ${i + 1} sur ${total}`);
-    if (pied) couper(pied, 7, largeurUtile - 70).slice(0, 4).forEach((l, k) => p.push(`BT /F1 7 Tf ${MARGE} ${(MARGE - 6 - k * 8.5).toFixed(2)} Td (${echapper(l)}) Tj ET`));
-    p.push(`BT /F1 7 Tf ${(A4.l - MARGE - largeur(num, 7)).toFixed(2)} ${(MARGE - 6).toFixed(2)} Td (${echapper(num)}) Tj ET`);
+    texte(W - M - largeur(num, 7), M + 14, "F2", 7, num, C.marron);
   });
 
   // Assemblage des objets PDF
@@ -128,13 +233,13 @@ export function creerPDF(doc) {
   const ajouter = (contenu) => { objets.push(contenu); return objets.length; };
   const catalogue = ajouter(null);
   const arbre = ajouter(null);
-  const f1 = ajouter("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>");
-  const f2 = ajouter("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>");
+  const polices = Object.entries(POLICES).map(([nom, base]) => [nom, ajouter(`<< /Type /Font /Subtype /Type1 /BaseFont /${base} /Encoding /WinAnsiEncoding >>`)]);
+  const ressources = `<< /Font << ${polices.map(([nom, id]) => `/${nom} ${id} 0 R`).join(" ")} >> >>`;
   const kids = [];
   for (const p of pages) {
     const contenu = p.join("\n");
     const c = ajouter(`<< /Length ${contenu.length} >>\nstream\n${contenu}\nendstream`);
-    kids.push(ajouter(`<< /Type /Page /Parent ${arbre} 0 R /MediaBox [0 0 ${A4.l} ${A4.h}] /Resources << /Font << /F1 ${f1} 0 R /F2 ${f2} 0 R >> >> /Contents ${c} 0 R >>`));
+    kids.push(ajouter(`<< /Type /Page /Parent ${arbre} 0 R /MediaBox [0 0 ${W} ${H}] /Resources ${ressources} /Contents ${c} 0 R >>`));
   }
   objets[catalogue - 1] = `<< /Type /Catalog /Pages ${arbre} 0 R >>`;
   objets[arbre - 1] = `<< /Type /Pages /Kids [${kids.map((k) => `${k} 0 R`).join(" ")}] /Count ${kids.length} >>`;
@@ -150,31 +255,31 @@ export function creerPDF(doc) {
   return octets;
 }
 
-/** Transforme la zone de résultats (DOM) en blocs de texte pour le PDF. Navigateur uniquement. */
+/** Transforme la zone de résultats (DOM) en blocs pour le PDF. Navigateur uniquement. */
 export function extraireBlocs(racine) {
   const blocs = [];
   const txt = (el) => (el.textContent ?? "").replace(/\s+/g, " ").trim(); // textContent : contenu des détails fermés compris, sans majuscules CSS
   const visiter = (el) => {
-    if (el.nodeType !== 1 || el.hidden || el.closest("[aria-hidden='true']") === el) return;
+    if (el.nodeType !== 1 || el.hidden) return;
     const tag = el.tagName.toLowerCase();
-    if (["svg", "script", "style", "button", "noscript"].includes(tag) || el.classList.contains("sans-impression")) return;
-    if (/^h[1-6]$/.test(tag)) return blocs.push({ type: "intertitre", texte: txt(el) });
-    if (tag === "summary") return blocs.push({ type: "intertitre", texte: txt(el) });
-    if (el.classList.contains("chiffre")) {
-      const dt = el.querySelector("dt"), v = el.querySelector(".chiffre__valeur"), d = el.querySelector(".chiffre__detail");
-      blocs.push({ type: "fort", texte: `${dt ? txt(dt) : ""} : ${v ? txt(v) : ""}` });
-      if (d && txt(d)) blocs.push({ type: "note", texte: txt(d) });
+    if (["svg", "script", "style", "button", "noscript", "input", "select"].includes(tag) || el.classList.contains("sans-impression") || el.classList.contains("visuellement-cache")) return;
+    if (/^h[1-6]$/.test(tag) || tag === "summary") return blocs.push({ type: "intertitre", texte: txt(el) });
+    if (tag === "dl" && el.classList.contains("chiffres")) {
+      blocs.push({ type: "chiffres", items: [...el.querySelectorAll(".chiffre")].map((c) => ({
+        titre: txt(c.querySelector("dt") || c), valeur: txt(c.querySelector(".chiffre__valeur") || c), detail: c.querySelector(".chiffre__detail") ? txt(c.querySelector(".chiffre__detail")) : "", principal: c.classList.contains("chiffre--principal"),
+      })) });
       return;
     }
     if (tag === "table") {
-      el.querySelectorAll("tr").forEach((tr) => {
-        if (tr.closest("table") !== el || tr.hidden) return;
-        const cells = [...tr.children].map(txt);
-        if (cells.some(Boolean)) blocs.push({ type: tr.parentElement.tagName === "THEAD" ? "fort" : "ligne", texte: cells.join("  |  ") });
-      });
-      blocs.push({ type: "filet" });
+      const lignesDe = (sel) => [...el.querySelectorAll(sel)].filter((tr) => tr.closest("table") === el && !tr.hidden).map((tr) => [...tr.children].map(txt));
+      const tete = lignesDe("thead tr")[0] || null;
+      const corps = lignesDe("tbody tr");
+      const pied = lignesDe("tfoot tr")[0] || null;
+      const sansTete = !tete && !el.querySelector("thead") ? lignesDe("tr") : null;
+      blocs.push({ type: "table", entetes: tete || [], lignes: sansTete || corps, pied });
       return;
     }
+    if (el.classList.contains("message")) return blocs.push({ type: "encadre", texte: txt(el) });
     if (tag === "li") {
       const lib = el.querySelector(".barres__libelle"), val = el.querySelector(".barres__valeur");
       return blocs.push({ type: "puce", texte: lib && val ? `${txt(lib)} : ${txt(val)}` : txt(el) });
@@ -187,7 +292,7 @@ export function extraireBlocs(racine) {
       if (svg) blocs.push({ type: "note", texte: `Graphique : ${svg.getAttribute("aria-label")}` });
       return;
     }
-    if (tag === "dl" && !el.classList.contains("chiffres")) {
+    if (tag === "dl") {
       [...el.querySelectorAll("dt")].forEach((dt) => { const dd = dt.nextElementSibling; blocs.push({ type: "puce", texte: `${txt(dt)} — ${dd ? txt(dd) : ""}` }); });
       return;
     }
