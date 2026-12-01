@@ -1,0 +1,49 @@
+chemin: outils/leasing/
+titre: Stell’ Leasing — acheter, emprunter ou louer ? — Stell’ A-cademy
+description: Comparateur pédagogique d’offres pour un équipement : achat comptant, crédit, leasing financier et renting, coût total, coût mensuel, valeur actuelle et flux cumulés.
+menu: outils
+outil: leasing
+---
+{{outil-hero:leasing}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Comparaison économique.</strong> L’outil compare les montants saisis ; il ne qualifie pas le contrat sur le plan comptable ou fiscal. Pour ces aspects, consultez votre comptable.</p>
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos offres</h2>
+        <fieldset class="groupe">
+          <legend>Les offres à comparer (5 maximum)</legend>
+          <p class="champ__aide">Achat comptant : indiquez le prix. Crédit, leasing, renting : indiquez la mensualité ou le loyer. L’option d’achat se donne en euros ou en % du prix.</p>
+          <div class="produits" id="offres"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter une offre</button>
+          <p class="zone-erreurs" id="err-offres" hidden></p>
+          <label class="champ">Taux d’actualisation <span class="champ__aide">0 pour ignorer l’effet du temps</span>
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="tauxActualisation" value="" aria-describedby="err-tauxActualisation" autocomplete="off"><span aria-hidden="true">%</span></span><span class="champ__erreur" id="err-tauxActualisation" hidden></span></label>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:leasing}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Acheter, emprunter <em>ou louer&nbsp;?</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Comparer ce qui est comparable</h3><p>Même durée, mêmes services (maintenance, assurance…) : sinon, les coûts totaux ne disent pas la même chose.</p></article>
+      <article class="guide__bloc"><h3>Un exemple fictif</h3><p>Un leasing de 24 loyers de 100&nbsp;€ avec une option d’achat de 500&nbsp;€ coûte 2&nbsp;900&nbsp;€ si l’option est levée, 2&nbsp;400&nbsp;€ sinon. Mais dans ce cas, l’équipement n’est pas à vous.</p></article>
+      <article class="guide__bloc"><h3>La valeur actuelle</h3><p>Payer plus tard est souvent plus léger pour la trésorerie. La valeur actuelle en tient compte, au taux que vous choisissez.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/leasing.js"></script>

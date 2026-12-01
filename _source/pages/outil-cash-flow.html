@@ -1,0 +1,66 @@
+chemin: outils/cash-flow/
+titre: Stell’ Cash Flow — prévoir sa trésorerie — Stell’ A-cademy
+description: Simulateur de trésorerie prévisionnelle : recettes et dépenses sur 3 à 36 mois, délais de paiement, retards, seuil d’alerte, scénarios et manque de trésorerie estimé. Outil pédagogique.
+menu: outils
+outil: cash-flow
+---
+{{outil-hero:cash-flow}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Prévision, pas comptabilité.</strong> Les flux sont ceux que vous saisissez ; aucune donnée bancaire ni pièce comptable n’est utilisée.</p>
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos prévisions</h2>
+        <fieldset class="groupe">
+          <legend>Cadre</legend>
+          <div class="champs-duo">
+            <label class="champ">Horizon <select name="horizon"><option value="3">3 mois</option><option value="6">6 mois</option><option value="12" selected>12 mois</option><option value="24">24 mois</option><option value="36">36 mois</option></select></label>
+            <label class="champ">Trésorerie de départ
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="soldeInitial" value="" aria-describedby="err-soldeInitial" autocomplete="off"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-soldeInitial" hidden></span></label>
+            <label class="champ">Seuil d’alerte <span class="champ__aide">solde minimum souhaité</span>
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="seuil" value="" aria-describedby="err-seuil" autocomplete="off"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-seuil" hidden></span></label>
+            <label class="champ">Retard des clients à simuler <span class="champ__aide">en plus des délais prévus</span>
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="retardClients" value="" aria-describedby="err-retardClients" autocomplete="off"><span aria-hidden="true">mois</span></span><span class="champ__erreur" id="err-retardClients" hidden></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Recettes et dépenses prévues</legend>
+          <p class="champ__aide">Mois de départ : 1 = premier mois de l’horizon. Délai : jours avant le paiement réel (30 jours = 1 mois).</p>
+          <div class="produits" id="lignes"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter une ligne</button>
+          <p class="zone-erreurs" id="err-lignes" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Scénarios (variation des montants, en %)</legend>
+          <table class="tableau-saisie"><thead><tr><th scope="col">Scénario</th><th scope="col">Recettes</th><th scope="col">Dépenses</th></tr></thead><tbody>
+            <tr><th scope="row">Pessimiste</th><td><input type="text" inputmode="decimal" name="pess-rec" aria-label="Pessimiste, recettes en %"></td><td><input type="text" inputmode="decimal" name="pess-dep" aria-label="Pessimiste, dépenses en %"></td></tr>
+            <tr><th scope="row">Optimiste</th><td><input type="text" inputmode="decimal" name="opt-rec" aria-label="Optimiste, recettes en %"></td><td><input type="text" inputmode="decimal" name="opt-dep" aria-label="Optimiste, dépenses en %"></td></tr>
+          </tbody></table>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:cash-flow}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">La trésorerie, <em>mois par mois.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Pourquoi c’est vital</h3><p>Une activité rentable peut manquer d’argent si les clients paient tard alors que les dépenses tombent tout de suite. Le plan de trésorerie montre ces creux à l’avance.</p></article>
+      <article class="guide__bloc"><h3>Un exemple fictif</h3><p>1&nbsp;000&nbsp;€ en caisse, 1&nbsp;500&nbsp;€ de dépenses le mois 1, 1&nbsp;000&nbsp;€ encaissés le mois 2 : le solde passe à −500&nbsp;€ puis à 500&nbsp;€. Il manque donc 500&nbsp;€ pour ne jamais passer sous zéro.</p></article>
+      <article class="guide__bloc"><h3>Bon à savoir</h3><ul><li>Gardez la même convention partout : tout TVA comprise, ou tout hors TVA.</li><li>Ce plan ne remplace ni la comptabilité ni l’avis de votre comptable ou de votre banque.</li></ul></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/cash-flow.js"></script>

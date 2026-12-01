@@ -1036,3 +1036,23 @@ a:hover { color: var(--texte); }
 #ecriture select { width: 100%; min-height: 44px; border: 0; border-bottom: 1px solid var(--taupe); background: transparent; color: var(--texte); font: 400 14px var(--police-texte); text-overflow: ellipsis; }
 #ecriture select option { background: var(--surface); color: var(--texte); }
 #ecriture td { vertical-align: middle; }
+.graphique--radar { max-width: 480px; margin: 0 auto; overflow: visible; }
+.graphique__zone { fill: var(--nude); fill-opacity: 0.45; stroke: var(--texte); stroke-width: 2; }
+.graphique__ligne--l4 { stroke: var(--lien); stroke-dasharray: 2 4; }
+.graphique__ligne--l5 { stroke: var(--erreur); stroke-dasharray: 10 4; }
+.graphique__ligne--seuil { stroke: var(--erreur); stroke-width: 1.5; stroke-dasharray: 6 6; }
+.legende li.legende__l4::before { border-color: var(--lien); border-top-style: dotted; }
+.legende li.legende__l5::before { border-color: var(--erreur); border-top-style: dashed; }
+.legende li.legende__seuil::before { border-color: var(--erreur); border-top-style: dashed; }
+.question-ae { padding: 12px 0; border-bottom: 1px solid var(--filet-clair); display: flex; flex-direction: column; gap: 8px; }
+.question-ae p { font-size: 16px; font-weight: 500; }
+.echelle { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
+.echelle .choix span { min-height: 44px; padding: 6px 8px; font-size: 13px; justify-content: center; text-align: center; }
+@media (max-width: 640px) { .echelle { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.document { display: flex; flex-direction: column; gap: 14px; }
+.document h3 { font-family: var(--police-titre); font-weight: 400; font-size: 26px; margin-top: 10px; }
+.document h4 { font-size: 15px; }
+.document p { white-space: pre-wrap; font-size: 15px; }
+.progression-chapitres li { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--filet-clair); font-size: 14px; }
+.progression-chapitres { list-style: none; padding: 0; }
+.champ textarea.court { min-height: 80px; }

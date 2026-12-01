@@ -1,0 +1,59 @@
+chemin: outils/credit/
+titre: Stell’ Credit — comprendre un crédit — Stell’ A-cademy
+description: Simulateur pédagogique de crédit : mensualités constantes, capital constant ou in fine, frais, assurance, révision de taux, remboursement anticipé, coût total, échéancier et TAEG indicatif.
+menu: outils
+outil: credit
+---
+{{outil-hero:credit}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Simulation pédagogique.</strong> Ce n’est pas une offre de crédit et aucune décision d’éligibilité n’est prise. Le TAEG affiché est indicatif : seul le TAEG figurant sur l’offre du prêteur fait foi.</p>
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos crédits</h2>
+        <fieldset class="groupe">
+          <legend>Les crédits à comparer (5 maximum)</legend>
+          <p class="champ__aide">Révision et remboursement anticipé sont facultatifs.</p>
+          <div class="produits" id="credits"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter un crédit</button>
+          <p class="zone-erreurs" id="err-credits" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Votre budget <span class="champ__aide">(facultatif)</span></legend>
+          <div class="champs-duo">
+            <label class="champ">Revenus mensuels nets
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="revenus" value="" aria-describedby="err-revenus" autocomplete="off"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-revenus" hidden></span></label>
+            <label class="champ">Charges mensuelles fixes
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="charges" value="" aria-describedby="err-charges" autocomplete="off"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-charges" hidden></span></label>
+            <label class="champ">Part du disponible pour le crédit <span class="champ__aide">votre propre repère</span>
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="part" value="" aria-describedby="err-part" autocomplete="off"><span aria-hidden="true">%</span></span><span class="champ__erreur" id="err-part" hidden></span></label>
+          </div>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:credit}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Bien lire <em>un crédit.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Mensualité et coût total</h3><p>La mensualité est ce que vous payez chaque mois. Le coût total ajoute tous les intérêts, frais et assurances : c’est le vrai prix du crédit.</p></article>
+      <article class="guide__bloc"><h3>Un exemple fictif</h3><p>1&nbsp;200&nbsp;€ empruntés à 0&nbsp;% sur 12 mois : 100&nbsp;€ par mois, coût total nul. À 6&nbsp;% sur 24 mois, 10&nbsp;000&nbsp;€ coûtent environ 637&nbsp;€ d’intérêts.</p></article>
+      <article class="guide__bloc"><h3>Le TAEG</h3><p>Le taux annuel effectif global intègre les frais obligatoires. Il permet de comparer des offres. Celui de l’outil est indicatif ; celui de l’offre du prêteur fait foi.</p></article>
+      <article class="guide__bloc"><h3>Avant de signer</h3><ul><li>Comparez plusieurs offres, à durée égale.</li><li>Ne vous engagez que pour une mensualité supportable.</li><li>Pour votre situation, adressez-vous à un intermédiaire ou à un prêteur agréé.</li></ul></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/credit.js"></script>

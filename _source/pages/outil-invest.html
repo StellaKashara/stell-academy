@@ -1,0 +1,71 @@
+chemin: outils/invest/
+titre: Stell’ Invest — évaluer un projet fictif — Stell’ A-cademy
+description: Outil pédagogique : VAN, TRI, ROI et délai de récupération de projets fictifs, scénarios, sensibilité au taux d’actualisation, et évolution d’un placement fictif en euros d’aujourd’hui.
+menu: outils
+outil: invest
+---
+{{outil-hero:invest}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Projets et placements fictifs.</strong> Cet outil explique des calculs ; il ne recommande aucun investissement ni aucun produit financier.</p>
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos projets fictifs</h2>
+        <fieldset class="groupe">
+          <legend>Projets (5 maximum)</legend>
+          <p class="champ__aide">Flux par année, en commençant par l’année 0 (aujourd’hui), séparés par un point-virgule. L’investissement est négatif : −10000 ; 3000 ; 4000 ; 5000.</p>
+          <div class="produits" id="projets"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter un projet</button>
+          <p class="zone-erreurs" id="err-projets" hidden></p>
+          <label class="champ">Taux d’actualisation
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="taux" value="" aria-describedby="err-taux" autocomplete="off"><span aria-hidden="true">%</span></span><span class="champ__erreur" id="err-taux" hidden></span></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Scénarios (variation des flux, en %)</legend>
+          <table class="tableau-saisie"><thead><tr><th scope="col">Scénario</th><th scope="col">Gains</th><th scope="col">Coûts</th></tr></thead><tbody>
+            <tr><th scope="row">Pessimiste</th><td><input type="text" inputmode="decimal" name="pess-gains" aria-label="Pessimiste, gains en %"></td><td><input type="text" inputmode="decimal" name="pess-couts" aria-label="Pessimiste, coûts en %"></td></tr>
+            <tr><th scope="row">Optimiste</th><td><input type="text" inputmode="decimal" name="opt-gains" aria-label="Optimiste, gains en %"></td><td><input type="text" inputmode="decimal" name="opt-couts" aria-label="Optimiste, coûts en %"></td></tr>
+          </tbody></table>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Placement fictif <span class="champ__aide">(facultatif)</span></legend>
+          <div class="champs-duo">
+            <label class="champ">Capital de départ
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="pl-capital" value="" aria-describedby="err-pl-capital" autocomplete="off"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-pl-capital" hidden></span></label>
+            <label class="champ">Versement annuel
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="pl-versement" value="" aria-describedby="err-pl-versement" autocomplete="off"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-pl-versement" hidden></span></label>
+            <label class="champ">Rendement annuel supposé
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="pl-rendement" value="" aria-describedby="err-pl-rendement" autocomplete="off"><span aria-hidden="true">%</span></span><span class="champ__erreur" id="err-pl-rendement" hidden></span></label>
+            <label class="champ">Inflation supposée
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="pl-inflation" value="" aria-describedby="err-pl-inflation" autocomplete="off"><span aria-hidden="true">%</span></span><span class="champ__erreur" id="err-pl-inflation" hidden></span></label>
+            <label class="champ">Durée
+              <span class="champ__unite"><input type="text" inputmode="numeric" name="pl-annees" value="" aria-describedby="err-pl-annees" autocomplete="off"><span aria-hidden="true">ans</span></span><span class="champ__erreur" id="err-pl-annees" hidden></span></label>
+          </div>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:invest}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">VAN, TRI, ROI : <em>à quoi ça sert&nbsp;?</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>La VAN</h3><p>On ramène tous les flux futurs à leur valeur d’aujourd’hui. Une VAN positive signifie que le projet fictif rapporte plus que le taux d’actualisation choisi.</p></article>
+      <article class="guide__bloc"><h3>Un exemple fictif</h3><p>−1&nbsp;000&nbsp;€ aujourd’hui et +1&nbsp;100&nbsp;€ dans un an : au taux de 10&nbsp;%, la VAN est nulle, et le TRI vaut exactement 10&nbsp;%.</p></article>
+      <article class="guide__bloc"><h3>Les limites</h3><ul><li>Tout dépend des flux supposés : un projet réel est incertain.</li><li>Un TRI peut ne pas exister, ou ne pas être unique.</li><li>Aucune recommandation : pour un placement réel, adressez-vous à un professionnel agréé.</li></ul></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/invest.js"></script>
