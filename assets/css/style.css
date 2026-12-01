@@ -1164,8 +1164,8 @@ a:hover { color: var(--texte); }
 .status-fiche { display: flex; flex-direction: column; gap: 10px; padding-top: 8px; font-size: 15px; }
 .status-fiche dt { font-weight: 700; }
 
-/* Pictogramme au trait en haut de chaque outil */
-.pictogramme { display: inline-flex; width: 64px; height: 64px; padding: 10px; margin-bottom: 18px; border: 1px solid var(--filet-sombre); color: var(--nude); }
-.pictogramme svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-@media (max-width: 600px) { .pictogramme { width: 52px; height: 52px; padding: 8px; margin-bottom: 14px; } }
-@media print { .pictogramme { display: none; } }
+/* Illustration en haut de chaque outil (scène SVG aux couleurs de la charte) */
+.illustration-outil { display: block; width: 240px; margin: 0 0 14px -10px; }
+.illustration-outil svg { display: block; width: 100%; height: auto; }
+@media (max-width: 600px) { .illustration-outil { width: 150px; } }
+@media print { .illustration-outil { display: none; } }
