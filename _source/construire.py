@@ -24,6 +24,7 @@ Dans les contenus :
     {{catalogue-outils}}  -> catalogue « Simulateurs & Outils » (registre _source/outils.json)
     {{outils-lies:3}}     -> outils liés au pôle 3 (rien si aucun outil publié)
     {{avertissement-outil}} -> avertissement pédagogique standard des outils
+    {{pictogramme:slug}}  -> pictogramme au trait d'un outil (_source/pictogrammes.py)
     {{outils-visibles}}   -> liste JSON des outils visibles {slug: nom} (liens entre outils)
 
 Utilisation :
@@ -32,6 +33,7 @@ Utilisation :
 
 Le dossier _source n'est pas publié par GitHub Pages (dossier commençant par « _ »).
 """
+from pictogrammes import pictogramme
 import html as html_mod
 import json
 import pathlib
@@ -361,6 +363,7 @@ def outil_hero(m):
     </nav>
     <div class="hero__grille hero__grille--bas">
       <div class="hero__texte">
+        {pictogramme(o["slug"])}
         <p class="surtitre">{e(categories[o["categorie"]])}{test}</p>
         <h1 id="titre-outil" class="titre-outil">{nom}</h1>
       </div>
@@ -439,6 +442,7 @@ def construire_page(gabarit, page):
     html = re.sub(r"\{\{catalogue-outils\}\}", catalogue_outils, html)
     html = re.sub(r"\{\{outils-lies:(\d)\}\}", outils_lies, html)
     html = re.sub(r"\{\{outil-hero:([a-z-]+)\}\}", outil_hero, html)
+    html = re.sub(r"\{\{pictogramme:([a-z-]+)\}\}", lambda m: pictogramme(m.group(1)), html)
     html = re.sub(r"\{\{outil-resultats:([a-z-]+)\}\}", outil_resultats, html)
     html = html.replace("{{outil-appel}}", OUTIL_APPEL)
     if "{{outils-visibles}}" in html:
