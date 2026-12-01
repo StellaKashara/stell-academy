@@ -1,0 +1,194 @@
+// Stell’ A-cademy — briques d'interface communes aux simulateurs.
+// Aucune donnée n'est enregistrée ni envoyée : tout reste dans la page.
+import { euros, nombre, pourcent, lireNombre } from "./format.js";
+
+export { euros, nombre, pourcent, lireNombre };
+
+export const esc = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+/** Valeur brute d'un champ du formulaire. */
+export function val(form, nom) {
+  const el = form.elements[nom];
+  if (!el) return "";
+  if (el instanceof RadioNodeList) return el.value;
+  if (el.type === "checkbox") return el.checked;
+  return el.value;
+}
+
+/** Nombre saisi (null si vide, NaN si invalide). */
+export function num(form, nom) {
+  return lireNombre(val(form, nom));
+}
+
+/** Pourcentage saisi → fraction (null si vide). */
+export function pct(form, nom) {
+  const n = num(form, nom);
+  return n == null || Number.isNaN(n) ? n : n / 100;
+}
+
+/**
+ * Liste de lignes répétables (produits, dépenses, options…).
+ * champs : [{ nom, libelle, type: 'nombre'|'texte'|'select'|'case', options?, suffixe?, aide?, defaut? }]
+ */
+export function listeDynamique({ conteneur, boutonAjouter, champs, max = 10, min = 1, titre = (i) => `Ligne ${i + 1}`, prefixeErreur, onChange }) {
+  function ligne(i, valeurs = {}) {
+    const d = document.createElement("div");
+    d.className = "produit";
+    d.innerHTML = `<p class="produit__titre">${esc(titre(i))}</p>` + champs.map((c) => {
+      const v = valeurs[c.nom] ?? c.defaut ?? "";
+      const idErr = `${prefixeErreur}-${i}-${c.nom}`;
+      if (c.type === "select") {
+        return `<label class="champ">${esc(c.libelle)}<select name="${c.nom}">${c.options.map(([k, l]) => `<option value="${esc(k)}"${String(k) === String(v) ? " selected" : ""}>${esc(l)}</option>`).join("")}</select></label>`;
+      }
+      if (c.type === "case") {
+        return `<label class="case"><input type="checkbox" name="${c.nom}"${v === true || v === "1" ? " checked" : ""}> ${esc(c.libelle)}</label>`;
+      }
+      const input = `<input type="text" ${c.type === "nombre" ? 'inputmode="decimal"' : ""} name="${c.nom}" value="${esc(v)}" aria-describedby="${idErr}" autocomplete="off">`;
+      return `<label class="champ">${esc(c.libelle)}${c.aide ? ` <span class="champ__aide">${esc(c.aide)}</span>` : ""}
+        ${c.suffixe ? `<span class="champ__unite">${input}<span aria-hidden="true">${esc(c.suffixe)}</span></span>` : input}
+        <span class="champ__erreur" id="${idErr}" hidden></span></label>`;
+    }).join("") + `<button type="button" class="bouton-lien" data-retirer>Retirer<span class="visuellement-cache"> ${esc(titre(i))}</span></button>`;
+    return d;
+  }
+  function lireLigne(d) {
+    const o = {};
+    for (const c of champs) {
+      const el = d.querySelector(`[name="${c.nom}"]`);
+      o[c.nom] = c.type === "case" ? el.checked : el.value;
+    }
+    return o;
+  }
+  function etat() {
+    const n = conteneur.children.length;
+    if (boutonAjouter) boutonAjouter.disabled = n >= max;
+    conteneur.querySelectorAll("[data-retirer]").forEach((b) => { b.hidden = n <= min; });
+  }
+  function remplir(liste) {
+    conteneur.innerHTML = "";
+    (liste.length ? liste : (min > 0 ? [{}] : [])).slice(0, max).forEach((v, i) => conteneur.appendChild(ligne(i, v)));
+    etat();
+  }
+  function renumeroter() {
+    const valeurs = lire();
+    remplir(valeurs);
+  }
+  function lire() {
+    return [...conteneur.children].map(lireLigne);
+  }
+  conteneur.addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-retirer]");
+    if (!b) return;
+    b.closest(".produit").remove();
+    renumeroter();
+    onChange && onChange();
+  });
+  if (boutonAjouter) {
+    boutonAjouter.addEventListener("click", () => {
+      const n = conteneur.children.length;
+      if (n >= max) return;
+      conteneur.appendChild(ligne(n));
+      etat();
+      conteneur.lastElementChild.querySelector("input, select").focus();
+      onChange && onChange();
+    });
+  }
+  return { remplir, lire, nombre: () => conteneur.children.length };
+}
+
+/**
+ * Affiche les erreurs du moteur à côté des champs.
+ * resoudre(champ) → id de l'élément d'erreur (ou null : l'erreur va dans la zone générale).
+ */
+export function afficherErreurs(form, erreurs, resoudre, zoneGenerale) {
+  form.querySelectorAll(".champ__erreur").forEach((s) => { s.hidden = true; s.textContent = ""; });
+  form.querySelectorAll("[aria-invalid]").forEach((i) => i.removeAttribute("aria-invalid"));
+  const generales = [];
+  for (const er of erreurs) {
+    const id = resoudre(er.champ);
+    const s = id && document.getElementById(id);
+    if (s) {
+      s.hidden = false;
+      s.textContent = er.message;
+      const champ = form.querySelector(`[aria-describedby~="${s.id}"]`);
+      if (champ) champ.setAttribute("aria-invalid", "true");
+    } else {
+      generales.push(er.message);
+    }
+  }
+  if (zoneGenerale) {
+    zoneGenerale.hidden = generales.length === 0;
+    zoneGenerale.innerHTML = generales.map(esc).join("<br>");
+  }
+}
+
+/** Carte de chiffre clé. */
+export function chiffre(titre, valeur, detail = "", classe = "") {
+  return `<div class="chiffre ${classe}"><dt>${titre}</dt><dd><span class="chiffre__valeur">${valeur}</span>${detail ? `<span class="chiffre__detail">${detail}</span>` : ""}</dd></div>`;
+}
+
+export function chiffres(cartes) {
+  return `<dl class="chiffres">${cartes.join("")}</dl>`;
+}
+
+/** Tableau compact accessible. lignes : tableaux de cellules ; la 1re cellule est l'en-tête de ligne. */
+export function tableau(entetes, lignes, { pied } = {}) {
+  return `<div class="tableau-defile"><table class="tableau tableau--compact"><thead><tr>${entetes.map((e) => `<th scope="col">${e}</th>`).join("")}</tr></thead><tbody>${
+    lignes.map((l) => `<tr>${l.map((c, i) => i === 0 ? `<th scope="row">${c}</th>` : `<td>${c}</td>`).join("")}</tr>`).join("")
+  }</tbody>${pied ? `<tfoot><tr>${pied.map((c, i) => i === 0 ? `<th scope="row">${c}</th>` : `<td>${c}</td>`).join("")}</tr></tfoot>` : ""}</table></div>`;
+}
+
+export function messages(liste, type = "alerte") {
+  if (!liste || !liste.length) return "";
+  return `<ul class="messages">${liste.map((w) => `<li class="message message--${type}">${esc(w)}</li>`).join("")}</ul>`;
+}
+
+/** Barres horizontales accessibles (répartition). valeurs : [{ libelle, valeur }] */
+export function barres(valeurs, format = euros, titre = "") {
+  const max = Math.max(...valeurs.map((v) => Math.abs(v.valeur)), 0);
+  return `<figure class="figure">${titre ? `<figcaption>${esc(titre)}</figcaption>` : ""}<ul class="barres">${valeurs.map((v) => {
+    const l = max > 0 ? Math.round((Math.abs(v.valeur) / max) * 100) : 0;
+    return `<li><span class="barres__libelle">${esc(v.libelle)}</span><span class="barres__piste" aria-hidden="true"><span class="barres__barre${v.valeur < 0 ? " barres__barre--negatif" : ""}${v.classe ? " " + v.classe : ""}" style="width:${l}%"></span></span><span class="barres__valeur">${format(v.valeur)}</span></li>`;
+  }).join("")}</ul></figure>`;
+}
+
+/** Bloc « Comment c'est calculé » : étapes, formules, hypothèses, limites, version. */
+export function blocCalcul(r, FORMULES, limites, version) {
+  return `<details class="details details--ouvert-impression"><summary>Comment c’est calculé : formules, étapes et hypothèses</summary>
+    ${r.etapes && r.etapes.length ? `<ol class="etapes">${r.etapes.map((e) => `<li><strong>${esc(FORMULES[e.formule].nom)}</strong> <span class="formule">${esc(e.calcul)}</span></li>`).join("")}</ol>` : ""}
+    <dl class="formules">${r.formulaIds.map((id) => `<div><dt><span class="formule">${esc(FORMULES[id].formule)}</span> <span class="formule__id">${id}</span></dt><dd>${esc(FORMULES[id].explication)}</dd></div>`).join("")}</dl>
+    <p><strong>Hypothèses du calcul :</strong></p><ul>${r.assumptions.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>
+    <p><strong>Limites :</strong> ${esc(limites)}</p>
+    <p class="note">Moteur ${esc(version)} · calcul du ${new Date().toLocaleDateString("fr-BE")}</p>
+  </details>`;
+}
+
+/** Bouton PDF (impression) + ouverture des détails pendant l'impression. */
+export function brancherPDF(bouton, nomOutil, version) {
+  bouton.addEventListener("click", () => {
+    const d = document.querySelector("[data-impression-date]");
+    if (d) d.textContent = `${nomOutil} · simulation du ${new Date().toLocaleDateString("fr-BE")} · moteur ${version} · document pédagogique, non certifié`;
+    window.print();
+  });
+  window.addEventListener("beforeprint", () => {
+    document.querySelectorAll(".details--ouvert-impression").forEach((x) => { x.dataset.etaitOuvert = x.open ? "1" : ""; x.open = true; });
+  });
+  window.addEventListener("afterprint", () => {
+    document.querySelectorAll(".details--ouvert-impression").forEach((x) => { x.open = x.dataset.etaitOuvert === "1"; });
+  });
+}
+
+/** Remplit des champs simples à partir d'un objet { nom: valeur }. */
+export function remplirChamps(form, valeurs) {
+  for (const [k, v] of Object.entries(valeurs)) {
+    const el = form.elements[k];
+    if (!el) continue;
+    if (el instanceof RadioNodeList) [...el].forEach((r) => { r.checked = r.value === v; });
+    else if (el.type === "checkbox") el.checked = !!v;
+    else el.value = v;
+  }
+}
+
+/** Efface toutes les saisies texte après confirmation. */
+export function confirmerEffacement() {
+  return window.confirm("Effacer toutes vos saisies ?");
+}

@@ -1,0 +1,75 @@
+chemin: outils/start/
+titre: Stell’ Start — le budget de lancement — Stell’ A-cademy
+description: Simulateur gratuit de budget de création d’entreprise : dépenses de départ par secteur, réserve en mois de charges, financements, écart à combler, trois scénarios et checklist de préparation. Outil pédagogique.
+menu: outils
+---
+{{outil-hero:start}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre projet</h2>
+        <fieldset class="groupe">
+          <legend>Secteur</legend>
+          <label class="champ">Votre activité
+            <select name="secteur">
+              <option value="commerce">Commerce</option><option value="services">Services</option><option value="horeca">Horeca</option>
+              <option value="ecommerce">E-commerce</option><option value="artisanat">Artisanat</option><option value="autre">Autre</option>
+            </select></label>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="modele">Charger les postes du secteur</button>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Dépenses de lancement</legend>
+          <div class="produits" id="depenses"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-depense">Ajouter une dépense</button>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Réserve de démarrage</legend>
+          <div class="champs-duo">
+            <label class="champ">Charges mensuelles prévues
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="chargesMensuelles" aria-describedby="err-chargesMensuelles"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-chargesMensuelles" hidden></span></label>
+            <label class="champ">Nombre de mois de réserve
+              <input type="text" inputmode="decimal" name="moisReserve" aria-describedby="err-moisReserve"><span class="champ__erreur" id="err-moisReserve" hidden></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Financements envisagés</legend>
+          <p class="champ__aide">Les aides sont hypothétiques : rien n’en garantit l’obtention.</p>
+          <div class="produits" id="financements"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-financement">Ajouter un financement</button>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Scénarios (coefficient appliqué aux dépenses et à la réserve)</legend>
+          <div class="champs-trio">
+            <label class="champ">Minimal <input type="text" inputmode="decimal" name="c-minimal" aria-describedby="err-coefficients-minimal"><span class="champ__erreur" id="err-coefficients-minimal" hidden></span></label>
+            <label class="champ">Intermédiaire <input type="text" inputmode="decimal" name="c-intermediaire" aria-describedby="err-coefficients-intermediaire"><span class="champ__erreur" id="err-coefficients-intermediaire" hidden></span></label>
+            <label class="champ">Ambitieux <input type="text" inputmode="decimal" name="c-ambitieux" aria-describedby="err-coefficients-ambitieux"><span class="champ__erreur" id="err-coefficients-ambitieux" hidden></span></label>
+          </div>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:start}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Combien faut-il <em>pour se lancer&nbsp;?</em></h2></div><p>Le besoin, la réserve, l’écart.</p></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Le besoin</h3><p>Les dépenses de lancement (matériel, stock, local, communication…) plus une réserve pour tenir les premiers mois, le temps que les ventes arrivent.</p></article>
+      <article class="guide__bloc"><h3>Un exemple fictif</h3><p>5&nbsp;000&nbsp;€ de dépenses de départ, une réserve de 3 mois de charges à 1&nbsp;000&nbsp;€ : besoin de 8&nbsp;000&nbsp;€. Avec 6&nbsp;000&nbsp;€ de fonds propres, il manque <strong>2&nbsp;000&nbsp;€</strong>.</p></article>
+      <article class="guide__bloc"><h3>Limites</h3><ul><li>Ce budget prépare votre réflexion : ce n’est pas le plan financier exigé pour constituer une société.</li><li>Pour vos démarches, adressez-vous à un guichet d’entreprises, à un comptable ou à un notaire selon les cas.</li></ul></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/start.js"></script>

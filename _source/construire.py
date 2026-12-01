@@ -327,6 +327,76 @@ def outils_lies(m):
 AVERTISSEMENT_OUTIL = '''<p class="avertissement" role="note"><strong>Outil pédagogique et informatif.</strong> Résultats indicatifs fondés sur les hypothèses saisies ; ils ne constituent ni certification, ni avis professionnel personnalisé. Stell’\u00a0A-cademy n’exécute pas de missions réservées. Consultez un professionnel habilité pour votre situation.</p>'''
 
 
+def outil_par_slug(slug):
+    donnees, _ = registre_outils()
+    for o in donnees["outils"]:
+        if o["slug"] == slug:
+            return o, donnees["categories"]
+    raise KeyError(slug)
+
+
+def outil_hero(m):
+    o, categories = outil_par_slug(m.group(1))
+    nom = e(o["nom"]).replace("’ ", "’\u00a0")
+    test = " · Version de test" if o["statut"] == "test" else ""
+    return f'''<section class="sombre hero hero--page" aria-labelledby="titre-outil">
+  <div class="conteneur">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="{{{{racine}}}}">Accueil</a></li>
+        <li><a href="{{{{racine}}}}outils/">Simulateurs &amp; Outils</a></li>
+        <li aria-current="page">{nom}</li>
+      </ol>
+    </nav>
+    <div class="hero__grille hero__grille--bas">
+      <div class="hero__texte">
+        <p class="surtitre">{e(categories[o["categorie"]])}{test}</p>
+        <h1 id="titre-outil" class="titre-outil">{nom}</h1>
+      </div>
+      <div class="empile">
+        <p class="chapeau">{e(o["description"])}</p>
+        <p class="note">Gratuit · sans compte · calcul sur votre appareil, rien n’est envoyé ni enregistré.</p>
+      </div>
+    </div>
+  </div>
+</section>'''
+
+
+def outil_resultats(m):
+    o, _ = outil_par_slug(m.group(1))
+    nom = e(o["nom"]).replace("’ ", "’\u00a0")
+    pole = o["poles"][0]
+    return f'''<div class="outil__resultats" aria-labelledby="titre-resultats">
+        <div class="impression-entete" aria-hidden="true">
+          <p class="impression-entete__nom">Stell’\u00a0A-cademy · {nom}</p>
+          <p data-impression-date></p>
+        </div>
+        <h2 id="titre-resultats" class="outil__titre">Résultats</h2>
+        <p class="visuellement-cache" role="status" aria-live="polite" id="annonce"></p>
+        <div id="res"><p class="note">Les résultats s’affichent ici dès que vos hypothèses sont complètes.</p></div>
+        {AVERTISSEMENT_OUTIL}
+        <div class="actions outil__actions sans-impression">
+          <button type="button" class="bouton bouton--plein" id="pdf">Enregistrer en PDF</button>
+          <a class="bouton bouton--trait" href="{{{{racine}}}}contact/?pole={pole}">Signaler une erreur</a>
+        </div>
+        <p class="note sans-impression">Le PDF se crée avec la fonction « Imprimer » de votre appareil : choisissez « Enregistrer au format PDF ».</p>
+      </div>'''
+
+
+OUTIL_APPEL = '''<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Besoin d’un regard<br><em>sur vos chiffres&nbsp;?</em></h2>
+      <p>Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="{{racine}}consultation-decouverte/">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="{{racine}}outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>'''
+
+
 def lire_page(fichier):
     texte = fichier.read_text(encoding="utf-8")
     entete, contenu = texte.split("\n---\n", 1)
@@ -356,6 +426,9 @@ def construire_page(gabarit, page):
     html = re.sub(r"\{\{partenaires\}\}", partenaires, html)
     html = re.sub(r"\{\{catalogue-outils\}\}", catalogue_outils, html)
     html = re.sub(r"\{\{outils-lies:(\d)\}\}", outils_lies, html)
+    html = re.sub(r"\{\{outil-hero:([a-z-]+)\}\}", outil_hero, html)
+    html = re.sub(r"\{\{outil-resultats:([a-z-]+)\}\}", outil_resultats, html)
+    html = html.replace("{{outil-appel}}", OUTIL_APPEL)
     html = html.replace("{{avertissement-outil}}", AVERTISSEMENT_OUTIL)
     html = re.sub(r"\{\{photo:(\d\d)([^}]*)\}\}", photo, html)
     html = re.sub(r"\{\{autres-poles:(\d)\}\}", autres_poles, html)

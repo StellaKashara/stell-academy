@@ -1,0 +1,62 @@
+chemin: outils/exam/
+titre: Stell’ Exam — moyennes et note nécessaire — Stell’ A-cademy
+description: Calculateur gratuit pour étudiants : moyennes pondérées par crédits, barèmes différents, note nécessaire aux prochaines évaluations ou en seconde session, et trois scénarios. Outil pédagogique.
+menu: outils
+---
+{{outil-hero:exam}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos notes</h2>
+        <fieldset class="groupe">
+          <legend>Barème et objectif</legend>
+          <div class="champs-duo">
+            <label class="champ">Afficher les résultats
+              <select name="bareme"><option value="10">sur 10</option><option value="20" selected>sur 20</option><option value="100">sur 100</option></select></label>
+            <label class="champ">Objectif (moyenne visée)
+              <input type="text" inputmode="decimal" name="objectif" aria-describedby="err-objectif" autocomplete="off"><span class="champ__erreur" id="err-objectif" hidden></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Vos évaluations</legend>
+          <p class="champ__aide">Une ligne par évaluation (examen, travail, projet, stage…). Les évaluations d’une même matière portent le même nom de matière. Laissez la note vide si l’évaluation est à venir ou à repasser en seconde session.</p>
+          <div class="produits" id="evaluations"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter une évaluation</button>
+          <p class="zone-erreurs" id="err-matieres" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Scénarios pour les évaluations à venir</legend>
+          <div class="champs-trio">
+            <label class="champ">Pessimiste <input type="text" inputmode="decimal" name="h-pessimiste" aria-describedby="err-hypotheses-pessimiste"><span class="champ__erreur" id="err-hypotheses-pessimiste" hidden></span></label>
+            <label class="champ">Intermédiaire <input type="text" inputmode="decimal" name="h-intermediaire" aria-describedby="err-hypotheses-intermediaire"><span class="champ__erreur" id="err-hypotheses-intermediaire" hidden></span></label>
+            <label class="champ">Optimiste <input type="text" inputmode="decimal" name="h-optimiste" aria-describedby="err-hypotheses-optimiste"><span class="champ__erreur" id="err-hypotheses-optimiste" hidden></span></label>
+          </div>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:exam}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Bien lire <em>ses moyennes.</em></h2></div><p>Et savoir ce qu’il reste à faire.</p></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Moyenne pondérée</h3><p>Chaque note compte selon son poids. Entre matières, le poids est souvent le nombre de crédits : une matière de 10 crédits pèse deux fois plus qu’une matière de 5 crédits.</p></article>
+      <article class="guide__bloc"><h3>Un exemple fictif</h3><p>Vous avez 12/20 à un examen qui compte pour 40&nbsp;% de la matière. Pour atteindre 10/20 au total, il vous faut (10 × 100 − 12 × 40) ÷ 60 = <strong>8,67/20</strong> sur les 60&nbsp;% restants.</p></article>
+      <article class="guide__bloc"><h3>Important</h3><ul><li>Votre établissement peut appliquer des règles particulières : note minimale par matière, compensation, arrondis…</li><li>Seul le règlement de votre établissement fait foi : cet outil ne décide pas de votre réussite.</li></ul></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/exam.js"></script>

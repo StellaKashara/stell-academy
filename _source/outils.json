@@ -6,7 +6,10 @@
     "formation": "Formation & pédagogie",
     "methodes": "Générateurs, méthodes & processus"
   },
-  "statuts_publies": ["test", "publie"],
+  "statuts_publies": [
+    "test",
+    "publie"
+  ],
   "outils": [
     {
       "id": "E4",
@@ -14,8 +17,16 @@
       "nom": "Stell’ Break Even",
       "accroche": "Le seuil de rentabilité",
       "categorie": "entrepreneuriat",
-      "poles": [3, 4],
-      "publics": ["Étudiants", "Particuliers", "Indépendants", "Entreprises"],
+      "poles": [
+        3,
+        4
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
       "niveau": "Débutant à avancé",
       "acces": "Gratuit",
       "statut": "test",
@@ -23,6 +34,186 @@
       "version": "1.0.0",
       "description": "Combien vendre pour couvrir vos charges ? Calculez votre seuil de rentabilité, votre marge de sécurité et le volume nécessaire pour atteindre un objectif, avec graphique et scénarios.",
       "mots_cles": "seuil de rentabilité point mort marge de sécurité prix coûts fixes variables objectif volume"
+    },
+    {
+      "id": "E3",
+      "slug": "pricing",
+      "nom": "Stell’ Pricing",
+      "accroche": "Fixer ses prix et ses marges",
+      "categorie": "entrepreneuriat",
+      "poles": [
+        3,
+        5
+      ],
+      "publics": [
+        "Étudiants",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant à avancé",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Calculez votre prix de vente à partir de vos coûts, votre marge et votre taux de marque, l’effet d’une remise ou d’une hausse des coûts, et vos tarifs par quantité.",
+      "mots_cles": "prix marge taux de marque coefficient remise promotion TVA tarif dégressif"
+    },
+    {
+      "id": "F5",
+      "slug": "budget",
+      "nom": "Stell’ Budget",
+      "accroche": "Faire et suivre son budget",
+      "categorie": "finance",
+      "poles": [
+        3,
+        4
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Construisez votre budget à la semaine, au mois ou à l’année : méthode classique, 50/30/20, base zéro ou enveloppes, avec le suivi de ce que vous avez réellement dépensé.",
+      "mots_cles": "budget dépenses revenus 50/30/20 base zéro enveloppes épargne suivi"
+    },
+    {
+      "id": "F6",
+      "slug": "saving",
+      "nom": "Stell’ Saving",
+      "accroche": "Préparer un projet d’épargne",
+      "categorie": "finance",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants"
+      ],
+      "niveau": "Débutant à intermédiaire",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Combien mettre de côté, et pendant combien de temps ? Simulez vos objectifs d’épargne (voyage, études, réserve de sécurité…) avec un rendement et une inflation hypothétiques.",
+      "mots_cles": "épargne objectif capital versement intérêts composés inflation réserve urgence"
+    },
+    {
+      "id": "E6",
+      "slug": "freelance",
+      "nom": "Stell’ Freelance",
+      "accroche": "Calculer son tarif d’indépendant",
+      "categorie": "entrepreneuriat",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Indépendants",
+        "Étudiants"
+      ],
+      "niveau": "Débutant à intermédiaire",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Quel tarif journalier ou horaire pour vivre de votre activité ? Partez du revenu souhaité, de vos charges et de vos jours réellement facturables.",
+      "mots_cles": "tarif journalier horaire freelance indépendant TJM jours facturables mission revenu"
+    },
+    {
+      "id": "G2",
+      "slug": "exam",
+      "nom": "Stell’ Exam",
+      "accroche": "Moyennes et note nécessaire",
+      "categorie": "formation",
+      "poles": [
+        1
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Calculez vos moyennes pondérées et la note qu’il vous faut aux prochaines évaluations ou en seconde session pour atteindre votre objectif.",
+      "mots_cles": "moyenne note examen crédits pondération seconde session étudiant"
+    },
+    {
+      "id": "E1",
+      "slug": "start",
+      "nom": "Stell’ Start",
+      "accroche": "Le budget de lancement",
+      "categorie": "entrepreneuriat",
+      "poles": [
+        3,
+        4
+      ],
+      "publics": [
+        "Indépendants",
+        "Entreprises",
+        "Étudiants"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Combien faut-il pour se lancer ? Listez vos dépenses de départ, prévoyez une réserve et comparez avec vos financements, selon trois scénarios.",
+      "mots_cles": "création entreprise lancement budget démarrage financement réserve checklist"
+    },
+    {
+      "id": "H9",
+      "slug": "decision",
+      "nom": "Stell’ Decision",
+      "accroche": "Comparer des options",
+      "categorie": "methodes",
+      "poles": [
+        4
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Hésitez-vous entre plusieurs options ? Notez-les selon vos critères et leur importance pour obtenir un classement clair, avec un test de sensibilité.",
+      "mots_cles": "décision choix comparer options critères pondération matrice"
+    },
+    {
+      "id": "G4",
+      "slug": "formation",
+      "nom": "Stell’ Formation",
+      "accroche": "Votre programme de formation",
+      "categorie": "formation",
+      "poles": [
+        1
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "brouillon",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Nombre de séances, durée et prix de votre formation, avec l’économie réalisée grâce aux packs.",
+      "mots_cles": "formation séances pack prix"
     }
   ]
 }

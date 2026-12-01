@@ -1,0 +1,58 @@
+chemin: outils/pricing/
+titre: Stell’ Pricing — prix, marges et remises — Stell’ A-cademy
+description: Simulateur gratuit de prix de vente : marge, taux de marge, taux de marque, prix TVAC, remises, hausse des coûts et tarifs par quantité. Outil pédagogique.
+menu: outils
+---
+{{outil-hero:pricing}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos hypothèses</h2>
+        <fieldset class="groupe">
+          <legend>Vos produits ou services (10 maximum)</legend>
+          <p class="champ__aide">Pour chaque produit : son coût HT, puis soit votre prix de vente HT, soit le pourcentage de marge ou de marque que vous visez.</p>
+          <div class="produits" id="lignes"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-ligne">Ajouter un produit</button>
+          <p class="zone-erreurs" id="err-lignes" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Et si vos coûts changeaient&nbsp;? <span class="champ__aide">(facultatif)</span></legend>
+          <label class="champ">Variation des coûts
+            <span class="champ__aide">Par exemple 10 pour une hausse de 10 %, −5 pour une baisse.</span>
+            <span class="champ__unite"><input type="text" inputmode="decimal" name="variationCout" aria-describedby="err-variationCout" autocomplete="off"><span aria-hidden="true">%</span></span>
+            <span class="champ__erreur" id="err-variationCout" hidden></span>
+          </label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Tarifs selon la quantité <span class="champ__aide">(facultatif, 5 paliers)</span></legend>
+          <div class="produits" id="paliers"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-palier">Ajouter un palier</button>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:pricing}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Marge, taux de marge, <em>taux de marque.</em></h2></div><p>Trois notions souvent confondues.</p></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>La marge</h3><p>C’est la différence entre le prix de vente HT et le coût HT. Un produit qui coûte 60&nbsp;€ et se vend 100&nbsp;€ dégage <strong>40&nbsp;€</strong> de marge.</p></article>
+      <article class="guide__bloc"><h3>Taux de marge et taux de marque</h3><ul><li><strong>Taux de marge</strong> : la marge rapportée au coût, soit 40 ÷ 60 = <strong>66,67&nbsp;%</strong>.</li><li><strong>Taux de marque</strong> : la marge rapportée au prix de vente, soit 40 ÷ 100 = <strong>40&nbsp;%</strong>.</li></ul><p>Pour un même produit, le taux de marque est toujours plus petit que le taux de marge.</p></article>
+      <article class="guide__bloc"><h3>Les pièges</h3><ul><li>Une remise de 10&nbsp;% sur le prix enlève 10&nbsp;€ à la marge… soit un quart de celle-ci dans l’exemple.</li><li>Le taux de TVA est celui que vous indiquez : renseignez-vous sur le taux applicable à votre activité.</li><li>Le coût doit inclure tout ce que vous voulez couvrir, y compris votre temps.</li></ul></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/pricing.js"></script>

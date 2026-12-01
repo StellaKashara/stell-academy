@@ -79,6 +79,10 @@ Les partenaires sont enregistrés dans `_source/partenaires.json` et les logos d
 Mises à jour chaque lundi par Claude (validation avant publication) dans `_source/actualites.json`.
 Vos propres nouvelles (atelier, offre, événement) : envoyez-les, elles passent en tête de page.
 
+## 7 ter. Simulateurs & Outils
+- [ ] Stell’ Formation : grilles de tarifs réelles (séance, packs, remises) et calendrier, avant toute publication de l’outil (prêt, mais non publié).
+- [ ] Relecture des textes et guides des outils publiés en « Version de test ».
+
 ## 8. Logo
 - [ ] Fichier du logo officiel (en attendant, le nom est écrit en texte et l’icône d’onglet est un simple aplat de couleur).
 

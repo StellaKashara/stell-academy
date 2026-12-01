@@ -1,0 +1,43 @@
+chemin: outils/saving/
+titre: Stell’ Saving — objectifs d’épargne — Stell’ A-cademy
+description: Simulateur d’épargne gratuit : effort d’épargne ou capital final, intérêts composés, rendement hypothétique, inflation, réserve de sécurité et plusieurs objectifs. Outil pédagogique.
+menu: outils
+---
+{{outil-hero:saving}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos objectifs</h2>
+        <p class="champ__aide">Jusqu’à 5 objectifs. Pour une réserve de sécurité, choisissez « Réserve » : la cible = vos dépenses mensuelles × le nombre de mois.</p>
+        <div class="produits" id="objectifs"></div>
+        <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter un objectif</button>
+        <p class="zone-erreurs" id="err-objectifs" hidden></p>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:saving}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Épargner, <em>pas à pas.</em></h2></div><p>Les notions clés en quelques lignes.</p></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Les intérêts composés</h3><p>Les intérêts gagnés produisent à leur tour des intérêts. Sur une longue durée, l’effet devient important… dans un sens comme dans l’autre si le rendement est négatif.</p></article>
+      <article class="guide__bloc"><h3>Un exemple fictif</h3><p>Avec 2&nbsp;000&nbsp;€ de départ, pour atteindre 20&nbsp;000&nbsp;€ en 60 mois sans rendement, il faut mettre de côté (20&nbsp;000 − 2&nbsp;000) ÷ 60 = <strong>300&nbsp;€ par mois</strong>.</p></article>
+      <article class="guide__bloc"><h3>L’inflation</h3><p>Avec 2&nbsp;% d’inflation par an, 10&nbsp;000&nbsp;€ dans 10 ans auront le pouvoir d’achat d’environ 8&nbsp;200&nbsp;€ d’aujourd’hui.</p></article>
+      <article class="guide__bloc"><h3>Limites</h3><ul><li>Le rendement saisi est une hypothèse : rien n’est garanti.</li><li>Frais et impôts ne sont pas pris en compte.</li><li>Cet outil ne recommande aucun placement : pour choisir un produit d’épargne, adressez-vous à un professionnel habilité.</li></ul></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/saving.js"></script>

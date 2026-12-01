@@ -1,0 +1,56 @@
+chemin: outils/decision/
+titre: Stell’ Decision — comparer des options — Stell’ A-cademy
+description: Matrice de décision gratuite : comparez jusqu’à 10 options selon vos critères et leur importance, avec classement pondéré, critères à minimiser et test de sensibilité. Outil pédagogique.
+menu: outils
+---
+{{outil-hero:decision}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre décision</h2>
+        <fieldset class="groupe">
+          <legend>Les options (2 à 10)</legend>
+          <div class="produits" id="options"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-option">Ajouter une option</button>
+          <p class="zone-erreurs" id="err-options" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Les critères</legend>
+          <p class="champ__aide">Poids : l’importance du critère (par exemple de 1 à 5, ou en %). « À minimiser » : plus la note est basse, mieux c’est (prix, délai…).</p>
+          <div class="produits" id="criteres"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-critere">Ajouter un critère</button>
+          <p class="zone-erreurs" id="err-criteres" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Vos notes</legend>
+          <div id="matrice"></div>
+          <p class="zone-erreurs" id="err-notes" hidden></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:decision}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Décider <em>avec méthode.</em></h2></div><p>La matrice de décision pondérée.</p></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Le principe</h3><p>On note chaque option sur chaque critère, puis on fait une moyenne pondérée par l’importance des critères. On obtient un score sur 10 pour chaque option.</p></article>
+      <article class="guide__bloc"><h3>Un exemple fictif</h3><p>Deux critères pesant 40 et 60. Une option notée 5/10 et 10/10 obtient (40 × 0,5 + 60 × 1) ÷ 100 × 10 = <strong>8/10</strong>.</p></article>
+      <article class="guide__bloc"><h3>À garder en tête</h3><ul><li>Le résultat dépend entièrement de vos critères, de vos poids et de vos notes.</li><li>Le test de sensibilité montre si un seul critère fait basculer le choix.</li><li>C’est une aide à la réflexion, pas une recommandation, en particulier pour des produits financiers.</li></ul></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/decision.js"></script>

@@ -1005,3 +1005,19 @@ a:hover { color: var(--texte); }
   .details summary { list-style: none; }
   img { filter: none; }
 }
+
+/* Barres de répartition (simulateurs) */
+.barres { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.barres li { display: grid; grid-template-columns: minmax(0, 9rem) minmax(0, 1fr) auto; gap: 10px; align-items: center; font-size: 14px; }
+.barres__libelle { overflow-wrap: anywhere; }
+.barres__piste { height: 14px; background: var(--fond-alt); display: block; }
+.barres__barre { display: block; height: 100%; background: var(--texte); }
+.barres__barre--negatif { background: var(--erreur); }
+.barres__barre--b { background: var(--nude); }
+.barres__barre--c { background: var(--taupe); }
+.barres__valeur { font-weight: 700; white-space: nowrap; }
+.zone-erreurs { color: var(--erreur); font-weight: 700; font-size: 14px; }
+.liste-cases { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.rang { font-family: var(--police-titre); font-size: 22px; }
+.tableau tfoot th, .tableau tfoot td { font-weight: 700; border-top: 2px solid var(--texte); padding-top: 10px; }
+.hero h1.titre-outil { font-size: clamp(44px, 5vw, 72px); line-height: 1; }

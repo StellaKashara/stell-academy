@@ -1,0 +1,82 @@
+chemin: outils/freelance/
+titre: Stell’ Freelance — calculer son tarif d’indépendant — Stell’ A-cademy
+description: Simulateur de tarif d’indépendant gratuit : tarif journalier et horaire à partir du revenu souhaité, des charges, de la réserve et des jours facturables, avec plusieurs taux d’occupation. Outil pédagogique.
+menu: outils
+---
+{{outil-hero:freelance}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos hypothèses (par an)</h2>
+        <fieldset class="groupe">
+          <legend>Ce que vous voulez gagner</legend>
+          <label class="champ">Revenu net annuel souhaité
+            <span class="champ__unite"><input type="text" inputmode="decimal" name="revenuNet" aria-describedby="err-revenuNet" autocomplete="off"><span aria-hidden="true">€</span></span>
+            <span class="champ__erreur" id="err-revenuNet" hidden></span></label>
+          <label class="champ">Taux de prélèvements estimé
+            <span class="champ__aide">Impôts et cotisations confondus, selon votre propre estimation ou celle de votre comptable. Ce n’est pas un calcul fiscal.</span>
+            <span class="champ__unite"><input type="text" inputmode="decimal" name="tauxPrelevements" aria-describedby="err-tauxPrelevements" autocomplete="off"><span aria-hidden="true">%</span></span>
+            <span class="champ__erreur" id="err-tauxPrelevements" hidden></span></label>
+          <label class="champ">Réserve pour imprévus et périodes sans activité
+            <span class="champ__unite"><input type="text" inputmode="decimal" name="reserve" aria-describedby="err-reserve" autocomplete="off"><span aria-hidden="true">€</span></span>
+            <span class="champ__erreur" id="err-reserve" hidden></span></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Vos charges professionnelles annuelles (HT)</legend>
+          <div class="produits" id="charges"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter une charge</button>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Votre temps</legend>
+          <div class="champs-trio">
+            <label class="champ">Semaines travaillées <span class="champ__aide">après congés et jours fériés</span>
+              <input type="text" inputmode="decimal" name="semaines" aria-describedby="err-semaines"><span class="champ__erreur" id="err-semaines" hidden></span></label>
+            <label class="champ">Jours par semaine
+              <input type="text" inputmode="decimal" name="joursParSemaine" aria-describedby="err-joursParSemaine"><span class="champ__erreur" id="err-joursParSemaine" hidden></span></label>
+            <label class="champ">Heures facturées par jour
+              <input type="text" inputmode="decimal" name="heuresParJour" aria-describedby="err-heuresParJour"><span class="champ__erreur" id="err-heuresParJour" hidden></span></label>
+          </div>
+          <label class="champ">Temps non facturable
+            <span class="champ__aide">Administration, prospection, formation…</span>
+            <span class="champ__unite"><input type="text" inputmode="decimal" name="partNonFacturable" aria-describedby="err-partNonFacturable"><span aria-hidden="true">%</span></span>
+            <span class="champ__erreur" id="err-partNonFacturable" hidden></span></label>
+          <label class="champ">Taux d’occupation à comparer
+            <span class="champ__aide">Part des jours disponibles réellement vendus. Jusqu’à 3 valeurs séparées par un point-virgule, par exemple 60 ; 75 ; 90.</span>
+            <input type="text" name="occupations" aria-describedby="err-occupations" autocomplete="off">
+            <span class="champ__erreur" id="err-occupations" hidden></span></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Une mission type <span class="champ__aide">(facultatif)</span></legend>
+          <div class="champs-duo">
+            <label class="champ">Durée <span class="champ__unite"><input type="text" inputmode="decimal" name="missionJours" aria-describedby="err-mission-jours"><span aria-hidden="true">jours</span></span><span class="champ__erreur" id="err-mission-jours" hidden></span></label>
+            <label class="champ">Coûts de la mission <span class="champ__unite"><input type="text" inputmode="decimal" name="missionCouts" aria-describedby="err-mission-couts"><span aria-hidden="true">€</span></span><span class="champ__erreur" id="err-mission-couts" hidden></span></label>
+          </div>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:freelance}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Votre tarif, <em>à l’envers.</em></h2></div><p>On part de ce que vous voulez gagner.</p></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>La logique</h3><p>On additionne vos charges, votre réserve et ce qu’il faut facturer pour garder le revenu net souhaité. Puis on divise par les jours que vous pourrez vraiment facturer.</p></article>
+      <article class="guide__bloc"><h3>Un exemple fictif</h3><p>Pour 60&nbsp;000&nbsp;€ de chiffre d’affaires annuel visé et 150 jours facturables : 60&nbsp;000 ÷ 150 = <strong>400&nbsp;€ HT par jour</strong>. Une mission de 5 jours à 400&nbsp;€ avec 300&nbsp;€ de frais rapporte 1&nbsp;700&nbsp;€ avant prélèvements.</p></article>
+      <article class="guide__bloc"><h3>Les pièges</h3><ul><li>On ne facture pas 5 jours par semaine, 52 semaines par an : congés, maladie, prospection et administration comptent.</li><li>Le taux de prélèvements est une estimation simplifiée : demandez à votre comptable ou à votre caisse sociale un chiffre adapté à votre situation.</li></ul></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/freelance.js"></script>

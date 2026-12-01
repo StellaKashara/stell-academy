@@ -1,0 +1,91 @@
+chemin: outils/budget/
+titre: Stell’ Budget — faire et suivre son budget — Stell’ A-cademy
+description: Simulateur de budget gratuit : revenus, dépenses, méthodes classique, 50/30/20, base zéro et enveloppes, suivi du réalisé et alertes de dépassement. Outil pédagogique.
+menu: outils
+---
+{{outil-hero:budget}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre budget</h2>
+        <fieldset class="groupe">
+          <legend>Profil, période et méthode</legend>
+          <div class="champs-trio">
+            <label class="champ">Modèle
+              <select name="profil">
+                <option value="etudiant">Étudiant</option>
+                <option value="personnel">Personnel</option>
+                <option value="familial">Familial</option>
+                <option value="entrepreneurial">Entrepreneurial</option>
+              </select>
+            </label>
+            <label class="champ">Période
+              <select name="periode"><option value="semaine">Par semaine</option><option value="mois" selected>Par mois</option><option value="annee">Par an</option></select>
+            </label>
+            <label class="champ">Méthode
+              <select name="methode">
+                <option value="classique">Classique</option>
+                <option value="503020">50/30/20</option>
+                <option value="basezero">Base zéro</option>
+                <option value="enveloppes">Enveloppes</option>
+              </select>
+            </label>
+          </div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="appliquer-modele">Charger les catégories du modèle</button>
+          <p class="champ__aide" id="aide-methode"></p>
+          <div class="champs-trio" data-parts hidden>
+            <label class="champ">Besoins <span class="champ__unite"><input type="text" inputmode="decimal" name="part-besoin" value="50" aria-describedby="err-parts"><span aria-hidden="true">%</span></span></label>
+            <label class="champ">Envies <span class="champ__unite"><input type="text" inputmode="decimal" name="part-envie" value="30" aria-describedby="err-parts"><span aria-hidden="true">%</span></span></label>
+            <label class="champ">Épargne <span class="champ__unite"><input type="text" inputmode="decimal" name="part-epargne" value="20" aria-describedby="err-parts"><span aria-hidden="true">%</span></span></label>
+          </div>
+          <span class="champ__erreur" id="err-parts" hidden></span>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Revenus de la période</legend>
+          <div class="produits" id="revenus"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-revenu">Ajouter un revenu</button>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Dépenses de la période</legend>
+          <p class="champ__aide">« Réalisé » est facultatif : remplissez-le au fil du temps pour comparer avec le prévu.</p>
+          <div class="produits" id="depenses"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter-depense">Ajouter une dépense</button>
+          <p class="zone-erreurs" id="err-depenses" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Objectif d’épargne <span class="champ__aide">(facultatif)</span></legend>
+          <label class="champ">Montant à mettre de côté sur la période
+            <span class="champ__unite"><input type="text" inputmode="decimal" name="objectifEpargne" aria-describedby="err-objectifEpargne" autocomplete="off"><span aria-hidden="true">€</span></span>
+            <span class="champ__erreur" id="err-objectifEpargne" hidden></span>
+          </label>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:budget}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Quatre façons de <em>faire un budget.</em></h2></div><p>Choisissez celle qui vous parle.</p></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Classique</h3><p>On liste les revenus et les dépenses prévues, puis on regarde ce qui reste. Simple et efficace pour commencer.</p></article>
+      <article class="guide__bloc"><h3>50/30/20</h3><p>50&nbsp;% des revenus pour les besoins essentiels (logement, courses, transport), 30&nbsp;% pour les envies, 20&nbsp;% pour l’épargne. Les parts sont modifiables : c’est un repère, pas une règle.</p></article>
+      <article class="guide__bloc"><h3>Base zéro</h3><p>Chaque euro reçoit une mission, y compris l’épargne : le « reste à affecter » doit tomber à zéro.</p></article>
+      <article class="guide__bloc"><h3>Enveloppes</h3><p>Chaque catégorie a une enveloppe. Quand elle est vide, on arrête de dépenser dans cette catégorie jusqu’à la période suivante.</p></article>
+      <article class="guide__bloc"><h3>Bon à savoir</h3><ul><li>Une semaine compte pour 52 ÷ 12 ≈ 4,33 semaines par mois.</li><li>Pensez aux dépenses annuelles (assurances, taxes) en les divisant par 12.</li><li>Vos saisies restent sur votre appareil : rien n’est enregistré.</li></ul></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/budget.js"></script>
