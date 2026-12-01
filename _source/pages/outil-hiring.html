@@ -1,0 +1,52 @@
+chemin: outils/hiring/
+titre: Stell’ Hiring — le coût d’une embauche — Stell’ A-cademy
+description: Simulateur pédagogique du coût d’une embauche (CDI, CDD, étudiant, temps plein ou partiel) : salaire, charges patronales estimées, autres coûts, aides hypothétiques et ventes nécessaires pour la financer.
+menu: outils
+outil: hiring
+---
+{{outil-hero:hiring}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Estimation économique.</strong> Ce n’est pas un calcul de paie : les cotisations réelles dépendent du secteur, de la commission paritaire, des réductions et de nombreuses règles. L’outil ne dit pas si vous avez droit à une aide. Pour un calcul exact, adressez-vous à un secrétariat social.</p>
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos hypothèses</h2>
+        <fieldset class="groupe">
+          <legend>Profils à comparer (5 maximum)</legend>
+          <p class="champ__aide">En choisissant le contrat, des repères généraux sont proposés pour les charges et les mois payés : modifiez-les selon votre situation.</p>
+          <div class="produits" id="profils"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter un profil</button>
+          <p class="zone-erreurs" id="err-profils" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Financer l’embauche</legend>
+          <label class="champ">Taux de contribution <span class="champ__aide">part de chaque vente qui reste après les coûts variables (facultatif)</span>
+            <span class="champ__unite"><input type="text" inputmode="decimal" name="tauxContribution" value="" aria-describedby="err-tauxContribution" autocomplete="off"><span aria-hidden="true">%</span></span><span class="champ__erreur" id="err-tauxContribution" hidden></span></label>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:hiring}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Une embauche <em>coûte plus que le salaire.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Le coût complet</h3><p>Salaire brut, cotisations patronales, 13e mois et pécule de vacances, assurance accidents du travail, matériel, secrétariat social… À additionner avant de décider.</p></article>
+      <article class="guide__bloc"><h3>Le financer</h3><p>Si chaque vente laisse 60&nbsp;% de marge après ses coûts variables, une embauche de 3&nbsp;000&nbsp;€ demande 5&nbsp;000&nbsp;€ de ventes en plus (3&nbsp;000 ÷ 0,6).</p></article>
+      <article class="guide__bloc"><h3>Bien s’entourer</h3><p>Un secrétariat social calcule la paie, vérifie les aides possibles et accomplit les formalités (Dimona, ONSS).</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/hiring.js"></script>

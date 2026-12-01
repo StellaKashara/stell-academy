@@ -194,3 +194,179 @@ test("TVA : exercices déterministes et correction au centime", () => {
   }
   assert.equal(TV.corriger(TV.exercice(1), NaN).juste, false);
 });
+
+// ---------- Expenses ----------
+import * as EX from "../assets/outils/moteurs/expenses.js";
+const D = (x) => ({ libelle: "x", categorie: "autre", ttc: 121, tauxTva: 0.21, usagePro: 1, deductible: 0.5, tvaRecuperable: null, annees: 1, ...x });
+
+test("Expenses : 121, TVA récupérable 21, usage 100 %, déduction 50 %, impôt 20 % → coût 90", () => {
+  const r = EX.calculer({ assujetti: true, tauxImpot: 0.2, depenses: [D()] });
+  const l = r.output.lignes[0];
+  proche(l.tvaRecuperable, 21); proche(l.baseNette, 100); proche(l.economie, 10); proche(l.coutFinal, 90);
+  sansNaN(r);
+});
+
+test("Expenses : usage mixte, pas de double réduction ; non-assujetti sans TVA récupérée", () => {
+  const l = EX.calculer({ assujetti: true, tauxImpot: 0.5, depenses: [D({ usagePro: 0.6, deductible: 1 })] }).output.lignes[0];
+  proche(l.tvaRecuperable, 21 * 0.6);
+  proche(l.economie, (121 - 12.6) * 0.6 * 0.5);
+  const n = EX.calculer({ assujetti: false, tauxImpot: 0.2, depenses: [D()] }).output.lignes[0];
+  proche(n.tvaRecuperable, 0); proche(n.coutFinal, 121 - 121 * 0.5 * 0.2);
+});
+
+test("Expenses : étalement, totaux et entrées invalides", () => {
+  const r = EX.calculer({ assujetti: true, tauxImpot: 0.2, depenses: [D({ annees: 4 }), D({ ttc: 0 })] });
+  proche(r.output.lignes[0].economieParAn, 2.5);
+  proche(r.output.totaux.coutFinal, 90);
+  assert.equal(EX.calculer({ assujetti: true, tauxImpot: 1.2, depenses: [D()] }).ok, false);
+  assert.equal(EX.calculer({ assujetti: true, tauxImpot: 0.2, depenses: [D({ usagePro: -0.1 })] }).ok, false);
+  assert.equal(EX.calculer({ assujetti: true, tauxImpot: 0.2, depenses: [] }).ok, false);
+  assert.equal(EX.calculer({ assujetti: true, tauxImpot: 0.2, depenses: [D({ annees: 0 })] }).ok, false);
+});
+
+test("Expenses : repères datés, marqués à valider et bloqués après la date de revue", () => {
+  assert.equal(EX.REPERES.valide, false);
+  assert.equal(EX.REPERES.categories.restaurant.deductible, 0.69);
+  assert.equal(EX.reperesDisponibles("2026-12-01"), true);
+  assert.equal(EX.reperesDisponibles("2027-07-01"), false);
+});
+
+// ---------- Hiring ----------
+import * as HI from "../assets/outils/moteurs/hiring.js";
+const P = (x) => ({ nom: "A", contrat: "cdi", brutMensuel: 1000, moisPayes: 12, tauxPatronal: 0, autresMensuels: 0, coutsUniques: 0, aidesMensuelles: 0, dureeMois: 12, externe: null, ...x });
+
+test("Hiring : coût = brut + charges + autres − aides ; CA additionnel = coût ÷ taux (3000 ÷ 0,6 = 5000)", () => {
+  const r = HI.calculer({ tauxContribution: 0.6, profils: [P({ brutMensuel: 2000, dureeMois: 1, moisPayes: 12, tauxPatronal: 0.25, autresMensuels: 700, aidesMensuelles: 200 })] });
+  const p = r.output.profils[0];
+  proche(p.salaire, 2000); proche(p.charges, 500); proche(p.cout, 2000 + 500 + 700 - 200);
+  proche(p.caNecessaire, 5000);
+  sansNaN(r);
+});
+
+test("Hiring : mois payés, durée de CDD, coûts uniques et prestataire externe", () => {
+  const p = HI.calculer({ profils: [P({ moisPayes: 13.92, tauxPatronal: 0.25, dureeMois: 6, coutsUniques: 600, externe: { mensuel: 1500 } })] }).output.profils[0];
+  proche(p.salaire, 1000 * 13.92 / 2);
+  proche(p.cout, 6960 * 1.25 + 600);
+  proche(p.ecartExterne, p.cout - 9000);
+  assert.equal(p.caNecessaire, null);
+});
+
+test("Hiring : taux de contribution nul → CA impossible ; plusieurs profils ; saisies invalides", () => {
+  const r = HI.calculer({ tauxContribution: 0, profils: [P(), P({ contrat: "etudiant", tauxPatronal: 0.0542 })] });
+  assert.equal(r.output.profils[0].caNecessaire, null);
+  assert.ok(r.warnings.some((w) => w.includes("taux de contribution nul")));
+  assert.ok(r.warnings.some((w) => w.includes("contingent")));
+  proche(r.output.total, 12000 + 12000 * 1.0542);
+  assert.equal(HI.calculer({ profils: [P({ brutMensuel: 0 })] }).ok, false);
+  assert.equal(HI.calculer({ profils: [P({ dureeMois: 0 })] }).ok, false);
+  assert.equal(HI.calculer({ profils: Array(6).fill(P()) }).ok, false);
+});
+
+test("Hiring : aides jamais garanties, aucune qualification de statut", () => {
+  const r = HI.calculer({ profils: [P({ aidesMensuelles: 5000 })] });
+  assert.ok(r.output.profils[0].aidesDepassent);
+  assert.ok(HI.calculer({ profils: [P({ externe: { mensuel: 1 } })] }).warnings.some((w) => w.includes("ne qualifie pas")));
+  assert.equal(HI.REPERES.valide, false);
+});
+
+// ---------- Immo ----------
+import * as IM from "../assets/outils/moteurs/immo.js";
+const B = (x) => ({ nom: "A", usage: "locatif", type: "residentiel", region: "wallonie", prix: 200000, droits: { mode: "manuel", montant: 0 }, fraisNotaire: 0, travaux: 0, credit: null, loyerMensuel: 1000, indexation: 0, vacance: 0, charges: 2000, hausseCharges: 0, revente: null, ...x });
+const E = (b, h = 10) => ({ aujourdhui: J, horizon: h, biens: [B(b)] });
+
+test("Immo : coût 200 000, loyer 12 000, charges 2 000 → 6 % brut, 5 % net (même dénominateur)", () => {
+  const r = IM.calculer(E({}));
+  const b = r.output.biens[0];
+  proche(b.coutTotal, 200000); proche(b.rendementBrut, 0.06); proche(b.rendementNet, 0.05);
+  proche(b.fluxAn1, 10000);
+  sansNaN(r);
+});
+
+test("Immo : vacance 100 % → aucun loyer ; indexation et hausse des charges", () => {
+  const v = IM.calculer(E({ vacance: 1 }));
+  proche(v.output.biens[0].annees[0].loyers, 0);
+  assert.ok(v.warnings.some((w) => w.includes("100 %")));
+  const a = IM.calculer(E({ indexation: 0.02, hausseCharges: 0.1 }, 3)).output.biens[0].annees;
+  proche(a[2].loyers, 12000 * 1.02 ** 2); proche(a[2].charges, 2000 * 1.1 ** 2);
+});
+
+test("Immo : droits régionaux (repères) — Bruxelles abattement et plafond, Wallonie 3 %, Flandre 2 %", () => {
+  proche(IM.droitsRegionaux("bruxelles", 300000, { reduit: true }).montant, 100000 * 0.125);
+  proche(IM.droitsRegionaux("bruxelles", 700000, { reduit: true }).montant, 700000 * 0.125);
+  proche(IM.droitsRegionaux("wallonie", 250000, { reduit: true }).montant, 7500);
+  proche(IM.droitsRegionaux("wallonie", 250000).montant, 31250);
+  proche(IM.droitsRegionaux("flandre", 300000, { reduit: true }).montant, 6000);
+  // réduction seulement pour une résidence principale résidentielle
+  const loc = IM.calculer(E({ droits: { mode: "regional", habitationPropre: true } })).output.biens[0];
+  proche(loc.droits, 25000);
+  const rp = IM.calculer(E({ usage: "principale", droits: { mode: "regional", habitationPropre: true } })).output.biens[0];
+  proche(rp.droits, 6000);
+  assert.equal(IM.calculer({ ...E({ droits: { mode: "regional" } }), aujourdhui: "2027-04-01" }).ok, false);
+});
+
+test("Immo : crédit, capital restant dû et revente nette", () => {
+  const b = IM.calculer(E({ credit: { montant: 120000, taux: 0, annees: 20 }, revente: { prix: 250000, fraisPct: 0.04 } }, 10)).output.biens[0];
+  proche(b.mensualite, 500);
+  proche(b.annees[0].dette, 6000);
+  proche(b.revente.solde, 60000);
+  proche(b.revente.nette, 250000 * 0.96 - 60000);
+  proche(b.miseInitiale, 80000);
+  proche(b.resultatHorizon, -80000 + 10 * (12000 - 2000 - 6000) + b.revente.nette);
+  const m = IM.mensualite(10000, 0.05, 24);
+  proche(m, 10000 * (0.05 / 12) / (1 - (1 + 0.05 / 12) ** -24));
+});
+
+test("Immo : saisies invalides et limites (5 biens, 30 ans)", () => {
+  assert.equal(IM.calculer(E({ prix: 0 })).ok, false);
+  assert.equal(IM.calculer(E({}, 31)).ok, false);
+  assert.equal(IM.calculer({ aujourdhui: J, horizon: 5, biens: Array(6).fill(B({})) }).ok, false);
+  assert.equal(IM.calculer(E({ vacance: 1.5 })).ok, false);
+  assert.equal(IM.calculer(E({ credit: { montant: 1000, taux: 0.02, annees: 0 } })).ok, false);
+});
+
+// ---------- Auto Finance ----------
+import * as AF from "../assets/outils/moteurs/auto-finance.js";
+const V = (x) => ({ nom: "A", categorie: "neuf", motorisation: "essence", financement: "achat", prix: 20000, fraisInitiaux: 5000, apport: 0, credit: null, loyerMensuel: null, option: null, consommation: 0, prixEnergie: 0, entretienAn: 0, assuranceAn: 0, taxesAn: 0, autresAn: 0, revente: 8000, ...x });
+const A = (vs, x = {}) => ({ annees: 5, kmAn: 15000, hausseEnergie: 0, vehicules: vs, ...x });
+
+test("Auto Finance : achat 20 000 + frais 5 000 − revente 8 000 = 17 000", () => {
+  const r = AF.calculer(A([V()]));
+  proche(r.output.vehicules[0].tco, 17000);
+  proche(r.output.vehicules[0].cumul.at(-1).cumul, 17000);
+  sansNaN(r);
+});
+
+test("Auto Finance : énergie = km × conso ÷ 100 × prix ; coût par km", () => {
+  const v = AF.calculer(A([V({ consommation: 6, prixEnergie: 1.8, revente: 0, fraisInitiaux: 0 })])).output.vehicules[0];
+  proche(v.energieAn1, 1620);
+  proche(v.tco, 20000 + 5 * 1620);
+  proche(v.parKm, v.tco / 75000);
+});
+
+test("Auto Finance : crédit sans double comptage du prix ; solde restant dû payé à la revente", () => {
+  const v = AF.calculer(A([V({ financement: "credit", fraisInitiaux: 0, revente: 0, credit: { montant: 12000, taux: 0, mois: 120 } })])).output.vehicules[0];
+  proche(v.repartition.depart, 8000);
+  proche(v.soldeFinal, 6000);
+  proche(v.tco, 20000);
+  assert.equal(AF.calculer(A([V({ financement: "credit", credit: { montant: 30000, taux: 0, mois: 12 } })])).ok, false);
+});
+
+test("Auto Finance : restitution sans revente (renting, leasing sans option) ; leasing avec option levée", () => {
+  const rent = AF.calculer(A([V({ financement: "renting", prix: null, loyerMensuel: 400, apport: 1000, fraisInitiaux: 0 })])).output.vehicules[0];
+  assert.equal(rent.proprietaire, false);
+  proche(rent.tco, 1000 + 400 * 60);
+  const opt = AF.calculer(A([V({ financement: "leasing", loyerMensuel: 300, fraisInitiaux: 0, option: { montant: 2000, levee: true }, revente: 7000 })])).output.vehicules[0];
+  proche(opt.tco, 300 * 60 + 2000 - 7000);
+  const sans = AF.calculer(A([V({ financement: "leasing", loyerMensuel: 300, fraisInitiaux: 0, option: { montant: 2000, levee: false }, revente: 7000 })])).output.vehicules[0];
+  proche(sans.tco, 300 * 60);
+});
+
+test("Auto Finance : cinq véhicules, scénarios ordonnés, module fiscal bloqué, saisies invalides", () => {
+  const r = AF.calculer(A(Array.from({ length: 5 }, (_, i) => V({ nom: "V" + i, consommation: 5 + i, prixEnergie: 1.8, entretienAn: 400 }))));
+  assert.equal(r.output.vehicules.length, 5);
+  for (const v of r.output.vehicules) assert.ok(v.scenarios.pessimiste > v.scenarios.intermediaire && v.scenarios.intermediaire > v.scenarios.optimiste);
+  assert.equal(r.output.moduleFiscal.disponible, false);
+  assert.equal(AF.calculer(A(Array(6).fill(V()))).ok, false);
+  assert.equal(AF.calculer(A([V()], { annees: 11 })).ok, false);
+  assert.equal(AF.calculer(A([V({ prix: 0 })])).ok, false);
+});

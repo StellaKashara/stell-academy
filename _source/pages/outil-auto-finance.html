@@ -1,0 +1,70 @@
+chemin: outils/auto-finance/
+titre: Stell’ Auto Finance — le coût total d’un véhicule — Stell’ A-cademy
+description: Comparateur pédagogique du coût total de 1 à 5 véhicules (neuf, occasion, utilitaire ; électrique, essence, diesel, hybride, hydrogène) : achat, crédit, leasing ou renting, énergie, entretien, assurance, taxes et revente, avec trois scénarios.
+menu: outils
+outil: auto-finance
+---
+{{outil-hero:auto-finance}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Comparaison économique.</strong> L’outil additionne les montants que vous saisissez. Il ne calcule ni l’avantage de toute nature, ni la déductibilité, ni la TVA : ces règles fiscales sont en attente de validation par un professionnel. Aucune recommandation de véhicule ou de financement.</p>
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos hypothèses</h2>
+        <fieldset class="groupe">
+          <legend>Usage commun à tous les véhicules</legend>
+          <div class="champs-duo">
+            <label class="champ">Durée de détention
+              <span class="champ__unite"><input type="text" inputmode="numeric" name="annees" aria-describedby="err-annees" autocomplete="off"><span aria-hidden="true">ans</span></span><span class="champ__erreur" id="err-annees" hidden></span></label>
+            <label class="champ">Kilomètres par an
+              <span class="champ__unite"><input type="text" inputmode="numeric" name="kmAn" aria-describedby="err-kmAn" autocomplete="off"><span aria-hidden="true">km</span></span><span class="champ__erreur" id="err-kmAn" hidden></span></label>
+            <label class="champ">Hausse du prix de l’énergie
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="hausseEnergie" aria-describedby="err-hausseEnergie" autocomplete="off"><span aria-hidden="true">%/an</span></span><span class="champ__erreur" id="err-hausseEnergie" hidden></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Les véhicules (5 maximum)</legend>
+          <p class="champ__aide">Achat : prix. Crédit : prix et montant emprunté (le prix n’est pas compté deux fois). Leasing ou renting : loyer, et option d’achat pour un leasing.</p>
+          <div class="produits" id="vehicules"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter un véhicule</button>
+          <p class="zone-erreurs" id="err-vehicules" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Scénarios</legend>
+          <p class="champ__aide">Pessimiste : énergie et entretien plus chers, revente plus basse. Optimiste : l’inverse.</p>
+          <div class="champs-trio">
+            <label class="champ champ--mini">Pessimiste : énergie +<span class="champ__unite"><input type="text" inputmode="decimal" name="pEnergie" autocomplete="off"><span aria-hidden="true">%</span></span></label>
+            <label class="champ champ--mini">entretien +<span class="champ__unite"><input type="text" inputmode="decimal" name="pEntretien" autocomplete="off"><span aria-hidden="true">%</span></span></label>
+            <label class="champ champ--mini">revente −<span class="champ__unite"><input type="text" inputmode="decimal" name="pRevente" autocomplete="off"><span aria-hidden="true">%</span></span></label>
+            <label class="champ champ--mini">Optimiste : énergie −<span class="champ__unite"><input type="text" inputmode="decimal" name="oEnergie" autocomplete="off"><span aria-hidden="true">%</span></span></label>
+            <label class="champ champ--mini">entretien −<span class="champ__unite"><input type="text" inputmode="decimal" name="oEntretien" autocomplete="off"><span aria-hidden="true">%</span></span></label>
+            <label class="champ champ--mini">revente +<span class="champ__unite"><input type="text" inputmode="decimal" name="oRevente" autocomplete="off"><span aria-hidden="true">%</span></span></label>
+          </div>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:auto-finance}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Le vrai prix <em>d’un véhicule.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Tout compter</h3><p>Achat ou loyers, énergie, entretien, assurance, taxes… moins la revente. Exemple fictif : 20&nbsp;000 + 5&nbsp;000 de frais − 8&nbsp;000 de revente = 17&nbsp;000&nbsp;€.</p></article>
+      <article class="guide__bloc"><h3>L’énergie</h3><p>15&nbsp;000&nbsp;km × 6&nbsp;L/100&nbsp;km × 1,80&nbsp;€ = 1&nbsp;620&nbsp;€ par an. Pour une électrique, même calcul en kWh.</p></article>
+      <article class="guide__bloc"><h3>Posséder ou restituer</h3><p>En renting, ou en leasing sans levée d’option, le véhicule est rendu à la fin : comparez aussi ce que vous possédez au terme.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/auto-finance.js"></script>

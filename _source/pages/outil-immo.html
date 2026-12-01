@@ -1,0 +1,52 @@
+chemin: outils/immo/
+titre: Stell’ Immo — simuler un achat immobilier — Stell’ A-cademy
+description: Simulateur pédagogique d’achat immobilier en Belgique : coût total, droits d’enregistrement indicatifs par région, crédit, loyers, vacance, rendement brut et net, flux de trésorerie et revente hypothétique, jusqu’à 5 biens sur 30 ans.
+menu: outils
+outil: immo
+---
+{{outil-hero:immo}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Simulation sur vos hypothèses.</strong> Les droits d’enregistrement proposés sont des repères généraux par région : seul le notaire calcule le montant exact, selon votre situation. Le prix de revente est une hypothèse, pas une estimation de valeur. Aucun conseil d’investissement.</p>
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos hypothèses</h2>
+        <fieldset class="groupe">
+          <legend>Horizon</legend>
+          <label class="champ">Durée de la simulation
+            <span class="champ__unite"><input type="text" inputmode="numeric" name="horizon" value="" aria-describedby="err-horizon" autocomplete="off"><span aria-hidden="true">ans</span></span><span class="champ__erreur" id="err-horizon" hidden></span></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Les biens (5 maximum)</legend>
+          <p class="champ__aide">Le taux réduit ou l’abattement n’est appliqué que pour une résidence principale résidentielle cochée « habitation propre et unique » ; les conditions ne sont pas vérifiées.</p>
+          <div class="produits" id="biens"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter un bien</button>
+          <p class="zone-erreurs" id="err-biens" hidden></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:immo}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Le prix n’est <em>qu’un début.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Le coût total</h3><p>Au prix s’ajoutent les droits d’enregistrement (selon la région et votre situation), les frais de notaire et d’acte, les frais de crédit et les travaux.</p></article>
+      <article class="guide__bloc"><h3>Brut ou net&nbsp;?</h3><p>Un loyer de 12&nbsp;000&nbsp;€ par an pour un coût de 200&nbsp;000&nbsp;€ : 6&nbsp;% brut. Avec 2&nbsp;000&nbsp;€ de charges, 5&nbsp;% net avant impôt. Toujours regarder le dénominateur.</p></article>
+      <article class="guide__bloc"><h3>La trésorerie</h3><p>Un bon rendement peut cacher des mois difficiles : loyers moins charges moins mensualités, c’est ce qui reste (ou manque) chaque année.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/immo.js"></script>

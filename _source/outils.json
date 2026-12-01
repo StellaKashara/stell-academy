@@ -781,6 +781,94 @@
       "version": "1.0.0",
       "description": "Passez du hors TVA au TVA comprise et inversement, sur plusieurs lignes et plusieurs taux, avec remises, solde de TVA sur un cas fictif et exercices corrigés.",
       "mots_cles": "TVA HTVA TVAC hors taxe toutes taxes taux 21 12 6 remise collectée déductible exercices"
+    },
+    {
+      "id": "D7",
+      "slug": "expenses",
+      "nom": "Stell’ Expenses",
+      "accroche": "Le coût réel d’une dépense professionnelle",
+      "categorie": "compta-fiscalite",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Indépendants",
+        "Entreprises",
+        "Étudiants"
+      ],
+      "niveau": "Débutant à intermédiaire",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "elevee",
+      "version": "1.0.0",
+      "description": "Combien vous coûte vraiment une dépense professionnelle ? TVA récupérable, économie d’impôt et coût final, à partir de vos propres hypothèses, avec des repères par catégorie.",
+      "mots_cles": "frais professionnels dépense déductible déduction TVA récupérable économie impôt coût réel restaurant matériel usage mixte"
+    },
+    {
+      "id": "E7",
+      "slug": "hiring",
+      "nom": "Stell’ Hiring",
+      "accroche": "Le coût d’une embauche",
+      "categorie": "entrepreneuriat",
+      "poles": [
+        3,
+        4
+      ],
+      "publics": [
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant à intermédiaire",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "elevee",
+      "version": "1.0.0",
+      "description": "Estimez le coût d’une embauche (CDI, CDD, étudiant, temps plein ou partiel), les ventes nécessaires pour la financer et l’écart avec un prestataire externe, à partir de vos hypothèses.",
+      "mots_cles": "embauche recrutement coût salarié charges patronales ONSS étudiant CDI CDD temps partiel aides chiffre d'affaires secrétariat social"
+    },
+    {
+      "id": "F4",
+      "slug": "immo",
+      "nom": "Stell’ Immo",
+      "accroche": "Simuler un achat immobilier",
+      "categorie": "finance",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Intermédiaire",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "elevee",
+      "version": "1.0.0",
+      "description": "Coût total d’un achat immobilier, droits d’enregistrement indicatifs par région, crédit, loyers et vacance, rendement brut et net, trésorerie année par année et revente hypothétique, jusqu’à 5 biens sur 30 ans.",
+      "mots_cles": "immobilier achat maison appartement droits d'enregistrement abattement notaire crédit hypothécaire loyer rendement locatif vacance revente Bruxelles Wallonie Flandre"
+    },
+    {
+      "id": "D1",
+      "slug": "auto-finance",
+      "nom": "Stell’ Auto Finance",
+      "accroche": "Le coût total d’un véhicule",
+      "categorie": "compta-fiscalite",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant à intermédiaire",
+      "acces": "Gratuit",
+      "statut": "revue",
+      "sensibilite": "elevee",
+      "version": "1.0.0",
+      "description": "Comparez le coût total de 1 à 5 véhicules sur 1 à 10 ans : achat, crédit, leasing ou renting, énergie, entretien, assurance, taxes et revente, avec trois scénarios. Sans calcul fiscal.",
+      "mots_cles": "voiture véhicule coût total TCO leasing renting crédit auto électrique essence diesel hybride consommation énergie revente utilitaire"
     }
   ],
   "statuts_apercu": [

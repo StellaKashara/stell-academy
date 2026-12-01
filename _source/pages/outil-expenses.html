@@ -1,0 +1,53 @@
+chemin: outils/expenses/
+titre: Stell’ Expenses — le coût réel d’une dépense professionnelle — Stell’ A-cademy
+description: Simulateur pédagogique : TVA récupérable, économie d’impôt hypothétique et coût final de vos dépenses professionnelles, à partir des pourcentages que vous indiquez.
+menu: outils
+outil: expenses
+---
+{{outil-hero:expenses}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <p class="avertissement"><strong>Hypothèses à confirmer.</strong> L’outil calcule avec les pourcentages que vous saisissez. Il ne vérifie pas qu’une dépense est professionnelle ni déductible, et les repères par catégorie sont généraux. Votre comptable confirme ce qui s’applique à votre situation.</p>
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos dépenses</h2>
+        <fieldset class="groupe">
+          <legend>Votre situation (hypothèses)</legend>
+          <label class="case"><input type="checkbox" name="assujetti" checked> Je suis assujetti à la TVA (hors franchise) et je peux récupérer de la TVA</label>
+          <label class="champ">Taux d’impôt marginal hypothétique <span class="champ__aide">le taux de la tranche la plus haute que vous atteignez</span>
+            <span class="champ__unite"><input type="text" inputmode="decimal" name="tauxImpot" value="" aria-describedby="err-tauxImpot" autocomplete="off"><span aria-hidden="true">%</span></span><span class="champ__erreur" id="err-tauxImpot" hidden></span></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Les dépenses</legend>
+          <p class="champ__aide">En choisissant une catégorie, un repère général est proposé : vous pouvez le modifier.</p>
+          <div class="produits" id="depenses"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter une dépense</button>
+          <p class="zone-erreurs" id="err-depenses" hidden></p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button>
+          <button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button>
+        </div>
+      </form>
+      {{outil-resultats:expenses}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">« C’est déductible » <em>ne veut pas dire gratuit.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Un exemple fictif</h3><p>121&nbsp;€ payés, dont 21&nbsp;€ de TVA récupérable : il reste 100&nbsp;€. Déductibles à 50&nbsp;%, avec un impôt de 20&nbsp;%, ils font économiser 10&nbsp;€. Coût final : 90&nbsp;€.</p></article>
+      <article class="guide__bloc"><h3>Usage mixte</h3><p>Une dépense utilisée en partie pour la vie privée ne compte que pour sa part professionnelle, à justifier.</p></article>
+      <article class="guide__bloc"><h3>Investissements</h3><p>Un bien durable (ordinateur, machine) est en principe amorti : la déduction est étalée sur plusieurs années. Voir Stell’&nbsp;Amortissement.</p></article>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/expenses.js"></script>
