@@ -276,7 +276,7 @@ def carte_outil(o, categories):
     poles = " ".join(f"pole-{n}" for n in o["poles"])
     return f'''<li class="carte-outil" data-categorie="{o["categorie"]}" data-publics="{e(" ".join(o["publics"]))}" data-poles="{poles}" data-texte="{e((o["nom"] + " " + o["accroche"] + " " + o["description"] + " " + o["mots_cles"]).lower())}">
         <p class="carte-outil__cat">{e(categories[o["categorie"]])} {badge}</p>
-        <h3><a href="{{{{racine}}}}outils/{o["slug"]}/">{e(o["nom"])}</a></h3>
+        <div class="carte-outil__tete">{illustration(o["slug"])}<h3><a href="{{{{racine}}}}outils/{o["slug"]}/">{e(o["nom"])}</a></h3></div>
         <p class="carte-outil__accroche">{e(o["accroche"])}</p>
         <p>{e(o["description"])}</p>
         <p class="carte-outil__meta">{e(o["acces"])} · {e(o["niveau"])} · {e(", ".join(o["publics"]))}</p>

@@ -1169,3 +1169,9 @@ a:hover { color: var(--texte); }
 .illustration-outil svg { display: block; width: 100%; height: auto; }
 @media (max-width: 600px) { .illustration-outil { width: 150px; } }
 @media print { .illustration-outil { display: none; } }
+
+/* Catalogue : illustration à côté du nom de chaque outil */
+.carte-outil__tete { display: flex; align-items: center; gap: 14px; }
+.carte-outil__tete .illustration-outil { flex: 0 0 96px; width: 96px; margin: 0; }
+.carte-outil__tete h3 { min-width: 0; }
+@media (max-width: 600px) { .carte-outil__tete .illustration-outil { flex-basis: 84px; width: 84px; } }
