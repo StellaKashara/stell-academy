@@ -162,11 +162,34 @@ export function blocCalcul(r, FORMULES, limites, version) {
   </details>`;
 }
 
-/** Bouton PDF (impression) + ouverture des détails pendant l'impression. */
-export function brancherPDF(bouton, nomOutil, version) {
-  bouton.addEventListener("click", () => {
+/**
+ * Bouton « Télécharger le PDF » : crée un vrai fichier PDF sur l'appareil (aucun envoi).
+ * Un éventuel bouton #imprimer garde l'impression classique, avec les détails ouverts.
+ */
+export function brancherPDF(bouton, nomOutil, version, { zones = ["res"], imprimer: idImprimer = "imprimer" } = {}) {
+  const dateFR = () => new Date().toLocaleDateString("fr-BE");
+  bouton.addEventListener("click", async () => {
+    const { creerPDF, extraireBlocs } = await import("./pdf.js");
+    const elements = zones.map((id) => document.getElementById(id)).filter((el) => el && !el.hidden);
+    const avert = document.querySelector(".outil__resultats > .avertissement, #resultats > .avertissement");
+    const octets = creerPDF({
+      titre: nomOutil,
+      entete: [`Stell’ A-cademy · simulation du ${dateFR()} · moteur ${version}`, "Document pédagogique, non certifié : résultats indicatifs fondés sur les hypothèses saisies."],
+      blocs: elements.flatMap((el) => extraireBlocs(el)),
+      pied: avert ? avert.textContent.replace(/\s+/g, " ").trim() : "Outil pédagogique et informatif.",
+    });
+    const slug = nomOutil.replace(/^Stell’\s*/, "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    const url = URL.createObjectURL(new Blob([octets], { type: "application/pdf" }));
+    const a = Object.assign(document.createElement("a"), { href: url, download: `stell-${slug}-${new Date().toISOString().slice(0, 10)}.pdf` });
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+    const annonce = document.getElementById("annonce");
+    if (annonce) annonce.textContent = "PDF téléchargé.";
+  });
+  const imprimer = document.getElementById(idImprimer);
+  if (imprimer) imprimer.addEventListener("click", () => {
     const d = document.querySelector("[data-impression-date]");
-    if (d) d.textContent = `${nomOutil} · simulation du ${new Date().toLocaleDateString("fr-BE")} · moteur ${version} · document pédagogique, non certifié`;
+    if (d) d.textContent = `${nomOutil} · simulation du ${dateFR()} · moteur ${version} · document pédagogique, non certifié`;
     window.print();
   });
   window.addEventListener("beforeprint", () => {

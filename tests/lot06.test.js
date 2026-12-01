@@ -544,3 +544,23 @@ test("Dividend : cas prédéfinis uniquement, aucune recommandation, taux invali
   assert.ok(!JSON.stringify(r).toLowerCase().includes("meilleur"));
   assert.equal(DV.REGIMES.valide, true); // validé (lot 06, groupe C)
 });
+
+// ---------- Formation (tarifs provisoires) ----------
+import * as FO from "../assets/outils/moteurs/formation.js";
+
+test("Formation : 10 séances Étudiants-Profs secondaire avec pack → 225 € (économie 25 €)", () => {
+  const r = FO.devis({ offre: "ep-secondaire", semaines: 10, seancesParSemaine: 1, avecPacks: true });
+  proche(r.output.total, 225); proche(r.output.economie, 25); assert.equal(r.output.packs, 1);
+  sansNaN(r);
+});
+
+test("Formation : packs complets puis reste à l'unité ; sans pack ; saisies invalides", () => {
+  const r = FO.devis({ offre: "coaching", semaines: 6, seancesParSemaine: 2, avecPacks: true });
+  assert.equal(r.output.seances, 12); assert.equal(r.output.packs, 2); assert.equal(r.output.reste, 2);
+  proche(r.output.total, 2 * 5 * 70 * 0.9 + 2 * 70);
+  proche(FO.devis({ offre: "coaching", semaines: 6, seancesParSemaine: 2, avecPacks: false }).output.total, 840);
+  proche(FO.devis({ offre: "atelier", semaines: 2, seancesParSemaine: 1, avecPacks: true }).output.heures, 6);
+  assert.equal(FO.devis({ offre: "x", semaines: 1, seancesParSemaine: 1 }).ok, false);
+  assert.equal(FO.devis({ offre: "coaching", semaines: 0, seancesParSemaine: 1 }).ok, false);
+  assert.equal(FO.OFFRES.provisoire, true);
+});

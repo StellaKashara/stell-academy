@@ -387,10 +387,11 @@ def outil_resultats(m):
         <div id="res"><p class="note">Les résultats s’affichent ici dès que vos hypothèses sont complètes.</p></div>
         {AVERTISSEMENT_OUTIL}
         <div class="actions outil__actions sans-impression">
-          <button type="button" class="bouton bouton--plein" id="pdf">Enregistrer en PDF</button>
+          <button type="button" class="bouton bouton--plein" id="pdf">Télécharger le PDF</button>
+          <button type="button" class="bouton bouton--trait" id="imprimer">Imprimer</button>
           <a class="bouton bouton--trait" href="{{{{racine}}}}contact/?pole={pole}">Signaler une erreur</a>
         </div>
-        <p class="note sans-impression">Le PDF se crée avec la fonction « Imprimer » de votre appareil : choisissez « Enregistrer au format PDF ».</p>
+        <p class="note sans-impression">Le PDF est créé sur votre appareil : rien n’est envoyé. Sur iPad ou iPhone, il s’ouvre directement ; touchez « Partager » pour l’enregistrer dans Fichiers.</p>
       </div>'''
 
 

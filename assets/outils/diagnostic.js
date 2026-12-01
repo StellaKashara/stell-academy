@@ -113,4 +113,4 @@ function majAttestation(r) {
 }
 $("nom-attestation").addEventListener("input", () => { if (reps.length) majAttestation(resultats(reps)); });
 $("refaire").addEventListener("click", () => { $("resultats").hidden = true; reglages.hidden = false; $("attestation").hidden = true; });
-brancherPDF($("pdf"), "Stell’ Diagnostic", VERSION_MOTEUR);
+brancherPDF($("pdf"), "Stell’ Diagnostic", VERSION_MOTEUR, { zones: ["res", "attestation"] });

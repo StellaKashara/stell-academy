@@ -86,7 +86,7 @@ function rendreDossier() {
   $("dossier").innerHTML = h.join("\n");
 }
 $("recommencer").addEventListener("click", () => { if (!confirmerEffacement()) return; validees = []; rendreDossier(); charger(); });
-brancherPDF($("pdf"), "Stell’ Accounting Lab", VERSION_MOTEUR);
+brancherPDF($("pdf"), "Stell’ Accounting Lab", VERSION_MOTEUR, { zones: ["dossier"] });
 
 $("comptes").innerHTML = tableau(["Compte", "Intitulé", "Classe"], Object.entries(COMPTES).map(([n, c]) => [n, esc(c.nom), String(c.classe)]));
 charger();

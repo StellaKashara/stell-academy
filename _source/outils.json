@@ -196,7 +196,7 @@
       "id": "G4",
       "slug": "formation",
       "nom": "Stell’ Formation",
-      "accroche": "Votre programme de formation",
+      "accroche": "Séances, durée et prix de votre formation",
       "categorie": "formation",
       "poles": [
         1
@@ -209,11 +209,11 @@
       ],
       "niveau": "Débutant",
       "acces": "Gratuit",
-      "statut": "brouillon",
+      "statut": "test",
       "sensibilite": "faible",
       "version": "1.0.0",
-      "description": "Nombre de séances, durée et prix de votre formation, avec l’économie réalisée grâce aux packs.",
-      "mots_cles": "formation séances pack prix"
+      "description": "Estimez le nombre de séances, la durée et le prix d’une formation, d’un coaching ou de cours Étudiants-Profs, avec l’économie réalisée grâce aux packs. Tarifs provisoires.",
+      "mots_cles": "formation coaching cours particuliers soutien scolaire Étudiants-Profs atelier séances pack prix tarif"
     },
     {
       "id": "D8",

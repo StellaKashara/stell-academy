@@ -5,6 +5,7 @@ import {
 } from "./moteurs/break-even.js";
 import { euros, nombre, pourcent, lireNombre } from "./commun/format.js";
 import { graphiqueDroites } from "./commun/graphique.js";
+import { brancherPDF } from "./commun/ui.js";
 
 const form = document.getElementById("be-form");
 const zone = document.getElementById("be-resultats");
@@ -350,21 +351,6 @@ document.getElementById("be-ajouter").addEventListener("click", () => {
 });
 document.getElementById("be-exemple").addEventListener("click", chargerExemple);
 document.getElementById("be-effacer").addEventListener("click", toutEffacer);
-document.getElementById("be-pdf").addEventListener("click", () => {
-  document.querySelector("[data-impression-date]").textContent =
-    `Simulation du ${new Date().toLocaleDateString("fr-BE")} · moteur ${VERSION_MOTEUR} · document pédagogique, non certifié`;
-  window.print();
-});
+brancherPDF(document.getElementById("be-pdf"), "Stell’ Break Even", VERSION_MOTEUR, { zones: ["be-resultats"], imprimer: "be-imprimer" });
 
 chargerExemple();
-
-// Pour le PDF : ouvrir les détails utiles avant l'impression, puis les refermer.
-window.addEventListener("beforeprint", () => {
-  document.querySelectorAll(".details--ouvert-impression").forEach((d) => {
-    d.dataset.etaitOuvert = d.open ? "1" : "";
-    d.open = true;
-  });
-});
-window.addEventListener("afterprint", () => {
-  document.querySelectorAll(".details--ouvert-impression").forEach((d) => { d.open = d.dataset.etaitOuvert === "1"; });
-});

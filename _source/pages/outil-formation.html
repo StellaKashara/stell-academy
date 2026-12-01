@@ -1,0 +1,50 @@
+chemin: outils/formation/
+titre: Stell’ Formation — vos séances, durée et prix — Stell’ A-cademy
+description: Estimez le nombre de séances, la durée et le prix de votre formation, de votre coaching ou de vos cours Étudiants-Profs, avec l’économie réalisée grâce aux packs. Tarifs provisoires.
+menu: outils
+outil: formation
+---
+{{outil-hero:formation}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    <p class="avertissement"><strong>Tarifs provisoires.</strong> Les prix affichés sont indicatifs et peuvent évoluer ; ils sont confirmés lors de votre demande. La réservation et le paiement en ligne ne sont pas encore disponibles.</p>
+    <noscript><p class="avertissement">Ce simulateur a besoin de JavaScript pour calculer.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre programme</h2>
+        <fieldset class="groupe">
+          <legend>Offre et rythme</legend>
+          <label class="champ">Offre<select name="offre" aria-describedby="err-offre"></select><span class="champ__erreur" id="err-offre" hidden></span></label>
+          <div class="champs-duo">
+            <label class="champ">Nombre de semaines
+              <span class="champ__unite"><input type="text" inputmode="numeric" name="semaines" aria-describedby="err-semaines" autocomplete="off"><span aria-hidden="true">sem.</span></span><span class="champ__erreur" id="err-semaines" hidden></span></label>
+            <label class="champ">Séances par semaine
+              <span class="champ__unite"><input type="text" inputmode="numeric" name="seancesParSemaine" aria-describedby="err-seancesParSemaine" autocomplete="off"><span aria-hidden="true">/ sem.</span></span><span class="champ__erreur" id="err-seancesParSemaine" hidden></span></label>
+          </div>
+          <label class="case"><input type="checkbox" name="avecPacks" checked> Utiliser les packs quand c’est possible</label>
+          <p class="champ__aide">Présentiel ou à distance : même prix.</p>
+        </fieldset>
+        <div class="actions outil__actions">
+          <button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple</button>
+        </div>
+      </form>
+      {{outil-resultats:formation}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige" aria-labelledby="titre-grille">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Tarifs provisoires</p><h2 id="titre-grille">Nos offres <em>et nos packs.</em></h2></div><p>Packs : 10 % de remise sur un nombre de séances fixé par offre.</p></div>
+    <div id="grille"></div>
+    <div class="actions">
+      <a class="bouton bouton--plein" href="{{racine}}consultation-decouverte/">Réserver une consultation découverte</a>
+      <a class="bouton bouton--trait" href="{{racine}}contact/?pole=1">Nous contacter</a>
+    </div>
+  </div>
+</section>
+
+{{outil-appel}}
+
+<script type="module" src="{{racine}}assets/outils/formation.js"></script>
