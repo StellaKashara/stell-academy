@@ -1,6 +1,7 @@
 // Stell’ A-cademy — briques d'interface communes aux simulateurs.
 // Aucune donnée n'est enregistrée ni envoyée : tout reste dans la page.
 import { euros, nombre, pourcent, lireNombre } from "./format.js";
+import { creerPDF, extraireBlocs } from "./pdf.js";
 
 export { euros, nombre, pourcent, lireNombre };
 
@@ -168,8 +169,9 @@ export function blocCalcul(r, FORMULES, limites, version) {
  */
 export function brancherPDF(bouton, nomOutil, version, { zones = ["res"], imprimer: idImprimer = "imprimer" } = {}) {
   const dateFR = () => new Date().toLocaleDateString("fr-BE");
-  bouton.addEventListener("click", async () => {
-    const { creerPDF, extraireBlocs } = await import("./pdf.js");
+  // Tout se fait sans attente dans le clic : Safari (iPad, iPhone) n'autorise un téléchargement
+  // ou un nouvel onglet que pendant le geste de l'utilisateur.
+  bouton.addEventListener("click", () => {
     const elements = zones.map((id) => document.getElementById(id)).filter((el) => el && !el.hidden);
     const avert = document.querySelector(".outil__resultats > .avertissement, #resultats > .avertissement");
     const octets = creerPDF({
@@ -179,12 +181,20 @@ export function brancherPDF(bouton, nomOutil, version, { zones = ["res"], imprim
       pied: avert ? avert.textContent.replace(/\s+/g, " ").trim() : "Outil pédagogique et informatif.",
     });
     const slug = nomOutil.replace(/^Stell’\s*/, "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-    const url = URL.createObjectURL(new Blob([octets], { type: "application/pdf" }));
-    const a = Object.assign(document.createElement("a"), { href: url, download: `stell-${slug}-${new Date().toISOString().slice(0, 10)}.pdf` });
-    document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 60000);
+    const nomFichier = `stell-${slug}-${new Date().toISOString().slice(0, 10)}.pdf`;
+    const fichier = new Blob([octets], { type: "application/pdf" });
+    const url = URL.createObjectURL(fichier);
     const annonce = document.getElementById("annonce");
-    if (annonce) annonce.textContent = "PDF téléchargé.";
+    // iPad / iPhone : on ouvre le PDF dans un nouvel onglet (bouton Partager pour l'enregistrer).
+    const ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    let ouvert = null;
+    if (ios) ouvert = window.open(url, "_blank");
+    if (!ouvert) {
+      const a = Object.assign(document.createElement("a"), { href: url, download: nomFichier, rel: "noopener" });
+      document.body.appendChild(a); a.click(); a.remove();
+    }
+    setTimeout(() => URL.revokeObjectURL(url), 120000);
+    if (annonce) annonce.textContent = ouvert ? "PDF ouvert dans un nouvel onglet." : "PDF téléchargé.";
   });
   const imprimer = document.getElementById(idImprimer);
   if (imprimer) imprimer.addEventListener("click", () => {

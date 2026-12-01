@@ -391,7 +391,7 @@ def outil_resultats(m):
           <button type="button" class="bouton bouton--trait" id="imprimer">Imprimer</button>
           <a class="bouton bouton--trait" href="{{{{racine}}}}contact/?pole={pole}">Signaler une erreur</a>
         </div>
-        <p class="note sans-impression">Le PDF est créé sur votre appareil : rien n’est envoyé. Sur iPad ou iPhone, il s’ouvre directement ; touchez « Partager » pour l’enregistrer dans Fichiers.</p>
+        <p class="note sans-impression">Le PDF est créé sur votre appareil : rien n’est envoyé. Sur iPad ou iPhone, il s’ouvre dans un nouvel onglet : touchez « Partager », puis « Enregistrer dans Fichiers ».</p>
       </div>'''
 
 
