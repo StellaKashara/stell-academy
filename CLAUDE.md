@@ -23,4 +23,5 @@
   Pilote en français ; NL/EN après validation du pilote. Pas de mascotte pour l’instant.
 - Permis de conduire – Théorie : voir `_source/permis/LISEZMOI.md`. Aucune question publiée sans validation humaine
   et source officielle ; ne jamais inventer de règle de circulation. Progression gardée sur l’appareil (accord de la fondatrice
-  du 02/12/2026). Le cahier des charges Permis reste hors du dépôt.
+  du 02/12/2026). Ne jamais afficher le nom ni le rôle du validateur : seulement « exercices préparatoires,
+  à vérifier avec une personne agréée ». Le cahier des charges Permis reste hors du dépôt.

@@ -238,6 +238,5 @@
       "objectif_questions": 30
     }
   ],
-  "validateur_role": "Instructeur en conduite",
-  "_validateur": "Le site n'affiche que le rôle du validateur, jamais son nom (décision de la fondatrice, 02/12/2026)."
+  "_validateur": "Le site ne présente ni le nom ni le rôle du validateur. Il affiche seulement que ce sont des exercices préparatoires à vérifier avec une personne agréée (décision de la fondatrice, 02/12/2026)."
 }
