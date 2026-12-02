@@ -1,0 +1,76 @@
+chemin: permis/
+titre: Permis de conduire – Théorie — Stell’ A-cademy
+description: Prépare gratuitement la théorie du permis B en Belgique : leçons, exercices corrigés et examens blancs, sans inscription.
+menu: permis
+rubrique: permis
+---
+<section class="sombre hero hero--page" aria-labelledby="titre-permis">
+  <div class="conteneur">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="{{racine}}">Accueil</a></li>
+        <li aria-current="page">Permis de conduire – Théorie</li>
+      </ol>
+    </nav>
+    <div class="hero__grille hero__grille--bas">
+      <div class="hero__texte">
+        <p class="surtitre">Permis de conduire – Théorie · En préparation</p>
+        <h1 id="titre-permis" class="grand">Ton permis <em>commence ici.</em></h1>
+      </div>
+      <div class="empile">
+        <p class="chapeau">Apprends le code de la route à ton rythme, entraîne-toi avec des corrections expliquées et prépare-toi à l’examen théorique.</p>
+        <ul class="pastilles" aria-label="En bref">
+          <li>Gratuit</li><li>Sans inscription</li><li>Catégorie B</li><li>Belgique</li>
+        </ul>
+        <div class="actions" id="permis-cta"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" aria-labelledby="titre-region">
+  <div class="conteneur permis-accueil">
+    <div class="permis-carte">
+      <h2 id="titre-region" class="outil__titre">Ta région d’examen</h2>
+      <p class="note">Le code de la route est en grande partie commun, mais l’examen et certaines règles dépendent de la région. Tu peux changer à tout moment.</p>
+      <fieldset class="segment" id="choix-region">
+        <legend class="visuellement-cache">Région</legend>
+      </fieldset>
+      <p class="note" id="region-memo" role="status"></p>
+    </div>
+    <div class="permis-carte" id="permis-etat">
+      <h2 class="outil__titre">Où en est la rubrique&nbsp;?</h2>
+      <p class="note">Chaque question est rédigée à partir des textes officiels, puis vérifiée par une personne compétente avant d’être publiée. La banque de questions se remplit progressivement : nous préférons la qualité à la quantité.</p>
+      <p id="permis-compte"></p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige" aria-labelledby="titre-chapitres">
+  <div class="conteneur">
+    <div class="tete">
+      <div class="empile"><p class="surtitre">Apprendre</p><h2 id="titre-chapitres">Les 20 <em>chapitres.</em></h2></div>
+      <p>Un parcours complet, du vocabulaire de base à la conduite responsable. Classement propre à Stell’&nbsp;A-cademy, non officiel.</p>
+    </div>
+    {{permis-chapitres}}
+  </div>
+</section>
+
+<section class="bloc" aria-labelledby="titre-memoire">
+  <div class="conteneur permis-accueil">
+    <div class="permis-carte">
+      <h2 id="titre-memoire" class="outil__titre">Ta progression reste sur ton appareil</h2>
+      <p class="note">Tes réponses, tes erreurs à revoir et ta région sont gardées dans ce navigateur, sur cet appareil uniquement. Rien n’est envoyé à Stell’&nbsp;A-cademy, aucun compte n’est nécessaire.</p>
+      <div class="actions"><button type="button" class="bouton bouton--trait" id="tout-effacer">Tout effacer</button></div>
+      <p class="note" id="efface" role="status"></p>
+    </div>
+    <div class="permis-carte">
+      <h2 class="outil__titre">Avertissement</h2>
+      <p class="note">[[mention légale de la rubrique Permis, en relecture par le juriste]]</p>
+      <p class="note">Stell’&nbsp;A-cademy propose des ressources pédagogiques indépendantes. Les exercices et simulations ne sont pas des examens officiels et ne garantissent pas la réussite. Stell’&nbsp;A-cademy ne délivre aucun permis de conduire et ne remplace ni les organismes d’examen, ni les formations obligatoires.</p>
+    </div>
+  </div>
+</section>
+
+{{permis-donnees}}
+<script type="module" src="{{racine}}assets/permis/accueil.js"></script>

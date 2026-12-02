@@ -277,6 +277,10 @@ a:hover { color: var(--texte); }
 
 .menu { display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; }
 .menu__liens { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 28px; }
+/* Menu à 8 liens (rubrique Permis) : espacement resserré pour garder « Contact » sur la même ligne */
+.menu__liens:has(> li:nth-child(8)) { column-gap: 14px; }
+.menu:has(.menu__liens > li:nth-child(8)) { column-gap: 16px; }
+@media (max-width: 1240px) { .menu__liens:has(> li:nth-child(8)) a { font-size: 13px; letter-spacing: 0.02em; } }
 .menu__liens a {
   display: inline-block;
   padding: 10px 0;
@@ -1175,3 +1179,36 @@ a:hover { color: var(--texte); }
 .carte-outil__tete .illustration-outil { flex: 0 0 96px; width: 96px; margin: 0; }
 .carte-outil__tete h3 { min-width: 0; }
 @media (max-width: 600px) { .carte-outil__tete .illustration-outil { flex-basis: 84px; width: 84px; } }
+
+/* ---------- Rubrique « Permis de conduire – Théorie » ---------- */
+.pastilles { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.pastilles li { padding: 6px 14px; border: 1px solid var(--sur-sombre); border-radius: 999px; font-size: 14px; color: var(--creme); }
+.permis-accueil { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 24px; }
+.permis-carte { border: 1px solid var(--filet-clair); background: var(--surface); padding: 24px; display: flex; flex-direction: column; gap: 14px; }
+.chapitres-permis { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 12px; }
+.chapitre-permis { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--filet-clair); }
+.chapitre-permis__num { grid-row: span 2; font-family: var(--police-titre); font-size: 30px; line-height: 1; color: var(--texte-3); }
+.chapitre-permis__texte { display: flex; flex-direction: column; gap: 2px; }
+.chapitre-permis__texte span { font-size: 14px; color: var(--texte-2); }
+.chapitre-permis__etat { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--texte-3); }
+.permis-quiz { gap: 16px; }
+.permis-quiz__tete { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.permis-barre { height: 6px; background: var(--fond-alt); border-radius: 3px; overflow: hidden; }
+.permis-barre span { display: block; height: 100%; width: 0; background: var(--texte); transition: width .3s ease; }
+.permis-quiz__enonce { font-family: var(--police-titre); font-size: clamp(22px, 3vw, 28px); line-height: 1.3; }
+.permis-options { display: flex; flex-direction: column; gap: 10px; }
+.permis-option span { min-height: 56px; justify-content: flex-start; text-align: left; gap: 12px; font-size: 17px; }
+.permis-option b { display: inline-flex; align-items: center; justify-content: center; min-width: 28px; height: 28px; border: 1px solid currentColor; border-radius: 50%; font-size: 14px; }
+.permis-option input:disabled + span { cursor: default; }
+.permis-cache { visibility: hidden; }
+.permis-correction { border-left: 4px solid var(--taupe); background: var(--fond-alt); padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; }
+.permis-correction--correcte { border-left-color: #5E7D4F; }
+.permis-correction--incorrecte { border-left-color: var(--erreur); }
+.permis-correction__titre { font-weight: 700; font-size: 18px; }
+.permis-justifs { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.permis-justif { padding: 10px 12px; background: var(--surface); font-size: 15px; }
+.permis-justif--ok { outline: 2px solid #5E7D4F; }
+.permis-justif--ko { outline: 2px solid var(--erreur); }
+.permis-detail { border-bottom: 1px solid var(--filet-clair); padding: 10px 0; }
+.permis-detail summary { cursor: pointer; font-weight: 500; }
+@media (prefers-reduced-motion: reduce) { .permis-barre span { transition: none; } }

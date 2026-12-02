@@ -1,0 +1,2615 @@
+{
+  "_commentaire": "QUESTIONS DE DÉMONSTRATION — contenu fictif, aucune règle de circulation. Servent à tester le fonctionnement dans l’aperçu privé. Elles ne peuvent jamais être publiées (demo: true, statut draft, aucune source, aucune validation).",
+  "questions": [
+    {
+      "id": "BEL-B-BASES-000001",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "bases-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 2,
+      "question": "[Démonstration] Question fictive n° 1 du chapitre « Bases du code ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-BASES-000002",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "bases-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 3,
+      "question": "[Démonstration] Question fictive n° 2 du chapitre « Bases du code ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-BASES-000003",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "bases-notion-demo-3",
+      "language": "fr-BE",
+      "type": "true_false",
+      "difficulty": 4,
+      "question": "[Démonstration] Question fictive n° 3 du chapitre « Bases du code ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai (réponse fictive)",
+          "isCorrect": true,
+          "explanation": "Explication fictive de démonstration."
+        },
+        {
+          "id": "B",
+          "text": "Faux (réponse fictive)",
+          "isCorrect": false,
+          "explanation": "Explication fictive de démonstration."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-SIGNALIS-000004",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signalisation-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 5,
+      "question": "[Démonstration] Question fictive n° 4 du chapitre « Signalisation ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-SIGNALIS-000005",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signalisation-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 1,
+      "question": "[Démonstration] Question fictive n° 5 du chapitre « Signalisation ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-SIGNALIS-000006",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signalisation-notion-demo-3",
+      "language": "fr-BE",
+      "type": "true_false",
+      "difficulty": 2,
+      "question": "[Démonstration] Question fictive n° 6 du chapitre « Signalisation ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai (réponse fictive)",
+          "isCorrect": true,
+          "explanation": "Explication fictive de démonstration."
+        },
+        {
+          "id": "B",
+          "text": "Faux (réponse fictive)",
+          "isCorrect": false,
+          "explanation": "Explication fictive de démonstration."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-FEUX-000007",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "feux-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 3,
+      "question": "[Démonstration] Question fictive n° 7 du chapitre « Feux de circulation ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-FEUX-000008",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "feux-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 4,
+      "question": "[Démonstration] Question fictive n° 8 du chapitre « Feux de circulation ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-FEUX-000009",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "feux-notion-demo-3",
+      "language": "fr-BE",
+      "type": "true_false",
+      "difficulty": 5,
+      "question": "[Démonstration] Question fictive n° 9 du chapitre « Feux de circulation ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai (réponse fictive)",
+          "isCorrect": true,
+          "explanation": "Explication fictive de démonstration."
+        },
+        {
+          "id": "B",
+          "text": "Faux (réponse fictive)",
+          "isCorrect": false,
+          "explanation": "Explication fictive de démonstration."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-MARQUAGE-000010",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "marquages-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 1,
+      "question": "[Démonstration] Question fictive n° 10 du chapitre « Marquages ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-MARQUAGE-000011",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "marquages-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 2,
+      "question": "[Démonstration] Question fictive n° 11 du chapitre « Marquages ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-MARQUAGE-000012",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "marquages-notion-demo-3",
+      "language": "fr-BE",
+      "type": "true_false",
+      "difficulty": 3,
+      "question": "[Démonstration] Question fictive n° 12 du chapitre « Marquages ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai (réponse fictive)",
+          "isCorrect": true,
+          "explanation": "Explication fictive de démonstration."
+        },
+        {
+          "id": "B",
+          "text": "Faux (réponse fictive)",
+          "isCorrect": false,
+          "explanation": "Explication fictive de démonstration."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-PRIORITE-000013",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "priorites-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 4,
+      "question": "[Démonstration] Question fictive n° 13 du chapitre « Priorités ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-PRIORITE-000014",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "priorites-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 5,
+      "question": "[Démonstration] Question fictive n° 14 du chapitre « Priorités ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-PRIORITE-000015",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "priorites-notion-demo-3",
+      "language": "fr-BE",
+      "type": "true_false",
+      "difficulty": 1,
+      "question": "[Démonstration] Question fictive n° 15 du chapitre « Priorités ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai (réponse fictive)",
+          "isCorrect": true,
+          "explanation": "Explication fictive de démonstration."
+        },
+        {
+          "id": "B",
+          "text": "Faux (réponse fictive)",
+          "isCorrect": false,
+          "explanation": "Explication fictive de démonstration."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-VITESSE-000016",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vitesse-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 2,
+      "question": "[Démonstration] Question fictive n° 16 du chapitre « Vitesse ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-VITESSE-000017",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vitesse-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 3,
+      "question": "[Démonstration] Question fictive n° 17 du chapitre « Vitesse ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-VITESSE-000018",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vitesse-notion-demo-3",
+      "language": "fr-BE",
+      "type": "true_false",
+      "difficulty": 4,
+      "question": "[Démonstration] Question fictive n° 18 du chapitre « Vitesse ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai (réponse fictive)",
+          "isCorrect": true,
+          "explanation": "Explication fictive de démonstration."
+        },
+        {
+          "id": "B",
+          "text": "Faux (réponse fictive)",
+          "isCorrect": false,
+          "explanation": "Explication fictive de démonstration."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-POSITION-000019",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "position-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 5,
+      "question": "[Démonstration] Question fictive n° 19 du chapitre « Position sur la chaussée ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-POSITION-000020",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "position-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 1,
+      "question": "[Démonstration] Question fictive n° 20 du chapitre « Position sur la chaussée ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-CROISEME-000021",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "croisements-depassements-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 2,
+      "question": "[Démonstration] Question fictive n° 21 du chapitre « Croisements et dépassements ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-CROISEME-000022",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "croisements-depassements-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 3,
+      "question": "[Démonstration] Question fictive n° 22 du chapitre « Croisements et dépassements ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-ARRET-000023",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "arret-stationnement-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 4,
+      "question": "[Démonstration] Question fictive n° 23 du chapitre « Arrêt et stationnement ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-ARRET-000024",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "arret-stationnement-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 5,
+      "question": "[Démonstration] Question fictive n° 24 du chapitre « Arrêt et stationnement ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-MANOEUVR-000025",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "manoeuvres-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 1,
+      "question": "[Démonstration] Question fictive n° 25 du chapitre « Manœuvres ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-MANOEUVR-000026",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "manoeuvres-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 2,
+      "question": "[Démonstration] Question fictive n° 26 du chapitre « Manœuvres ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-AUTOROUT-000027",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "autoroutes-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 3,
+      "question": "[Démonstration] Question fictive n° 27 du chapitre « Autoroutes et routes pour automobiles ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-AUTOROUT-000028",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "autoroutes-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 4,
+      "question": "[Démonstration] Question fictive n° 28 du chapitre « Autoroutes et routes pour automobiles ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-USAGERS-000029",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "usagers-vulnerables-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 5,
+      "question": "[Démonstration] Question fictive n° 29 du chapitre « Usagers vulnérables ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-USAGERS-000030",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "usagers-vulnerables-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 1,
+      "question": "[Démonstration] Question fictive n° 30 du chapitre « Usagers vulnérables ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-TRANSPOR-000031",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "transports-en-commun",
+      "subchapter": null,
+      "topic": "transports-en-commun-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 2,
+      "question": "[Démonstration] Question fictive n° 31 du chapitre « Transports en commun ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-TRANSPOR-000032",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "transports-en-commun",
+      "subchapter": null,
+      "topic": "transports-en-commun-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 3,
+      "question": "[Démonstration] Question fictive n° 32 du chapitre « Transports en commun ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-DISTANCE-000033",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "distances",
+      "subchapter": null,
+      "topic": "distances-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 4,
+      "question": "[Démonstration] Question fictive n° 33 du chapitre « Distances de sécurité ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-DISTANCE-000034",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "distances",
+      "subchapter": null,
+      "topic": "distances-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 5,
+      "question": "[Démonstration] Question fictive n° 34 du chapitre « Distances de sécurité ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-CONDITIO-000035",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "conditions-difficiles",
+      "subchapter": null,
+      "topic": "conditions-difficiles-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 1,
+      "question": "[Démonstration] Question fictive n° 35 du chapitre « Conditions difficiles ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-CONDITIO-000036",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "conditions-difficiles",
+      "subchapter": null,
+      "topic": "conditions-difficiles-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 2,
+      "question": "[Démonstration] Question fictive n° 36 du chapitre « Conditions difficiles ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-COMPORTE-000037",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "comportement",
+      "subchapter": null,
+      "topic": "comportement-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 3,
+      "question": "[Démonstration] Question fictive n° 37 du chapitre « Comportement ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-COMPORTE-000038",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "comportement",
+      "subchapter": null,
+      "topic": "comportement-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 4,
+      "question": "[Démonstration] Question fictive n° 38 du chapitre « Comportement ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-VEHICULE-000039",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "vehicule-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 5,
+      "question": "[Démonstration] Question fictive n° 39 du chapitre « Véhicule et équipements ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-VEHICULE-000040",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "vehicule-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 1,
+      "question": "[Démonstration] Question fictive n° 40 du chapitre « Véhicule et équipements ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-DOCUMENT-000041",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "documents",
+      "subchapter": null,
+      "topic": "documents-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 2,
+      "question": "[Démonstration] Question fictive n° 41 du chapitre « Documents et obligations ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-DOCUMENT-000042",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "documents",
+      "subchapter": null,
+      "topic": "documents-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 3,
+      "question": "[Démonstration] Question fictive n° 42 du chapitre « Documents et obligations ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-ACCIDENT-000043",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "accidents-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 4,
+      "question": "[Démonstration] Question fictive n° 43 du chapitre « Accidents et urgences ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-ACCIDENT-000044",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "accidents-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 5,
+      "question": "[Démonstration] Question fictive n° 44 du chapitre « Accidents et urgences ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-CONDUITE-000045",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "conduite-responsable",
+      "subchapter": null,
+      "topic": "conduite-responsable-notion-demo-1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 1,
+      "question": "[Démonstration] Question fictive n° 45 du chapitre « Conduite responsable ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    },
+    {
+      "id": "BEL-B-CONDUITE-000046",
+      "version": 1,
+      "demo": true,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "conduite-responsable",
+      "subchapter": null,
+      "topic": "conduite-responsable-notion-demo-2",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "difficulty": 2,
+      "question": "[Démonstration] Question fictive n° 46 du chapitre « Conduite responsable ». Ce texte sert uniquement à tester l’affichage : ce n’est pas une règle de circulation.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réponse fictive A",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse A (démonstration)."
+        },
+        {
+          "id": "B",
+          "text": "Réponse fictive B",
+          "isCorrect": true,
+          "explanation": "Explication fictive de la réponse B (démonstration)."
+        },
+        {
+          "id": "C",
+          "text": "Réponse fictive C",
+          "isCorrect": false,
+          "explanation": "Explication fictive de la réponse C (démonstration)."
+        }
+      ],
+      "explanation": "Explication principale fictive (démonstration). Les vraies explications seront rédigées à partir des textes officiels puis validées.",
+      "tip": "Astuce fictive (démonstration).",
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [],
+      "effectiveFrom": null,
+      "effectiveUntil": null,
+      "verifiedOn": null,
+      "validator": null,
+      "validation": {
+        "pedagogical": false,
+        "regulatory": false,
+        "linguistic": false
+      },
+      "status": "draft",
+      "stats": null,
+      "variantGroup": null
+    }
+  ]
+}

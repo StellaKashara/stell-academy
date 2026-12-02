@@ -26,6 +26,12 @@ Dans les contenus :
     {{avertissement-outil}} -> avertissement pédagogique standard des outils
     {{illustration:slug}} -> illustration d'un outil (_source/illustrations.py)
     {{outils-visibles}}   -> liste JSON des outils visibles {slug: nom} (liens entre outils)
+    {{menu-permis}}       -> lien de menu « Permis de conduire » (seulement si la rubrique est visible)
+    {{permis-donnees}}    -> données de la rubrique Permis (référentiel + questions PUBLIABLES uniquement)
+    {{permis-chapitres}}  -> liste des 20 chapitres de la rubrique Permis
+
+Une page dont l'en-tête contient « rubrique: permis » n'est construite que si la rubrique est
+visible (statut dans _source/permis/referentiel.json).
 
 Utilisation :
     python3 _source/construire.py              # écrit le site à la racine du dépôt
@@ -412,6 +418,75 @@ OUTIL_APPEL = '''<section class="sombre appel" aria-labelledby="titre-appel">
 </section>'''
 
 
+# ---------- Rubrique « Permis de conduire – Théorie » ----------
+PERMIS = SOURCE / "permis"
+
+
+def permis_referentiel():
+    return json.loads((PERMIS / "referentiel.json").read_text(encoding="utf-8"))
+
+
+def permis_visible():
+    r = permis_referentiel()["rubrique"]
+    statuts = set(r["statuts_publies"]) | (set(r["statuts_apercu"]) if MODE_APERCU else set())
+    return r["statut"] in statuts
+
+
+def question_publiable(q):
+    """Filtre de sécurité côté construction (le contrôle complet est dans
+    assets/permis/moteurs/validation.js et vérifié par tests/permis.test.js)."""
+    v = q.get("validation") or {}
+    return bool(q.get("status") == "published" and q.get("demo") is not True and q.get("sources")
+                and q.get("validator") and q.get("verifiedOn") and q.get("effectiveFrom")
+                and v.get("pedagogical") is True and v.get("regulatory") is True and v.get("linguistic") is True)
+
+
+def permis_questions():
+    toutes = []
+    for f in sorted((PERMIS / "questions").glob("*.json")):
+        toutes += json.loads(f.read_text(encoding="utf-8"))["questions"]
+    publiables = [q for q in toutes if question_publiable(q)]
+    # Aperçu privé uniquement : les questions de démonstration (fictives) servent à tester l'affichage.
+    demo = [q for q in toutes if q.get("demo") is True] if MODE_APERCU else []
+    return publiables, demo
+
+
+def permis_donnees(_m):
+    ref = permis_referentiel()
+    profils = json.loads((PERMIS / "profils-examen.json").read_text(encoding="utf-8"))["profils"]
+    publiables, demo = permis_questions()
+    donnees = {
+        "version": ref["version"],
+        "regions": ref["regions"],
+        "chapitres": [{k: c[k] for k in ("numero", "slug", "titre", "contenu")} for c in ref["chapitres"]],
+        "profils": profils,
+        "questions": publiables,
+        "demo": demo,
+    }
+    texte = json.dumps(donnees, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return f'<script type="application/json" id="permis-donnees">{texte}</script>'
+
+
+def permis_chapitres(_m):
+    ref = permis_referentiel()
+    publiables, _ = permis_questions()
+    items = []
+    for c in ref["chapitres"]:
+        n = sum(1 for q in publiables if q["chapter"] == c["slug"])
+        etat = f"{n} question{'s' if n > 1 else ''} validée{'s' if n > 1 else ''}" if n else "En préparation"
+        items.append(
+            f'<li class="chapitre-permis"><span class="chapitre-permis__num" aria-hidden="true">{c["numero"]:02d}</span>'
+            f'<span class="chapitre-permis__texte"><strong>{e(c["titre"])}</strong><span>{e(c["contenu"])}</span></span>'
+            f'<span class="chapitre-permis__etat">{etat}</span></li>')
+    return '<ol class="chapitres-permis">\n      ' + "\n      ".join(items) + "\n    </ol>"
+
+
+def menu_permis():
+    if not permis_visible():
+        return ""
+    return '\n        <li><a href="{{racine}}permis/"{{actif:permis}}>Permis de conduire</a></li>'
+
+
 def lire_page(fichier):
     texte = fichier.read_text(encoding="utf-8")
     entete, contenu = texte.split("\n---\n", 1)
@@ -435,7 +510,12 @@ def construire_page(gabarit, page):
     chemin = page["chemin"].strip("/")
     profondeur = 0 if not chemin else chemin.count("/") + 1
     racine = "../" * profondeur or "./"
-    html = gabarit.replace("{{contenu}}", page["contenu"].strip())
+    html = gabarit.replace("{{menu-permis}}", menu_permis())
+    html = html.replace("{{contenu}}", page["contenu"].strip())
+    if "{{permis-donnees}}" in html:
+        html = html.replace("{{permis-donnees}}", permis_donnees(None))
+    if "{{permis-chapitres}}" in html:
+        html = html.replace("{{permis-chapitres}}", permis_chapitres(None))
     html = re.sub(r"\{\{formulaire:([a-z]+)\}\}", formulaire, html)
     html = re.sub(r"\{\{actualites\}\}", actualites, html)
     html = re.sub(r"\{\{partenaires\}\}", partenaires, html)
@@ -499,6 +579,8 @@ def main():
         page = lire_page(fichier)
         if page.get("outil") and not outil_visible(page["outil"]):
             continue  # outil non publié (brouillon, relecture…)
+        if page.get("rubrique") == "permis" and not permis_visible():
+            continue  # rubrique Permis pas encore visible
         chemin, html = construire_page(gabarit, page)
         if apercu:
             html = vers_apercu(html, est_accueil=(chemin == ""))
