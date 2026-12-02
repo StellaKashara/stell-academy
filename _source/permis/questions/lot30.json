@@ -1,0 +1,1116 @@
+{
+  "_commentaire": "Lot 30 — questions illustrées (tronçons de route), code de la route de 1975, 3 régions, jusqu'au 31-05-2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-AUTOR-995001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "couloir-2-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration, une file se forme sur l’autoroute (deux bandes). A est sur la bande de gauche. Où doit-il se placer ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le plus à gauche de sa bande, pour former le couloir de secours",
+          "isCorrect": true,
+          "explanation": "Sur la bande de gauche, on serre à gauche."
+        },
+        {
+          "id": "B",
+          "text": "Le plus à droite de sa bande",
+          "isCorrect": false,
+          "explanation": "Non : c’est ce que fait B, sur la bande de droite."
+        },
+        {
+          "id": "C",
+          "text": "Sur la bande d’arrêt d’urgence",
+          "isCorrect": false,
+          "explanation": "Non : il est interdit d’y circuler."
+        }
+      ],
+      "explanation": "En cas de file sur une chaussée à deux bandes, ceux de la bande de gauche serrent à gauche et ceux de la bande de droite serrent à droite : le couloir de secours se forme entre les deux (article 9.8, 1°).",
+      "tip": "Couloir de secours : gauche à gauche, les autres à droite.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Autoroute à deux bandes avec bande d’arrêt d’urgence, circulation à l’arrêt. A est sur la bande de gauche avec la voiture D devant lui ; B est sur la bande de droite avec un camion C devant lui.",
+        "voiesD": 2,
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 1,
+            "x": 120
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 120
+          },
+          {
+            "id": "C",
+            "genre": "camion",
+            "voie": 0,
+            "x": 250
+          },
+          {
+            "id": "D",
+            "genre": "voiture",
+            "voie": 1,
+            "x": 250
+          }
+        ],
+        "bau": true
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 9.8, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "1° lorsque la voie publique comprend une chaussée composée de deux bandes de circulation, les conducteurs qui circulent sur la bande de gauche serrent à gauche et les conducteurs qui circulent sur la bande de droite serrent à droite de manière à créer entre eux un couloir de secours"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-couloir-2",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-995002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "couloir-3-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration, une file se forme sur une autoroute à trois bandes. A est sur la bande du MILIEU. Où doit-il se placer ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le plus à droite de sa bande",
+          "isCorrect": true,
+          "explanation": "Sur toutes les bandes sauf celle de gauche, on serre à droite."
+        },
+        {
+          "id": "B",
+          "text": "Le plus à gauche de sa bande",
+          "isCorrect": false,
+          "explanation": "Non : seule la bande de gauche serre à gauche."
+        },
+        {
+          "id": "C",
+          "text": "Il change de bande pour laisser la place",
+          "isCorrect": false,
+          "explanation": "Non : il reste sur sa bande et serre à droite."
+        }
+      ],
+      "explanation": "Avec plus de deux bandes, ceux de la bande de gauche serrent à gauche et tous les autres serrent à droite : le couloir se forme à côté de la bande de gauche (article 9.8, 2°).",
+      "tip": "Trois bandes : le couloir est à côté de la bande de gauche.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Autoroute à trois bandes, circulation à l’arrêt. A est sur la bande du milieu ; B sur la bande de gauche ; C sur la bande de droite.",
+        "voiesD": 3,
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 1,
+            "x": 150
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "voie": 2,
+            "x": 150
+          },
+          {
+            "id": "C",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 150
+          }
+        ],
+        "bau": true
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 9.8, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "2° lorsque la voie publique comprend une chaussée composée de plus de deux bandes de circulation, les conducteurs qui circulent sur la bande de gauche serrent à gauche et ceux qui circulent sur les autres bandes serrent à droite, de manière à créer un couloir de secours à côté de la bande de gauche."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-couloir-3",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-995003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "bau-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration, A est coincé dans un embouteillage ; sa sortie est à 500 m. Peut-il rouler sur la bande d’arrêt d’urgence pour l’atteindre ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "Seuls les véhicules prioritaires en mission, les services requis et les dépanneuses peuvent y circuler."
+        },
+        {
+          "id": "B",
+          "text": "Oui, s’il roule lentement",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, avec ses feux de détresse",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        }
+      ],
+      "explanation": "Il est interdit de circuler sur la bande d’arrêt d’urgence, sauf pour les véhicules prioritaires en mission urgente, les services requis et les dépanneuses qui se rendent sur un incident (article 9.7).",
+      "tip": "Bande d’arrêt d’urgence : pas pour remonter un bouchon.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Autoroute à deux bandes avec bande d’arrêt d’urgence libre, circulation à l’arrêt. A est sur la bande de droite.",
+        "voiesD": 2,
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 110
+          },
+          {
+            "id": "B",
+            "genre": "camion",
+            "voie": 0,
+            "x": 240
+          },
+          {
+            "id": "C",
+            "genre": "voiture",
+            "voie": 1,
+            "x": 150
+          }
+        ],
+        "bau": true
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 9.7",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit de circuler sur la bande d'arrêt d'urgence sauf : 1° pour les véhicules prioritaires qui accomplissent une mission urgente; 2° pour les personnes ou les services requis […] 3° pour les dépanneuses […]"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-bau",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-995004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "camion-gauche-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration (autoroute à trois bandes), le camion B (plus de 3,5 tonnes) roule sur la bande de gauche. Est-ce permis ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "Sur une autoroute à trois bandes ou plus, la bande de gauche lui est interdite."
+        },
+        {
+          "id": "B",
+          "text": "Oui, pour dépasser",
+          "isCorrect": false,
+          "explanation": "Non : même pour dépasser, elle lui est interdite."
+        },
+        {
+          "id": "C",
+          "text": "Oui, s’il roule à 90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : la vitesse ne change rien."
+        }
+      ],
+      "explanation": "Sur une autoroute à trois bandes ou plus dans un sens, les autobus, autocars et véhicules de plus de 3,5 t n’utilisent que les deux bandes de droite (article 21.3).",
+      "tip": "Plus de 3,5 t : jamais tout à gauche (3 bandes et plus).",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Autoroute à trois bandes. Le camion B roule sur la bande de gauche ; la voiture A sur la bande du milieu.",
+        "voiesD": 3,
+        "vehicules": [
+          {
+            "id": "B",
+            "genre": "camion",
+            "voie": 2,
+            "x": 200,
+            "vers": "tout-droit"
+          },
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 1,
+            "x": 90
+          }
+        ],
+        "bau": true
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 21.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque la chaussée d'une autoroute comporte trois bandes de circulation ou plus dans la direction suivie, les autobus, les autocars et les autres véhicules et trains de véhicules dont la masse maximale autorisée dépasse 3,5 tonnes ne peuvent emprunter une autre bande qu'une des deux bandes situées du côté droit de la chaussée"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-camion-gauche",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-995005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "camion-milieu-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration (autoroute à trois bandes), le camion B (plus de 3,5 tonnes) dépasse un autre camion en utilisant la bande du milieu. Est-ce permis ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui",
+          "isCorrect": true,
+          "explanation": "La bande du milieu fait partie des bandes permises."
+        },
+        {
+          "id": "B",
+          "text": "Non, il doit rester sur la bande de droite",
+          "isCorrect": false,
+          "explanation": "Non : la bande du milieu lui est permise."
+        },
+        {
+          "id": "C",
+          "text": "Non, les camions ne dépassent jamais sur autoroute",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas ce que prévoit le texte."
+        }
+      ],
+      "explanation": "Sur une autoroute à trois bandes, les véhicules de plus de 3,5 t peuvent utiliser les deux bandes de droite, donc la bande du milieu (article 21.3).",
+      "tip": "Plus de 3,5 t : bande du milieu possible.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Autoroute à trois bandes. Le camion B roule sur la bande du milieu et dépasse le camion C, sur la bande de droite.",
+        "voiesD": 3,
+        "vehicules": [
+          {
+            "id": "B",
+            "genre": "camion",
+            "voie": 1,
+            "x": 150,
+            "vers": "tout-droit"
+          },
+          {
+            "id": "C",
+            "genre": "camion",
+            "voie": 0,
+            "x": 260
+          }
+        ],
+        "bau": true
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 21.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "les autobus, les autocars et les autres véhicules et trains de véhicules dont la masse maximale autorisée dépasse 3,5 tonnes ne peuvent emprunter une autre bande qu'une des deux bandes situées du côté droit de la chaussée"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-camion-milieu",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-995006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "juxta-discontinue-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration, une ligne continue et une ligne discontinue sont côte à côte ; la ligne DISCONTINUE est du côté de A. La voie est libre en face. A peut-il franchir ces lignes pour dépasser le camion B ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui, s’il respecte les conditions du dépassement",
+          "isCorrect": true,
+          "explanation": "On ne tient compte que de la ligne de son côté : ici, la discontinue."
+        },
+        {
+          "id": "B",
+          "text": "Non, à cause de la ligne continue",
+          "isCorrect": false,
+          "explanation": "Non : la ligne continue est du côté des conducteurs d’en face."
+        },
+        {
+          "id": "C",
+          "text": "Oui, mais seulement en klaxonnant",
+          "isCorrect": false,
+          "explanation": "Non : le klaxon n’a rien à voir."
+        }
+      ],
+      "explanation": "Quand une ligne continue et une ligne discontinue sont côte à côte, chacun ne tient compte que de la ligne de son côté (article 72.4).",
+      "tip": "Lignes doubles : je lis celle de mon côté.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Route à deux sens. Au milieu, une ligne continue et une ligne discontinue côte à côte ; la ligne discontinue est du côté de A. A suit le camion B ; personne en face.",
+        "voiesD": 1,
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 80,
+            "vers": "gauche"
+          },
+          {
+            "id": "B",
+            "genre": "camion",
+            "voie": 0,
+            "x": 230
+          }
+        ],
+        "voiesG": 1,
+        "ligneCentrale": "juxtaposee-discontinue-de-mon-cote"
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 72.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsqu'une ligne continue et une ligne discontinue sont juxtaposées, le conducteur ne doit tenir compte que de la ligne qui se trouve de son côté."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-juxta-discontinue",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-995007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "juxta-continue-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration, une ligne continue et une ligne discontinue sont côte à côte ; la ligne CONTINUE est du côté de A. A peut-il franchir ces lignes pour dépasser le camion B ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "La ligne de son côté est continue : il ne peut pas la franchir."
+        },
+        {
+          "id": "B",
+          "text": "Oui, car l’autre ligne est discontinue",
+          "isCorrect": false,
+          "explanation": "Non : la ligne discontinue est pour ceux d’en face."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si le camion roule lentement",
+          "isCorrect": false,
+          "explanation": "Non : la ligne de son côté est continue."
+        }
+      ],
+      "explanation": "Quand une ligne continue et une ligne discontinue sont côte à côte, chacun ne tient compte que de la ligne de son côté : ici, la continue interdit de franchir (article 72.4).",
+      "tip": "Continue de mon côté : je reste derrière.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Route à deux sens. Au milieu, une ligne continue et une ligne discontinue côte à côte ; la ligne continue est du côté de A. A suit le camion B.",
+        "voiesD": 1,
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 80
+          },
+          {
+            "id": "B",
+            "genre": "camion",
+            "voie": 0,
+            "x": 230
+          }
+        ],
+        "voiesG": 1,
+        "ligneCentrale": "juxtaposee-continue-de-mon-cote"
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 72.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsqu'une ligne continue et une ligne discontinue sont juxtaposées, le conducteur ne doit tenir compte que de la ligne qui se trouve de son côté."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-juxta-continue",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-995008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "depasser-droite-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration, B a mis son clignotant à gauche et s’est porté vers le milieu de la route pour tourner à gauche. Par quel côté A le dépasse-t-il ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Par la droite",
+          "isCorrect": true,
+          "explanation": "B a indiqué qu’il tourne à gauche et s’est porté à gauche : on le dépasse par la droite."
+        },
+        {
+          "id": "B",
+          "text": "Par la gauche",
+          "isCorrect": false,
+          "explanation": "Non : dans ce cas, on dépasse par la droite."
+        },
+        {
+          "id": "C",
+          "text": "Il est interdit de le dépasser",
+          "isCorrect": false,
+          "explanation": "Non : le texte prévoit le dépassement par la droite."
+        }
+      ],
+      "explanation": "On dépasse par la gauche, sauf si l’autre a indiqué qu’il tourne à gauche (ou se range à gauche) et s’est porté à gauche : on le dépasse alors par la droite (article 16.3).",
+      "tip": "Il tourne à gauche ? Je passe à sa droite.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Route à deux sens. B, clignotant gauche allumé, s’est porté vers la ligne du milieu pour tourner à gauche. A arrive derrière B.",
+        "voiesD": 1,
+        "vehicules": [
+          {
+            "id": "B",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 230,
+            "decale": "gauche",
+            "clignotant": "gauche",
+            "vers": "gauche"
+          },
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 90,
+            "decale": "droite"
+          }
+        ],
+        "voiesG": 1
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 16.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le dépassement s'effectue à gauche. Toutefois, le dépassement se fait à droite lorsque le conducteur à dépasser a indiqué son intention de tourner à gauche ou de ranger son véhicule sur le côté gauche de la voie publique est s'est porté à gauche en vue d'effectuer ce mouvement."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-depasser-droite",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-POSIT-995009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "tirette-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration, la circulation est fortement ralentie et la bande de A se termine plus loin. Où A peut-il s’intercaler sur l’autre bande ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seulement juste devant le rétrécissement",
+          "isCorrect": true,
+          "explanation": "C’est le principe de la tirette."
+        },
+        {
+          "id": "B",
+          "text": "Le plus tôt possible, dès maintenant",
+          "isCorrect": false,
+          "explanation": "Non : on s’intercale seulement juste devant le rétrécissement."
+        },
+        {
+          "id": "C",
+          "text": "Nulle part : il doit attendre que la bande de gauche soit vide",
+          "isCorrect": false,
+          "explanation": "Non : les conducteurs de la bande libre le laissent passer tour à tour."
+        }
+      ],
+      "explanation": "Quand la circulation est fortement ralentie, on reste sur la bande qui se termine et on s’intercale seulement juste devant le rétrécissement ; ceux de la bande libre laissent passer tour à tour (article 12bis).",
+      "tip": "Tirette : jusqu’au bout, puis un sur deux.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Route à deux bandes dans le même sens, circulation très lente. La bande de droite, celle de A, se termine plus loin (rétrécissement). B roule sur la bande de gauche.",
+        "voiesD": 2,
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 110,
+            "vers": "tout-droit"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "voie": 1,
+            "x": 160
+          },
+          {
+            "id": "C",
+            "genre": "voiture",
+            "voie": 1,
+            "x": 60
+          }
+        ],
+        "finVoie": true
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12bis",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les conducteurs qui, lorsque la circulation est fortement ralentie, circulent sur une bande de circulation qui prend fin ou sur laquelle la circulation est interrompue, peuvent s'intercaler sur la bande libre adjacente seulement juste devant le rétrécissement."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-tirette",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-TRANSP-995010",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "transports-en-commun",
+      "subchapter": null,
+      "topic": "bus-depart-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration, en agglomération, le bus B met son clignotant gauche pour quitter son arrêt. A arrive derrière lui. Que doit faire A ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ralentir et, au besoin, s’arrêter pour laisser partir le bus",
+          "isCorrect": true,
+          "explanation": "En agglomération, on laisse le bus quitter son arrêt."
+        },
+        {
+          "id": "B",
+          "text": "Accélérer pour passer avant le bus",
+          "isCorrect": false,
+          "explanation": "Non : il faut laisser partir le bus."
+        },
+        {
+          "id": "C",
+          "text": "Klaxonner pour que le bus attende",
+          "isCorrect": false,
+          "explanation": "Non : il faut laisser partir le bus."
+        }
+      ],
+      "explanation": "En agglomération, celui qui suit la même direction qu’un autobus doit le laisser quitter son arrêt quand il a mis son clignotant, en ralentissant et en s’arrêtant au besoin (article 39).",
+      "tip": "Bus qui clignote en ville : je le laisse partir.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Rue en agglomération, à deux sens. Le bus B est à son arrêt, clignotant gauche allumé. A arrive derrière dans la même direction.",
+        "voiesD": 1,
+        "vehicules": [
+          {
+            "id": "B",
+            "genre": "bus",
+            "voie": 0,
+            "x": 170,
+            "clignotant": "gauche"
+          },
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 50
+          }
+        ],
+        "voiesG": 1,
+        "trottoirs": true,
+        "arretBus": 245
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 39",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Dans les agglomérations, tout conducteur qui suit la même direction qu'un autobus ou un trolleybus, doit permettre au conducteur de cet autobus ou de ce trolleybus de quitter son point d'arrêt lorsqu'il a indiqué, au moyen des feux indicateurs de direction, son intention de remettre son véhicule en mouvement. A cette fin, il doit ralentir et, au besoin, s'arrêter."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-bus-depart",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-995011",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "stationnement-passage-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration, A est garé à 3 mètres avant un passage pour piétons. Est-il correctement stationné ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : il faut au moins 5 mètres avant le passage",
+          "isCorrect": true,
+          "explanation": "L’arrêt et le stationnement sont interdits à moins de 5 m avant un passage pour piétons."
+        },
+        {
+          "id": "B",
+          "text": "Oui, puisqu’il n’est pas sur le passage",
+          "isCorrect": false,
+          "explanation": "Non : l’interdiction vaut aussi à moins de 5 m avant."
+        },
+        {
+          "id": "C",
+          "text": "Oui, s’il reste moins de 10 minutes",
+          "isCorrect": false,
+          "explanation": "Non : même l’arrêt y est interdit."
+        }
+      ],
+      "explanation": "L’arrêt et le stationnement sont interdits sur les passages pour piétons ou pour cyclistes, et à moins de 5 m avant ces passages (article 24, 4°).",
+      "tip": "Passage piétons : 5 m libres avant.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Rue à deux sens. A est stationné le long du trottoir, à 3 mètres avant un passage pour piétons.",
+        "voiesD": 1,
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 205,
+            "decale": "droite"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "voie": -1,
+            "x": 100,
+            "vers": "tout-droit"
+          }
+        ],
+        "voiesG": 1,
+        "trottoirs": true,
+        "passagePietons": 300,
+        "cote": {
+          "de": 232,
+          "a": 300,
+          "texte": "3 m"
+        }
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 24, 4°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit de mettre un véhicule à l'arrêt ou en stationnement […] 4° sur les passages pour piétons, sur les passages pour cyclistes et conducteurs de cyclomoteurs à deux roues et sur la chaussée à moins de 5 mètres en deçà de ces passages"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-stationnement-passage",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-995012",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "sens-unique-gauche-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration, la rue est à sens unique. A est garé du côté gauche. Est-ce permis ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui : sur une chaussée à sens unique, on peut se ranger d’un côté ou de l’autre",
+          "isCorrect": true,
+          "explanation": "C’est l’exception prévue pour les chaussées à sens unique."
+        },
+        {
+          "id": "B",
+          "text": "Non : on se range toujours à droite",
+          "isCorrect": false,
+          "explanation": "Non : sur une chaussée à sens unique, les deux côtés sont permis."
+        },
+        {
+          "id": "C",
+          "text": "Seulement la nuit",
+          "isCorrect": false,
+          "explanation": "Non : cela ne dépend pas de l’heure."
+        }
+      ],
+      "explanation": "On se range à droite, sauf sur une chaussée à sens unique, où l’on peut se ranger d’un côté ou de l’autre (article 23.1, 1°).",
+      "tip": "Sens unique : gauche ou droite.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Rue à sens unique (une seule bande, de gauche à droite), avec trottoirs. A est stationné le long du trottoir de gauche (en haut de l’image). B circule.",
+        "voiesD": 1,
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 250,
+            "decale": "gauche"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 80,
+            "vers": "tout-droit",
+            "decale": "droite"
+          }
+        ],
+        "trottoirs": true
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 23.1, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout véhicule à l'arrêt ou en stationnement doit être rangé : 1° A droite par rapport au sens de sa marche. Toutefois, si la chaussée est à sens unique, il peut être rangé de l'un ou de l'autre côté."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-sens-unique-gauche",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
