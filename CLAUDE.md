@@ -21,3 +21,7 @@
   Aucune mission réservée (loi du 17 mars 2019) : les outils fiscaux/sociaux restent hors ligne
   jusqu’à validation par son expert ITAA et son juriste. Le cahier des charges des outils reste hors du dépôt.
   Pilote en français ; NL/EN après validation du pilote. Pas de mascotte pour l’instant.
+- Permis de conduire – Théorie : voir `_source/permis/LISEZMOI.md`. Aucune question publiée sans validation humaine
+  et source officielle ; ne jamais inventer de règle de circulation. Progression gardée sur l’appareil (accord de la fondatrice
+  du 02/12/2026). Ne jamais afficher le nom ni le rôle du validateur : seulement « exercices préparatoires,
+  à vérifier avec une personne agréée ». Le cahier des charges Permis reste hors du dépôt.

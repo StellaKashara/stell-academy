@@ -1,0 +1,242 @@
+{
+  "_commentaire": "Référentiel de la rubrique « Permis de conduire – Théorie ». Classification interne, non officielle (cahier des charges D1). Statut de la rubrique : brouillon | revue (aperçu privé seulement) | test | publie.",
+  "version": "1.0.0",
+  "rubrique": {
+    "statut": "test",
+    "statuts_publies": [
+      "test",
+      "publie"
+    ],
+    "statuts_apercu": [
+      "revue"
+    ]
+  },
+  "pays": [
+    {
+      "code": "BE",
+      "nom": "Belgique",
+      "actif": true
+    }
+  ],
+  "regions": [
+    {
+      "code": "BRU",
+      "nom": "Bruxelles",
+      "pays": "BE"
+    },
+    {
+      "code": "WAL",
+      "nom": "Wallonie",
+      "pays": "BE"
+    },
+    {
+      "code": "VLG",
+      "nom": "Flandre",
+      "pays": "BE"
+    }
+  ],
+  "categories": [
+    {
+      "code": "B",
+      "nom": "Voiture (catégorie B)",
+      "active": true
+    },
+    {
+      "code": "AM",
+      "active": false
+    },
+    {
+      "code": "A1",
+      "active": false
+    },
+    {
+      "code": "A2",
+      "active": false
+    },
+    {
+      "code": "A",
+      "active": false
+    },
+    {
+      "code": "BE",
+      "active": false
+    },
+    {
+      "code": "C1",
+      "active": false
+    },
+    {
+      "code": "C",
+      "active": false
+    },
+    {
+      "code": "D1",
+      "active": false
+    },
+    {
+      "code": "D",
+      "active": false
+    },
+    {
+      "code": "G",
+      "active": false
+    }
+  ],
+  "langues": [
+    {
+      "code": "fr-BE",
+      "nom": "Français",
+      "active": true
+    },
+    {
+      "code": "nl-BE",
+      "nom": "Nederlands",
+      "active": false,
+      "note": "Activée après traduction validée par un humain (C2.5)."
+    }
+  ],
+  "objectif_total_questions": 1000,
+  "chapitres": [
+    {
+      "numero": 1,
+      "slug": "bases",
+      "titre": "Bases du code",
+      "contenu": "Définitions, vocabulaire, principes",
+      "objectif_questions": 25
+    },
+    {
+      "numero": 2,
+      "slug": "signalisation",
+      "titre": "Signalisation",
+      "contenu": "Panneaux, catégories, significations",
+      "objectif_questions": 100
+    },
+    {
+      "numero": 3,
+      "slug": "feux",
+      "titre": "Feux de circulation",
+      "contenu": "Feux et agents qualifiés",
+      "objectif_questions": 40
+    },
+    {
+      "numero": 4,
+      "slug": "marquages",
+      "titre": "Marquages",
+      "contenu": "Lignes, flèches, inscriptions",
+      "objectif_questions": 40
+    },
+    {
+      "numero": 5,
+      "slug": "priorites",
+      "titre": "Priorités",
+      "contenu": "Priorité de droite, intersections, exceptions",
+      "objectif_questions": 100
+    },
+    {
+      "numero": 6,
+      "slug": "vitesse",
+      "titre": "Vitesse",
+      "contenu": "Limites générales, régionales, particulières",
+      "objectif_questions": 75
+    },
+    {
+      "numero": 7,
+      "slug": "position",
+      "titre": "Position sur la chaussée",
+      "contenu": "Bandes et changements de direction",
+      "objectif_questions": 40
+    },
+    {
+      "numero": 8,
+      "slug": "croisements-depassements",
+      "titre": "Croisements et dépassements",
+      "contenu": "Conditions, interdictions, précautions",
+      "objectif_questions": 60
+    },
+    {
+      "numero": 9,
+      "slug": "arret-stationnement",
+      "titre": "Arrêt et stationnement",
+      "contenu": "Autorisations, interdictions, distances",
+      "objectif_questions": 70
+    },
+    {
+      "numero": 10,
+      "slug": "manoeuvres",
+      "titre": "Manœuvres",
+      "contenu": "Marche arrière, demi-tour, insertion",
+      "objectif_questions": 40
+    },
+    {
+      "numero": 11,
+      "slug": "autoroutes",
+      "titre": "Autoroutes et routes pour automobiles",
+      "contenu": "Accès, sorties, règles particulières",
+      "objectif_questions": 50
+    },
+    {
+      "numero": 12,
+      "slug": "usagers-vulnerables",
+      "titre": "Usagers vulnérables",
+      "contenu": "Piétons, cyclistes, enfants, mobilité réduite",
+      "objectif_questions": 50
+    },
+    {
+      "numero": 13,
+      "slug": "transports-en-commun",
+      "titre": "Transports en commun",
+      "contenu": "Trams, bus, passages à niveau",
+      "objectif_questions": 30
+    },
+    {
+      "numero": 14,
+      "slug": "distances",
+      "titre": "Distances de sécurité",
+      "contenu": "Réaction, freinage, arrêt",
+      "objectif_questions": 50
+    },
+    {
+      "numero": 15,
+      "slug": "conditions-difficiles",
+      "titre": "Conditions difficiles",
+      "contenu": "Pluie, brouillard, neige, nuit",
+      "objectif_questions": 40
+    },
+    {
+      "numero": 16,
+      "slug": "comportement",
+      "titre": "Comportement",
+      "contenu": "Alcool, drogues, fatigue, distractions",
+      "objectif_questions": 50
+    },
+    {
+      "numero": 17,
+      "slug": "vehicule",
+      "titre": "Véhicule et équipements",
+      "contenu": "Pneus, éclairage, entretien, sécurité",
+      "objectif_questions": 40
+    },
+    {
+      "numero": 18,
+      "slug": "documents",
+      "titre": "Documents et obligations",
+      "contenu": "Permis, assurance, immatriculation, contrôle",
+      "objectif_questions": 35
+    },
+    {
+      "numero": 19,
+      "slug": "accidents",
+      "titre": "Accidents et urgences",
+      "contenu": "Comportements et obligations",
+      "objectif_questions": 35
+    },
+    {
+      "numero": 20,
+      "slug": "conduite-responsable",
+      "titre": "Conduite responsable",
+      "contenu": "Écoconduite, anticipation, prévention",
+      "objectif_questions": 30
+    }
+  ],
+  "_validateur": "Le site ne présente ni le nom ni le rôle du validateur. Il affiche seulement que ce sont des exercices préparatoires à vérifier avec une personne agréée (décision de la fondatrice, 02/12/2026)."
+}

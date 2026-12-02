@@ -1,0 +1,109 @@
+chemin: permis/entrainement/
+titre: S’entraîner — Permis de conduire – Théorie — Stell’ A-cademy
+description: Séries d’exercices corrigés pour la théorie du permis B en Belgique : par chapitre, au hasard, express ou erreurs à revoir.
+menu: permis
+rubrique: permis
+---
+<section class="sombre hero hero--page" aria-labelledby="titre-entrainement">
+  <div class="conteneur">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="{{racine}}">Accueil</a></li>
+        <li><a href="{{racine}}permis/">Permis de conduire – Théorie</a></li>
+        <li aria-current="page">S’entraîner</li>
+      </ol>
+    </nav>
+    <div class="hero__grille hero__grille--bas">
+      <div class="hero__texte">
+        <p class="surtitre">Permis de conduire – Théorie</p>
+        <h1 id="titre-entrainement" class="grand">S’entraîner<em>.</em></h1>
+      </div>
+      <div class="empile">
+        <p class="chapeau">Une question à la fois, une correction expliquée pour chaque réponse. Tes erreurs reviennent ensuite au bon moment pour être retenues durablement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc outil-bloc" aria-label="Entraînement">
+  <div class="conteneur">
+    <noscript><p class="avertissement">L’entraînement a besoin de JavaScript.</p></noscript>
+    <p class="avertissement" role="note"><strong>Exercices préparatoires.</strong> Ces contenus t’aident à te préparer : vérifie-les toujours avec une personne agréée (auto-école ou formateur agréé). Ils ne remplacent pas l’examen officiel ni les formations obligatoires.</p>
+    <p class="avertissement" id="bandeau-demo" hidden><strong>Aperçu privé — démonstration.</strong> Les questions ci-dessous sont fictives : elles servent uniquement à tester le fonctionnement. Elles ne contiennent aucune règle de circulation et ne seront jamais publiées.</p>
+
+    <form class="outil__saisie" id="reglages" novalidate aria-labelledby="titre-reglages">
+      <h2 id="titre-reglages" class="outil__titre">Ta série</h2>
+      <fieldset class="segment">
+        <legend>Région</legend>
+        <span id="regions"></span>
+      </fieldset>
+      <fieldset class="segment">
+        <legend>Type de série</legend>
+        <label><input type="radio" name="mode" value="aleatoire" checked><span>Au hasard</span></label>
+        <label><input type="radio" name="mode" value="chapitre"><span>Par chapitre</span></label>
+        <label><input type="radio" name="mode" value="difficulte"><span>Par difficulté</span></label>
+        <label><input type="radio" name="mode" value="adaptatif"><span>Sur mesure</span></label>
+        <label><input type="radio" name="mode" value="erreurs"><span>Mes erreurs à revoir</span></label>
+      </fieldset>
+      <div class="champs-duo">
+        <label class="champ" data-si="chapitre" hidden>Chapitre <select name="chapitre" id="chapitre"></select></label>
+        <label class="champ" data-si="difficulte" hidden>Difficulté
+          <select name="difficulte"><option value="1">1 · Découverte</option><option value="2">2 · Compréhension</option><option value="3">3 · Application</option><option value="4">4 · Avancé</option><option value="5">5 · Expert</option></select></label>
+        <label class="champ">Nombre de questions
+          <select name="nombre"><option>5</option><option selected>10</option><option>20</option><option>30</option><option>50</option><option>100</option></select></label>
+      </div>
+      <fieldset class="segment">
+        <legend>Correction</legend>
+        <label><input type="radio" name="correction" value="immediate" checked><span>Après chaque question</span></label>
+        <label><input type="radio" name="correction" value="finale"><span>À la fin</span></label>
+      </fieldset>
+      <label class="case"><input type="checkbox" name="chrono"> Afficher un chronomètre (facultatif)</label>
+      <p class="note" id="info-reglages" role="status"></p>
+      <p class="zone-erreurs" id="err-reglages" hidden></p>
+      <div class="actions"><button type="button" class="bouton bouton--plein" id="commencer">Commencer</button></div>
+    </form>
+
+    <section class="outil__saisie permis-quiz" id="quiz" hidden aria-labelledby="titre-question">
+      <div class="permis-quiz__tete">
+        <p class="note" id="progression"></p>
+        <p class="note" id="chrono" hidden></p>
+      </div>
+      <div class="permis-barre" aria-hidden="true"><span id="barre"></span></div>
+      <h2 class="visuellement-cache" id="titre-question" tabindex="-1">Question</h2>
+      <p class="note" id="meta"></p>
+      <p class="permis-quiz__enonce" id="question"></p>
+      <div id="reponse"></div>
+      <div class="actions">
+        <button type="button" class="bouton bouton--plein" id="valider">Valider</button>
+        <button type="button" class="bouton bouton--plein" id="suivante" hidden>Question suivante</button>
+        <button type="button" class="bouton bouton--trait" id="passer">Passer</button>
+        <button type="button" class="bouton bouton--trait" id="pause" aria-pressed="false">Pause</button>
+        <button type="button" class="bouton-lien" id="favori" aria-pressed="false">☆ Ajouter aux favoris</button>
+        <button type="button" class="bouton-lien" id="arreter">Terminer la série</button>
+      </div>
+      <p class="note" id="pause-info" hidden role="status">Série en pause : le temps ne compte pas. Appuie sur « Reprendre » pour continuer.</p>
+      <div id="retour" role="status" aria-live="polite"></div>
+      <p class="note">Raccourcis clavier : touches 1 à 9 pour choisir, Entrée pour valider ou passer à la suite.</p>
+    </section>
+
+    <section class="outil__resultats" id="resultats" hidden aria-labelledby="titre-resultats">
+      <div class="impression-entete" aria-hidden="true">
+        <p class="impression-entete__nom">Stell’&nbsp;A-cademy · Permis de conduire – Théorie</p>
+        <p data-impression-date></p>
+      </div>
+      <h2 id="titre-resultats" class="outil__titre" tabindex="-1">Tes résultats</h2>
+      <div id="res"></div>
+      <p class="avertissement" role="note"><strong>Entraînement pédagogique.</strong> Ce score n’est pas un résultat d’examen officiel et ne garantit pas la réussite.</p>
+      <div class="actions sans-impression">
+        <button type="button" class="bouton bouton--plein" id="refaire">Nouvelle série</button>
+        <button type="button" class="bouton bouton--trait" id="revoir" hidden>Revoir mes erreurs</button>
+        <button type="button" class="bouton bouton--trait" id="pdf">Télécharger le PDF</button>
+        <button type="button" class="bouton bouton--trait" id="imprimer">Imprimer</button>
+      </div>
+      <p class="note sans-impression">Sur iPad ou iPhone, le menu « Partager » s’ouvre : choisis « Enregistrer dans Fichiers ».</p>
+    </section>
+  </div>
+</section>
+
+{{permis-donnees}}
+<script type="module" src="{{racine}}assets/permis/entrainement.js"></script>

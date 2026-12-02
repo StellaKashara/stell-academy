@@ -1,0 +1,130 @@
+{
+  "_commentaire": "Profils d'examen théorique par région (cahier des charges G2). Valeurs de RÉFÉRENCE À RECONFIRMER : tant que « verifie » est false, le mode strict reste désactivé et les examens blancs sont présentés comme des entraînements non officiels. Chaque profil vérifié doit indiquer ses sources exactes, la date et la personne qui a vérifié.",
+  "profils": [
+    {
+      "id": "BRU-B-reference",
+      "region": "BRU",
+      "categorie": "B",
+      "version": 1,
+      "verifie": false,
+      "verification": null,
+      "sources": [],
+      "nombre_questions": 50,
+      "seuil_reussite": 41,
+      "penalite_ordinaire": 1,
+      "penalite_aggravee": 5,
+      "penalite_omission": null,
+      "secondes_reflexion": 15,
+      "duree_indicative_minutes": 30,
+      "score_plancher": null,
+      "a_verifier": [
+        "penalite_omission",
+        "cas aggravés",
+        "arrêt anticipé",
+        "formats",
+        "lecture",
+        "retour arrière",
+        "pause",
+        "aménagements",
+        "score plancher",
+        "durée"
+      ],
+      "constats": [
+        {
+          "source": null,
+          "consulteLe": "2026-12-02",
+          "extraits": [],
+          "reste_a_verifier": [
+            "aucune source officielle bruxelloise lue pour l’instant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "WAL-B-reference",
+      "region": "WAL",
+      "categorie": "B",
+      "version": 1,
+      "verifie": false,
+      "verification": null,
+      "sources": [],
+      "nombre_questions": 50,
+      "seuil_reussite": 41,
+      "penalite_ordinaire": 1,
+      "penalite_aggravee": 5,
+      "penalite_omission": null,
+      "secondes_reflexion": 15,
+      "duree_indicative_minutes": 30,
+      "score_plancher": null,
+      "a_verifier": [
+        "penalite_omission",
+        "cas aggravés",
+        "arrêt anticipé",
+        "formats",
+        "lecture",
+        "retour arrière",
+        "pause",
+        "aménagements",
+        "score plancher",
+        "durée"
+      ],
+      "constats": [
+        {
+          "source": "https://www.autosecurite.be/fr/permis-de-conduire/permis/categorie-b/",
+          "consulteLe": "2026-12-02",
+          "extraits": [
+            "L’examen comporte 50 questions à choix multiple. Pour réussir, vous devez obtenir un minimum de 41 points sur 50.",
+            "Chaque réponse erronée vous fait perdre 1 point, sauf pour les questions sur les infractions du 3e (ne pas respecter le signal sens interdit) et du 4e degré (faire demi-tour sur l’autoroute) ou le dépassement de la vitesse maximale autorisée, qui vous font perdre 5 points. Par conséquent, deux fautes graves entrainent l’arrêt et l’échec de l’examen.",
+            "Lorsque vous ne pouvez plus obtenir un score de 38/50, l’examen est arrêté prématurément."
+          ],
+          "reste_a_verifier": [
+            "omissions",
+            "temps par question",
+            "durée totale",
+            "écart entre l’arrêt anticipé (38/50) et le seuil de réussite (41/50)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "VLG-B-reference",
+      "region": "VLG",
+      "categorie": "B",
+      "version": 1,
+      "verifie": false,
+      "verification": null,
+      "sources": [],
+      "nombre_questions": 50,
+      "seuil_reussite": 41,
+      "penalite_ordinaire": 1,
+      "penalite_aggravee": 5,
+      "penalite_omission": 1,
+      "_note_omission": "Information institutionnelle rapportée dans le cahier des charges (G2), non vérifiée ici.",
+      "secondes_reflexion": 15,
+      "duree_indicative_minutes": 30,
+      "score_plancher": null,
+      "a_verifier": [
+        "penalite_omission",
+        "cas aggravés",
+        "arrêt anticipé",
+        "formats",
+        "lecture",
+        "retour arrière",
+        "pause",
+        "aménagements",
+        "score plancher",
+        "durée"
+      ],
+      "constats": [
+        {
+          "source": "https://www.gocavlaanderen.be/detail-page/categorie-b",
+          "consulteLe": "2026-12-02",
+          "extraits": [],
+          "reste_a_verifier": [
+            "nombre de questions, seuil, pénalités, omissions et temps : détaillés dans la brochure PDF de GOCA Vlaanderen, non lue"
+          ]
+        }
+      ]
+    }
+  ]
+}

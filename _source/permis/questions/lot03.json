@@ -1,0 +1,1737 @@
+{
+  "_commentaire": "lot 03. Rédigés à partir de l'AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), lu le 02-12-2026. Applicables dans les 3 régions à partir du 1er juin 2027 (art. 86). Validées par la fondatrice le 02-12-2026 (préproduction, version de test) ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-BASES-300001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "cvp-definition-carrefour",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, le lieu où une entrée rejoint la voie principale d’une autoroute est-il un carrefour ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui, il est considéré comme un carrefour",
+          "isCorrect": true,
+          "explanation": "C’est précisé dans la définition du carrefour."
+        },
+        {
+          "id": "B",
+          "text": "Non, il n’y a pas de carrefour sur autoroute",
+          "isCorrect": false,
+          "explanation": "Non : le Code le considère expressément comme un carrefour."
+        },
+        {
+          "id": "C",
+          "text": "Seulement s’il y a des feux",
+          "isCorrect": false,
+          "explanation": "Non : les feux ne changent rien à la définition."
+        }
+      ],
+      "explanation": "Un carrefour est le lieu de rencontre de deux ou plusieurs voies publiques. Le lieu où une entrée rejoint la voie principale d’une autoroute est aussi considéré comme un carrefour.",
+      "tip": "Entrée d’autoroute = carrefour.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 2, I, 10",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Carrefour : le lieu de rencontre de deux ou plusieurs voies publiques. Le lieu où une entrée rejoint la voie principale d'une autoroute est considéré comme un carrefour."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-300002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "cvp-definition-bande-laterale",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Sur une chaussée à voie centrale, la bande latérale fait partie de la chaussée.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non : le Code précise que la bande latérale ne fait pas partie de la chaussée."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact : elle ne fait pas partie de la chaussée."
+        }
+      ],
+      "explanation": "La bande latérale est la bande située le long de la chaussée à voie centrale. Elle ne fait pas partie de la chaussée.",
+      "tip": "Bande latérale ≠ chaussée.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 2, I, 6",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Bande latérale : la bande située le long de la chaussée à voie centrale. La bande latérale ne fait pas partie de la chaussée."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-300003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "cvp-definition-trottoir",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Un trottoir doit-il obligatoirement être surélevé par rapport à la chaussée ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, il peut être en saillie ou non",
+          "isCorrect": true,
+          "explanation": "La définition dit « en saillie ou non par rapport à la chaussée »."
+        },
+        {
+          "id": "B",
+          "text": "Oui, sinon ce n’est pas un trottoir",
+          "isCorrect": false,
+          "explanation": "Non : un trottoir peut être au même niveau que la chaussée."
+        },
+        {
+          "id": "C",
+          "text": "Oui, d’au moins 10 cm",
+          "isCorrect": false,
+          "explanation": "Non : la définition dit « en saillie ou non par rapport à la chaussée »."
+        }
+      ],
+      "explanation": "Le trottoir est la partie de la voie publique, en saillie ou non, réservée aux piétons, revêtue de matériaux en dur et distincte des autres parties de la voie publique.",
+      "tip": "Trottoir : réservé aux piétons, surélevé ou non.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 2, I, 8",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Trottoir : la partie de la voie publique en saillie ou non par rapport à la chaussée, qui est réservée à la circulation des piétons, revêtue de matériaux en dur et distincte des autres parties de la voie publique."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-300004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "cvp-priorite-de-droite",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "À un carrefour sans signalisation ni agent, à qui devez-vous en principe céder la priorité ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À celui qui vient à ma droite",
+          "isCorrect": true,
+          "explanation": "C’est la règle générale de l’article 11, § 2."
+        },
+        {
+          "id": "B",
+          "text": "À celui qui vient à ma gauche",
+          "isCorrect": false,
+          "explanation": "Non : la règle générale vise celui qui vient de droite."
+        },
+        {
+          "id": "C",
+          "text": "À celui qui roule le plus vite",
+          "isCorrect": false,
+          "explanation": "Non : la vitesse ne donne aucune priorité."
+        }
+      ],
+      "explanation": "Tout conducteur doit céder la priorité à celui qui vient à sa droite, sauf exceptions (chemin de terre ou sentier, accès à une autoroute, accès à un rond-point, signaux…).",
+      "tip": "Sans panneau : la droite a la priorité.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit céder la priorité à celui qui vient à sa droite."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-300005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "cvp-priorite-rond-point",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Vous arrivez à un rond-point. Un conducteur y circule déjà. Qui a la priorité ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le conducteur qui circule dans le rond-point",
+          "isCorrect": true,
+          "explanation": "Le conducteur qui accède au rond-point doit céder la priorité à ceux qui y circulent."
+        },
+        {
+          "id": "B",
+          "text": "Moi, s’il vient de ma gauche",
+          "isCorrect": false,
+          "explanation": "Non : celui qui accède au rond-point cède la priorité à ceux qui y circulent."
+        },
+        {
+          "id": "C",
+          "text": "Celui qui roule le plus vite",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas un critère de priorité."
+        }
+      ],
+      "explanation": "Le conducteur qui accède à un rond-point doit céder la priorité aux conducteurs qui y circulent.",
+      "tip": "J’entre dans le rond-point → je cède.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 2, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "le conducteur qui accède à un rond-point doit céder la priorité aux conducteurs qui y circulent."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-300006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "cvp-priorite-acces-autoroute",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Vous accédez à la voie principale d’une autoroute. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Céder la priorité aux conducteurs qui y circulent",
+          "isCorrect": true,
+          "explanation": "C’est l’article 11, § 2, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Passer en premier, car je viens de droite",
+          "isCorrect": false,
+          "explanation": "Non : l’accès à l’autoroute est une exception à la priorité de droite."
+        },
+        {
+          "id": "C",
+          "text": "M’arrêter obligatoirement au bout de la bande d’accès",
+          "isCorrect": false,
+          "explanation": "Non : le Code impose de céder la priorité, pas de s’arrêter systématiquement."
+        }
+      ],
+      "explanation": "Le conducteur qui accède à la voie principale d’une autoroute doit céder la priorité aux conducteurs qui y circulent.",
+      "tip": "J’entre sur l’autoroute → je cède.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 2, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "le conducteur qui accède à la voie principale d'une autoroute doit céder la priorité aux conducteurs qui y circulent ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-300007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "cvp-priorite-chemin-de-terre",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Vous débouchez d’un sentier sur une route. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Céder la priorité aux usagers qui circulent sur cette route",
+          "isCorrect": true,
+          "explanation": "C’est l’article 11, § 2, 1°."
+        },
+        {
+          "id": "B",
+          "text": "Appliquer la priorité de droite",
+          "isCorrect": false,
+          "explanation": "Non : venant d’un chemin de terre ou d’un sentier, on cède la priorité."
+        },
+        {
+          "id": "C",
+          "text": "Rien de particulier",
+          "isCorrect": false,
+          "explanation": "Non : le Code impose de céder la priorité."
+        }
+      ],
+      "explanation": "Le conducteur qui débouche d’un chemin de terre ou d’un sentier sur une autre voie publique doit céder la priorité aux usagers qui y circulent.",
+      "tip": "Sentier ou chemin de terre → je cède.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 2, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "le conducteur qui débouche d'un chemin de terre ou d'un sentier sur une voie publique autre qu'un chemin de terre ou un sentier doit céder la priorité aux usagers qui y circulent ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-300008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "cvp-vehicule-prioritaire",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Une ambulance arrive avec ses feux bleus clignotants et son avertisseur sonore spécial. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dégager immédiatement le passage, céder la priorité et, au besoin, m’arrêter",
+          "isCorrect": true,
+          "explanation": "C’est l’article 11, § 3, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Continuer normalement si j’ai la priorité de droite",
+          "isCorrect": false,
+          "explanation": "Non : face à un véhicule prioritaire qui utilise ces signaux, on dégage le passage."
+        },
+        {
+          "id": "C",
+          "text": "Accélérer pour la précéder",
+          "isCorrect": false,
+          "explanation": "Non : il faut dégager le passage et céder la priorité."
+        }
+      ],
+      "explanation": "À l’approche d’un véhicule prioritaire qui utilise les feux bleus clignotants et l’avertisseur sonore spécial, tout usager doit immédiatement dégager le passage, céder la priorité et, au besoin, s’arrêter.",
+      "tip": "Bleu + sirène = je dégage.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 3, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "à l'approche d'un véhicule prioritaire qui fait usage des feux bleus clignotants et de l'avertisseur sonore spécial, tout usager doit immédiatement dégager le passage, céder la priorité et, au besoin, s'arrêter ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-TRANSP-300009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "transports-en-commun",
+      "subchapter": null,
+      "topic": "cvp-autobus-point-arret",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En agglomération, un autobus à l’arrêt met son clignotant pour repartir. Vous suivez la même direction. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je lui permets de quitter son point d’arrêt, en ralentissant et au besoin en m’arrêtant",
+          "isCorrect": true,
+          "explanation": "C’est l’article 11, § 3, 3°."
+        },
+        {
+          "id": "B",
+          "text": "Je passe, car l’autobus doit me céder la priorité",
+          "isCorrect": false,
+          "explanation": "Non : en agglomération, dans ce cas, c’est l’autobus qui peut repartir."
+        },
+        {
+          "id": "C",
+          "text": "Je klaxonne pour le prévenir",
+          "isCorrect": false,
+          "explanation": "Non : il faut le laisser repartir."
+        }
+      ],
+      "explanation": "Dans une agglomération, le conducteur qui suit la même direction qu’un autobus doit le laisser quitter son point d’arrêt quand il l’a indiqué à temps avec ses clignotants, en ralentissant et au besoin en s’arrêtant.",
+      "tip": "En ville, bus qui clignote pour repartir → je le laisse partir.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 3, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "dans une agglomération, tout conducteur qui suit la même direction qu'un autobus doit permettre au conducteur de cet autobus de quitter son point d'arrêt lorsqu'il a indiqué, suffisamment à temps, au moyen des feux indicateurs de direction, son intention de quitter son point d'arrêt, en ralentissant et, au besoin, en s'arrêtant."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-300010",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-pietons-passage",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Un piéton est sur le point de s’engager sur un passage pour piétons. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lui céder la priorité",
+          "isCorrect": true,
+          "explanation": "Le conducteur cède la priorité aux piétons engagés ou sur le point de s’engager sur le passage."
+        },
+        {
+          "id": "B",
+          "text": "Passer, car il n’est pas encore sur le passage",
+          "isCorrect": false,
+          "explanation": "Non : le Code vise aussi le piéton qui est sur le point de s’engager."
+        },
+        {
+          "id": "C",
+          "text": "Klaxonner pour qu’il attende",
+          "isCorrect": false,
+          "explanation": "Non : il faut lui céder la priorité."
+        }
+      ],
+      "explanation": "Le conducteur doit céder la priorité aux piétons qui se sont engagés sur un passage pour piétons ou qui sont sur le point de s’y engager.",
+      "tip": "Piéton qui s’apprête à traverser → je m’arrête.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 3, 5°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "le conducteur doit céder la priorité aux piétons qui se sont engagés sur un passage pour piétons ou sont sur le point de s'y engager."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-300011",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-passage-prioritaire-cyclistes",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Un cycliste se trouve sur un passage prioritaire pour cyclistes. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lui céder la priorité",
+          "isCorrect": true,
+          "explanation": "C’est l’article 11, § 3, 6°, a)."
+        },
+        {
+          "id": "B",
+          "text": "Passer si je viens de sa droite",
+          "isCorrect": false,
+          "explanation": "Non : sur un passage prioritaire pour cyclistes, on lui cède la priorité."
+        },
+        {
+          "id": "C",
+          "text": "Lui faire signe de s’arrêter",
+          "isCorrect": false,
+          "explanation": "Non : il faut lui céder la priorité."
+        }
+      ],
+      "explanation": "Le conducteur doit céder la priorité aux cyclistes et conducteurs de cyclomoteurs à deux roues qui sont sur un passage prioritaire pour eux, ou sur le point de s’y engager.",
+      "tip": "Passage prioritaire vélo → je cède.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 3, 6°, a)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "le conducteur doit céder la priorité aux cyclistes et aux conducteurs de cyclomoteurs à deux roues qui sont sur le point de s'engager ou qui se trouvent sur un passage prioritaire pour cyclistes et conducteurs de cyclomoteurs à deux roues ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-300012",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "cvp-reprise-sans-risque",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "L’usager qui doit céder la priorité peut repartir dès qu’il a marqué un temps d’arrêt.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non : il ne peut poursuivre que s’il peut le faire sans risque d’accident, selon la position, la vitesse et la distance des autres usagers."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact : s’arrêter ne suffit pas, il faut pouvoir repartir sans risque d’accident."
+        }
+      ],
+      "explanation": "L’usager qui doit céder la priorité ne peut poursuivre sa marche que sans risque d’accident, compte tenu de la position, de la vitesse et de la distance des autres usagers.",
+      "tip": "Céder la priorité = ne repartir que sans risque.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "L'usager qui doit céder la priorité ne peut poursuivre sa marche que s'il peut le faire sans risque d'accident, compte tenu de la position des autres usagers, de leur vitesse et de la distance à laquelle ils se trouvent."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-POSIT-300013",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "cvp-tirette",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Circulation fortement ralentie : votre bande de circulation prend fin. Où devez-vous vous intercaler sur la bande voisine ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Juste devant le rétrécissement",
+          "isCorrect": true,
+          "explanation": "C’est le principe de la tirette (article 12)."
+        },
+        {
+          "id": "B",
+          "text": "Le plus tôt possible, dès que je vois le panneau",
+          "isCorrect": false,
+          "explanation": "Non : en circulation fortement ralentie, on s’intercale seulement juste devant le rétrécissement."
+        },
+        {
+          "id": "C",
+          "text": "N’importe où, en forçant le passage",
+          "isCorrect": false,
+          "explanation": "Non : les conducteurs de la bande libre cèdent tour à tour la priorité, juste devant le rétrécissement."
+        }
+      ],
+      "explanation": "En circulation fortement ralentie, les conducteurs dont la bande prend fin s’intercalent seulement juste devant le rétrécissement, en mettant leur clignotant. Les conducteurs de la bande libre leur cèdent tour à tour la priorité.",
+      "tip": "Tirette : un de chaque bande, juste devant le rétrécissement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 12",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les conducteurs qui, lorsque la circulation est fortement ralentie, circulent sur une bande de circulation qui prend fin ou sur laquelle la circulation est interrompue : 1° peuvent seulement s'intercaler sur la bande libre adjacente juste devant le rétrécissement ; […] Les conducteurs qui circulent sur cette bande libre, doivent céder tour à tour, juste devant le rétrécissement, la priorité à un conducteur qui s'intercale ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-POSIT-300014",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "cvp-couloir-de-secours",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En file, sur une route à deux bandes dans votre sens, vous êtes sur la bande de gauche. Que devez-vous faire pour former le couloir de secours ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Serrer le plus à gauche sur ma bande",
+          "isCorrect": true,
+          "explanation": "C’est l’article 13, 1°."
+        },
+        {
+          "id": "B",
+          "text": "Serrer le plus à droite sur ma bande",
+          "isCorrect": false,
+          "explanation": "Non : ce sont les conducteurs des autres bandes qui serrent à droite."
+        },
+        {
+          "id": "C",
+          "text": "Rester au milieu de ma bande",
+          "isCorrect": false,
+          "explanation": "Non : il faut serrer à gauche pour ouvrir le couloir."
+        }
+      ],
+      "explanation": "En cas de file sur une route à deux bandes ou plus dans le sens suivi, les conducteurs de la bande de gauche serrent le plus à gauche et ceux des autres bandes serrent le plus à droite : cela forme le couloir de secours.",
+      "tip": "Gauche à gauche, les autres à droite.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 13",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "En cas de file, les conducteurs forment un couloir de secours sur les routes à deux ou plusieurs bandes de circulation dans le sens suivi. Pour ce faire, les conducteurs qui circulent : 1° sur la bande de circulation située à gauche, serrent le plus à gauche sur cette bande ; 2° sur la ou les autres bandes de circulation, serrent le plus à droite sur chacune de ces bandes de circulation."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-300015",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "cvp-manoeuvre-demi-tour",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Vous voulez faire demi-tour. Que prévoit le Code de la voie publique ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C’est une manœuvre : je dois céder la priorité aux autres usagers",
+          "isCorrect": true,
+          "explanation": "L’article 14, § 1er, cite le demi-tour parmi les manœuvres."
+        },
+        {
+          "id": "B",
+          "text": "J’ai la priorité, car je suis déjà sur la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : celui qui manœuvre cède la priorité."
+        },
+        {
+          "id": "C",
+          "text": "Ce n’est pas une manœuvre",
+          "isCorrect": false,
+          "explanation": "Non : le demi-tour est expressément cité comme manœuvre."
+        }
+      ],
+      "explanation": "Le conducteur qui veut exécuter une manœuvre (changer de bande ou de file, traverser la chaussée hors carrefour, faire demi-tour ou marche arrière, quitter la circulation ou s’y insérer…) doit céder la priorité aux autres usagers.",
+      "tip": "Je manœuvre → je cède.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 14, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui veut exécuter une manoeuvre doit céder la priorité aux autres usagers. Sont considérées notamment comme des manoeuvres : 1° changer de bande de circulation ou de file ; 2° traverser la chaussée hors d'un carrefour ; 3° effectuer un demi-tour ou une marche arrière ; 4° quitter ou s'insérer dans la circulation ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-300016",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "cvp-manoeuvre-clignotant",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Quand faut-il arrêter le clignotant après un changement de bande ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dès que la manœuvre est accomplie",
+          "isCorrect": true,
+          "explanation": "C’est l’article 14, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Au carrefour suivant",
+          "isCorrect": false,
+          "explanation": "Non : l’indication doit cesser dès que la manœuvre est accomplie."
+        },
+        {
+          "id": "C",
+          "text": "Il s’arrête seul, je n’ai pas à m’en occuper",
+          "isCorrect": false,
+          "explanation": "Non : c’est au conducteur de veiller à ce qu’il cesse."
+        }
+      ],
+      "explanation": "Avant une manœuvre avec déplacement latéral, le conducteur l’indique suffisamment à temps avec ses feux indicateurs de direction, et l’indication doit cesser dès que la manœuvre est accomplie.",
+      "tip": "Clignotant : avant, à temps ; arrêt juste après.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 14, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Avant d'effectuer une manoeuvre qui implique un déplacement latéral, le conducteur doit indiquer son intention suffisamment à temps au moyen des feux indicateurs de direction lorsque le véhicule en est pourvu ou, sinon et si possible, par un geste du bras. Cette indication doit cesser dès que la manoeuvre est accomplie."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-300017",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "cvp-rond-point-clignotant",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Dans un rond-point, quand devez-vous utiliser vos feux indicateurs de direction ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seulement pour sortir du rond-point",
+          "isCorrect": true,
+          "explanation": "C’est l’article 27, § 3."
+        },
+        {
+          "id": "B",
+          "text": "Pour entrer et pour sortir",
+          "isCorrect": false,
+          "explanation": "Non : selon le Code, ils ne doivent être utilisés que pour sortir."
+        },
+        {
+          "id": "C",
+          "text": "Jamais",
+          "isCorrect": false,
+          "explanation": "Non : ils doivent être utilisés pour sortir du rond-point."
+        }
+      ],
+      "explanation": "Entrer dans un rond-point ou en sortir est un changement de direction, mais les feux indicateurs de direction ne doivent être utilisés que pour sortir du rond-point.",
+      "tip": "Rond-point : clignotant à droite pour sortir.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 27, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le fait d'entrer dans un rond-point ou d'en sortir constitue un changement de direction. Toutefois, les feux indicateurs de direction ne doivent être utilisés que pour sortir du rond-point."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-DIST-300018",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "distances",
+      "subchapter": null,
+      "topic": "cvp-deux-secondes",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Sur une route où la vitesse maximale est supérieure à 50 km/h, à quoi correspond au minimum la distance de sécurité ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À la distance parcourue pendant au moins deux secondes",
+          "isCorrect": true,
+          "explanation": "C’est l’article 10, § 3."
+        },
+        {
+          "id": "B",
+          "text": "À 10 mètres",
+          "isCorrect": false,
+          "explanation": "Non : le Code parle d’une durée (deux secondes), pas d’une distance fixe."
+        },
+        {
+          "id": "C",
+          "text": "À la longueur d’une voiture",
+          "isCorrect": false,
+          "explanation": "Non : le Code parle d’au moins deux secondes."
+        }
+      ],
+      "explanation": "La distance de sécurité doit toujours être suffisante compte tenu de la vitesse. Sur les routes où la limite dépasse 50 km/h, elle correspond à la distance parcourue pendant au moins deux secondes.",
+      "tip": "Au-delà de 50 km/h : au moins 2 secondes.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 10, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit en toute circonstance et compte tenu de sa vitesse, maintenir entre son véhicule et celui qui le précède, une distance de sécurité suffisante. Sur les voies publiques où la limitation de vitesse est supérieure à 50 km/h cette distance correspond à la distance parcourue par le véhicule pendant un délai d'au moins deux secondes."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-300019",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "cvp-obstacle-previsible",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Le conducteur doit en toute circonstance pouvoir s’arrêter devant un obstacle prévisible.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": true,
+          "explanation": "Oui : c’est l’article 10, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": false,
+          "explanation": "Si : c’est une obligation du Code."
+        }
+      ],
+      "explanation": "La vitesse doit permettre de s’arrêter devant un obstacle prévisible, en toute circonstance.",
+      "tip": "Je dois toujours pouvoir m’arrêter devant ce que je peux prévoir.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 10, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit en toute circonstance pouvoir s'arrêter devant un obstacle prévisible."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-300020",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-b1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal B1 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Céder la priorité",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée à l’article 65."
+        },
+        {
+          "id": "B",
+          "text": "Marquer l’arrêt et céder la priorité",
+          "isCorrect": false,
+          "explanation": "Non : c’est le signal B5."
+        },
+        {
+          "id": "C",
+          "text": "Priorité au prochain carrefour",
+          "isCorrect": false,
+          "explanation": "Non : c’est le signal B15."
+        }
+      ],
+      "explanation": "Le signal B1 signifie « céder la priorité ». Le B5 ajoute l’obligation de marquer l’arrêt.",
+      "tip": "B1 = je cède ; B5 = je m’arrête et je cède.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 65, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B1 […] céder la priorité."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-300021",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-b5",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal B5 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Marquer l’arrêt et céder la priorité",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée à l’article 65."
+        },
+        {
+          "id": "B",
+          "text": "Céder la priorité, sans devoir s’arrêter",
+          "isCorrect": false,
+          "explanation": "Non : c’est le signal B1."
+        },
+        {
+          "id": "C",
+          "text": "Voie prioritaire",
+          "isCorrect": false,
+          "explanation": "Non : c’est le signal B9."
+        }
+      ],
+      "explanation": "Le signal B5 signifie « marquer l’arrêt et céder la priorité ».",
+      "tip": "STOP = arrêt + céder.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 65, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B5 […] marquer l'arrêt et céder la priorité."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-300022",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-b15",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Que signifie le signal B15 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Priorité au prochain carrefour",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée à l’article 65."
+        },
+        {
+          "id": "B",
+          "text": "Fin de voie prioritaire",
+          "isCorrect": false,
+          "explanation": "Non : c’est le signal B11."
+        },
+        {
+          "id": "C",
+          "text": "Carrefour où la priorité de droite est applicable",
+          "isCorrect": false,
+          "explanation": "Non : c’est le signal B17."
+        }
+      ],
+      "explanation": "Le signal B15 indique la priorité au prochain carrefour.",
+      "tip": "B15 : j’ai la priorité au prochain carrefour.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 65, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B15 […] priorité au prochain carrefour."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-300023",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "cvp-autoroute-vitesse",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, quelle est la vitesse maximale autorisée sur autoroute pour une voiture ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "120 km/h",
+          "isCorrect": true,
+          "explanation": "C’est l’article 24, § 2."
+        },
+        {
+          "id": "B",
+          "text": "130 km/h",
+          "isCorrect": false,
+          "explanation": "Non : le Code prévoit 120 km/h."
+        },
+        {
+          "id": "C",
+          "text": "100 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 100 km/h vise certains autocars."
+        }
+      ],
+      "explanation": "Sur autoroute, la vitesse maximale autorisée est de 120 km/h (90 km/h pour les véhicules de plus de 3,5 tonnes et les autobus).",
+      "tip": "Autoroute : 120.",
+      "difficulty": 1,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 24, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Sur autoroute, la vitesse maximale autorisée est de 120km/h."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-300024",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "cvp-autoroute-interdits",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Sur autoroute, lequel de ces comportements est interdit ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Faire demi-tour",
+          "isCorrect": true,
+          "explanation": "L’article 24, § 4, interdit le demi-tour sur autoroute."
+        },
+        {
+          "id": "B",
+          "text": "Rouler à 100 km/h avec une voiture",
+          "isCorrect": false,
+          "explanation": "Non : c’est sous la vitesse maximale de 120 km/h fixée pour une voiture."
+        },
+        {
+          "id": "C",
+          "text": "Quitter l’autoroute par une sortie aménagée",
+          "isCorrect": false,
+          "explanation": "Non : on peut sortir de l’autoroute aux endroits spécialement aménagés à cet effet (art. 24, § 1er)."
+        }
+      ],
+      "explanation": "Sur autoroute, il est notamment interdit d’emprunter les raccordements transversaux, de faire demi-tour, de faire marche arrière ou de rouler en sens contraire.",
+      "tip": "Autoroute : jamais de demi-tour ni de marche arrière.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 24, § 4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit sur les autoroutes : 1° d'emprunter les raccordements transversaux ; 2° de faire demi-tour ; 3° de faire marche arrière ou de rouler en sens contraire au sens obligatoire ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-300025",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "cvp-autoroute-acces-70",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "L’accès à l’autoroute est interdit aux véhicules qui ne peuvent pas atteindre la vitesse de…",
+      "options": [
+        {
+          "id": "A",
+          "text": "70 km/h",
+          "isCorrect": true,
+          "explanation": "C’est l’article 24, § 1er, 2° (sauf véhicules militaires en convoi)."
+        },
+        {
+          "id": "B",
+          "text": "50 km/h",
+          "isCorrect": false,
+          "explanation": "Non : le Code fixe ce seuil à 70 km/h."
+        },
+        {
+          "id": "C",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : le Code fixe ce seuil à 70 km/h."
+        }
+      ],
+      "explanation": "L’accès aux autoroutes est interdit notamment aux piétons, cyclistes, cyclomoteurs, aux véhicules qui ne peuvent pas atteindre 70 km/h, aux quadricycles à moteur sans habitacle et aux véhicules agricoles.",
+      "tip": "Autoroute : il faut pouvoir atteindre 70.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 24, § 1er, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "L'accès aux autoroutes est interdit : […] 2° aux conducteurs de véhicules ou trains de véhicules qui ne peuvent atteindre la vitesse de 70 km/h à l'exception des véhicules militaires circulant en convoi ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    }
+  ]
+}
