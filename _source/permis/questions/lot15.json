@@ -1,0 +1,827 @@
+{
+  "_commentaire": "Lot 15 — comportement, place sur la voie publique, éclairage, passagers, Code de la voie publique (3 régions, à partir du 1er juin 2027). Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-COMPORT-960001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "comportement",
+      "subchapter": null,
+      "topic": "cvp-comportement-general",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon le Code de la voie publique, chaque usager doit en tout temps se comporter de manière à ne pas mettre en danger ni gêner les autres usagers.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": true,
+          "explanation": "Oui : c’est la règle générale de l’article 7, § 1er."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": false,
+          "explanation": "Si : c’est la règle générale du Code."
+        }
+      ],
+      "explanation": "Chaque usager doit, en tout temps, ne pas mettre en danger ni gêner les autres, et adapter son comportement aux lieux, à la circulation, à la visibilité, à la route, au temps, à son véhicule et à la présence d’autres usagers.",
+      "tip": "Règle n° 1 : ne mettre personne en danger.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 7, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Chaque usager doit, en tout temps, se comporter de manière telle qu'il ne met pas en danger ni ne gêne les autres usagers."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-960002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-prudence-vulnerables",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, envers qui les conducteurs doivent-ils être extrêmement prudents ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les usagers vulnérables, ainsi que le personnel qui entretient la voirie",
+          "isCorrect": true,
+          "explanation": "C’est l’article 7, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Uniquement les enfants",
+          "isCorrect": false,
+          "explanation": "Non : le Code vise tous les usagers vulnérables (piétons, cyclistes…), et le personnel d’entretien de la voirie."
+        },
+        {
+          "id": "C",
+          "text": "Uniquement les véhicules prioritaires",
+          "isCorrect": false,
+          "explanation": "Non : le Code vise les usagers vulnérables et le personnel d’entretien de la voirie."
+        }
+      ],
+      "explanation": "Les conducteurs doivent être extrêmement prudents envers les usagers vulnérables (piétons, cyclistes, surtout enfants, personnes à mobilité réduite ou en situation de handicap) et envers le personnel qui entretient la voirie.",
+      "tip": "Plus l’autre est fragile, plus je suis prudent.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 7, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les conducteurs doivent être extrêmement prudents à l'égard des catégories d'usagers plus vulnérables, notamment les piétons et les cyclistes, en particulier lorsqu'il s'agit d'enfants, de personnes à mobilité réduite et de personnes en situation de handicap, ainsi qu'à l'égard du personnel oeuvrant pour l'entretien de la voirie et des équipements la bordant."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COMPORT-960003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "comportement",
+      "subchapter": null,
+      "topic": "cvp-jeter-objets",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, est-il permis de jeter un objet par la fenêtre de sa voiture sur la voie publique ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, c’est défendu",
+          "isCorrect": true,
+          "explanation": "C’est l’article 7, § 3."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si c’est petit",
+          "isCorrect": false,
+          "explanation": "Non : le Code défend de jeter des objets, débris ou matières quelconques."
+        },
+        {
+          "id": "C",
+          "text": "Oui, hors agglomération",
+          "isCorrect": false,
+          "explanation": "Non : le Code le défend partout."
+        }
+      ],
+      "explanation": "Il est défendu de gêner la circulation ou de la rendre dangereuse en jetant, déposant, abandonnant ou laissant tomber des objets sur la voie publique, en y répandant de la fumée ou de la vapeur, ou en y plaçant un obstacle.",
+      "tip": "Rien ne sort par la fenêtre.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 7, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est défendu de gêner la circulation ou de la rendre dangereuse, soit en jetant, déposant, abandonnant ou laissant tomber sur la voie publique des objets, débris ou matières quelconques, soit en y répandant de la fumée ou de la vapeur, soit en y établissant quelque obstacle."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-POSIT-960004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "cvp-tenir-droite",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, de quel côté devez-vous laisser un îlot directionnel ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À ma gauche",
+          "isCorrect": true,
+          "explanation": "C’est l’article 9, § 2."
+        },
+        {
+          "id": "B",
+          "text": "À ma droite",
+          "isCorrect": false,
+          "explanation": "Non : on le laisse à sa gauche."
+        },
+        {
+          "id": "C",
+          "text": "Peu importe",
+          "isCorrect": false,
+          "explanation": "Non : le Code impose de le laisser à sa gauche."
+        }
+      ],
+      "explanation": "Le conducteur se tient le plus à droite possible sur la chaussée (pas obligatoire sur une place) et laisse les îlots directionnels à sa gauche.",
+      "tip": "Îlot : à gauche.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 9, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur circulant sur la chaussée doit se tenir le plus à droite possible. Le conducteur n'est pas obligé de se tenir le plus à droite possible sur une place. Tout conducteur doit laisser un îlot directionnel à sa gauche."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-POSIT-960005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "cvp-chaussees-separees",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "La voie publique comporte deux chaussées séparées par un terre-plein central. Pouvez-vous emprunter celle de gauche ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est l’article 9, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Oui, pour dépasser",
+          "isCorrect": false,
+          "explanation": "Non : on ne peut pas emprunter la chaussée de gauche."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si elle est vide",
+          "isCorrect": false,
+          "explanation": "Non : on ne peut pas emprunter la chaussée de gauche."
+        }
+      ],
+      "explanation": "Quand la voie publique comporte deux ou trois chaussées nettement séparées (terre-plein, espace inaccessible, différence de niveau), on ne peut pas emprunter la chaussée de gauche.",
+      "tip": "Chaussées séparées : jamais celle de gauche.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 9, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Quand la voie publique comporte deux ou trois chaussées nettement séparées notamment par un terre-plein central, par un espace non accessible aux véhicules ou par une différence de niveau, les conducteurs ne peuvent pas emprunter la chaussée de gauche par rapport au sens de leur marche."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-POSIT-960006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "cvp-bande-arret-urgence",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, qui peut circuler sur la bande d’arrêt d’urgence ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Notamment les véhicules prioritaires en mission prioritaire et les dépanneuses qui se rendent sur un incident",
+          "isCorrect": true,
+          "explanation": "C’est l’article 9, § 4."
+        },
+        {
+          "id": "B",
+          "text": "Tout conducteur en cas de bouchon",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit, sauf exceptions prévues."
+        },
+        {
+          "id": "C",
+          "text": "Les motocyclettes",
+          "isCorrect": false,
+          "explanation": "Non : elles ne figurent pas dans les exceptions."
+        }
+      ],
+      "explanation": "Il est interdit de circuler sur la bande d’arrêt d’urgence, sauf pour les véhicules prioritaires en mission prioritaire, les services requis par le ministère public ou la police, et les dépanneuses qui se rendent sur un incident lorsque la circulation est fortement ralentie ou arrêtée.",
+      "tip": "Bande d’arrêt d’urgence : secours et dépanneuses seulement.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 9, § 4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit de circuler sur la bande d'arrêt d'urgence sauf : 1° pour les véhicules prioritaires qui accomplissent une mission prioritaire ; 2° pour les personnes ou les services requis […] ; 3° pour les dépanneuses […]."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-960007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-cycliste-moins-12-ans",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, jusqu’à quel âge un enfant à vélo peut-il emprunter le trottoir en toutes circonstances ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Moins de 12 ans",
+          "isCorrect": true,
+          "explanation": "C’est l’article 9, § 6."
+        },
+        {
+          "id": "B",
+          "text": "Moins de 10 ans",
+          "isCorrect": false,
+          "explanation": "Non : c’est la règle actuelle ; à partir de juin 2027, le Code prévoit moins de 12 ans."
+        },
+        {
+          "id": "C",
+          "text": "Moins de 16 ans",
+          "isCorrect": false,
+          "explanation": "Non : le Code prévoit moins de 12 ans."
+        }
+      ],
+      "explanation": "À partir du 1er juin 2027, les cyclistes de moins de 12 ans peuvent emprunter en toutes circonstances le trottoir et l’accotement en saillie.",
+      "tip": "Dès juin 2027 : vélo sur le trottoir avant 12 ans.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 9, § 6",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "les cyclistes âgés de moins de 12 ans peuvent emprunter en toutes circonstances le trottoir et l'accotement en saillie ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-960008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-pietons-gauche",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, de quel côté un piéton qui marche sur la chaussée doit-il en principe circuler ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À gauche par rapport à son sens de marche",
+          "isCorrect": true,
+          "explanation": "C’est l’article 9, § 1er (à droite si la sécurité le justifie)."
+        },
+        {
+          "id": "B",
+          "text": "À droite, comme les voitures",
+          "isCorrect": false,
+          "explanation": "Non : en principe à gauche, face aux véhicules."
+        },
+        {
+          "id": "C",
+          "text": "Au milieu de la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : le plus près possible du bord."
+        }
+      ],
+      "explanation": "Les piétons empruntent d’abord le trottoir et les autres parties prévues ; sur la chaussée, ils se tiennent le plus près possible du bord, à gauche par rapport à leur sens de marche (ou à droite si la sécurité le justifie).",
+      "tip": "Piéton sur la route : à gauche, face aux voitures.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 9, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque les piétons empruntent la chaussée, ils doivent se tenir le plus près possible du bord de celle-ci. Ils circulent à gauche par rapport au sens de leur marche lorsqu'ils empruntent la chaussée ou la bande latérale, ou à droite si les circonstances de sécurité le justifient."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-960009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "cvp-feux-stationnement",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, devez-vous laisser vos feux de position allumés quand vous stationnez la nuit en agglomération ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, ce n’est pas obligatoire en agglomération",
+          "isCorrect": true,
+          "explanation": "C’est l’article 45, § 5."
+        },
+        {
+          "id": "B",
+          "text": "Oui, toujours",
+          "isCorrect": false,
+          "explanation": "Non : en agglomération, le Code ne l’impose pas en cas de stationnement."
+        },
+        {
+          "id": "C",
+          "text": "Oui, avec les feux de route",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas obligatoire en agglomération, et jamais avec les feux de route."
+        }
+      ],
+      "explanation": "Hors agglomération, un véhicule à moteur à l’arrêt ou en stationnement sur la chaussée la nuit (ou quand on ne voit plus à environ 100 m) utilise ses feux de position ou de croisement (ou le feu de stationnement côté chaussée dans certains cas). En agglomération, ces feux ne sont pas obligatoires en cas de stationnement.",
+      "tip": "Dès 2027 : garé en ville la nuit, feux non obligatoires.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 45, § 1er et § 5",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque le véhicule est à l'arrêt ou en stationnement sur la chaussée entre la tombée et le lever du jour ainsi qu'en toute circonstance où il n'est plus possible de voir distinctement jusqu'à une distance d'environ 100 m, les feux suivants sont utilisés : 1° les feux de position ou les feux de croisement pour les véhicules à moteur […] § 5. L'utilisation des feux mentionnés dans cet article n'est pas obligatoire en cas de stationnement en agglomération."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-960010",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "cvp-places-assises",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Votre voiture a 5 places avec ceinture. Pouvez-vous transporter 6 personnes ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "On ne peut pas transporter plus de personnes que le nombre de places prévues (art. 41, § 1er)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si le trajet est court",
+          "isCorrect": false,
+          "explanation": "Non : la règle ne dépend pas de la durée du trajet."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si un enfant se met sur les genoux",
+          "isCorrect": false,
+          "explanation": "Non : chaque personne doit occuper une place prévue."
+        }
+      ],
+      "explanation": "Le conducteur ne peut pas transporter plus de personnes que le nombre de places équipées d’une ceinture ou d’un dispositif de retenue homologué (et de places qui ne doivent pas en être équipées).",
+      "tip": "Une personne = une place.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 41, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur ne peut transporter plus de personnes que le nombre total de places équipées d'une ceinture ou d'un dispositif de retenue pour enfants homologué et de places qui ne doivent pas en être équipées."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-960011",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "cvp-remorque-personnes",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Pouvez-vous transporter des personnes dans la remorque attachée à votre voiture ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est interdit, sauf pour certaines remorques (cycle, animaux, véhicule agricole, train touristique) (art. 41, § 2)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, à faible vitesse",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit pour une remorque tirée par une voiture."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si elles sont assises",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit pour une remorque tirée par une voiture."
+        }
+      ],
+      "explanation": "Il est interdit de transporter des personnes dans une remorque, sauf si elle est tirée par un cycle, des animaux, un véhicule agricole ou un train miniature touristique, et équipée de places assises protégées.",
+      "tip": "Remorque de voiture : jamais de passagers.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 41, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit de transporter des personnes dans une remorque, sauf si elle tirée par un cycle, par des animaux, par un véhicule agricole ou par un train miniature touristique."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-960012",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "cvp-feux-orange-clignotants",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Une dépanneuse remorque un véhicule. Doit-elle utiliser ses feux jaune-orange clignotants ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui, pendant le remorquage",
+          "isCorrect": true,
+          "explanation": "C’est l’article 46, § 2, 1°, b)."
+        },
+        {
+          "id": "B",
+          "text": "Non, uniquement la nuit",
+          "isCorrect": false,
+          "explanation": "Non : pendant le remorquage, ils doivent être utilisés."
+        },
+        {
+          "id": "C",
+          "text": "Non, jamais",
+          "isCorrect": false,
+          "explanation": "Non : ils doivent être utilisés pendant le remorquage."
+        }
+      ],
+      "explanation": "Les feux jaune-orange clignotants ne s’utilisent que quand le véhicule accomplit les tâches pour lesquelles il en est équipé ou constitue une gêne ou un danger ; une dépanneuse doit les utiliser notamment sur les lieux du dépannage et pendant le remorquage.",
+      "tip": "Gyrophare orange = véhicule au travail.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 46, § 1er et § 2, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les feux jaune-orange clignotants ne peuvent être utilisés que : 1° pendant le temps où les véhicules munis de ces feux sont réellement affectés aux tâches en raison desquelles ils peuvent en être munis conformément au règlement technique des véhicules automobiles ; 2° lorsque la présence de ces véhicules sur la voie publique constitue une gêne ou un danger pour la circulation. § 2. […] 1° dépanneuses : les feux jaune-orange clignotants de ces véhicules doivent être utilisés : a) sur les lieux du dépannage ; b) pendant le remorquage ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}

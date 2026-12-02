@@ -1,0 +1,1454 @@
+{
+  "_commentaire": "Lot 16 — signaux d'indication et à réglementation particulière, Code de la voie publique (3 régions, à partir du 1er juin 2027). Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-SIGNAL-980001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-r25",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal R25 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Début d'une agglomération",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal R25."
+        },
+        {
+          "id": "B",
+          "text": "Fin d’une agglomération",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R27."
+        },
+        {
+          "id": "C",
+          "text": "Début d’une autoroute",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R29."
+        }
+      ],
+      "explanation": "Le signal R25 signifie : début d'une agglomération.",
+      "tip": "R25 : j’entre en agglomération.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 70, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "R25 […] début d'une agglomération."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-r27",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal R27 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fin d'une agglomération",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal R27."
+        },
+        {
+          "id": "B",
+          "text": "Début d’une agglomération",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R25."
+        },
+        {
+          "id": "C",
+          "text": "Fin d’une autoroute",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R31."
+        }
+      ],
+      "explanation": "Le signal R27 signifie : fin d'une agglomération.",
+      "tip": "R27 : je sors de l’agglomération.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 70, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "R27 […] fin d'une agglomération."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-r29",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal R29 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Début d'une autoroute",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal R29."
+        },
+        {
+          "id": "B",
+          "text": "Fin d’une autoroute",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R31."
+        },
+        {
+          "id": "C",
+          "text": "Début d’une route pour automobiles",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R33."
+        }
+      ],
+      "explanation": "Le signal R29 signifie : début d'une autoroute.",
+      "tip": "R29 : autoroute.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 70, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "R29 […] début d'une autoroute."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-r31",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal R31 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fin d'une autoroute",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal R31."
+        },
+        {
+          "id": "B",
+          "text": "Début d’une autoroute",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R29."
+        },
+        {
+          "id": "C",
+          "text": "Fin d’une route pour automobiles",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R35."
+        }
+      ],
+      "explanation": "Le signal R31 signifie : fin d'une autoroute.",
+      "tip": "R31 : fin d’autoroute.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 70, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "R31 […] fin d'une autoroute."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-r35",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal R35 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fin d'une route pour automobiles",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal R35."
+        },
+        {
+          "id": "B",
+          "text": "Début d’une route pour automobiles",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R33."
+        },
+        {
+          "id": "C",
+          "text": "Fin d’une autoroute",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R31."
+        }
+      ],
+      "explanation": "Le signal R35 signifie : fin d'une route pour automobiles.",
+      "tip": "R35 : fin de route pour automobiles.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 70, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "R35 […] fin d'une route pour automobiles."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-r5",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal R5 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Début d'une zone de rencontre",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal R5."
+        },
+        {
+          "id": "B",
+          "text": "Fin d’une zone de rencontre",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R7."
+        },
+        {
+          "id": "C",
+          "text": "Début d’une zone piétonne",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R14."
+        }
+      ],
+      "explanation": "Le signal R5 signifie : début d'une zone de rencontre.",
+      "tip": "R5 : zone de rencontre.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 70, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "R5 […] début d'une zone de rencontre."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-r7",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal R7 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fin d'une zone de rencontre",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal R7."
+        },
+        {
+          "id": "B",
+          "text": "Début d’une zone de rencontre",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R5."
+        },
+        {
+          "id": "C",
+          "text": "Fin d’une zone piétonne",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R15."
+        }
+      ],
+      "explanation": "Le signal R7 signifie : fin d'une zone de rencontre.",
+      "tip": "R7 : fin de zone de rencontre.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 70, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "R7 […] fin d'une zone de rencontre."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-r14",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal R14 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Début d'une zone piétonne",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal R14."
+        },
+        {
+          "id": "B",
+          "text": "Fin d’une zone piétonne",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R15."
+        },
+        {
+          "id": "C",
+          "text": "Début d’une zone cyclable",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R17."
+        }
+      ],
+      "explanation": "Le signal R14 signifie : début d'une zone piétonne.",
+      "tip": "R14 : zone piétonne.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 70, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "R14 […] début d'une zone piétonne."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-r17",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal R17 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Début d'une zone cyclable",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal R17."
+        },
+        {
+          "id": "B",
+          "text": "Fin d’une zone cyclable",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R19."
+        },
+        {
+          "id": "C",
+          "text": "Début d’une zone piétonne",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R14."
+        }
+      ],
+      "explanation": "Le signal R17 signifie : début d'une zone cyclable.",
+      "tip": "R17 : zone cyclable.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 70, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "R17 […] début d'une zone cyclable."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980010",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-r1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal R1 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Début d'abords d'école",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal R1."
+        },
+        {
+          "id": "B",
+          "text": "Fin d’abords d’école",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R3."
+        },
+        {
+          "id": "C",
+          "text": "Début d’une zone de rencontre",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R5."
+        }
+      ],
+      "explanation": "Le signal R1 signifie : début d'abords d'école.",
+      "tip": "R1 : abords d’école.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 70, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "R1 […] début d'abords d'école."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980011",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-r37",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal R37 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Début des travaux",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal R37."
+        },
+        {
+          "id": "B",
+          "text": "Fin des travaux",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R39."
+        },
+        {
+          "id": "C",
+          "text": "Début d’une agglomération",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal R25."
+        }
+      ],
+      "explanation": "Le signal R37 signifie : début des travaux.",
+      "tip": "R37 : travaux.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 70, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "R37 […] début des travaux."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980012",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-f19",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal F19 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Voie publique à sens unique",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal F19."
+        },
+        {
+          "id": "B",
+          "text": "Sens interdit à tout conducteur",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C1."
+        },
+        {
+          "id": "C",
+          "text": "Passage autorisé à droite ou à gauche",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal F21."
+        }
+      ],
+      "explanation": "Le signal F19 signifie : voie publique à sens unique.",
+      "tip": "F19 : sens unique (je peux y entrer).",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 69, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "F19 […] voie publique à sens unique."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980013",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-f21",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal F21 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Passage autorisé à droite ou à gauche",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal F21."
+        },
+        {
+          "id": "B",
+          "text": "Voie publique à sens unique",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal F19."
+        },
+        {
+          "id": "C",
+          "text": "Voie sans issue",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal F45a."
+        }
+      ],
+      "explanation": "Le signal F21 signifie : passage autorisé à droite ou à gauche.",
+      "tip": "F21 : je contourne par la droite ou la gauche.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 69, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "F21 […] passage autorisé à droite ou à gauche."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980014",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-f45a",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal F45a ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Voie sans issue. Le symbole peut être adapté en fonction des lieux",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal F45a."
+        },
+        {
+          "id": "B",
+          "text": "Voie sans issue, à l’exception des cyclistes et des piétons",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal F45b."
+        },
+        {
+          "id": "C",
+          "text": "Voie publique à sens unique",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal F19."
+        }
+      ],
+      "explanation": "Le signal F45a signifie : voie sans issue. Le symbole peut être adapté en fonction des lieux.",
+      "tip": "F45a : cul-de-sac.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 69, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "F45a […] voie sans issue. Le symbole peut être adapté en fonction des lieux."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980015",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-f45b",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal F45b ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Voie sans issue, à l'exception des cyclistes et des piétons",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal F45b."
+        },
+        {
+          "id": "B",
+          "text": "Voie sans issue",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal F45a."
+        },
+        {
+          "id": "C",
+          "text": "Accès interdit aux piétons",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C19."
+        }
+      ],
+      "explanation": "Le signal F45b signifie : voie sans issue, à l'exception des cyclistes et des piétons.",
+      "tip": "F45b : sans issue, sauf pour vélos et piétons.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 69, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "F45b […] voie sans issue, à l'exception des cyclistes et des piétons."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980016",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-f49",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal F49 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Passage pour cyclistes et conducteurs de cyclomoteurs à deux roues",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal F49."
+        },
+        {
+          "id": "B",
+          "text": "Passage pour piétons",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal F48."
+        },
+        {
+          "id": "C",
+          "text": "Piste cyclable",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal D7."
+        }
+      ],
+      "explanation": "Le signal F49 signifie : passage pour cyclistes et conducteurs de cyclomoteurs à deux roues.",
+      "tip": "F49 : passage pour vélos.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 69, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "F49 […] passage pour cyclistes et conducteurs de cyclomoteurs à deux roues."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980017",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-f87",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal F87 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dispositif surélevé",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal F87."
+        },
+        {
+          "id": "B",
+          "text": "Refuge",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal F98."
+        },
+        {
+          "id": "C",
+          "text": "Revêtement irrégulier ou en mauvais état",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A13."
+        }
+      ],
+      "explanation": "Le signal F87 signifie : dispositif surélevé.",
+      "tip": "F87 : ralentisseur (panneau carré bleu).",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 69, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "F87 […] dispositif surélevé."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980018",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-f17",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal F17 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bande bus. Les flèches apposées sur le signal indiquent le sens de circulation sur la partie de la voie publique concernée",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal F17."
+        },
+        {
+          "id": "B",
+          "text": "Voie publique à sens unique",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal F19."
+        },
+        {
+          "id": "C",
+          "text": "Passage autorisé à droite ou à gauche",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal F21."
+        }
+      ],
+      "explanation": "Le signal F17 signifie : bande bus. Les flèches apposées sur le signal indiquent le sens de circulation sur la partie de la voie publique concernée.",
+      "tip": "F17 : bande bus.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 69, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "F17 […] bande bus. Les flèches apposées sur le signal indiquent le sens de circulation sur la partie de la voie publique concernée."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980019",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-f95",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal F95 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Piste de détresse",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal F95."
+        },
+        {
+          "id": "B",
+          "text": "Refuge",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal F98."
+        },
+        {
+          "id": "C",
+          "text": "Indication d’une issue de secours",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal F52."
+        }
+      ],
+      "explanation": "Le signal F95 signifie : piste de détresse.",
+      "tip": "F95 : piste de détresse.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 69, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "F95 […] piste de détresse."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980020",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-f64",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal F64 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Téléphone d'appel d'urgence",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal F64."
+        },
+        {
+          "id": "B",
+          "text": "Poste de secours",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal F55."
+        },
+        {
+          "id": "C",
+          "text": "Téléphone",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal F63."
+        }
+      ],
+      "explanation": "Le signal F64 signifie : téléphone d'appel d'urgence.",
+      "tip": "F64 : téléphone d’urgence.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 69, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "F64 […] téléphone d'appel d'urgence."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-980021",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-r25-agglomeration",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, quel signal indique le début d’une agglomération ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "R25",
+          "isCorrect": true,
+          "explanation": "C’est le signal R25 (article 70, § 1er)."
+        },
+        {
+          "id": "B",
+          "text": "R29",
+          "isCorrect": false,
+          "explanation": "Non : R29 indique le début d’une autoroute."
+        },
+        {
+          "id": "C",
+          "text": "R5",
+          "isCorrect": false,
+          "explanation": "Non : R5 indique le début d’une zone de rencontre."
+        }
+      ],
+      "explanation": "À partir de juin 2027, le début d’une agglomération est indiqué par le signal R25 et sa fin par le signal R27 ; le nom de l’agglomération et la vitesse maximale peuvent y figurer.",
+      "tip": "R25 : entrée d’agglomération (dès juin 2027).",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 70, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "R25 début d'une agglomération. Le nom de l'agglomération peut être indiqué sur le signal, en haut au milieu. La vitesse maximale qui s'y applique peut-être indiquée à titre informatif sur le signal en bas à droite."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
