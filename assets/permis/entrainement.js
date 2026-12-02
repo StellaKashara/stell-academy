@@ -4,6 +4,7 @@
 import { questionsApplicables, dansPeriode, corriger } from "./moteurs/validation.js";
 import { statsSeance } from "./moteurs/scoring.js";
 import { serieSimple, serieAdaptative } from "./moteurs/adaptatif.js";
+import { graine } from "./moteurs/examens.js";
 import { apresErreur, apresReussite, aReviser } from "./moteurs/revision.js";
 import { maitriseNotion } from "./moteurs/progression.js";
 import { lire, modifier, aujourdhui, donnees, contexte, banque as banqueDe, BANDEAUX } from "./stockage.js";
@@ -85,12 +86,22 @@ $("commencer").addEventListener("click", () => {
   else if (mode === "erreurs") {
     const ids = new Set(aReviser(lire().revision, aujourdhui()));
     r = serieSimple(pool, N, (q) => ids.has(q.id));
+  } else if (mode === "graves") r = serieSimple(pool, N, (q) => q.severity === "aggravated");
+  else if (mode === "favoris") {
+    const fav = new Set(lire().favoris);
+    r = serieSimple(pool, N, (q) => fav.has(q.id));
+  } else if (mode === "defi") {
+    // Défi du jour : 10 questions, les mêmes pour tout le monde le même jour (et la même région)
+    const jour = aujourdhui();
+    r = serieSimple([...pool].sort((x, y) => (x.id < y.id ? -1 : 1)), 10, () => true, { rng: graine(Number(jour.replaceAll("-", ""))) });
   } else if (mode === "adaptatif") r = serieAdaptative(pool, N, historique(pool));
   else r = serieSimple(pool, N);
   serie = r.output.questions;
   if (!serie.length) {
     err.hidden = false;
-    err.textContent = mode === "erreurs" ? "Aucune erreur à revoir aujourd’hui. Bravo !" : "Aucune question disponible pour ce choix pour le moment.";
+    err.textContent = mode === "erreurs" ? "Aucune erreur à revoir aujourd’hui. Bravo !"
+      : mode === "favoris" ? "Tu n’as pas encore de favoris : pendant une série, touche « ☆ Ajouter aux favoris »."
+      : "Aucune question disponible pour ce choix pour le moment.";
     return;
   }
   err.hidden = !r.warnings.length;

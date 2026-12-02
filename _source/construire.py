@@ -40,6 +40,7 @@ Utilisation :
 Le dossier _source n'est pas publié par GitHub Pages (dossier commençant par « _ »).
 """
 from illustrations import illustration
+import permis_pages
 import html as html_mod
 import json
 import pathlib
@@ -491,7 +492,7 @@ def permis_chapitres(_m):
         etat = f"{n} question{'s' if n > 1 else ''}" if n else "En préparation"
         items.append(
             f'<li class="chapitre-permis"><span class="chapitre-permis__num" aria-hidden="true">{c["numero"]:02d}</span>'
-            f'<span class="chapitre-permis__texte"><strong>{e(c["titre"])}</strong><span>{e(c["contenu"])}</span></span>'
+            f'<span class="chapitre-permis__texte">{(f'<a href="{{{{racine}}}}permis/lecons/{c["slug"]}/"><strong>{e(c["titre"])}</strong></a>' if n else f'<strong>{e(c["titre"])}</strong>')}<span>{e(c["contenu"])}</span></span>'
             f'<span class="chapitre-permis__etat">{etat}</span></li>')
     return '<ol class="chapitres-permis">\n      ' + "\n      ".join(items) + "\n    </ol>"
 
@@ -603,6 +604,21 @@ def main():
         cible.parent.mkdir(parents=True, exist_ok=True)
         cible.write_text(html, encoding="utf-8")
         print("écrit", cible.relative_to(sortie))
+    # Pages générées de la rubrique Permis (leçons, panneaux) à partir des questions publiées
+    if permis_visible():
+        ref = permis_referentiel()
+        publiees, _ = permis_questions()
+        pages = [permis_pages.index_lecons(ref["chapitres"], publiees), permis_pages.panneaux(publiees)]
+        pages += [permis_pages.lecon(c, [q for q in publiees if q["chapter"] == c["slug"]])
+                  for c in ref["chapitres"] if any(q["chapter"] == c["slug"] for q in publiees)]
+        for page in pages:
+            chemin, html = construire_page(gabarit, page)
+            if apercu:
+                html = vers_apercu(html, est_accueil=False)
+            cible = sortie / chemin / "index.html"
+            cible.parent.mkdir(parents=True, exist_ok=True)
+            cible.write_text(html, encoding="utf-8")
+            print("écrit", cible.relative_to(sortie))
 
 
 if __name__ == "__main__":

@@ -1225,3 +1225,12 @@ a:hover { color: var(--texte); }
 .permis-espaces a:hover, .permis-espaces a:focus-visible { border-color: var(--texte); }
 .permis-espaces strong { font-family: var(--police-titre); font-size: 24px; font-weight: 400; }
 .permis-espaces span { font-size: 15px; color: var(--texte-2); }
+.lecon-epoque { display: flex; flex-direction: column; gap: 14px; margin-top: 10px; }
+.lecon-epoque h2 .note { font-family: var(--police-texte, inherit); font-size: 15px; }
+.lecon-regle { border-left: 3px solid var(--taupe); background: var(--surface); padding: 14px 18px; display: flex; flex-direction: column; gap: 8px; break-inside: avoid; }
+.lecon-regle h3 { font-size: 17px; }
+.lecon-regle blockquote { margin: 8px 0 0; padding: 10px 14px; background: var(--fond-alt); font-size: 15px; }
+.panneaux { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 10px; }
+.panneau { display: flex; gap: 14px; align-items: flex-start; padding: 12px 14px; border: 1px solid var(--filet-clair); background: var(--surface); }
+.panneau[hidden] { display: none; }
+.panneau__code { flex: 0 0 auto; min-width: 52px; text-align: center; font-weight: 700; padding: 4px 8px; border: 2px solid var(--texte); border-radius: 6px; }
