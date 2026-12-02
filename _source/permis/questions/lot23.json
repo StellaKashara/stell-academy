@@ -1,0 +1,1109 @@
+{
+  "_commentaire": "Lot 23 — ronds-points, chemins et rues réservés, piétons, cyclistes, ceinture, casque, éclairage ; Code de la voie publique (art. 27-35, 42-44), 3 régions, à partir du 1er juin 2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-POSIT-991201",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "cvp-rond-point-bandes",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, dans un rond-point à deux bandes, quand pouvez-vous utiliser la bande de gauche ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Si je ne sors pas à la première sortie (et je ne reviens à droite qu’après l’avoir dépassée)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 27, § 1er."
+        },
+        {
+          "id": "B",
+          "text": "Toujours, comme je veux",
+          "isCorrect": false,
+          "explanation": "Non : seulement si je ne sors pas à la première sortie."
+        },
+        {
+          "id": "C",
+          "text": "Jamais : on reste toujours à droite",
+          "isCorrect": false,
+          "explanation": "Non : c’est permis si l’on ne sort pas à la première sortie."
+        }
+      ],
+      "explanation": "Dans un rond-point à plusieurs bandes, on peut utiliser une autre bande que celle de droite si l’on ne sort pas à la première sortie, et sans revenir sur la bande de droite avant d’avoir dépassé cette première sortie.",
+      "tip": "Pas la 1re sortie : bande de gauche possible.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 27, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Si, à l'approche d'un rond-point et dans celui-ci, il y a plus d'une bande de circulation dans le sens suivi, le conducteur peut circuler sur une autre bande de circulation que celle située à droite : 1° s'il ne quitte pas le rond-point à la première sortie ; 2° s'il ne s'engage pas sur la bande de circulation située le plus à droite de l'anneau du rond-point avant d'avoir dépassé la première sortie."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-POSIT-991202",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "cvp-rond-point-sans-bandes",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, dans un rond-point sans bandes de circulation marquées, devez-vous rouler le plus près possible du bord droit ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, je n’y suis pas tenu",
+          "isCorrect": true,
+          "explanation": "C’est l’article 27, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Oui, toujours",
+          "isCorrect": false,
+          "explanation": "Non : le texte prévoit une exception pour les ronds-points sans bandes."
+        },
+        {
+          "id": "C",
+          "text": "Oui, sauf la nuit",
+          "isCorrect": false,
+          "explanation": "Non : le texte ne fait pas de différence jour/nuit."
+        }
+      ],
+      "explanation": "Dans un rond-point sans bandes de circulation, on n’est pas tenu de rouler le plus près possible du bord droit.",
+      "tip": "Rond-point sans bandes : pas obligé de serrer à droite.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 27, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Si, à l'approche d'un rond-point et dans celui-ci, il n'y a pas de bandes de circulation, le conducteur n'est pas tenu de se tenir le plus près possible du bord droit de la chaussée."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-991203",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-chemin-reserve-priorite",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, vous roulez en voiture sur un chemin réservé (R9) où vous avez accès. À qui devez-vous céder la priorité ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aux piétons, aux personnes qui jouent et aux cyclistes",
+          "isCorrect": true,
+          "explanation": "C’est l’article 28, § 3."
+        },
+        {
+          "id": "B",
+          "text": "À personne : j’y ai accès",
+          "isCorrect": false,
+          "explanation": "Non : il faut céder la priorité aux piétons, aux joueurs et aux cyclistes."
+        },
+        {
+          "id": "C",
+          "text": "Seulement aux piétons",
+          "isCorrect": false,
+          "explanation": "Non : aussi aux personnes qui jouent et aux cyclistes."
+        }
+      ],
+      "explanation": "Sur un chemin réservé, une zone piétonne, une rue réservée au jeu ou une rue scolaire, le conducteur d’un véhicule motorisé cède la priorité aux piétons, aux personnes qui jouent et aux cyclistes, et s’arrête au besoin.",
+      "tip": "Chemin réservé : je cède à tous ceux qui sont plus faibles.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 28, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les conducteurs qui y circulent doivent céder la priorité aux piétons et aux personnes qui y jouent et, au besoin, s'arrêter. Les conducteurs de véhicules motorisés qui y circulent doivent en outre céder la priorité aux conducteurs de cycles"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-991204",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-chemin-reserve-acces",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, en voiture, vous allez rendre visite à un ami qui habite le long d’un chemin réservé. Pouvez-vous l’emprunter ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui : les véhicules des riverains et de leurs visiteurs y ont accès",
+          "isCorrect": true,
+          "explanation": "C’est l’article 28, § 1er, 1°."
+        },
+        {
+          "id": "B",
+          "text": "Non, jamais en voiture",
+          "isCorrect": false,
+          "explanation": "Non : les riverains et leurs visiteurs y ont accès."
+        },
+        {
+          "id": "C",
+          "text": "Seulement à vélo",
+          "isCorrect": false,
+          "explanation": "Non : les véhicules des riverains et de leurs visiteurs y ont accès."
+        }
+      ],
+      "explanation": "Ont notamment accès aux chemins réservés : les usagers représentés sur le signal R9, les riverains et leurs visiteurs, les livraisons, les travaux, les soins à domicile et les détenteurs d’un laissez-passer.",
+      "tip": "Chemin réservé : riverains et visiteurs, oui.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 28, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Outre les catégories d'usagers reproduits sur le signal R9, ont accès aux chemins réservés : 1° les véhicules des riverains et de leurs visiteurs ; 2° les véhicules qui y livrent ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-991205",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-rue-scolaire-acces",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, vous habitez dans une rue scolaire, sans laissez-passer. Pouvez-vous y entrer en voiture pendant qu’elle est fermée ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : seuls les cycles, speedpedelecs, soins à domicile et détenteurs d’un laissez-passer y ont accès",
+          "isCorrect": true,
+          "explanation": "C’est l’article 31, § 1er."
+        },
+        {
+          "id": "B",
+          "text": "Oui, car j’y habite",
+          "isCorrect": false,
+          "explanation": "Non : contrairement à la rue réservée au jeu, habiter la rue ne suffit pas : il faut un laissez-passer."
+        },
+        {
+          "id": "C",
+          "text": "Oui, au pas",
+          "isCorrect": false,
+          "explanation": "Non : l’accès est limité aux catégories citées."
+        }
+      ],
+      "explanation": "Dans une rue scolaire, seuls les cycles, les speedpedelecs, les soins à domicile et les détenteurs d’un laissez-passer ont accès (plus les véhicules prioritaires si leur mission le justifie).",
+      "tip": "Rue scolaire : laissez-passer obligatoire.",
+      "difficulty": 4,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 31, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Seuls les conducteurs suivants ont accès à la rue scolaire : 1° les cycles et les speedpedelecs ; 2° les véhicules employés dans le cadre d'activités médicales ou de soins à domicile […] 3° les détenteurs d'un laissez-passer."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-991206",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-rue-jeu-acces",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, vous avez un garage dans une rue réservée au jeu. Pouvez-vous y accéder en voiture ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui",
+          "isCorrect": true,
+          "explanation": "C’est l’article 30, § 1er, 1°."
+        },
+        {
+          "id": "B",
+          "text": "Non, jamais",
+          "isCorrect": false,
+          "explanation": "Non : les personnes qui y habitent ou y ont un garage y ont accès."
+        },
+        {
+          "id": "C",
+          "text": "Seulement le week-end",
+          "isCorrect": false,
+          "explanation": "Non : le texte ne fait pas cette distinction."
+        }
+      ],
+      "explanation": "Ont accès à une rue réservée au jeu : les habitants et ceux qui y ont un garage, les cycles et speedpedelecs, les travaux, les soins à domicile et les détenteurs d’un laissez-passer.",
+      "tip": "Rue réservée au jeu : habitants et garages, oui.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 30, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Seuls les conducteurs suivants ont accès à la rue réservée au jeu : 1° les personnes qui y habitent ou qui y ont un garage ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-991207",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-pieton-distance-ralentir",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, vous ne pouvez pas laisser la distance latérale minimale à un piéton. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ralentir pour le longer et, au besoin, m’arrêter",
+          "isCorrect": true,
+          "explanation": "C’est l’article 34, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Klaxonner pour qu’il s’écarte",
+          "isCorrect": false,
+          "explanation": "Non : il faut ralentir et, au besoin, s’arrêter."
+        },
+        {
+          "id": "C",
+          "text": "Passer à vitesse normale, vite",
+          "isCorrect": false,
+          "explanation": "Non : il faut ralentir et, au besoin, s’arrêter."
+        }
+      ],
+      "explanation": "On laisse au moins 1 m (1,50 m hors agglomération) entre son véhicule et un piéton ; si c’est impossible, on ralentit et on s’arrête au besoin.",
+      "tip": "Pas la place : je ralentis.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 34, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur doit laisser une distance latérale d'au moins 1 m entre son véhicule et les piétons. En dehors des agglomérations cette distance est d'au moins 1,50 m. Si cette distance minimale ne peut être respectée, le conducteur doit ralentir pour longer le piéton et, au besoin, s'arrêter."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-991208",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-trottoir-bloquer",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, vous sortez d’un garage et devez traverser le trottoir, mais la rue est bloquée. Pouvez-vous avancer et rester sur le trottoir ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : je n’avance pas si je risque d’y rester immobilisé",
+          "isCorrect": true,
+          "explanation": "C’est l’article 34, § 1er."
+        },
+        {
+          "id": "B",
+          "text": "Oui, pour attendre",
+          "isCorrect": false,
+          "explanation": "Non : on ne s’engage pas si l’on risque d’y rester immobilisé."
+        },
+        {
+          "id": "C",
+          "text": "Oui, avec les feux de détresse",
+          "isCorrect": false,
+          "explanation": "Non : on ne s’engage pas si l’on risque d’y rester immobilisé."
+        }
+      ],
+      "explanation": "On ne s’engage pas sur un passage pour piétons ou un trottoir si l’on risque d’y rester immobilisé.",
+      "tip": "Jamais bloqué sur le trottoir.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 34, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur ne peut pas s'engager sur un passage pour piétons ou un trottoir si les conditions de circulation sont telles qu'il serait vraisemblablement immobilisé sur ce passage ou ce trottoir."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-991209",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-velo-deux-de-front",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, deux cyclistes roulent côte à côte sur la chaussée hors agglomération. Vous arrivez derrière eux. Que doivent-ils faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se mettre en file",
+          "isCorrect": true,
+          "explanation": "C’est l’article 35, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Rien : ils peuvent toujours rester côte à côte",
+          "isCorrect": false,
+          "explanation": "Non : hors agglomération, ils se mettent en file quand un véhicule arrive par l’arrière."
+        },
+        {
+          "id": "C",
+          "text": "Quitter la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : ils se mettent en file."
+        }
+      ],
+      "explanation": "Les cyclistes peuvent rouler à deux de front sur la chaussée (sauf si le croisement devient impossible) ; hors agglomération, ils se mettent en file quand un véhicule arrive par l’arrière.",
+      "tip": "Vélos à deux : en file si on arrive derrière (hors agglo).",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 35, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les cyclistes et les conducteurs de cyclomoteurs circulant sur la chaussée peuvent rouler à deux de front sauf lorsque le croisement n'est pas possible. En outre, en dehors de l'agglomération, ils doivent se mettre en file à l'approche d'un véhicule venant de l'arrière."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-991210",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "cvp-ceinture-passagers",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, un enfant de 12 ans mesure 140 cm. Comment voyage-t-il en voiture ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Avec la ceinture de sécurité",
+          "isCorrect": true,
+          "explanation": "Il mesure au moins 135 cm (article 42, § 4)."
+        },
+        {
+          "id": "B",
+          "text": "Obligatoirement dans un siège enfant",
+          "isCorrect": false,
+          "explanation": "Non : le siège enfant est obligatoire en dessous de 135 cm."
+        },
+        {
+          "id": "C",
+          "text": "Sans ceinture à l’arrière",
+          "isCorrect": false,
+          "explanation": "Non : la ceinture est obligatoire."
+        }
+      ],
+      "explanation": "Les adultes et les enfants d’au moins 135 cm portent la ceinture ; en dessous de 135 cm, un dispositif de retenue adapté est obligatoire en voiture.",
+      "tip": "135 cm : la frontière siège / ceinture.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 42, § 4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les passagers adultes, de même que les enfants de moins de dix-huit ans qui mesurent au moins 135 cm, doivent porter la ceinture aux places qui en sont équipées."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-991211",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "cvp-places-prioritaires",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, dans un véhicule, quelles places doivent être occupées en priorité ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Celles qui sont équipées d’une ceinture ou d’un dispositif de retenue pour enfants",
+          "isCorrect": true,
+          "explanation": "C’est l’article 42, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Les places avant",
+          "isCorrect": false,
+          "explanation": "Non : ce sont les places équipées d’une ceinture ou d’un dispositif de retenue."
+        },
+        {
+          "id": "C",
+          "text": "Peu importe",
+          "isCorrect": false,
+          "explanation": "Non : le texte fixe une priorité."
+        }
+      ],
+      "explanation": "Les places équipées d’une ceinture ou d’un dispositif de retenue pour enfants doivent être occupées en priorité.",
+      "tip": "D’abord les places avec ceinture.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 42, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les places équipées de ceintures de sécurité ou de dispositifs de retenue pour enfants doivent être occupées en priorité."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-991212",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "cvp-enfant-occasionnel",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, vous ramenez exceptionnellement, sur un court trajet, l’enfant (5 ans) d’une voisine. Vous n’avez pas de siège enfant. Que prévoit le code ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Il peut voyager à l’arrière avec la ceinture, puisque toutes les conditions sont réunies",
+          "isCorrect": true,
+          "explanation": "C’est l’exception de l’article 42, § 5 (occasionnel, court trajet, ceinture, pas le parent)."
+        },
+        {
+          "id": "B",
+          "text": "Il peut voyager à l’avant avec la ceinture",
+          "isCorrect": false,
+          "explanation": "Non : l’exception ne vaut que pour une place qui n’est pas à l’avant."
+        },
+        {
+          "id": "C",
+          "text": "Ce serait permis même si c’était mon propre enfant",
+          "isCorrect": false,
+          "explanation": "Non : le conducteur ne doit pas être le parent ni vivre avec l’enfant."
+        }
+      ],
+      "explanation": "Sans siège enfant disponible, un enfant de 3 ans ou plus peut voyager à l’arrière avec la ceinture si les 4 conditions sont réunies : transport occasionnel, courte distance, place avec ceinture, conducteur qui n’est pas le parent (ni du même foyer).",
+      "tip": "Exception : 4 conditions, jamais à l’avant.",
+      "difficulty": 4,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 42, § 5",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "les enfants de trois ans ou plus peuvent être transportés sans dispositif de retenue pour enfants à une place qui ne se trouve pas à l'avant, si les quatre conditions suivantes sont remplies simultanément : 1° il s'agit d'un transport occasionnel ; 2° il s'agit d'un transport sur une courte distance ; 3° les places sont équipées d'une ceinture de sécurité […] 4° le conducteur du véhicule n'est pas le parent de l'enfant ou n'a pas la même résidence principale"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-991213",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "cvp-moto-enfant-8ans",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, peut-on transporter un enfant de 6 ans sur une moto de plus de 125 cm³ ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est interdit sous 8 ans (article 42, § 10)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, avec un casque",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit sous 8 ans."
+        },
+        {
+          "id": "C",
+          "text": "Oui, dans un siège adapté",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit sous 8 ans."
+        }
+      ],
+      "explanation": "Sur une moto de plus de 125 cm³, il est interdit de transporter un enfant de moins de 8 ans.",
+      "tip": "Grosse moto : pas d’enfant de moins de 8 ans.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 42, § 10",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Sur les motocyclettes d'une cylindrée supérieure à 125 cm3, le transport d'enfants de moins de huit ans est interdit."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-991214",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "cvp-moto-equipement",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, en plus du casque, que doivent porter le conducteur et le passager d’une moto ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gants, veste à manches longues, pantalon (ou combinaison) et bottes ou bottillons qui protègent les chevilles",
+          "isCorrect": true,
+          "explanation": "C’est l’article 43, § 3."
+        },
+        {
+          "id": "B",
+          "text": "Seulement un gilet fluo",
+          "isCorrect": false,
+          "explanation": "Non : le texte impose gants, veste, pantalon et bottes."
+        },
+        {
+          "id": "C",
+          "text": "Rien d’autre",
+          "isCorrect": false,
+          "explanation": "Non : le texte impose gants, veste, pantalon et bottes."
+        }
+      ],
+      "explanation": "À moto, conducteur et passager portent casque, gants, veste à manches longues, pantalon ou combinaison, et bottes ou bottillons protégeant les chevilles.",
+      "tip": "Moto : casque, gants, veste, pantalon, bottes.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 43, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les conducteurs et les passagers des motocyclettes portent des gants, une veste à manches longues et un pantalon ou une combinaison, ainsi que des bottes ou des bottillons qui protègent les chevilles."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-991215",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "cvp-casque-cyclomoteur",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, le casque est-il obligatoire sur un cyclomoteur de classe A ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui, pour le conducteur et le passager",
+          "isCorrect": true,
+          "explanation": "C’est l’article 43, § 1er."
+        },
+        {
+          "id": "B",
+          "text": "Non, seulement en classe B",
+          "isCorrect": false,
+          "explanation": "Non : il est obligatoire en classe A et B."
+        },
+        {
+          "id": "C",
+          "text": "Seulement pour le passager",
+          "isCorrect": false,
+          "explanation": "Non : conducteur et passager."
+        }
+      ],
+      "explanation": "Le casque homologué est obligatoire pour les conducteurs et passagers de cyclomoteurs (classes A et B), de motos, de tricycles et quadricycles à moteur sans habitacle, et de speedpedelecs.",
+      "tip": "Cyclomoteur A ou B : casque.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 43, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Doivent porter un casque de protection homologué […] les conducteurs et passagers des véhicules sans habitacle suivants : 1° les cyclomoteurs classe A et B ; 2° les motocyclettes ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-991216",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "cvp-velo-eclairage",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, la nuit, quels feux un cycliste doit-il utiliser ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un feu blanc ou jaune à l’avant, un feu rouge à l’arrière, fixes ou clignotants, non aveuglants",
+          "isCorrect": true,
+          "explanation": "C’est l’article 44, § 3, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Un feu rouge à l’avant et blanc à l’arrière",
+          "isCorrect": false,
+          "explanation": "Non : c’est l’inverse."
+        },
+        {
+          "id": "C",
+          "text": "Aucun, s’il porte un gilet fluo",
+          "isCorrect": false,
+          "explanation": "Non : les feux sont obligatoires."
+        }
+      ],
+      "explanation": "La nuit, un cycliste utilise à l’avant un feu blanc ou jaune et à l’arrière un feu rouge, fixes ou clignotants, non aveuglants.",
+      "tip": "Vélo : blanc devant, rouge derrière.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 44, § 3, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les conducteurs de cycles doivent utiliser à l'avant et à l'arrière un feu non aveuglant fixe ou clignotant. A l'avant, le feu doit être blanc ou jaune, à l'arrière, rouge."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}

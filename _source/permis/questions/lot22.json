@@ -1,0 +1,1856 @@
+{
+  "_commentaire": "Lot 22 — véhicule et équipements, comportement, éclairage, panne et accident, piétons ; code de la route de 1975 (art. 8, 30-31, 35, 37, 40, 51-52, 81 ; sans version régionale), 3 régions, jusqu'au 31-05-2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-VEHIC-991001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "accessoires-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, lequel de ces accessoires doit se trouver à bord de toute voiture ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un triangle de danger, un extincteur et une trousse de secours",
+          "isCorrect": true,
+          "explanation": "C’est l’article 81.2."
+        },
+        {
+          "id": "B",
+          "text": "Seulement un triangle de danger",
+          "isCorrect": false,
+          "explanation": "Non : il faut aussi un extincteur et une trousse de secours."
+        },
+        {
+          "id": "C",
+          "text": "Un câble de remorquage et une roue de secours",
+          "isCorrect": false,
+          "explanation": "Non : l’article 81.2 cite le triangle, l’extincteur et la trousse de secours."
+        }
+      ],
+      "explanation": "Toute voiture doit avoir à bord un triangle de danger, un ou deux extincteurs et une trousse (ou un coffret) de secours.",
+      "tip": "Triangle, extincteur, trousse.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 81.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les accessoires suivants doivent […] se trouver à bord de tout véhicule automobile : 1° un triangle de danger; 2° un ou deux extincteurs d'incendie […]; 3° un coffret ou une trousse de secours"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-991002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "pneus-rainures-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, quelle profondeur minimale doivent avoir les rainures principales des pneus d’une voiture ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,6 mm",
+          "isCorrect": true,
+          "explanation": "C’est l’article 81.4.1."
+        },
+        {
+          "id": "B",
+          "text": "1 mm",
+          "isCorrect": false,
+          "explanation": "Non : 1 mm, c’est pour les cyclomoteurs."
+        },
+        {
+          "id": "C",
+          "text": "3 mm",
+          "isCorrect": false,
+          "explanation": "Non : le minimum légal est 1,6 mm."
+        }
+      ],
+      "explanation": "Les rainures principales des pneus doivent avoir au moins 1,6 mm de profondeur (1 mm pour les cyclomoteurs), et la toile ne peut être visible nulle part.",
+      "tip": "Pneus : 1,6 mm minimum.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 81.4.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "La profondeur des rainures principales des bandages pneumatiques ou semi-pneumatiques doit être d'au moins 1,6 mm, à l'exception des cyclomoteurs pour lesquels la profondeur des rainures principales doit être d'au moins 1 mm."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-991003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "chaines-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, quand pouvez-vous rouler avec des chaînes à neige ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seulement en cas de neige ou de verglas",
+          "isCorrect": true,
+          "explanation": "C’est l’article 81.4.4."
+        },
+        {
+          "id": "B",
+          "text": "Tout l’hiver, du 1er novembre au 31 mars",
+          "isCorrect": false,
+          "explanation": "Non : seulement en cas de neige ou de verglas."
+        },
+        {
+          "id": "C",
+          "text": "Quand il pleut fort",
+          "isCorrect": false,
+          "explanation": "Non : seulement en cas de neige ou de verglas."
+        }
+      ],
+      "explanation": "Les chaînes ne sont permises qu’en cas de neige ou de verglas. Les pneus à clous sont interdits, sauf autorisation exceptionnelle du ministre.",
+      "tip": "Chaînes : neige ou verglas.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 81.4.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les bandages ne peuvent être munis de chaînes antidérapantes qu'en cas de neige ou de verglas. Les pneus à clous sont interdits."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-991004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "pneus-clous-1975",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon les règles actuelles, en Belgique, les pneus à clous sont autorisés chaque hiver sans condition.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non. Faux : les pneus à clous sont interdits ; le ministre peut seulement les autoriser à titre exceptionnel."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact. Faux : les pneus à clous sont interdits ; le ministre peut seulement les autoriser à titre exceptionnel."
+        }
+      ],
+      "explanation": "Faux : les pneus à clous sont interdits ; le ministre peut seulement les autoriser à titre exceptionnel.",
+      "tip": "Clous : interdits (sauf exception).",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 81.4.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les pneus à clous sont interdits. Toutefois, lorsque les circonstances atmosphériques le justifient, le Ministre des Communications peut, à titre exceptionnel et aux conditions qu'il détermine, autoriser l'emploi de ces pneus."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-991005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "roue-secours-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, vous roulez avec une roue de secours provisoire. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Adapter ma conduite, notamment en réduisant ma vitesse",
+          "isCorrect": true,
+          "explanation": "C’est l’article 81.4.2."
+        },
+        {
+          "id": "B",
+          "text": "Rien de particulier",
+          "isCorrect": false,
+          "explanation": "Non : il faut adapter sa conduite."
+        },
+        {
+          "id": "C",
+          "text": "Rouler sur la bande d’arrêt d’urgence",
+          "isCorrect": false,
+          "explanation": "Non : il faut adapter sa conduite, notamment la vitesse."
+        }
+      ],
+      "explanation": "Une roue de secours n’est permise qu’à titre temporaire, et il faut adapter sa conduite, notamment en réduisant la vitesse.",
+      "tip": "Roue de secours : je ralentis.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 81.4.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il ne peut être dérogé à ces dispositions qu'à titre temporaire et en cas d'utilisation d'une roue de secours. Dans ce cas, la conduite du véhicule devra être adaptée en conséquence, notamment en réduisant la vitesse."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-991006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "ceinture-arriere-1975",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon les règles actuelles, les passagers assis à l’arrière ne doivent pas porter la ceinture.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non. Faux : le conducteur et tous les passagers doivent porter la ceinture aux places qui en sont équipées."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact. Faux : le conducteur et tous les passagers doivent porter la ceinture aux places qui en sont équipées."
+        }
+      ],
+      "explanation": "Faux : le conducteur et tous les passagers doivent porter la ceinture aux places qui en sont équipées.",
+      "tip": "Ceinture : tout le monde, devant et derrière.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 35.1.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur et les passagers de véhicules automobiles en circulation doivent porter la ceinture de sécurité, aux places qui en sont équipées."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-991007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "siege-dos-airbag-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, pouvez-vous installer un siège enfant « dos à la route » à l’avant, devant un airbag frontal ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seulement si l’airbag est désactivé",
+          "isCorrect": true,
+          "explanation": "C’est l’article 35.1.1."
+        },
+        {
+          "id": "B",
+          "text": "Oui, toujours",
+          "isCorrect": false,
+          "explanation": "Non : l’airbag doit être désactivé."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si le trajet est court",
+          "isCorrect": false,
+          "explanation": "Non : l’airbag doit être désactivé."
+        }
+      ],
+      "explanation": "Un siège enfant dos à la route ne peut être placé devant un airbag frontal que si celui-ci est désactivé.",
+      "tip": "Dos à la route + airbag : airbag coupé.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 35.1.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les enfants de moins de 18 ans ne sont pas transportés dans un dispositif de retenue pour enfants dos à la route sur un siège passager protégé par un coussin de sécurité frontal, à moins que ce coussin ait été désactivé"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-991008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "enfant-sans-ceinture-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, peut-on transporter un enfant de moins de 3 ans à une place sans ceinture de sécurité ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est l’article 35.1.1."
+        },
+        {
+          "id": "B",
+          "text": "Oui, sur les genoux d’un adulte",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, à l’arrière",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        }
+      ],
+      "explanation": "On ne transporte pas d’enfant de moins de 3 ans à une place sans ceinture de sécurité.",
+      "tip": "Moins de 3 ans : jamais sans ceinture.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 35.1.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Aux places assises qui ne sont pas équipées d'une ceinture de sécurité, l'on ne transporte pas d'enfants de moins de 3 ans."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COMPORT-991009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "comportement",
+      "subchapter": null,
+      "topic": "age-apprentissage-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, à partir de quel âge peut-on conduire une voiture en apprentissage (permis provisoire de catégorie B) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "17 ans",
+          "isCorrect": true,
+          "explanation": "C’est l’article 8.2, 3°, b)."
+        },
+        {
+          "id": "B",
+          "text": "16 ans",
+          "isCorrect": false,
+          "explanation": "Non : c’est 17 ans."
+        },
+        {
+          "id": "C",
+          "text": "18 ans",
+          "isCorrect": false,
+          "explanation": "Non : 18 ans, c’est l’âge général ; 17 ans en apprentissage B."
+        }
+      ],
+      "explanation": "L’âge minimal est de 18 ans pour conduire un véhicule à moteur, mais de 17 ans pour l’apprentissage ou le permis provisoire de catégorie B.",
+      "tip": "Apprentissage B : dès 17 ans.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 8.2, 3°, b)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "17 ans pour les conducteurs qui suivent l'enseignement pratique en vue de l'obtention d'un permis de conduire de catégorie B ou qui roulent avec un permis de conduire provisoire de catégorie B"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COMPORT-991010",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "comportement",
+      "subchapter": null,
+      "topic": "point-mort-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, à l’arrêt, pouvez-vous faire « vrombir » le moteur au point mort par des accélérations répétées ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, c’est interdit",
+          "isCorrect": true,
+          "explanation": "C’est l’article 8.6."
+        },
+        {
+          "id": "B",
+          "text": "Oui, pour le chauffer",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, hors agglomération",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit partout."
+        }
+      ],
+      "explanation": "Les accélérations répétées au point mort sont interdites, et on ne laisse pas tourner le moteur au point mort sans nécessité.",
+      "tip": "Pas de vrombissements.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 8.6",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit à tout conducteur de procéder, au point mort, à des accélérations répétées du moteur. Les conducteurs doivent en outre veiller à ne pas laisser le moteur en marche au point mort sauf en cas de nécessité."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-991011",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "eclairage-public-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, la nuit, la route est éclairée de façon continue et vous voyez distinctement jusqu’à environ 100 mètres. Quels feux utilisez-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les feux de croisement",
+          "isCorrect": true,
+          "explanation": "C’est l’article 30.1, 1°, d)."
+        },
+        {
+          "id": "B",
+          "text": "Les feux de route",
+          "isCorrect": false,
+          "explanation": "Non : ils doivent être remplacés par les feux de croisement."
+        },
+        {
+          "id": "C",
+          "text": "Seulement les feux de position",
+          "isCorrect": false,
+          "explanation": "Non : en circulation, il faut les feux de croisement."
+        }
+      ],
+      "explanation": "Quand l’éclairage est continu et suffisant pour voir à environ 100 mètres, on remplace les feux de route par les feux de croisement.",
+      "tip": "Route bien éclairée : croisement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 30.1, 1°, d)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les feux de route doivent toutefois être éteints et remplacés par les feux de croisement : […] d) lorsque l'éclairage de la chaussée est continu et suffisant pour permettre au conducteur de voir distinctement jusqu'à une distance d'environ 100 mètres."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-991012",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "tram-eblouissement-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, la nuit, un tram arrive et son conducteur risque d’être ébloui. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je passe en feux de croisement",
+          "isCorrect": true,
+          "explanation": "C’est l’article 30.1, 1°, b)."
+        },
+        {
+          "id": "B",
+          "text": "Je garde les feux de route",
+          "isCorrect": false,
+          "explanation": "Non : il faut passer en feux de croisement."
+        },
+        {
+          "id": "C",
+          "text": "J’éteins tous mes feux",
+          "isCorrect": false,
+          "explanation": "Non : on passe en feux de croisement."
+        }
+      ],
+      "explanation": "On remplace les feux de route par les feux de croisement à l’approche d’un usager en sens inverse, d’un tram ou d’un bateau dont le conducteur risque d’être ébloui.",
+      "tip": "Risque d’éblouir : croisement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 30.1, 1°, b)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "b) à l'approche d'un véhicule sur rails ou d'un bateau dont le conducteur ou le pilote risque d'être ébloui par les feux de route"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-991013",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "moto-jour-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, en plein jour, par beau temps, un motocycliste doit-il allumer ses feux ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui : feu de croisement et feu rouge arrière en permanence",
+          "isCorrect": true,
+          "explanation": "C’est l’article 30bis."
+        },
+        {
+          "id": "B",
+          "text": "Non, seulement la nuit",
+          "isCorrect": false,
+          "explanation": "Non : les motos et cyclomoteurs à deux roues les utilisent en permanence."
+        },
+        {
+          "id": "C",
+          "text": "Oui, les feux de route",
+          "isCorrect": false,
+          "explanation": "Non : le feu de route ne peut pas être utilisé dans ce cas."
+        }
+      ],
+      "explanation": "Les cyclomoteurs à deux roues et les motos utilisent en permanence le feu de croisement et le feu rouge arrière ; le feu de route n’est alors pas permis.",
+      "tip": "Moto : croisement allumé, toujours.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 30bis",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "En dehors des circonstances visées à l'article 30, le feu de croisement et le feu rouge arrière des cyclomoteurs à deux roues et des motocyclettes doivent être utilisés en permanence. Le feu de route ne peut alors être utilisé."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COND-991014",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "conditions-difficiles",
+      "subchapter": null,
+      "topic": "stationne-brouillard-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, votre voiture est stationnée sur la voie publique par épais brouillard. Quels feux pouvez-vous utiliser en plus des feux de position et des feux rouges arrière ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les feux de croisement ou de brouillard avant, et les feux de brouillard arrière",
+          "isCorrect": true,
+          "explanation": "C’est l’article 31.1.1, 1° et 2°."
+        },
+        {
+          "id": "B",
+          "text": "Les feux de route",
+          "isCorrect": false,
+          "explanation": "Non : le texte cite les feux de croisement, de brouillard avant et arrière."
+        },
+        {
+          "id": "C",
+          "text": "Aucun autre feu",
+          "isCorrect": false,
+          "explanation": "Non : le texte permet aussi les feux de croisement et de brouillard."
+        }
+      ],
+      "explanation": "À l’arrêt ou en stationnement, par brouillard, neige ou forte pluie, on peut utiliser les feux de croisement ou de brouillard avant, ainsi que les feux de brouillard arrière.",
+      "tip": "Garé dans le brouillard : je peux allumer plus.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 31.1.1, 1° et 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Toutefois : 1° par temps de brouillard, de chute de neige ou de forte pluie, les feux de croisement ou les feux de brouillard avant peuvent être utilisés; 2° par temps de brouillard, de chute de neige ou de forte pluie, les feux de brouillard arrière peuvent également être utilisés."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-ACCID-991015",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "panne-ranger-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, votre voiture tombe en panne et ne peut être rangée qu’à un endroit où l’arrêt est interdit. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La signaler à distance avec le triangle de danger",
+          "isCorrect": true,
+          "explanation": "C’est l’article 51.1."
+        },
+        {
+          "id": "B",
+          "text": "Rien, puisqu’elle est en panne",
+          "isCorrect": false,
+          "explanation": "Non : il faut la signaler avec le triangle."
+        },
+        {
+          "id": "C",
+          "text": "Seulement ouvrir le capot",
+          "isCorrect": false,
+          "explanation": "Non : le texte impose le triangle de danger."
+        }
+      ],
+      "explanation": "Une voiture en panne se range comme une voiture en stationnement. Si elle ne peut pas être déplacée ou seulement là où l’arrêt est interdit, on la signale avec le triangle de danger (et éventuellement les feux de détresse).",
+      "tip": "Panne mal placée : triangle.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 51.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur d'un véhicule en panne doit prendre les mesures nécessaires pour garantir la sécurité et la fluidité de la circulation. A cet effet, il doit ranger le véhicule de la même manière qu'un véhicule en stationnement. Toutefois, lorsqu'un véhicule automobile […] ne peut être déplacé ou ne peut être rangé qu'à un endroit où l'arrêt et le stationnement sont interdits, le conducteur doit signaler ce véhicule à distance au moyen du triangle de danger"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-ACCID-991016",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "triangle-30m-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, sur une route ordinaire, à quelle distance minimale du véhicule placez-vous le triangle de danger ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 mètres",
+          "isCorrect": true,
+          "explanation": "C’est l’article 51.2."
+        },
+        {
+          "id": "B",
+          "text": "10 mètres",
+          "isCorrect": false,
+          "explanation": "Non : c’est 30 mètres au moins."
+        },
+        {
+          "id": "C",
+          "text": "100 mètres",
+          "isCorrect": false,
+          "explanation": "Non : 100 mètres, c’est sur autoroute."
+        }
+      ],
+      "explanation": "Le triangle se place debout, avant le véhicule, à 30 m au moins sur une route ordinaire (100 m sur autoroute), visible à environ 50 m. En agglomération, si 30 m est impossible, il peut être plus près, voire sur le véhicule.",
+      "tip": "Triangle : 30 m (100 m sur autoroute).",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 51.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le triangle de danger est placé en deçà du véhicule dans une position sensiblement verticale, à une distance minimale de 30 mètres sur les voies ordinaires et de 100 mètres sur les autoroutes, et de sorte qu'il soit visible à une distance d'environ 50 mètres"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-ACCID-991017",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "panne-detresse-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, en plus du triangle, quels moyens pouvez-vous utiliser pour signaler votre voiture en panne ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les feux de détresse ou un feu portatif clignotant jaune-orange",
+          "isCorrect": true,
+          "explanation": "C’est l’article 51.1."
+        },
+        {
+          "id": "B",
+          "text": "Le klaxon en continu",
+          "isCorrect": false,
+          "explanation": "Non : le texte cite les feux de détresse et le feu portatif jaune-orange."
+        },
+        {
+          "id": "C",
+          "text": "Les feux de route",
+          "isCorrect": false,
+          "explanation": "Non : le texte cite les feux de détresse et le feu portatif jaune-orange."
+        }
+      ],
+      "explanation": "En plus du triangle, on peut utiliser les feux de détresse ou un feu portatif clignotant jaune-orange.",
+      "tip": "Panne : triangle + détresse.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 51.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur peut en outre faire usage d'autres moyens de signalisation, notamment en faisant fonctionner simultanément tous les indicateurs de direction du véhicule ou en plaçant un feu portatif clignotant de couleur jaune-orange."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-ACCID-991018",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "chargement-tombe-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, une partie de votre chargement tombe sur la route et vous ne pouvez pas la ramasser tout de suite. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Signaler l’obstacle comme un véhicule en panne (triangle…)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 51.3."
+        },
+        {
+          "id": "B",
+          "text": "Repartir et prévenir la police plus tard",
+          "isCorrect": false,
+          "explanation": "Non : il faut signaler l’obstacle sur place."
+        },
+        {
+          "id": "C",
+          "text": "Rien, la commune s’en chargera",
+          "isCorrect": false,
+          "explanation": "Non : le conducteur doit signaler l’obstacle."
+        }
+      ],
+      "explanation": "Si un chargement tombe et ne peut être relevé tout de suite, le conducteur prend les mesures de sécurité et signale l’obstacle comme un véhicule en panne.",
+      "tip": "Chargement tombé : je signale.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 51.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque tout ou partie d'un chargement tombe sur la voie publique sans pouvoir être immédiatement relevé, le conducteur doit également prendre les mesures nécessaires pour garantir la sécurité et la fluidité de la circulation et signaler l'obstacle comme prévu ci-dessus."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-ACCID-991019",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "accident-blesse-deplacer-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, après un accident avec un blessé, êtes-vous obligé de déplacer votre véhicule pour dégager la route ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, le déplacement n’est pas obligatoire",
+          "isCorrect": true,
+          "explanation": "C’est l’article 52.1."
+        },
+        {
+          "id": "B",
+          "text": "Oui, toujours immédiatement",
+          "isCorrect": false,
+          "explanation": "Non : en cas de dommages corporels, ce n’est pas obligatoire."
+        },
+        {
+          "id": "C",
+          "text": "Oui, mais seulement sur autoroute",
+          "isCorrect": false,
+          "explanation": "Non : en cas de dommages corporels, ce n’est pas obligatoire."
+        }
+      ],
+      "explanation": "Toute personne impliquée prend les mesures de sécurité nécessaires ; en cas d’accident avec blessé, le déplacement du véhicule n’est pas obligatoire.",
+      "tip": "Blessé : je ne suis pas obligé de bouger la voiture.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 52.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Toutefois, lorsqu'il s'agit d'un accident ayant provoqué des dommages corporels, le déplacement du véhicule n'est pas obligatoire."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-ACCID-991020",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "accident-24h-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, accident avec blessé : aucun policier n’a pu être joint dans un délai raisonnable. Dans quel délai devez-vous déclarer l’accident à la police ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dans les 24 heures au plus tard",
+          "isCorrect": true,
+          "explanation": "C’est l’article 52.3."
+        },
+        {
+          "id": "B",
+          "text": "Dans les 8 jours",
+          "isCorrect": false,
+          "explanation": "Non : c’est 24 heures au plus tard."
+        },
+        {
+          "id": "C",
+          "text": "Ce n’est pas nécessaire",
+          "isCorrect": false,
+          "explanation": "Non : la déclaration est obligatoire dans les 24 heures."
+        }
+      ],
+      "explanation": "En cas d’accident avec blessé, si aucun agent n’a pu être joint dans un délai raisonnable, la déclaration doit être faite à la police dans les 24 heures.",
+      "tip": "Blessé sans police sur place : déclaration sous 24 h.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 52.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Toutefois, si aucun agent qualifié n'a pu être touché dans un délai raisonnable, les personnes impliquées sont tenues de faire la déclaration de l'accident dans les vingt-quatre heures au plus tard"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-ACCID-991021",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "accident-identite-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, après un accident, une autre personne impliquée vous demande votre carte d’identité. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La présenter (si j’ai plus de 15 ans)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 52.2, 1°."
+        },
+        {
+          "id": "B",
+          "text": "Refuser : seule la police peut la demander",
+          "isCorrect": false,
+          "explanation": "Non : on doit la présenter aux autres personnes impliquées qui la demandent."
+        },
+        {
+          "id": "C",
+          "text": "Donner seulement mon prénom",
+          "isCorrect": false,
+          "explanation": "Non : on présente sa carte d’identité."
+        }
+      ],
+      "explanation": "Toute personne de plus de 15 ans impliquée dans un accident présente sa carte d’identité aux autres personnes impliquées qui la demandent.",
+      "tip": "Accident : je montre ma carte d’identité.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 52.2, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "si elle est âgée de plus de quinze ans, présenter sa carte d'identité ou le titre qui en tient lieu aux autres personnes impliquées dans l'accident, qui le lui demandent"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-991022",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "prioritaire-feu-rouge-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, un véhicule prioritaire qui utilise sa sirène peut-il franchir un feu rouge ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui, à vitesse modérée et sans danger pour les autres",
+          "isCorrect": true,
+          "explanation": "C’est l’article 37.4."
+        },
+        {
+          "id": "B",
+          "text": "Non, jamais",
+          "isCorrect": false,
+          "explanation": "Non : il le peut à ces conditions."
+        },
+        {
+          "id": "C",
+          "text": "Oui, à n’importe quelle vitesse",
+          "isCorrect": false,
+          "explanation": "Non : à vitesse modérée et sans danger."
+        }
+      ],
+      "explanation": "Un véhicule prioritaire qui utilise sa sirène peut franchir un feu rouge, à vitesse modérée et sans danger pour les autres usagers.",
+      "tip": "Sirène : feu rouge possible, prudemment.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 37.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque la circulation est réglée par des signaux lumineux de circulation, le véhicule prioritaire utilisant l'avertisseur sonore spécial peut franchir le feu rouge à vitesse modérée et à la condition qu'il n'en résulte pas de danger pour les autres usagers."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-991023",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "obstacle-pietons-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, des piétons doivent contourner un obstacle par la chaussée. Quel espace libre devez-vous laisser le long de l’obstacle ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Au moins 1 mètre (sinon, passer au pas si un piéton est à hauteur de l’obstacle)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 40.6."
+        },
+        {
+          "id": "B",
+          "text": "Au moins 50 centimètres",
+          "isCorrect": false,
+          "explanation": "Non : c’est au moins 1 mètre."
+        },
+        {
+          "id": "C",
+          "text": "Aucun : les piétons doivent attendre",
+          "isCorrect": false,
+          "explanation": "Non : il faut laisser au moins 1 mètre."
+        }
+      ],
+      "explanation": "Près d’un obstacle que les piétons contournent par la chaussée, on laisse au moins 1 m libre ; si c’est impossible et qu’un piéton est à hauteur de l’obstacle, on passe au pas.",
+      "tip": "Obstacle + piétons : 1 m ou au pas.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 40.6",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "En passant près d'un obstacle que les piétons doivent contourner en empruntant la chaussée, les conducteurs doivent laisser un espace libre d'au moins 1 mètre le long de cet obstacle. Si cette condition ne peut être respectée et si un piéton circule à hauteur de l'obstacle, le conducteur ne peut longer l'obstacle qu'à l'allure du pas."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-991024",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "pieton-distance-laterale-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, hors agglomération, vous dépassez un piéton qui marche sur la chaussée. Quelle distance latérale minimale devez-vous laisser ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,5 mètre",
+          "isCorrect": true,
+          "explanation": "C’est l’article 40.7."
+        },
+        {
+          "id": "B",
+          "text": "1 mètre",
+          "isCorrect": false,
+          "explanation": "Non : 1 mètre, c’est en agglomération."
+        },
+        {
+          "id": "C",
+          "text": "50 centimètres",
+          "isCorrect": false,
+          "explanation": "Non : c’est 1,5 mètre hors agglomération."
+        }
+      ],
+      "explanation": "On laisse au moins 1 m entre son véhicule et un piéton sur la chaussée, et au moins 1,5 m hors agglomération.",
+      "tip": "Piéton : 1 m en ville, 1,5 m dehors.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 40.7",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur doit laisser une distance latérale d'au moins un mètre entre son véhicule et le piéton lorsque ce dernier circule sur la chaussée dans les conditions prévues par le présent règlement. En dehors des agglomérations, la distance latérale est d'au moins un mètre et demi."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-991025",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "pieton-feu-terminer-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, votre feu passe au vert alors qu’un piéton, engagé régulièrement, n’a pas fini de traverser. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je le laisse terminer sa traversée à allure normale",
+          "isCorrect": true,
+          "explanation": "C’est l’article 40.4.1."
+        },
+        {
+          "id": "B",
+          "text": "Je démarre : j’ai le vert",
+          "isCorrect": false,
+          "explanation": "Non : le piéton doit pouvoir terminer sa traversée."
+        },
+        {
+          "id": "C",
+          "text": "Je klaxonne pour qu’il se dépêche",
+          "isCorrect": false,
+          "explanation": "Non : il doit pouvoir terminer à allure normale."
+        }
+      ],
+      "explanation": "Même au vert, on laisse les piétons engagés régulièrement terminer leur traversée à allure normale.",
+      "tip": "Vert : le piéton finit d’abord.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 40.4.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Aux endroits où la circulation est réglée par un agent qualifié ou par des signaux lumineux de circulation, le conducteur doit, même si la circulation est ouverte dans le sens de sa marche, permettre aux piétons qui se sont engagés régulièrement sur la chaussée, d'achever la traversée à allure normale."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-991026",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "passage-pietons-ceder-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, à un passage pour piétons sans feux, à qui devez-vous céder le passage ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aux piétons qui y sont engagés ou sont sur le point de s’y engager",
+          "isCorrect": true,
+          "explanation": "C’est l’article 40.4.2."
+        },
+        {
+          "id": "B",
+          "text": "Seulement aux piétons déjà au milieu du passage",
+          "isCorrect": false,
+          "explanation": "Non : aussi à ceux qui sont sur le point de s’engager."
+        },
+        {
+          "id": "C",
+          "text": "À personne si je roule à 30 km/h",
+          "isCorrect": false,
+          "explanation": "Non : on cède le passage aux piétons engagés ou sur le point de l’être."
+        }
+      ],
+      "explanation": "Sans feux ni agent, on s’approche d’un passage pour piétons à allure modérée et on cède le passage aux piétons qui y sont engagés ou sur le point de s’y engager.",
+      "tip": "Passage piétons : j’arrive doucement et je cède.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 40.4.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Aux endroits où la circulation n'est pas réglée par un agent qualifié ou par des signaux lumineux de circulation, le conducteur ne peut s'approcher d'un passage pour piétons qu'à allure modérée. Il doit céder le passage aux piétons qui y sont engagés ou sont sur le point de s'y engager."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-991027",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "passage-pietons-bloquer-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, la file avance lentement et vous risquez de vous arrêter sur le passage pour piétons. Pouvez-vous vous y engager ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, j’attends avant le passage",
+          "isCorrect": true,
+          "explanation": "C’est l’article 40.5."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si je laisse un peu de place",
+          "isCorrect": false,
+          "explanation": "Non : on ne s’engage pas si l’on risque d’y rester immobilisé."
+        },
+        {
+          "id": "C",
+          "text": "Oui, s’il n’y a pas de piéton maintenant",
+          "isCorrect": false,
+          "explanation": "Non : on ne s’engage pas si l’on risque d’y rester immobilisé."
+        }
+      ],
+      "explanation": "On ne s’engage pas sur un passage pour piétons si l’on risque d’y rester immobilisé à cause de la circulation.",
+      "tip": "Jamais arrêté sur le passage piétons.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 40.5",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur ne peut s'engager sur un passage pour piétons si l'encombrement de la circulation est tel qu'il serait vraisemblablement immobilisé sur ce passage."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
