@@ -1,0 +1,1399 @@
+{
+  "_commentaire": "Lot 09 — Code de la voie publique (3 régions, à partir du 1er juin 2027). Validées par la fondatrice le 02-12-2026 (préproduction, version de test) ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-POSIT-900001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "cvp-pn",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, dans quel cas est-il interdit de s’engager sur un passage à niveau ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quand le signal sonore fonctionne",
+          "isCorrect": true,
+          "explanation": "C’est l’un des cas de l’article 23, § 3."
+        },
+        {
+          "id": "B",
+          "text": "Quand il pleut",
+          "isCorrect": false,
+          "explanation": "Non : la pluie n’est pas citée."
+        },
+        {
+          "id": "C",
+          "text": "Quand il fait nuit",
+          "isCorrect": false,
+          "explanation": "Non : la nuit n’est pas citée."
+        }
+      ],
+      "explanation": "Il est interdit de s’engager sur un passage à niveau quand les barrières bougent ou sont fermées, quand les feux rouges clignotent, quand le signal sonore fonctionne, ou si l’on risque d’y être immobilisé.",
+      "tip": "Sonnerie, feux rouges, barrières, bouchon → je ne passe pas.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 23, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit de s'engager sur un passage à niveau lorsque : 1° les barrières sont en mouvement ou fermées ; 2° les feux rouges clignotants sont allumés ; 3° le signal sonore fonctionne ; 4° l'encombrement de la circulation est tel qu'en s'y engageant, le conducteur y serait vraisemblablement immobilisé."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-900002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "cvp-feu-orange",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Que signifie un feu jaune-orange fixe ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Interdiction de passer, sauf si je suis trop près pour m’arrêter en sécurité",
+          "isCorrect": true,
+          "explanation": "C’est l’article 57, § 2, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Accélérer pour passer avant le rouge",
+          "isCorrect": false,
+          "explanation": "Non : c’est une interdiction de franchir la ligne d’arrêt."
+        },
+        {
+          "id": "C",
+          "text": "Passage libre avec prudence",
+          "isCorrect": false,
+          "explanation": "Non : c’est une interdiction de franchir, avec une seule exception."
+        }
+      ],
+      "explanation": "Le feu jaune-orange fixe interdit de franchir la ligne d’arrêt (ou le feu), sauf si, au moment où il s’allume, on est trop près pour s’arrêter en sécurité.",
+      "tip": "Orange = je m’arrête, sauf si c’est dangereux de freiner.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 57, § 2, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "le feu jaune-orange fixe signifie interdiction de franchir la ligne d'arrêt ou, à défaut de ligne d'arrêt, le signal lumineux même, à moins qu'au moment où il s'allume, le conducteur ne s'en trouve si près qu'il ne puisse plus s'arrêter dans des conditions de sécurité suffisantes ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-900003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "cvp-feu-rouge",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Au feu rouge, où devez-vous vous arrêter s’il y a une ligne d’arrêt ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Avant la ligne d’arrêt",
+          "isCorrect": true,
+          "explanation": "Le feu rouge interdit de franchir la ligne d’arrêt (art. 57, § 2, 1°)."
+        },
+        {
+          "id": "B",
+          "text": "Juste sous le feu",
+          "isCorrect": false,
+          "explanation": "Non : s’il y a une ligne d’arrêt, on s’arrête avant elle."
+        },
+        {
+          "id": "C",
+          "text": "Au milieu du carrefour",
+          "isCorrect": false,
+          "explanation": "Non : il faut s’arrêter avant la ligne d’arrêt."
+        }
+      ],
+      "explanation": "Le feu rouge interdit de franchir la ligne d’arrêt ou, s’il n’y en a pas, le feu lui-même.",
+      "tip": "Rouge : j’arrête avant la ligne.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 57, § 2, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "le feu rouge signifie interdiction de franchir la ligne d'arrêt ou, à défaut de ligne d'arrêt, le signal même ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-900004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "cvp-fleche-orange-clignotante",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Que signifie une flèche jaune-orange clignotante ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je peux suivre la direction indiquée, en cédant la priorité aux piétons et aux autres conducteurs qui arrivent réglementairement",
+          "isCorrect": true,
+          "explanation": "C’est l’article 57, § 3, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Je suis prioritaire dans la direction indiquée",
+          "isCorrect": false,
+          "explanation": "Non : je dois céder la priorité aux piétons et aux autres conducteurs."
+        },
+        {
+          "id": "C",
+          "text": "Je dois m’arrêter",
+          "isCorrect": false,
+          "explanation": "Non : je peux continuer dans la direction indiquée, en cédant la priorité."
+        }
+      ],
+      "explanation": "La flèche jaune-orange clignotante permet de suivre seulement la direction indiquée, à condition de céder la priorité aux piétons et aux conducteurs qui viennent réglementairement des autres directions.",
+      "tip": "Flèche orange qui clignote = je passe, mais je cède.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 57, § 3, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "la flèche jaune-orange clignotante signifie que seule la direction qui est indiquée par la flèche peut être suivie, à condition de céder la priorité aux piétons et aux conducteurs qui viennent règlementairement des autres directions ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-900005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "cvp-ordre-feux",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Quel feu apparaît après le feu vert ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le feu jaune-orange",
+          "isCorrect": true,
+          "explanation": "C’est l’article 57, § 6."
+        },
+        {
+          "id": "B",
+          "text": "Le feu rouge",
+          "isCorrect": false,
+          "explanation": "Non : après le vert vient le jaune-orange, puis le rouge."
+        },
+        {
+          "id": "C",
+          "text": "Le feu rouge et jaune-orange ensemble",
+          "isCorrect": false,
+          "explanation": "Non : le Code prévoit vert, puis jaune-orange, puis rouge."
+        }
+      ],
+      "explanation": "Les feux se succèdent ainsi : vert, puis jaune-orange, puis rouge, puis à nouveau vert.",
+      "tip": "Vert → orange → rouge → vert.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 57, § 6",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les feux se succèdent comme suit : 1° le feu jaune-orange apparaît après le feu vert ; 2° le feu rouge apparaît après le feu jaune-orange ; 3° le feu vert apparaît après le feu rouge."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-900006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "cvp-fleche-verte-evacuation",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Que signifie une flèche verte orientée vers la gauche, placée seule à la sortie d’un carrefour ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La circulation venant en sens inverse est arrêtée par un feu rouge : je peux dégager le carrefour en tournant à gauche",
+          "isCorrect": true,
+          "explanation": "C’est l’article 58 (flèche d’évacuation)."
+        },
+        {
+          "id": "B",
+          "text": "Je dois faire demi-tour",
+          "isCorrect": false,
+          "explanation": "Non : elle concerne ceux qui tournent à gauche."
+        },
+        {
+          "id": "C",
+          "text": "Je dois céder la priorité à ceux d’en face",
+          "isCorrect": false,
+          "explanation": "Non : elle indique que ceux d’en face sont arrêtés par un feu."
+        }
+      ],
+      "explanation": "La flèche verte vers la gauche, seule à la sortie d’un carrefour, indique aux conducteurs qui tournent à gauche que la circulation venant en face est arrêtée par un feu rouge, pour faciliter l’évacuation du carrefour.",
+      "tip": "Flèche verte de sortie : ceux d’en face sont à l’arrêt.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 58",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Une flèche verte orientée vers la gauche, placée seule à la sortie d'un carrefour, signifie que la circulation venant en sens inverse sur la chaussée que les conducteurs qui tournent à gauche s'apprêtent à quitter, est arrêtée par un feu rouge afin de faciliter l'évacuation du carrefour."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-900007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "cvp-feux-route",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, dans quel cas devez-vous remplacer vos feux de route par les feux de croisement ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quand l’éclairage de la route permet de voir distinctement à environ 100 m",
+          "isCorrect": true,
+          "explanation": "C’est l’un des cas de l’article 44, § 3, 3°, a)."
+        },
+        {
+          "id": "B",
+          "text": "Quand je suis seul sur une route non éclairée",
+          "isCorrect": false,
+          "explanation": "Non : dans ce cas, les feux de route sont permis."
+        },
+        {
+          "id": "C",
+          "text": "Quand je roule sur autoroute",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas un cas cité."
+        }
+      ],
+      "explanation": "Les feux de route sont remplacés par les feux de croisement notamment à l’approche d’un usager venant en face, quand on suit un véhicule de près, ou quand l’éclairage public permet de voir à environ 100 m.",
+      "tip": "Route éclairée, quelqu’un en face ou devant → feux de croisement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 44, § 3, 3°, a)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les feux de route doivent toutefois être éteints et remplacés par les feux de croisement : i) à l'approche d'un usager venant en sens inverse […] ; iii) lorsque le véhicule en suit un autre à une courte distance, sauf lorsque c'est nécessaire pour le dépassement ; iv) lorsque l'éclairage de la chaussée est continu et suffisant pour permettre au conducteur de voir distinctement jusqu'à une distance d'environ 100 m ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COND-900008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "conditions-difficiles",
+      "subchapter": null,
+      "topic": "cvp-feux-brouillard",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, quand faut-il allumer le feu de brouillard arrière ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quand le brouillard, la neige ou de fortes précipitations réduisent la visibilité à moins de 100 m environ",
+          "isCorrect": true,
+          "explanation": "C’est l’article 44, § 4."
+        },
+        {
+          "id": "B",
+          "text": "Dès qu’il fait nuit",
+          "isCorrect": false,
+          "explanation": "Non : il ne peut être utilisé que dans les cas prévus."
+        },
+        {
+          "id": "C",
+          "text": "Dès qu’il pleut",
+          "isCorrect": false,
+          "explanation": "Non : il faut de fortes précipitations réduisant la visibilité à moins de 100 m environ."
+        }
+      ],
+      "explanation": "Le feu de brouillard arrière doit être utilisé en cas de brouillard, de neige ou de fortes précipitations qui réduisent la visibilité à moins de 100 m environ ; il est interdit dans les autres cas. Les feux de brouillard avant suivent la même condition.",
+      "tip": "Moins de 100 m de visibilité → brouillard arrière.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 44, § 4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque le véhicule est muni de feux de brouillard arrière, ceux-ci doivent être utilisés en cas de brouillard, de chute de neige ou de fortes précipitations réduisant la visibilité à moins de 100 m environ. Ces feux ne peuvent être utilisés en d'autres circonstances."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COND-900009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "conditions-difficiles",
+      "subchapter": null,
+      "topic": "cvp-feux-pas-aveugler",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon le Code de la voie publique, les feux d’un véhicule ne peuvent pas aveugler les autres usagers.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": true,
+          "explanation": "Oui : c’est l’article 44, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": false,
+          "explanation": "Si : le Code le prévoit expressément."
+        }
+      ],
+      "explanation": "Les feux ne peuvent pas aveugler les autres usagers.",
+      "tip": "Mes feux éclairent, ils n’éblouissent pas.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 44, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les feux ne peuvent pas aveugler les autres usagers."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-900010",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "cvp-feux-detresse",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Sur autoroute, vous arrivez sur une file à l’arrêt. Pouvez-vous allumer vos feux de détresse ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui, pour signaler l’approche d’une file",
+          "isCorrect": true,
+          "explanation": "L’article 47, 3°, le permet."
+        },
+        {
+          "id": "B",
+          "text": "Non, uniquement en cas de panne",
+          "isCorrect": false,
+          "explanation": "Non : le Code permet aussi de signaler un risque d’accident ou l’approche d’une file."
+        },
+        {
+          "id": "C",
+          "text": "Non, c’est interdit sur autoroute",
+          "isCorrect": false,
+          "explanation": "Non : le Code le permet dans ce cas."
+        }
+      ],
+      "explanation": "Les feux de détresse ne peuvent être utilisés que dans les cas prévus, notamment pour signaler un accident, une panne, un risque d’accident ou l’approche d’une file.",
+      "tip": "Bouchon en vue → feux de détresse pour prévenir.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 47",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le dispositif permettant de faire fonctionner simultanément tous les feux indicateurs de direction d'un véhicule ne peut être utilisé que : […] 2° pour signaler un accident ou un véhicule en panne ; 3° pour signaler aux autres usagers un risque d'accident ou l'approche d'une file ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COMPORT-900011",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "comportement",
+      "subchapter": null,
+      "topic": "cvp-klaxon-nuit",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "La nuit, hors danger imminent, par quoi faut-il remplacer le klaxon ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Par un appel de phares",
+          "isCorrect": true,
+          "explanation": "C’est l’article 48."
+        },
+        {
+          "id": "B",
+          "text": "Par les feux de détresse",
+          "isCorrect": false,
+          "explanation": "Non : le Code prévoit un appel de phares."
+        },
+        {
+          "id": "C",
+          "text": "Par les feux de brouillard",
+          "isCorrect": false,
+          "explanation": "Non : le Code prévoit un appel de phares."
+        }
+      ],
+      "explanation": "Le klaxon ne sert qu’à éviter un accident (et, hors agglomération, à avertir qu’on veut dépasser). La nuit, sauf danger imminent, on le remplace par un appel de phares.",
+      "tip": "La nuit : phares plutôt que klaxon.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 48",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Entre la tombée et le lever du jour, sauf en cas de danger imminent, les avertissements sonores doivent être remplacés par un appel de phares."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-ACCID-900012",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "cvp-panne-feux-detresse",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, votre voiture en panne ne peut être déplacée d’un endroit où l’arrêt est interdit. Que faites-vous d’abord ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "J’allume les feux de détresse ; le triangle sert si c’est impossible",
+          "isCorrect": true,
+          "explanation": "C’est l’article 52, § 2 et § 3."
+        },
+        {
+          "id": "B",
+          "text": "Je place toujours le triangle, même si mes feux de détresse fonctionnent",
+          "isCorrect": false,
+          "explanation": "Non : dans le Code de la voie publique, le triangle est obligatoire quand les feux de détresse ne peuvent pas fonctionner."
+        },
+        {
+          "id": "C",
+          "text": "Je ne fais rien, la panne est visible",
+          "isCorrect": false,
+          "explanation": "Non : il faut signaler le véhicule."
+        }
+      ],
+      "explanation": "Le conducteur d’un véhicule en panne (ou impliqué dans un accident) prend les mesures de sécurité sans se mettre en danger. S’il est arrêté là où c’est interdit, il fait fonctionner ses feux de détresse ; s’il ne le peut pas, il place le triangle de danger.",
+      "tip": "Nouveau code : feux de détresse d’abord, triangle si impossible.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 52, § 2 et § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsqu'un véhicule ou une remorque tirée par ce véhicule ne peut être déplacé ou ne peut être rangé qu'à un endroit où l'arrêt et le stationnement sont interdits, le conducteur doit, dans la mesure du possible, faire fonctionner simultanément tous les feux indicateurs de direction. […] Lorsqu'il est impossible de faire fonctionner tous les feux indicateurs de direction, le triangle de danger doit être placé de manière bien visible […]"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-ACCID-900013",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "cvp-triangle-distance",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, à quelle distance environ placer le triangle de danger sur une route ordinaire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Environ 30 mètres",
+          "isCorrect": true,
+          "explanation": "C’est l’article 52, § 3, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Environ 100 mètres",
+          "isCorrect": false,
+          "explanation": "Non : 100 m vise les routes à quatre bandes ou plus dont les sens sont séparés autrement que par des marques routières."
+        },
+        {
+          "id": "C",
+          "text": "Environ 5 mètres",
+          "isCorrect": false,
+          "explanation": "Non : le Code prévoit environ 30 m."
+        }
+      ],
+      "explanation": "Le triangle se place debout, bien visible, à environ 100 m sur les routes à quatre bandes ou plus séparées autrement que par des marques routières, et à environ 30 m sur les autres routes.",
+      "tip": "Triangle : 30 m (route), 100 m (2×2 voies séparées).",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 52, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le triangle de danger est placé debout à une distance du véhicule d'environ : 1° 100 m sur les voies publiques divisées en quatre bandes de circulation ou plus dont deux au moins sont affectées à chaque sens de circulation, pour autant que les sens de circulation soient séparés autrement qu'avec des marques routières ; 2° 30 m sur les autres voies publiques."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-ACCID-900014",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "cvp-veste-tunnel",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, où la veste de sécurité est-elle obligatoire en cas de panne, quand on quitte son véhicule arrêté à un endroit interdit ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sur les autoroutes, les routes pour automobiles et dans les tunnels",
+          "isCorrect": true,
+          "explanation": "C’est l’article 52, § 4."
+        },
+        {
+          "id": "B",
+          "text": "Uniquement sur autoroute",
+          "isCorrect": false,
+          "explanation": "Non : le Code vise aussi les routes pour automobiles et les tunnels."
+        },
+        {
+          "id": "C",
+          "text": "Uniquement la nuit",
+          "isCorrect": false,
+          "explanation": "Non : l’obligation ne dépend pas de l’heure."
+        }
+      ],
+      "explanation": "Sur les autoroutes, routes pour automobiles et dans les tunnels, le conducteur arrêté à un endroit interdit (panne, accident, perte de chargement) porte une veste de sécurité rétroréfléchissante quand il quitte son véhicule.",
+      "tip": "Autoroute ou tunnel : veste fluo avant de sortir.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 52, § 4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Sur les autoroutes, routes pour automobiles et dans les tunnels, le conducteur d'un véhicule en panne, impliqué dans un accident ou en cas de perte de chargement, qui est rangé à un endroit où l'arrêt ou le stationnement sont interdits, doit porter une veste de sécurité rétroréfléchissante lorsqu'il quitte son véhicule."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-ACCID-900015",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "cvp-accident-mineur",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Accrochage sans blessé avec un cycliste mineur non accompagné. Que prévoit le Code de la voie publique ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Appeler la police sur les lieux pour les constatations",
+          "isCorrect": true,
+          "explanation": "C’est l’article 52, § 6, 3°."
+        },
+        {
+          "id": "B",
+          "text": "Remplir le constat avec le mineur seul",
+          "isCorrect": false,
+          "explanation": "Non : le Code impose d’appeler la police."
+        },
+        {
+          "id": "C",
+          "text": "Partir, puisqu’il n’y a pas de blessé",
+          "isCorrect": false,
+          "explanation": "Non : il faut rester et appeler la police."
+        }
+      ],
+      "explanation": "Après un accident avec seulement des dégâts matériels, si l’une des personnes impliquées est un mineur non accompagné, il faut appeler la police sur les lieux pour les constatations.",
+      "tip": "Mineur seul dans l’accident → police.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 52, § 6, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Toute personne impliquée dans un accident ayant provoqué des dommages exclusivement matériels doit : […] 3° si une des personnes impliquées est un mineur non accompagné, appeler la police sur les lieux de l'accident afin de procéder aux constatations nécessaires."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-ACCID-900016",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "cvp-accident-blesses",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que doit faire une personne impliquée dans un accident avec blessés ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Porter secours sans se mettre en danger, avertir la police et rester sur place",
+          "isCorrect": true,
+          "explanation": "C’est l’article 52, § 7."
+        },
+        {
+          "id": "B",
+          "text": "Déplacer les blessés dans tous les cas",
+          "isCorrect": false,
+          "explanation": "Non : s’ils ne peuvent pas être déplacés, on prend les mesures pour assurer leur sécurité."
+        },
+        {
+          "id": "C",
+          "text": "Partir après avoir donné son nom",
+          "isCorrect": false,
+          "explanation": "Non : il faut rester sur place (sauf pour aller chercher de l’aide)."
+        }
+      ],
+      "explanation": "Dans un accident avec blessés : porter secours selon ses possibilités et sans se mettre en danger, présenter sa carte d’identité si on le demande (plus de 15 ans), avertir la police et rester sur place.",
+      "tip": "Blessé : secourir, appeler la police, rester.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 52, § 7",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Toute personne impliquée dans un accident avec blessés doit : 1° selon ses possibilités et sans se mettre elle-même en danger, porter secours aux blessés […] ; 3° avertir la police et rester sur place pour permettre à la police de procéder aux constatations nécessaires."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-900017",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-ligne-continue",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, peut-on franchir une ligne blanche continue pour dépasser un cycliste ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, il est interdit de la franchir",
+          "isCorrect": true,
+          "explanation": "C’est l’article 74, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si le cycliste roule lentement",
+          "isCorrect": false,
+          "explanation": "Non : le Code interdit à tout conducteur de la franchir."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si personne ne vient en face",
+          "isCorrect": false,
+          "explanation": "Non : le Code interdit à tout conducteur de la franchir."
+        }
+      ],
+      "explanation": "Une ligne blanche continue ne peut être franchie par aucun conducteur ; quand elle sépare les deux sens, il est interdit de circuler à sa gauche.",
+      "tip": "Ligne continue = on ne passe pas.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 74, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Une ligne continue signifie qu'il est interdit à tout conducteur de la franchir. En outre, il est interdit de circuler à gauche d'une ligne continue, lorsque celle-ci sépare les deux sens de circulation."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-900018",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-bande-heures-pointe",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Que signifie une ligne discontinue aux traits plus longs et plus rapprochés que d’habitude ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Une bande réservée aux heures de pointe",
+          "isCorrect": true,
+          "explanation": "C’est l’article 74, § 3."
+        },
+        {
+          "id": "B",
+          "text": "L’approche d’une ligne continue",
+          "isCorrect": false,
+          "explanation": "Non : ce sont des traits plus courts et plus rapprochés qui l’annoncent."
+        },
+        {
+          "id": "C",
+          "text": "Une piste cyclable",
+          "isCorrect": false,
+          "explanation": "Non : elle indique une bande réservée aux heures de pointe."
+        }
+      ],
+      "explanation": "Des traits plus courts et plus rapprochés annoncent une ligne continue ; des traits plus longs et plus rapprochés indiquent une bande réservée aux heures de pointe.",
+      "tip": "Courts et serrés = continue en vue ; longs et serrés = bande heures de pointe.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 74, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque les traits de la ligne discontinue sont plus longs et plus rapprochés les uns des autres, ils indiquent une bande réservée aux heures de pointe."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-900019",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-bande-bus",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "La bande bus fait-elle partie de la chaussée ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "L’article 74, § 5, précise que la bande bus ne fait pas partie de la chaussée."
+        },
+        {
+          "id": "B",
+          "text": "Oui, toujours",
+          "isCorrect": false,
+          "explanation": "Non : le Code dit le contraire."
+        },
+        {
+          "id": "C",
+          "text": "Oui, la nuit seulement",
+          "isCorrect": false,
+          "explanation": "Non : elle ne fait pas partie de la chaussée."
+        }
+      ],
+      "explanation": "La bande bus, délimitée par le signal F17 et de larges lignes blanches ou un damier, ne fait pas partie de la chaussée.",
+      "tip": "Bande bus ≠ chaussée.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 74, § 5",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "le signal F17 et une ou deux larges lignes blanches continues ou discontinues, ou bien des marques en damier composées de carrés blancs, délimitent la bande bus. La bande bus ne fait pas partie de la chaussée."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-900020",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-passage-cycliste-priorite",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, comment reconnaît-on un passage pour cyclistes SANS priorité ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deux lignes discontinues parallèles faites de petits carrés blancs",
+          "isCorrect": true,
+          "explanation": "C’est l’article 76, § 4."
+        },
+        {
+          "id": "B",
+          "text": "Deux lignes discontinues parallèles ordinaires",
+          "isCorrect": false,
+          "explanation": "Non : celles-ci indiquent un passage pour cyclistes avec priorité."
+        },
+        {
+          "id": "C",
+          "text": "Des bandes blanches parallèles à l’axe",
+          "isCorrect": false,
+          "explanation": "Non : c’est un passage pour piétons."
+        }
+      ],
+      "explanation": "Deux lignes discontinues de petits carrés blancs : passage pour cyclistes sans priorité. Deux lignes discontinues ordinaires : passage pour cyclistes avec priorité.",
+      "tip": "Petits carrés = vélo sans priorité.",
+      "difficulty": 4,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 76, § 4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "deux lignes discontinues parallèles composées de petits carrés blancs indiquent un passage pour cyclistes et conducteurs de cyclomoteurs à deux roues sans priorité. […] deux lignes discontinues parallèles indiquent un passage pour cyclistes et conducteurs de cyclomoteurs à deux roues avec priorité."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
