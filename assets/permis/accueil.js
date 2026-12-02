@@ -1,3 +1,4 @@
+import { appliquerAffichage } from "./commun.js";
 // Accueil de la rubrique « Permis de conduire – Théorie ».
 import { lire, modifier, toutEffacer, donnees } from "./stockage.js";
 
@@ -44,3 +45,5 @@ $("tout-effacer").addEventListener("click", () => {
 
 afficherRegion();
 afficherEtat();
+
+appliquerAffichage();

@@ -1,0 +1,43 @@
+chemin: permis/situations/
+titre: Situations — carrefour illustré — Permis de conduire – Théorie — Stell’ A-cademy
+description: Un carrefour illustré pour comprendre la priorité de droite, les feux, les piétons et la visibilité, avec les règles officielles expliquées.
+menu: permis
+rubrique: permis
+---
+<section class="sombre hero hero--page" aria-labelledby="titre-situations">
+  <div class="conteneur">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane"><ol><li><a href="{{racine}}">Accueil</a></li><li><a href="{{racine}}permis/">Permis de conduire – Théorie</a></li><li aria-current="page">Situations</li></ol></nav>
+    <div class="hero__grille hero__grille--bas">
+      <div class="hero__texte"><p class="surtitre">Permis de conduire – Théorie · Version de test</p><h1 id="titre-situations" class="titre-outil">Situation : le carrefour</h1></div>
+      <div class="empile"><p class="chapeau">La voiture A arrive du sud, la voiture B arrive de l’est. Change les réglages et lis ce que dit la règle.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc outil-bloc" aria-label="Carrefour illustré">
+  <div class="conteneur outil">
+    <form class="outil__saisie" id="scene-reglages" novalidate aria-labelledby="titre-reglages-scene">
+      <h2 id="titre-reglages-scene" class="outil__titre">Réglages</h2>
+      <fieldset class="segment"><legend>Feu pour la voiture A</legend>
+        <label><input type="radio" name="feu" value="aucun" checked><span>Pas de feu</span></label>
+        <label><input type="radio" name="feu" value="rouge"><span>Rouge</span></label>
+        <label><input type="radio" name="feu" value="vert"><span>Vert</span></label>
+      </fieldset>
+      <fieldset class="segment"><legend>Météo</legend>
+        <label><input type="radio" name="meteo" value="clair" checked><span>Clair</span></label>
+        <label><input type="radio" name="meteo" value="pluie"><span>Forte pluie</span></label>
+        <label><input type="radio" name="meteo" value="brouillard"><span>Brouillard</span></label>
+      </fieldset>
+      <label class="case"><input type="checkbox" name="pieton"> Un piéton traverse devant la voiture A</label>
+      <label class="case"><input type="checkbox" name="trajectoires" checked> Afficher les trajectoires</label>
+      <div class="actions"><button type="reset" class="bouton bouton--trait">Réinitialiser</button></div>
+    </form>
+    <div class="outil__resultats" aria-labelledby="titre-explication">
+      <figure class="scene-carrefour" id="scene" aria-describedby="explication"></figure>
+      <h2 id="titre-explication" class="outil__titre">Ce que dit la règle</h2>
+      <div id="explication" aria-live="polite"></div>
+      <p class="avertissement" role="note"><strong>Illustration pédagogique.</strong> Elle simplifie une situation réelle (sans panneau ni agent, sauf feu choisi). Exercices préparatoires, à vérifier avec une personne agréée.</p>
+    </div>
+  </div>
+</section>
+<script type="module" src="{{racine}}assets/permis/situations.js"></script>

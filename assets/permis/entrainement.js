@@ -8,7 +8,7 @@ import { graine } from "./moteurs/examens.js";
 import { apresErreur, apresReussite, aReviser } from "./moteurs/revision.js";
 import { maitriseNotion } from "./moteurs/progression.js";
 import { lire, modifier, aujourdhui, donnees, contexte, banque as banqueDe, BANDEAUX } from "./stockage.js";
-import { correction, optionsHTML } from "./commun.js";
+import { correction, optionsHTML, lireAVoixHaute, voixDisponible, brancherAffichage } from "./commun.js";
 import { esc, chiffre, chiffres, tableau, messages, brancherPDF } from "../outils/commun/ui.js";
 
 const VERSION = "permis-entrainement 1.0.0";
@@ -29,6 +29,12 @@ function banque(region) {
 }
 
 // ---------- Réglages ----------
+brancherAffichage($("affichage"));
+$("ecoute").hidden = !voixDisponible();
+$("ecouter").addEventListener("click", () => {
+  const texte = [courante.question, ...ordre.map((o, k) => `Réponse ${k + 1} : ${o.text}`)].join(". ");
+  lireAVoixHaute(texte, Number($("vitesse-voix").value));
+});
 $("bandeau-demo").hidden = !BANDEAUX[CONTEXTE];
 if (BANDEAUX[CONTEXTE]) $("bandeau-demo").innerHTML = BANDEAUX[CONTEXTE];
 const memo = lire();

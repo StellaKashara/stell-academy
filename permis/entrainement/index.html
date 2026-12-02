@@ -107,6 +107,7 @@
         <label><input type="radio" name="correction" value="finale"><span>À la fin</span></label>
       </fieldset>
       <label class="case"><input type="checkbox" name="chrono"> Afficher un chronomètre (facultatif)</label>
+      <div class="permis-affichage" id="affichage"></div>
       <p class="note" id="info-reglages" role="status"></p>
       <p class="zone-erreurs" id="err-reglages" hidden></p>
       <div class="actions"><button type="button" class="bouton bouton--plein" id="commencer">Commencer</button></div>
@@ -121,6 +122,10 @@
       <h2 class="visuellement-cache" id="titre-question" tabindex="-1">Question</h2>
       <p class="note" id="meta"></p>
       <p class="permis-quiz__enonce" id="question"></p>
+      <div class="permis-ecoute" id="ecoute" hidden>
+        <button type="button" class="bouton-lien" id="ecouter">🔊 Écouter la question</button>
+        <label class="note">Vitesse <select id="vitesse-voix"><option value="0.8">lente</option><option value="1" selected>normale</option><option value="1.2">rapide</option></select></label>
+      </div>
       <div id="reponse"></div>
       <div class="actions">
         <button type="button" class="bouton bouton--plein" id="valider">Valider</button>
