@@ -1,0 +1,1527 @@
+{
+  "_commentaire": "Lot 07 — Code de la voie publique (AR 3 juin 2024), 3 régions, à partir du 1er juin 2027. Validées par la fondatrice le 02-12-2026 (préproduction, version de test) ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-COMPORT-700001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "comportement",
+      "subchapter": null,
+      "topic": "cvp-gsm-accompagnateur",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, qui ne peut pas tenir en main son smartphone pendant la conduite d’un élève en apprentissage ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le conducteur et la personne qui l’accompagne pour l’apprentissage",
+          "isCorrect": true,
+          "explanation": "L’article 8, § 5, étend l’interdiction à l’accompagnateur."
+        },
+        {
+          "id": "B",
+          "text": "Seulement le conducteur",
+          "isCorrect": false,
+          "explanation": "Non : la même interdiction s’applique à l’accompagnateur."
+        },
+        {
+          "id": "C",
+          "text": "Personne, pendant l’apprentissage",
+          "isCorrect": false,
+          "explanation": "Non : l’interdiction s’applique au conducteur et à l’accompagnateur."
+        }
+      ],
+      "explanation": "Sauf à l’arrêt ou en stationnement, le conducteur ne peut ni utiliser, ni tenir en main, ni manipuler un appareil électronique mobile à écran (sauf s’il est fixé dans un support). La même interdiction vaut pour la personne qui accompagne un conducteur en apprentissage.",
+      "tip": "Apprentissage : ni l’élève ni l’accompagnateur au téléphone.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 8, § 5",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Sauf lorsque son véhicule est à l'arrêt ou en stationnement, le conducteur ne peut utiliser, tenir en main ni manipuler aucun appareil électronique mobile doté d'un écran, à moins qu'il ne soit fixé au véhicule dans un support destiné à cette fin. La même interdiction s'applique à la personne qui accompagne un conducteur en vue de l'apprentissage."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-DOC-700002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "documents",
+      "subchapter": null,
+      "topic": "cvp-age-provisoire-b",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, quel âge minimal faut-il avoir pour conduire avec un permis de conduire provisoire de catégorie B ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "17 ans",
+          "isCorrect": true,
+          "explanation": "C’est l’article 8, § 2, 7°."
+        },
+        {
+          "id": "B",
+          "text": "16 ans",
+          "isCorrect": false,
+          "explanation": "Non : 16 ans vise notamment les cyclomoteurs."
+        },
+        {
+          "id": "C",
+          "text": "18 ans",
+          "isCorrect": false,
+          "explanation": "Non : le Code prévoit 17 ans pour le titulaire d’un permis provisoire B."
+        }
+      ],
+      "explanation": "L’âge minimal est de 17 ans pour les conducteurs titulaires d’un permis de conduire provisoire de catégorie B (sous réserve des règles régionales sur la formation et les examens).",
+      "tip": "Permis provisoire B : dès 17 ans.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 8, § 2, 7°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "17 ans pour les conducteurs titulaires d'un permis de conduire provisoire de catégorie B visé à l'article 3 de l'arrêté royal du 10 juillet 2006 relatif au permis de conduire pour les véhicules de catégorie B ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COMPORT-700003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "comportement",
+      "subchapter": null,
+      "topic": "cvp-moteur-point-mort",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Le conducteur doit veiller à ne pas laisser le moteur en marche au point mort, sauf en cas de nécessité.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": true,
+          "explanation": "Oui : c’est l’article 8, § 7."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": false,
+          "explanation": "Si : le Code le prévoit."
+        }
+      ],
+      "explanation": "Il est interdit de faire des accélérations répétées au point mort, et le conducteur veille à ne pas laisser tourner le moteur au point mort sans nécessité.",
+      "tip": "À l’arrêt prolongé : je coupe le moteur.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 8, § 7",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit à tout conducteur de procéder, au point mort, à des accélérations répétées du moteur. Les conducteurs doivent en outre veiller à ne pas laisser le moteur en marche au point mort, sauf en cas de nécessité."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-700004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "cvp-carrefour-encombre",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Le feu est vert, mais la circulation est bloquée juste après le carrefour. Pouvez-vous vous engager ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, si je risque d’être immobilisé dans le carrefour",
+          "isCorrect": true,
+          "explanation": "C’est l’article 15 : même au vert, on ne s’engage pas si l’on risque de bloquer le carrefour."
+        },
+        {
+          "id": "B",
+          "text": "Oui, le feu est vert",
+          "isCorrect": false,
+          "explanation": "Non : le feu vert ne suffit pas si l’on risque de rester bloqué dans le carrefour."
+        },
+        {
+          "id": "C",
+          "text": "Oui, en klaxonnant",
+          "isCorrect": false,
+          "explanation": "Non : il ne faut pas s’engager."
+        }
+      ],
+      "explanation": "Même au feu vert, un conducteur ne peut pas s’engager dans un carrefour si l’encombrement est tel qu’il y serait vraisemblablement immobilisé, gênant la circulation transversale.",
+      "tip": "Vert mais bouché → j’attends avant le carrefour.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 15",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Même si des signaux lumineux de circulation l'y autorisent, un conducteur ne peut s'engager dans un carrefour si l'encombrement de la circulation est tel qu'il serait vraisemblablement immobilisé dans le carrefour, gênant ou empêchant ainsi la circulation dans les directions transversales."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-700005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-croisement-obstacle",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Un camion de livraison est arrêté sur votre côté de la chaussée et une voiture arrive en face. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je ralentis et au besoin je m’arrête pour la laisser passer",
+          "isCorrect": true,
+          "explanation": "C’est l’article 16, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Je passe en premier",
+          "isCorrect": false,
+          "explanation": "Non : l’obstacle est de mon côté."
+        },
+        {
+          "id": "C",
+          "text": "Je fais un appel de phares pour qu’elle s’arrête",
+          "isCorrect": false,
+          "explanation": "Non : c’est à moi de ralentir et au besoin de m’arrêter."
+        }
+      ],
+      "explanation": "Le conducteur dont la progression est entravée par un obstacle ou par d’autres usagers doit ralentir et, au besoin, s’arrêter pour laisser passer ceux qui viennent en sens inverse.",
+      "tip": "Obstacle de mon côté → je laisse passer.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 16, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur dont la progression est entravée par un obstacle ou la présence d'autres usagers doit ralentir et, au besoin, s'arrêter pour laisser passer les usagers qui viennent en sens inverse."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-700006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-depassement-droite",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, dans quel cas dépasse-t-on par la droite ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quand le conducteur à dépasser a indiqué qu’il tourne à gauche et s’est porté à gauche",
+          "isCorrect": true,
+          "explanation": "C’est l’exception de l’article 17, § 3."
+        },
+        {
+          "id": "B",
+          "text": "Quand la bande de gauche est occupée",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas une raison de dépasser par la droite."
+        },
+        {
+          "id": "C",
+          "text": "Jamais",
+          "isCorrect": false,
+          "explanation": "Non : l’article 17, § 3, prévoit ce cas."
+        }
+      ],
+      "explanation": "On dépasse par la gauche, sauf si le conducteur à dépasser a indiqué qu’il veut tourner à gauche (ou se ranger à gauche) et s’est porté à gauche : on le dépasse alors par la droite.",
+      "tip": "En principe à gauche ; à droite s’il tourne à gauche.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 17, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les conducteurs dépassent par la gauche. Toutefois, le dépassement se fait à droite lorsque le conducteur à dépasser a indiqué qu'il veut tourner à gauche ou qu'il veut ranger son véhicule sur le côté gauche de la voie publique et s'est porté à gauche en vue d'effectuer ce mouvement."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-700007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-etre-depasse",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Le conducteur qui va être dépassé peut accélérer.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non : il doit serrer à droite le plus possible et ne peut pas accélérer."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact : il ne peut pas accélérer."
+        }
+      ],
+      "explanation": "Le conducteur qui va être dépassé par la gauche doit serrer à droite le plus possible et ne peut pas accélérer.",
+      "tip": "On me dépasse : à droite, sans accélérer.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 17, § 7",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur qui va être dépassé par la gauche doit serrer à droite le plus possible et ne peut accélérer."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-700008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-interdiction-depasser-ralentisseur",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Peut-on dépasser un autre conducteur sur un dispositif surélevé (ralentisseur) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "L’article 18, § 1er, 6°, l’interdit."
+        },
+        {
+          "id": "B",
+          "text": "Oui, s’il roule très lentement",
+          "isCorrect": false,
+          "explanation": "Non : le dépassement y est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, par la droite",
+          "isCorrect": false,
+          "explanation": "Non : le dépassement y est interdit."
+        }
+      ],
+      "explanation": "Le dépassement d’un conducteur est interdit notamment sur les dispositifs surélevés, sur un passage à niveau sans barrières ni feux, et quand le conducteur à dépasser s’arrête devant un passage pour piétons non réglé.",
+      "tip": "Sur un ralentisseur : pas de dépassement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 18, § 1er, 6°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le dépassement d'un conducteur est interdit : […] 6° sur les dispositifs surélevés ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-700009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-zone-cyclable-depasser",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En voiture, dans une zone cyclable, pouvez-vous dépasser un cycliste ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "Dans les zones cyclables, le dépassement est interdit, sauf pour les cyclistes et les conducteurs de speedpedelecs (art. 18, § 2)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, s’il roule lentement",
+          "isCorrect": false,
+          "explanation": "Non : le dépassement y est interdit pour les voitures."
+        },
+        {
+          "id": "C",
+          "text": "Oui, en laissant 1 mètre",
+          "isCorrect": false,
+          "explanation": "Non : le dépassement y est interdit pour les voitures."
+        }
+      ],
+      "explanation": "Dans les zones cyclables, le dépassement est interdit, sauf pour les cyclistes et les conducteurs de speedpedelecs.",
+      "tip": "Zone cyclable : je reste derrière les vélos.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 18, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le dépassement dans les zones cyclables est interdit, sauf pour les cyclistes et les conducteurs de speedpedelecs."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-700010",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-depasser-carrefour-ceder",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Dans un carrefour où vous devez céder la priorité, pouvez-vous dépasser par la gauche ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est l’article 18, § 1er, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si la voie est libre",
+          "isCorrect": false,
+          "explanation": "Non : le dépassement par la gauche y est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, avec le clignotant",
+          "isCorrect": false,
+          "explanation": "Non : le dépassement par la gauche y est interdit."
+        }
+      ],
+      "explanation": "Le dépassement par la gauche est interdit dans les carrefours où le conducteur doit céder la priorité.",
+      "tip": "Je dois céder au carrefour → pas de dépassement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 18, § 1er, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le dépassement d'un conducteur est interdit : […] 2° par la gauche dans les carrefours où le conducteur doit céder la priorité ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-700011",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "cvp-tourner-gauche",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Vous tournez à gauche. Une voiture arrive en face et va tout droit. Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La voiture qui vient en face",
+          "isCorrect": true,
+          "explanation": "C’est l’article 19, § 3, 4°."
+        },
+        {
+          "id": "B",
+          "text": "Moi, car j’ai mis mon clignotant",
+          "isCorrect": false,
+          "explanation": "Non : le clignotant ne donne aucune priorité."
+        },
+        {
+          "id": "C",
+          "text": "Celui qui va le plus vite",
+          "isCorrect": false,
+          "explanation": "Non : celui qui tourne à gauche cède la priorité à ceux qui viennent en face."
+        }
+      ],
+      "explanation": "Le conducteur qui tourne à gauche cède la priorité aux conducteurs qui viennent en sens inverse sur la chaussée qu’il s’apprête à quitter.",
+      "tip": "Je tourne à gauche → ceux d’en face d’abord.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 19, § 3, 4°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui tourne à gauche doit : […] 4° céder la priorité aux conducteurs venant en sens inverse sur la chaussée qu'il s'apprête à quitter ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-700012",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-tourner-cycliste",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Vous tournez à droite. Un cycliste roule tout droit sur la piste cyclable de la rue que vous quittez. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je lui cède la priorité",
+          "isCorrect": true,
+          "explanation": "Le conducteur qui change de direction cède la priorité aux usagers qui circulent sur la voie publique qu’il quitte (art. 19, § 1er, 1°)."
+        },
+        {
+          "id": "B",
+          "text": "Je passe, car il est sur une piste cyclable et non sur la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : il circule sur la même voie publique, je dois lui céder la priorité."
+        },
+        {
+          "id": "C",
+          "text": "Je passe si j’ai mis mon clignotant à temps",
+          "isCorrect": false,
+          "explanation": "Non : le clignotant ne donne aucune priorité."
+        }
+      ],
+      "explanation": "Le conducteur qui change de direction doit céder la priorité aux usagers qui circulent sur la voie publique qu’il est sur le point de quitter, y compris sur la piste cyclable ou le trottoir.",
+      "tip": "Je tourne → je laisse passer les vélos qui vont tout droit.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 19, § 1er, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui change de direction doit : 1° céder la priorité aux usagers qui circulent sur la même voie publique que celle qu'il est sur le point de quitter ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-700013",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "cvp-stationner-cote",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, où peut-on ranger son véhicule de l’un ou de l’autre côté ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sur les chaussées à sens unique et dans les zones de rencontre",
+          "isCorrect": true,
+          "explanation": "C’est l’article 20, § 1er, 1°."
+        },
+        {
+          "id": "B",
+          "text": "Partout en agglomération",
+          "isCorrect": false,
+          "explanation": "Non : la règle générale reste le côté droit."
+        },
+        {
+          "id": "C",
+          "text": "Uniquement sur les autoroutes",
+          "isCorrect": false,
+          "explanation": "Non : l’arrêt et le stationnement sont interdits sur les autoroutes."
+        }
+      ],
+      "explanation": "Un véhicule à l’arrêt ou en stationnement est rangé à droite, sauf sur les chaussées à sens unique et dans les zones de rencontre, où les deux côtés sont possibles.",
+      "tip": "Sens unique ou zone de rencontre : gauche ou droite.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 20, § 1er, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout véhicule à l'arrêt ou en stationnement doit être rangé : 1° à droite par rapport au sens de sa marche, sauf sur les chaussées à sens unique ou dans les zones de rencontre, où il peut être rangé de l'un ou de l'autre côté ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-700014",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "cvp-arret-rond-point",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Pouvez-vous vous arrêter un instant dans un rond-point pour déposer un passager ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, l’arrêt est interdit dans les ronds-points",
+          "isCorrect": true,
+          "explanation": "C’est l’article 21, 1°, h)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si c’est très court",
+          "isCorrect": false,
+          "explanation": "Non : l’arrêt y est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, avec les feux de détresse",
+          "isCorrect": false,
+          "explanation": "Non : l’arrêt y est interdit."
+        }
+      ],
+      "explanation": "L’arrêt et le stationnement sont interdits dans les ronds-points, comme sur les autoroutes et routes pour automobiles.",
+      "tip": "Rond-point : jamais d’arrêt.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 21, 1°, h)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit de mettre un véhicule à l'arrêt ou en stationnement dans les cas suivants : 1° sur la chaussée et en dehors : […] h) dans les ronds-points ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-700015",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "cvp-arret-20m-feux",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, à moins de combien de mètres des signaux lumineux l’arrêt est-il en principe interdit ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20 mètres",
+          "isCorrect": true,
+          "explanation": "C’est l’article 21, 1°, f) (avec une exception pour les véhicules bas quand le signal est placé haut)."
+        },
+        {
+          "id": "B",
+          "text": "5 mètres",
+          "isCorrect": false,
+          "explanation": "Non : 5 mètres vise notamment les passages pour piétons et les carrefours."
+        },
+        {
+          "id": "C",
+          "text": "50 mètres",
+          "isCorrect": false,
+          "explanation": "Non : le Code prévoit 20 mètres."
+        }
+      ],
+      "explanation": "L’arrêt et le stationnement sont interdits à moins de 20 m des signaux lumineux et des signaux, sauf pour les véhicules de 1,65 m de haut au maximum quand le bas du signal est à au moins 2 m de hauteur.",
+      "tip": "Feux et panneaux : 20 m libres.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 21, 1°, f)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "à moins de 20 m des signaux lumineux de circulation et des signaux. Cette interdiction ne s'applique pas aux véhicules dont la hauteur, chargement compris, ne dépasse pas 1,65 m et si le bord inférieur de ces signaux se trouve à au moins 2 m de hauteur ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-700016",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "cvp-stationnement-zone-rencontre",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon le Code de la voie publique, le stationnement est interdit dans les zones de rencontre.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": true,
+          "explanation": "Oui : l’article 22, 1°, f), interdit le stationnement dans les zones de rencontre."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": false,
+          "explanation": "Si : le Code l’interdit."
+        }
+      ],
+      "explanation": "Le Code de la voie publique interdit le stationnement dans les zones de rencontre.",
+      "tip": "Zone de rencontre : je ne stationne pas.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 22, 1°, f)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit de mettre un véhicule en stationnement dans les cas suivants : 1° sur la chaussée et en dehors : […] f) dans les zones de rencontre ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-700017",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "cvp-arret-bus-zigzag",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Près d’un arrêt de bus avec un marquage en zig-zag, où le stationnement est-il interdit ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sur toute la longueur du marquage en zig-zag",
+          "isCorrect": true,
+          "explanation": "C’est l’article 22, 1°, b)."
+        },
+        {
+          "id": "B",
+          "text": "Seulement à 5 mètres du panneau",
+          "isCorrect": false,
+          "explanation": "Non : le Code vise toute la longueur du zig-zag."
+        },
+        {
+          "id": "C",
+          "text": "Nulle part, le zig-zag est décoratif",
+          "isCorrect": false,
+          "explanation": "Non : il délimite une zone où le stationnement est interdit."
+        }
+      ],
+      "explanation": "Le stationnement est interdit à moins de 15 m de part et d’autre d’un panneau d’arrêt de transport en commun ; s’il y a un marquage en zig-zag ou une avancée de trottoir, l’interdiction porte sur toute leur longueur.",
+      "tip": "Arrêt de bus : 15 m, ou tout le zig-zag.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 22, 1°, b)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "à moins de 15 m de part et d'autre d'un panneau indiquant un point d'arrêt des services réguliers de transport en commun. Toutefois, en présence d'un marquage en zig-zag ou d'une avancée de trottoir, l'interdiction porte sur toute la longueur de ceux-ci ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-700018",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-distance-pieton",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Hors agglomération, quelle distance latérale minimale devez-vous laisser en longeant un piéton ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,50 mètre",
+          "isCorrect": true,
+          "explanation": "C’est l’article 34, § 2 (1 m en agglomération)."
+        },
+        {
+          "id": "B",
+          "text": "1 mètre",
+          "isCorrect": false,
+          "explanation": "Non : 1 m vise l’agglomération ; hors agglomération, c’est 1,50 m."
+        },
+        {
+          "id": "C",
+          "text": "50 centimètres",
+          "isCorrect": false,
+          "explanation": "Non : le Code prévoit au moins 1 m en agglomération et 1,50 m en dehors."
+        }
+      ],
+      "explanation": "Le conducteur laisse au moins 1 m entre son véhicule et les piétons, et au moins 1,50 m en dehors des agglomérations. Si ce n’est pas possible, il ralentit et, au besoin, s’arrête.",
+      "tip": "Piéton : 1 m en ville, 1,50 m dehors.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 34, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur doit laisser une distance latérale d'au moins 1 m entre son véhicule et les piétons. En dehors des agglomérations cette distance est d'au moins 1,50 m. Si cette distance minimale ne peut être respectée, le conducteur doit ralentir pour longer le piéton et, au besoin, s'arrêter."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-TRANSP-700019",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "transports-en-commun",
+      "subchapter": null,
+      "topic": "cvp-bus-scolaire",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Vous arrivez derrière un bus scolaire arrêté dont tous les indicateurs de direction clignotent. Des enfants descendent de votre côté. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je m’arrête à l’arrière du bus",
+          "isCorrect": true,
+          "explanation": "C’est l’article 34, § 3, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Je le dépasse prudemment",
+          "isCorrect": false,
+          "explanation": "Non : je dois m’arrêter à l’arrière pour laisser les enfants rejoindre le trottoir en sécurité."
+        },
+        {
+          "id": "C",
+          "text": "Je klaxonne pour prévenir les enfants",
+          "isCorrect": false,
+          "explanation": "Non : je dois m’arrêter à l’arrière du bus."
+        }
+      ],
+      "explanation": "À l’approche d’un véhicule de transport scolaire dont tous les indicateurs de direction fonctionnent, le conducteur qui circule du côté où les enfants montent ou descendent doit s’arrêter à l’arrière du véhicule.",
+      "tip": "Bus scolaire qui clignote de partout → je m’arrête derrière.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 34, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui circule du côté où s'effectue l'embarquement ou le débarquement des voyageurs doit s'arrêter à l'arrière de ce véhicule pour leur permettre en toute sécurité, soit d'accéder à ce véhicule, soit de gagner le trottoir […] : 2° à l'approche d'un véhicule affecté au transport scolaire dont tous les indicateurs de direction fonctionnent."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-700020",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "cvp-ceinture-enfant",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, en voiture, quels enfants doivent utiliser un dispositif de retenue pour enfants adapté ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les enfants de moins de 135 cm",
+          "isCorrect": true,
+          "explanation": "C’est l’article 42, § 5 (une exception existe quand on ne peut pas installer de dispositif supplémentaire)."
+        },
+        {
+          "id": "B",
+          "text": "Seulement les enfants de moins de 3 ans",
+          "isCorrect": false,
+          "explanation": "Non : le critère est la taille, moins de 135 cm."
+        },
+        {
+          "id": "C",
+          "text": "Seulement ceux assis à l’avant",
+          "isCorrect": false,
+          "explanation": "Non : la règle vaut pour toutes les places."
+        }
+      ],
+      "explanation": "Dans une voiture, un dispositif de retenue pour enfants adapté est obligatoire pour les enfants de moins de 135 cm. Si on ne peut plus installer de dispositif supplémentaire, un enfant de 3 ans ou plus peut être transporté avec la ceinture, sur une place qui n’est pas à l’avant.",
+      "tip": "Moins de 135 cm → siège enfant adapté.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 42, § 5",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Dans les cyclomoteurs à quatre roues, voitures, voitures mixtes, minibus et camionnettes, l'usage d'un dispositif de retenue pour enfants adapté est obligatoire pour les enfants de moins de 135 cm."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-700021",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "cvp-dos-route-airbag",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Pouvez-vous installer un siège enfant dos à la route sur le siège passager avant équipé d’un airbag frontal actif ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, sauf si l’airbag a été désactivé",
+          "isCorrect": true,
+          "explanation": "C’est l’article 42, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Oui, toujours",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit tant que l’airbag frontal est actif."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si l’enfant a plus d’un an",
+          "isCorrect": false,
+          "explanation": "Non : l’âge ne change rien, l’airbag doit être désactivé."
+        }
+      ],
+      "explanation": "Un siège enfant dos à la route est interdit sur un siège passager protégé par un airbag frontal, sauf si cet airbag a été désactivé.",
+      "tip": "Dos à la route devant → airbag désactivé.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 42, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "L'usage d'un dispositif de retenue pour enfants dos à la route est interdit sur un siège passager protégé par un airbag frontal, à moins que cet airbag n'ait été désactivé."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-700022",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-pieton-passage-20m",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, un piéton doit emprunter le passage pour piétons s’il y en a un à moins de…",
+      "options": [
+        {
+          "id": "A",
+          "text": "20 mètres",
+          "isCorrect": true,
+          "explanation": "C’est l’article 33, § 1er, 1°."
+        },
+        {
+          "id": "B",
+          "text": "5 mètres",
+          "isCorrect": false,
+          "explanation": "Non : le Code prévoit 20 mètres."
+        },
+        {
+          "id": "C",
+          "text": "100 mètres",
+          "isCorrect": false,
+          "explanation": "Non : le Code prévoit 20 mètres."
+        }
+      ],
+      "explanation": "Pour traverser, le piéton emprunte le passage pour piétons s’il y en a un à moins de 20 m ; sinon, il traverse perpendiculairement à l’axe, sans s’attarder.",
+      "tip": "Passage piéton à moins de 20 m → je l’utilise.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 33, § 1er, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque les piétons traversent la chaussée, la piste cyclable, la bande latérale ou la bande bus, ils doivent : 1° emprunter le passage pour piétons lorsqu'il y en a un à moins de 20 m ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
