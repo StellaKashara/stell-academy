@@ -1,0 +1,3455 @@
+{
+  "_commentaire": "Lot 24 — signaux de danger, de priorité, d'interdiction et d'obligation, code de la route de 1975 (art. 66 à 69 ; uniquement les signaux dont le texte est identique dans la version de base et la version Région wallonne), 3 régions, jusqu'au 31-05-2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-SIGNAL-992001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a3-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A3 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Descente dangereuse",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A3 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Montée à forte inclinaison",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A5."
+        },
+        {
+          "id": "C",
+          "text": "Cassis ou dos d'âne",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A13."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A3 signifie : descente dangereuse.",
+      "tip": "A3 : ça descend fort.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A3 […] Descente dangereuse."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a5-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A5 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Montée à forte inclinaison",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A5 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Descente dangereuse",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A3."
+        },
+        {
+          "id": "C",
+          "text": "Rétrécissement de la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A7."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A5 signifie : montée à forte inclinaison.",
+      "tip": "A5 : ça monte fort.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A5 […] Montée à forte inclinaison."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a7-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A7 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rétrécissement de la chaussée",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A7 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Circulation admise dans les deux sens après une section de chaussée à sens unique",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A39."
+        },
+        {
+          "id": "C",
+          "text": "Descente dangereuse",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A3."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A7 signifie : rétrécissement de la chaussée.",
+      "tip": "A7 : la route se rétrécit.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A7 […] Rétrécissement de la chaussée."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a9-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A9 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pont mobile",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A9 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Débouché sur un quai ou une berge",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A11."
+        },
+        {
+          "id": "C",
+          "text": "Rétrécissement de la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A7."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A9 signifie : pont mobile.",
+      "tip": "A9 : pont mobile.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A9 […] Pont mobile."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a11-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A11 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Débouché sur un quai ou une berge",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A11 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Pont mobile",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A9."
+        },
+        {
+          "id": "C",
+          "text": "Chaussée glissante",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A15."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A11 signifie : débouché sur un quai ou une berge.",
+      "tip": "A11 : quai ou berge.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A11 […] Débouché sur un quai ou une berge."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a13-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A13 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cassis ou dos d'âne",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A13 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Dispositif(s) surélevé(s)",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A14."
+        },
+        {
+          "id": "C",
+          "text": "Chaussée glissante",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A15."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A13 signifie : cassis ou dos d'âne.",
+      "tip": "A13 : cassis ou dos d’âne.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A13 […] Cassis ou dos d'âne."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a14-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A14 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dispositif(s) surélevé(s)",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A14 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Cassis ou dos d'âne",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A13."
+        },
+        {
+          "id": "C",
+          "text": "Projections de gravillons",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A17."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A14 signifie : dispositif(s) surélevé(s).",
+      "tip": "A14 : ralentisseur.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A14 […] Dispositif(s) surélevé(s)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a15-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A15 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chaussée glissante",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A15 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Projections de gravillons",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A17."
+        },
+        {
+          "id": "C",
+          "text": "Chutes de pierres",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A19."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A15 signifie : chaussée glissante.",
+      "tip": "A15 : chaussée glissante.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A15 […] Chaussée glissante."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a17-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A17 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Projections de gravillons",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A17 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Chutes de pierres",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A19."
+        },
+        {
+          "id": "C",
+          "text": "Chaussée glissante",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A15."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A17 signifie : projections de gravillons.",
+      "tip": "A17 : gravillons.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A17 […] Projections de gravillons."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992010",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a19-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A19 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chutes de pierres",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A19 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Projections de gravillons",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A17."
+        },
+        {
+          "id": "C",
+          "text": "Cassis ou dos d'âne",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A13."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A19 signifie : chutes de pierres.",
+      "tip": "A19 : chutes de pierres.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A19 […] Chutes de pierres."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992011",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a21-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A21 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Passage pour piétons",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A21 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Endroit spécialement fréquenté par des enfants",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A23."
+        },
+        {
+          "id": "C",
+          "text": "Passage pour conducteurs de bicyclettes et de cyclomoteurs à deux roues, ou endroit où ces conducteurs débouchent d'une piste cyclable sur la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A25."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A21 signifie : passage pour piétons.",
+      "tip": "A21 : passage pour piétons annoncé.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A21 […] Passage pour piétons."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992012",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a23-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A23 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Endroit spécialement fréquenté par des enfants",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A23 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Passage pour piétons",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A21."
+        },
+        {
+          "id": "C",
+          "text": "Passage pour conducteurs de bicyclettes et de cyclomoteurs à deux roues, ou endroit où ces conducteurs débouchent d'une piste cyclable sur la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A25."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A23 signifie : endroit spécialement fréquenté par des enfants.",
+      "tip": "A23 : enfants.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A23 […] Endroit spécialement fréquenté par des enfants."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992013",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a25-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A25 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Passage pour conducteurs de bicyclettes et de cyclomoteurs à deux roues, ou endroit où ces conducteurs débouchent d'une piste cyclable sur la chaussée",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A25 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Passage pour piétons",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A21."
+        },
+        {
+          "id": "C",
+          "text": "Endroit spécialement fréquenté par des enfants",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A23."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A25 signifie : passage pour conducteurs de bicyclettes et de cyclomoteurs à deux roues, ou endroit où ces conducteurs débouchent d'une piste cyclable sur la chaussée.",
+      "tip": "A25 : cyclistes qui traversent ou débouchent.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A25 […] Passage pour conducteurs de bicyclettes et de cyclomoteurs à deux roues, ou endroit où ces conducteurs débouchent d'une piste cyclable sur la chaussée."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992014",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a27-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A27 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Traversée de gros gibier",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A27 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Traversée de bétail",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A29."
+        },
+        {
+          "id": "C",
+          "text": "Passage pour conducteurs de bicyclettes et de cyclomoteurs à deux roues, ou endroit où ces conducteurs débouchent d'une piste cyclable sur la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A25."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A27 signifie : traversée de gros gibier.",
+      "tip": "A27 : gros gibier.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A27 […] Traversée de gros gibier."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992015",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a29-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A29 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Traversée de bétail",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A29 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Traversée de gros gibier",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A27."
+        },
+        {
+          "id": "C",
+          "text": "Endroit spécialement fréquenté par des enfants",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A23."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A29 signifie : traversée de bétail.",
+      "tip": "A29 : bétail.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A29 […] Traversée de bétail."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992016",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a31-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A31 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Travaux",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A31 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Signaux lumineux de circulation",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A33."
+        },
+        {
+          "id": "C",
+          "text": "Danger non défini par un symbole spécial (un panneau additionnel indique la nature du danger)",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A51."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A31 signifie : travaux.",
+      "tip": "A31 : travaux.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A31 […] Travaux."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992017",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a33-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A33 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Signaux lumineux de circulation",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A33 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Travaux",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A31."
+        },
+        {
+          "id": "C",
+          "text": "Passage à niveau avec barrières",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A41."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A33 signifie : signaux lumineux de circulation.",
+      "tip": "A33 : feux tricolores annoncés.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A33 […] Signaux lumineux de circulation."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992018",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a35-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A35 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Survol d'avions à basse altitude",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A35 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Vent latéral",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A37."
+        },
+        {
+          "id": "C",
+          "text": "Danger non défini par un symbole spécial (un panneau additionnel indique la nature du danger)",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A51."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A35 signifie : survol d'avions à basse altitude.",
+      "tip": "A35 : avions à basse altitude.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A35 […] Survol d'avions à basse altitude."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992019",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a37-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A37 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vent latéral",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A37 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Survol d'avions à basse altitude",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A35."
+        },
+        {
+          "id": "C",
+          "text": "Chaussée glissante",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A15."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A37 signifie : vent latéral.",
+      "tip": "A37 : vent latéral.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A37 […] Vent latéral."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992020",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a39-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A39 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Circulation admise dans les deux sens après une section de chaussée à sens unique",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A39 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Rétrécissement de la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A7."
+        },
+        {
+          "id": "C",
+          "text": "Signaux lumineux de circulation",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A33."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A39 signifie : circulation admise dans les deux sens après une section de chaussée à sens unique.",
+      "tip": "A39 : retour du double sens.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A39 […] Circulation admise dans les deux sens après une section de chaussée à sens unique."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992021",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a41-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A41 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Passage à niveau avec barrières",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A41 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Passage à niveau sans barrières",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A43."
+        },
+        {
+          "id": "C",
+          "text": "Croisement de la voie publique par une ou plusieurs voies ferrées établies sur la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A49."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A41 signifie : passage à niveau avec barrières.",
+      "tip": "A41 : passage à niveau AVEC barrières.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A41 […] Passage à niveau avec barrières."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992022",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a43-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A43 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Passage à niveau sans barrières",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A43 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Passage à niveau avec barrières",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A41."
+        },
+        {
+          "id": "C",
+          "text": "Croisement de la voie publique par une ou plusieurs voies ferrées établies sur la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A49."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A43 signifie : passage à niveau sans barrières.",
+      "tip": "A43 : passage à niveau SANS barrières.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A43 […] Passage à niveau sans barrières."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992023",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a45-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A45 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Passage à niveau à voie unique",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A45 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Passage à niveau à deux ou plusieurs voies",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A47."
+        },
+        {
+          "id": "C",
+          "text": "Passage à niveau avec barrières",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A41."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A45 signifie : passage à niveau à voie unique.",
+      "tip": "A45 : croix de Saint-André simple (une voie).",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A45 […] Passage à niveau à voie unique."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992024",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a47-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A47 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Passage à niveau à deux ou plusieurs voies",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A47 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Passage à niveau à voie unique",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A45."
+        },
+        {
+          "id": "C",
+          "text": "Passage à niveau sans barrières",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A43."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A47 signifie : passage à niveau à deux ou plusieurs voies.",
+      "tip": "A47 : deux voies ou plus.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A47 […] Passage à niveau à deux ou plusieurs voies."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992025",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a49-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A49 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Croisement de la voie publique par une ou plusieurs voies ferrées établies sur la chaussée",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A49 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Passage à niveau sans barrières",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A43."
+        },
+        {
+          "id": "C",
+          "text": "Passage à niveau avec barrières",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A41."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A49 signifie : croisement de la voie publique par une ou plusieurs voies ferrées établies sur la chaussée.",
+      "tip": "A49 : rails de tram sur la chaussée.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A49 […] Croisement de la voie publique par une ou plusieurs voies ferrées établies sur la chaussée."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992026",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-a51-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal A51 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Danger non défini par un symbole spécial (un panneau additionnel indique la nature du danger)",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal A51 (article 66.4)."
+        },
+        {
+          "id": "B",
+          "text": "Travaux",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A31."
+        },
+        {
+          "id": "C",
+          "text": "Chaussée glissante",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A15."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal A51 signifie : danger non défini par un symbole spécial (un panneau additionnel indique la nature du danger).",
+      "tip": "A51 : « autre danger ».",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.4 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A51 […] Danger non défini par un symbole spécial (un panneau additionnel indique la nature du danger)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992027",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-b3-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal B3 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Signal annonçant le signal B1 à la distance approximativement indiquée",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal B3 (article 67.3)."
+        },
+        {
+          "id": "B",
+          "text": "Signal annonçant le signal B5 à la distance approximativement indiquée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal B7."
+        },
+        {
+          "id": "C",
+          "text": "Signal annonçant le signal B11 à la distance approximative indiquée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal B13."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal B3 signifie : signal annonçant le signal B1 à la distance approximativement indiquée.",
+      "tip": "B3 : B1 annoncé à distance.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 67.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B3 […] Signal annonçant le signal B1 à la distance approximativement indiquée."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992028",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-b7-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal B7 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Signal annonçant le signal B5 à la distance approximativement indiquée",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal B7 (article 67.3)."
+        },
+        {
+          "id": "B",
+          "text": "Signal annonçant le signal B1 à la distance approximativement indiquée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal B3."
+        },
+        {
+          "id": "C",
+          "text": "Signal annonçant le signal B11 à la distance approximative indiquée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal B13."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal B7 signifie : signal annonçant le signal B5 à la distance approximativement indiquée.",
+      "tip": "B7 : stop annoncé à distance.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 67.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B7 […] Signal annonçant le signal B5 à la distance approximativement indiquée."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992029",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-b9-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal B9 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Voie prioritaire",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal B9 (article 67.3)."
+        },
+        {
+          "id": "B",
+          "text": "Fin de voie prioritaire",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal B11."
+        },
+        {
+          "id": "C",
+          "text": "Priorité de passage",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal B15."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal B9 signifie : voie prioritaire.",
+      "tip": "B9 : je suis sur une voie prioritaire.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 67.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B9 […] Voie prioritaire."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992030",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-b13-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal B13 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Signal annonçant le signal B11 à la distance approximative indiquée",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal B13 (article 67.3)."
+        },
+        {
+          "id": "B",
+          "text": "Signal annonçant le signal B1 à la distance approximativement indiquée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal B3."
+        },
+        {
+          "id": "C",
+          "text": "Signal annonçant le signal B5 à la distance approximativement indiquée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal B7."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal B13 signifie : signal annonçant le signal B11 à la distance approximative indiquée.",
+      "tip": "B13 : fin de voie prioritaire annoncée.",
+      "difficulty": 4,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 67.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B13 […] Signal annonçant le signal B11 à la distance approximative indiquée."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992031",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-b15-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal B15 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Priorité de passage",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal B15 (article 67.3)."
+        },
+        {
+          "id": "B",
+          "text": "Voie prioritaire",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal B9."
+        },
+        {
+          "id": "C",
+          "text": "Carrefour où la priorité de droite est applicable",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal B17."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal B15 signifie : priorité de passage.",
+      "tip": "B15 : priorité de passage.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 67.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B15 […] Priorité de passage."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992032",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-c5-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal C5 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accès interdit aux conducteurs de véhicules à moteur à plus de deux roues et de motocyclettes avec side-car",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal C5 (article 68.3)."
+        },
+        {
+          "id": "B",
+          "text": "Accès interdit aux conducteurs de motocyclettes",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C7."
+        },
+        {
+          "id": "C",
+          "text": "Accès interdit, dans les deux sens, à tout conducteur",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C3."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal C5 signifie : accès interdit aux conducteurs de véhicules à moteur à plus de deux roues et de motocyclettes avec side-car.",
+      "tip": "C5 : voitures (et motos avec side-car) interdites.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 68.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C5 […] Accès interdit aux conducteurs de véhicules à moteur à plus de deux roues et de motocyclettes avec side-car."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992033",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-c7-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal C7 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accès interdit aux conducteurs de motocyclettes",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal C7 (article 68.3)."
+        },
+        {
+          "id": "B",
+          "text": "Accès interdit aux conducteurs de cyclomoteurs",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C9."
+        },
+        {
+          "id": "C",
+          "text": "Accès interdit aux conducteurs de véhicules à moteur à plus de deux roues et de motocyclettes avec side-car",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C5."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal C7 signifie : accès interdit aux conducteurs de motocyclettes.",
+      "tip": "C7 : motos interdites.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 68.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C7 […] Accès interdit aux conducteurs de motocyclettes."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992034",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-c9-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal C9 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accès interdit aux conducteurs de cyclomoteurs",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal C9 (article 68.3)."
+        },
+        {
+          "id": "B",
+          "text": "Accès interdit aux conducteurs de cycles",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C11."
+        },
+        {
+          "id": "C",
+          "text": "Accès interdit aux conducteurs de motocyclettes",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C7."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal C9 signifie : accès interdit aux conducteurs de cyclomoteurs.",
+      "tip": "C9 : cyclomoteurs interdits.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 68.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C9 […] Accès interdit aux conducteurs de cyclomoteurs."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992035",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-c11-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal C11 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accès interdit aux conducteurs de cycles",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal C11 (article 68.3)."
+        },
+        {
+          "id": "B",
+          "text": "Accès interdit aux conducteurs de cyclomoteurs",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C9."
+        },
+        {
+          "id": "C",
+          "text": "Accès interdit aux piétons",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C19."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal C11 signifie : accès interdit aux conducteurs de cycles.",
+      "tip": "C11 : vélos interdits.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 68.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C11 […] Accès interdit aux conducteurs de cycles."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992036",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-c13-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal C13 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accès interdit aux conducteurs de véhicules attelés",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal C13 (article 68.3)."
+        },
+        {
+          "id": "B",
+          "text": "Accès interdit aux cavaliers",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C15."
+        },
+        {
+          "id": "C",
+          "text": "Accès interdit aux conducteurs de charrettes à bras",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C17."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal C13 signifie : accès interdit aux conducteurs de véhicules attelés.",
+      "tip": "C13 : véhicules attelés interdits.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 68.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C13 […] Accès interdit aux conducteurs de véhicules attelés."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992037",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-c15-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal C15 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accès interdit aux cavaliers",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal C15 (article 68.3)."
+        },
+        {
+          "id": "B",
+          "text": "Accès interdit aux conducteurs de véhicules attelés",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C13."
+        },
+        {
+          "id": "C",
+          "text": "Accès interdit aux piétons",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C19."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal C15 signifie : accès interdit aux cavaliers.",
+      "tip": "C15 : cavaliers interdits.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 68.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C15 […] Accès interdit aux cavaliers."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992038",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-c17-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal C17 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accès interdit aux conducteurs de charrettes à bras",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal C17 (article 68.3)."
+        },
+        {
+          "id": "B",
+          "text": "Accès interdit aux conducteurs de véhicules attelés",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C13."
+        },
+        {
+          "id": "C",
+          "text": "Accès interdit aux cavaliers",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C15."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal C17 signifie : accès interdit aux conducteurs de charrettes à bras.",
+      "tip": "C17 : charrettes à bras interdites.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 68.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C17 […] Accès interdit aux conducteurs de charrettes à bras."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992039",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-c21-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal C21 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accès interdit aux conducteurs de véhicules dont la masse en charge dépasse la masse indiquée",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal C21 (article 68.3)."
+        },
+        {
+          "id": "B",
+          "text": "Accès interdit aux conducteurs de véhicules ayant, chargement compris, une largeur supérieure à celle indiquée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C27."
+        },
+        {
+          "id": "C",
+          "text": "Accès interdit aux conducteurs de véhicules ayant, chargement compris, une hauteur supérieure à celle indiquée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C29."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal C21 signifie : accès interdit aux conducteurs de véhicules dont la masse en charge dépasse la masse indiquée.",
+      "tip": "C21 : masse en charge limitée.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 68.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C21 […] Accès interdit aux conducteurs de véhicules dont la masse en charge dépasse la masse indiquée."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992040",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-c22-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal C22 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accès interdit aux conducteurs d'autocars",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal C22 (article 68.3)."
+        },
+        {
+          "id": "B",
+          "text": "Accès interdit aux conducteurs de véhicules à moteur à plus de deux roues et de motocyclettes avec side-car",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C5."
+        },
+        {
+          "id": "C",
+          "text": "Accès interdit aux conducteurs de véhicules dont la masse en charge dépasse la masse indiquée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C21."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal C22 signifie : accès interdit aux conducteurs d'autocars.",
+      "tip": "C22 : autocars interdits.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 68.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C22 […] Accès interdit aux conducteurs d'autocars."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992041",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-c27-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal C27 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accès interdit aux conducteurs de véhicules ayant, chargement compris, une largeur supérieure à celle indiquée",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal C27 (article 68.3)."
+        },
+        {
+          "id": "B",
+          "text": "Accès interdit aux conducteurs de véhicules ayant, chargement compris, une hauteur supérieure à celle indiquée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C29."
+        },
+        {
+          "id": "C",
+          "text": "Accès interdit aux conducteurs de véhicules dont la masse en charge dépasse la masse indiquée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C21."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal C27 signifie : accès interdit aux conducteurs de véhicules ayant, chargement compris, une largeur supérieure à celle indiquée.",
+      "tip": "C27 : largeur limitée.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 68.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C27 […] Accès interdit aux conducteurs de véhicules ayant, chargement compris, une largeur supérieure à celle indiquée."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992042",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-c29-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal C29 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accès interdit aux conducteurs de véhicules ayant, chargement compris, une hauteur supérieure à celle indiquée",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal C29 (article 68.3)."
+        },
+        {
+          "id": "B",
+          "text": "Accès interdit aux conducteurs de véhicules ayant, chargement compris, une largeur supérieure à celle indiquée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C27."
+        },
+        {
+          "id": "C",
+          "text": "Accès interdit aux conducteurs de véhicules dont la masse en charge dépasse la masse indiquée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C21."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal C29 signifie : accès interdit aux conducteurs de véhicules ayant, chargement compris, une hauteur supérieure à celle indiquée.",
+      "tip": "C29 : hauteur limitée.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 68.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C29 […] Accès interdit aux conducteurs de véhicules ayant, chargement compris, une hauteur supérieure à celle indiquée."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992043",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-c31-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal C31 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Au prochain carrefour, interdiction de tourner dans le sens indiqué par la flèche",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal C31 (article 68.3)."
+        },
+        {
+          "id": "B",
+          "text": "Interdiction de faire demi-tour (à partir du signal jusqu’au prochain carrefour inclus)",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C33."
+        },
+        {
+          "id": "C",
+          "text": "Sens interdit pour tout conducteur",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C1."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal C31 signifie : au prochain carrefour, interdiction de tourner dans le sens indiqué par la flèche.",
+      "tip": "C31 : interdit de tourner de ce côté.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 68.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C31 […] Au prochain carrefour, interdiction de tourner dans le sens indiqué par la flèche."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992044",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-c39-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal C39 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À partir du signal jusqu'au prochain carrefour inclus, interdiction aux conducteurs de véhicules ou trains de véhicules affectés au transport de choses dont la masse maximale autorisée dépasse 3,5 tonnes de dépasser par la gauche un véhicule attelé ou un véhicule à plus de deux roues",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal C39 (article 68.3)."
+        },
+        {
+          "id": "B",
+          "text": "Interdiction de dépasser par la gauche un véhicule attelé ou un véhicule à plus de deux roues (jusqu’au prochain carrefour inclus)",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C35."
+        },
+        {
+          "id": "C",
+          "text": "Fin de l'interdiction prévue par le signal C39",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C41."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal C39 signifie : à partir du signal jusqu'au prochain carrefour inclus, interdiction aux conducteurs de véhicules ou trains de véhicules affectés au transport de choses dont la masse maximale autorisée dépasse 3,5 tonnes de dépasser par la gauche un véhicule attelé ou un véhicule à plus de deux roues.",
+      "tip": "C39 : camions de plus de 3,5 t : pas de dépassement.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 68.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C39 […] À partir du signal jusqu'au prochain carrefour inclus, interdiction aux conducteurs de véhicules ou trains de véhicules affectés au transport de choses dont la masse maximale autorisée dépasse 3,5 tonnes de dépasser par la gauche un véhicule attelé ou un véhicule à plus de deux roues."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992045",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-c41-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal C41 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fin de l'interdiction prévue par le signal C39",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal C41 (article 68.3)."
+        },
+        {
+          "id": "B",
+          "text": "Fin de l'interdiction prévue par le signal C35",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C37."
+        },
+        {
+          "id": "C",
+          "text": "À partir du signal jusqu'au prochain carrefour inclus, interdiction aux conducteurs de véhicules ou trains de véhicules affectés au transport de choses dont la masse maximale autorisée dépasse 3,5 tonnes de dépasser par la gauche un véhicule attelé ou un véhicule à plus de deux roues",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C39."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal C41 signifie : fin de l'interdiction prévue par le signal C39.",
+      "tip": "C41 : fin de C39.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 68.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C41 […] Fin de l'interdiction prévue par le signal C39."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992046",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-c47-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal C47 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Poste de péage : interdiction de passer sans s'arrêter",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal C47 (article 68.3)."
+        },
+        {
+          "id": "B",
+          "text": "Accès interdit, dans les deux sens, à tout conducteur",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C3."
+        },
+        {
+          "id": "C",
+          "text": "Au prochain carrefour, interdiction de tourner dans le sens indiqué par la flèche",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C31."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal C47 signifie : poste de péage : interdiction de passer sans s'arrêter.",
+      "tip": "C47 : péage, je m’arrête.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 68.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C47 […] Poste de péage : interdiction de passer sans s'arrêter."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992047",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-d3-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal D3 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Obligation de suivre une des directions indiquées par les flèches",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal D3 (article 69.3)."
+        },
+        {
+          "id": "B",
+          "text": "Obligation de suivre la direction indiquée par la flèche",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal D1."
+        },
+        {
+          "id": "C",
+          "text": "Sens giratoire obligatoire",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal D5."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal D3 signifie : obligation de suivre une des directions indiquées par les flèches.",
+      "tip": "D3 : l’une des directions fléchées.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 69.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "D3 […] Obligation de suivre une des directions indiquées par les flèches."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992048",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-d11-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal D11 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chemin obligatoire pour les piétons",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal D11 (article 69.3)."
+        },
+        {
+          "id": "B",
+          "text": "Chemin obligatoire pour les cavaliers",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal D13."
+        },
+        {
+          "id": "C",
+          "text": "Piste cyclable obligatoire",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal D7."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal D11 signifie : chemin obligatoire pour les piétons.",
+      "tip": "D11 : chemin des piétons.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 69.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "D11 […] Chemin obligatoire pour les piétons."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992049",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-d13-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie le signal D13 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chemin obligatoire pour les cavaliers",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal D13 (article 69.3)."
+        },
+        {
+          "id": "B",
+          "text": "Chemin obligatoire pour les piétons",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal D11."
+        },
+        {
+          "id": "C",
+          "text": "Piste cyclable obligatoire",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal D7."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, le signal D13 signifie : chemin obligatoire pour les cavaliers.",
+      "tip": "D13 : chemin des cavaliers.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 69.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "D13 […] Chemin obligatoire pour les cavaliers."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-992050",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signaux-danger-150m-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, à quelle distance approximative de l’endroit dangereux un signal de danger est-il placé, sauf indication contraire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Environ 150 mètres",
+          "isCorrect": true,
+          "explanation": "C’est l’article 66.2."
+        },
+        {
+          "id": "B",
+          "text": "Environ 50 mètres",
+          "isCorrect": false,
+          "explanation": "Non : environ 150 m, sauf panneau additionnel indiquant une autre distance."
+        },
+        {
+          "id": "C",
+          "text": "Juste à l’endroit dangereux",
+          "isCorrect": false,
+          "explanation": "Non : c’est le cas seulement des signaux A45 et A47, au passage à niveau."
+        }
+      ],
+      "explanation": "Les signaux de danger sont placés à environ 150 m de l’endroit dangereux (sauf A45 et A47, placés au passage à niveau) ; une autre distance est indiquée par un panneau additionnel.",
+      "tip": "Signal de danger : environ 150 m avant.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 66.2 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A l'exception des signaux A 45 et A 47 qui sont placés au droit ou à proximité immédiate du passage à niveau, les signaux de danger sont placés à une distance approximative de 150 m de l'endroit dangereux. Dans des circonstances particulières, ils peuvent cependant être placés à une distance inférieure ou supérieure à 150 m; dans ce cas, la distance approximative entre le signal et l'endroit dangereux est indiquée sur un panneau additionnel."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
