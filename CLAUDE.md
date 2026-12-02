@@ -25,3 +25,6 @@
   et source officielle ; ne jamais inventer de règle de circulation. Progression gardée sur l’appareil (accord de la fondatrice
   du 02/12/2026). Ne jamais afficher le nom ni le rôle du validateur : seulement « exercices préparatoires,
   à vérifier avec une personne agréée ». Le cahier des charges Permis reste hors du dépôt.
+  Décision de la fondatrice (02/12/2026) : Claude valide et publie les lots de questions sur la préprod sans attendre
+  la personne agréée, sous la responsabilité de la fondatrice ; toute question douteuse est écartée, jamais devinée ;
+  les dossiers de relecture continuent d’être préparés hors dépôt pour une validation agréée ultérieure.
