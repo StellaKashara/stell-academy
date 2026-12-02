@@ -448,3 +448,12 @@ test("scènes : toutes les illustrations publiées sont valides", () => {
     for (const q of lire(`questions/${f}`).questions) if (q.illustration) assert.deepEqual(controleScene(q.illustration), [], q.id);
   }
 });
+test("scènes : tronçon de route (bandes, bretelle, bande d'arrêt d'urgence)", () => {
+  const r = { scene: "route", description: "Autoroute à deux bandes.", voiesD: 2, bau: true, vehicules: [{ id: "A", genre: "voiture", voie: 1, x: 120 }, { id: "B", genre: "camion", voie: 0, x: 220, vers: "tout-droit" }] };
+  assert.deepEqual(controleScene(r), []);
+  assert.match(dessinerScene(r), /bande d’arrêt d’urgence/);
+  assert.ok(controleScene({ ...r, vehicules: [{ id: "A", genre: "voiture", voie: 2, x: 120 }] }).length, "bande inexistante");
+  assert.ok(controleScene({ ...r, vehicules: [{ id: "A", genre: "voiture", voie: "bretelle", x: 120 }] }).length, "pas de bretelle dessinée");
+  assert.ok(controleScene({ ...r, bretelle: true }).length, "bretelle et bande d'arrêt d'urgence ensemble");
+  assert.ok(controleScene({ ...r, vehicules: [{ id: "A", genre: "voiture", voie: 0, x: 120, vers: "insertion" }] }).length, "insertion hors bretelle");
+});
