@@ -1,0 +1,611 @@
+{
+  "_commentaire": "lot 05 (Flandre). Rédigés à partir de l'AGF du 19 juillet 2024 établissant le code de la route flamand (Justel, mise à jour au 10-07-2026), lu le 02-12-2026. Applicables à partir du 1er juin 2027 (art. 62). Validées par la fondatrice le 02-12-2026 (préproduction, version de test) ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-VITESSE-500001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vlg-vitesse-agglomeration",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, quelle est la vitesse maximale de principe dans une agglomération ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50 km/h",
+          "isCorrect": true,
+          "explanation": "C’est l’article 9 du code de la route flamand."
+        },
+        {
+          "id": "B",
+          "text": "30 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, la règle générale en agglomération est 50 km/h (30 km/h vise notamment les zones cyclables)."
+        },
+        {
+          "id": "C",
+          "text": "70 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 70 km/h vise les voies hors agglomération."
+        }
+      ],
+      "explanation": "En Flandre, la vitesse est limitée à 50 km/h dans les agglomérations.",
+      "tip": "Flandre, agglomération : 50.",
+      "difficulty": 1,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand (Justel, mise à jour au 10-07-2026), art. 9",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/07/19/2024008489/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Dans les agglomérations, la vitesse est limitée à 50 km/h."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-500002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vlg-vitesse-hors-agglomeration",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, hors agglomération, sur une route ordinaire, quelle est la vitesse maximale de principe pour une voiture ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "70 km/h",
+          "isCorrect": true,
+          "explanation": "C’est l’article 8, 2°."
+        },
+        {
+          "id": "B",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, la limite de principe sur ces voies est de 70 km/h."
+        },
+        {
+          "id": "C",
+          "text": "120 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 120 km/h vise les voies à quatre bandes ou plus dont les sens sont séparés autrement qu’avec des marques routières."
+        }
+      ],
+      "explanation": "En Flandre, hors agglomération, la vitesse est limitée à 70 km/h sur les voies publiques autres que celles à quatre bandes ou plus dont les sens sont séparés autrement qu’avec des marques routières (120 km/h).",
+      "tip": "Flandre, hors agglomération : 70.",
+      "difficulty": 2,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand (Justel, mise à jour au 10-07-2026), art. 8, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/07/19/2024008489/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "En dehors des agglomérations, la vitesse est limitée à : […] 2° 70 km/h, sur les voies publiques autres que les voies publiques visées au point 1°."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-500003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vlg-vitesse-separees",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, hors agglomération, quelle est la vitesse maximale pour une voiture sur une route à quatre bandes ou plus (deux par sens) dont les sens sont séparés autrement qu’avec des marques routières ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "120 km/h",
+          "isCorrect": true,
+          "explanation": "C’est l’article 8, 1°."
+        },
+        {
+          "id": "B",
+          "text": "70 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 70 km/h vise les autres voies publiques hors agglomération."
+        },
+        {
+          "id": "C",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 90 km/h vise notamment les véhicules de plus de 3,5 tonnes et les autobus."
+        }
+      ],
+      "explanation": "Hors agglomération, 120 km/h sur les voies à quatre bandes ou plus (deux par sens) dont les sens sont séparés autrement qu’avec des marques routières.",
+      "tip": "Sens séparés physiquement : 120 ; sinon 70 en Flandre.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand (Justel, mise à jour au 10-07-2026), art. 8, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/07/19/2024008489/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "120 km/h, sur les voies publiques divisées en quatre bandes de circulation ou plus, dont au moins deux sont affectées à chaque sens de circulation, si les sens de circulation sont séparés autrement qu'avec des marques routières ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-500004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vlg-vitesse-zone-rencontre",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, à quelle vitesse peut-on circuler au maximum dans une zone de rencontre ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À l’allure du pas",
+          "isCorrect": true,
+          "explanation": "C’est l’article 11, 4°, du code de la route flamand."
+        },
+        {
+          "id": "B",
+          "text": "20 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, c’est l’allure du pas (20 km/h est la règle prévue par les textes wallon et bruxellois)."
+        },
+        {
+          "id": "C",
+          "text": "30 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 30 km/h vise notamment les zones cyclables."
+        }
+      ],
+      "explanation": "En Flandre, la vitesse est limitée à l’allure du pas dans les rues scolaires, les zones piétonnes, les rues réservées au jeu et les zones de rencontre.",
+      "tip": "Flandre, zone de rencontre : au pas.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand (Justel, mise à jour au 10-07-2026), art. 11, 4°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/07/19/2024008489/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "La vitesse est limitée à l'allure du pas : 1° dans les rues scolaires ; 2° dans les zones piétonnes ; 3° dans les rues réservées au jeu ; 4° dans les zones de rencontre ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-500005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vlg-vitesse-zone-cyclable",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "En Flandre, la vitesse est limitée à 30 km/h sur les dispositifs surélevés.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": true,
+          "explanation": "Oui : c’est l’article 10, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": false,
+          "explanation": "Si : la limite est de 30 km/h sur les dispositifs surélevés."
+        }
+      ],
+      "explanation": "En Flandre, la vitesse est limitée à 30 km/h dans les zones cyclables, sur les dispositifs surélevés et sur les chemins réservés.",
+      "tip": "Zones cyclables, ralentisseurs, chemins réservés : 30.",
+      "difficulty": 2,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand (Justel, mise à jour au 10-07-2026), art. 10",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/07/19/2024008489/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "La vitesse est limitée à 30 km/h : 1° dans les zones cyclables ; 2° sur les dispositifs surélevés ; 3° sur les chemins réservés."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-500006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "vlg-pas-pres-pieton",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, vous passez près d’un piéton sans pouvoir respecter la distance minimale prévue par le Code de la voie publique. À quelle vitesse devez-vous rouler ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À l’allure du pas",
+          "isCorrect": true,
+          "explanation": "C’est l’article 11, 5°, du code de la route flamand."
+        },
+        {
+          "id": "B",
+          "text": "À 30 km/h",
+          "isCorrect": false,
+          "explanation": "Non : dans ce cas, c’est l’allure du pas."
+        },
+        {
+          "id": "C",
+          "text": "À la vitesse autorisée sur la route",
+          "isCorrect": false,
+          "explanation": "Non : le texte impose l’allure du pas dans ce cas."
+        }
+      ],
+      "explanation": "En Flandre, quand on passe près d’un piéton sans pouvoir respecter la distance minimale prévue par le Code de la voie publique, la vitesse est limitée à l’allure du pas.",
+      "tip": "Trop près d’un piéton → au pas.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand (Justel, mise à jour au 10-07-2026), art. 11, 5°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/07/19/2024008489/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "La vitesse est limitée à l'allure du pas : […] 5° en passant près d'un piéton lorsque la distance minimale, visée à l'article 34, § 2, alinéas 1er et 2, de l'arrêté royal du 3 juin 2024, ne peut pas être respectée."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-500007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "vlg-disque-horaire",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, sauf autre indication, quand s’applique le stationnement à durée limitée ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les jours ouvrables de 9 h à 18 h, pour deux heures au maximum",
+          "isCorrect": true,
+          "explanation": "C’est l’article 14 ; les jours ouvrables excluent les dimanches et jours fériés légaux."
+        },
+        {
+          "id": "B",
+          "text": "Tous les jours, 24 heures sur 24",
+          "isCorrect": false,
+          "explanation": "Non : sauf indication contraire, c’est les jours ouvrables de 9 h à 18 h."
+        },
+        {
+          "id": "C",
+          "text": "Uniquement le samedi",
+          "isCorrect": false,
+          "explanation": "Non : le texte vise les jours ouvrables."
+        }
+      ],
+      "explanation": "Sauf autres modalités indiquées, le stationnement à durée limitée s’applique les jours ouvrables (sauf dimanches et jours fériés légaux) de 9 h à 18 h, pour deux heures au maximum.",
+      "tip": "Disque : 9 h – 18 h, 2 h maximum, pas le dimanche ni les jours fériés.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand (Justel, mise à jour au 10-07-2026), art. 14",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/07/19/2024008489/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Sauf si des modalités différentes sont indiquées sur la signalisation, le stationnement à durée limitée s'applique aux jours ouvrables de 9 heures à 18 heures et pour une durée de stationnement autorisé maximale de deux heures. Dans l'alinéa 2, on entend par jour ouvrable : chaque jour, excepté les dimanches et jours fériés légaux […]."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-500008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "vlg-disque-fleche",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, comment régler le disque de stationnement ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Flèche sur le trait qui suit celui du moment de mon arrivée",
+          "isCorrect": true,
+          "explanation": "C’est l’article 15, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Flèche sur mon heure de départ prévue",
+          "isCorrect": false,
+          "explanation": "Non : on se base sur le moment de l’arrivée."
+        },
+        {
+          "id": "C",
+          "text": "Flèche sur le trait qui précède mon heure d’arrivée",
+          "isCorrect": false,
+          "explanation": "Non : c’est le trait qui suit le moment de l’arrivée."
+        }
+      ],
+      "explanation": "Le conducteur place la flèche du disque sur le trait qui suit celui du moment de son arrivée ; il ne peut pas modifier les indications avant d’avoir quitté l’emplacement.",
+      "tip": "Disque : le trait juste après mon heure d’arrivée.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand (Justel, mise à jour au 10-07-2026), art. 15, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/07/19/2024008489/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Si le stationnement à durée limitée s'applique, le conducteur positionne la flèche du disque de stationnement sur le trait qui suit celui du moment de son arrivée."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-500009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "vlg-carte-handicap",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, quand peut-on utiliser une carte de stationnement pour personnes handicapées ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seulement si son titulaire est transporté dans le véhicule ou le conduit lui-même",
+          "isCorrect": true,
+          "explanation": "C’est l’article 16, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Toujours, dès qu’elle est dans la voiture",
+          "isCorrect": false,
+          "explanation": "Non : le titulaire doit être transporté ou conduire lui-même."
+        },
+        {
+          "id": "C",
+          "text": "Seulement le week-end",
+          "isCorrect": false,
+          "explanation": "Non : le texte ne prévoit pas cela."
+        }
+      ],
+      "explanation": "La carte de stationnement pour personnes handicapées ne peut être utilisée que si son titulaire est transporté dans le véhicule ou s’il le conduit lui-même.",
+      "tip": "Carte handicap : seulement avec son titulaire.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand (Justel, mise à jour au 10-07-2026), art. 16, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/07/19/2024008489/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "une carte de stationnement pour personnes handicapées ou le document y assimilé ne peut être utilisé que si son titulaire est transporté dans le véhicule mis en stationnement ou si son titulaire conduit lui-même ce véhicule."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    }
+  ]
+}

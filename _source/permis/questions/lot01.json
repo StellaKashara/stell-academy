@@ -1,0 +1,2369 @@
+{
+  "_commentaire": "lot 01. Rédigés à partir du texte consolidé Justel de l'AR du 1er décembre 1975 (mise à jour au 16-10-2026), lu le 02-12-2026. Valables jusqu'au 31 mai 2027 (remplacement par le Code de la voie publique au 1er juin 2027) ; régions précisées question par question. Validées par la fondatrice le 02-12-2026 (préproduction, version de test) ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-BASES-100001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "definition-chaussee",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Que désigne le terme « chaussée » ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La partie de la voie publique aménagée pour la circulation des véhicules en général",
+          "isCorrect": true,
+          "explanation": "C’est la définition exacte du règlement."
+        },
+        {
+          "id": "B",
+          "text": "Toute la voie publique, trottoirs compris",
+          "isCorrect": false,
+          "explanation": "Non : la chaussée n’est qu’une partie de la voie publique."
+        },
+        {
+          "id": "C",
+          "text": "La partie de la voie publique réservée aux piétons",
+          "isCorrect": false,
+          "explanation": "Non : c’est le trottoir qui est aménagé pour les piétons."
+        }
+      ],
+      "explanation": "La chaussée est la partie de la voie publique aménagée pour la circulation des véhicules en général. La voie publique comprend aussi d’autres parties (trottoir, piste cyclable…).",
+      "tip": "Chaussée = là où roulent les véhicules.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 2.1 (texte identique dans la version de base et la version Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le terme « chaussée » désigne la partie de la voie publique aménagée pour la circulation des véhicules en général.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-100002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "definition-carrefour",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Qu’est-ce qu’un « carrefour » ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le lieu de rencontre de deux ou plusieurs voies publiques",
+          "isCorrect": true,
+          "explanation": "C’est la définition du règlement."
+        },
+        {
+          "id": "B",
+          "text": "Uniquement un croisement équipé de feux",
+          "isCorrect": false,
+          "explanation": "Non : un carrefour n’a pas besoin de feux."
+        },
+        {
+          "id": "C",
+          "text": "Uniquement un rond-point",
+          "isCorrect": false,
+          "explanation": "Non : le rond-point est une forme particulière ; un carrefour est plus général."
+        }
+      ],
+      "explanation": "Un carrefour est le lieu de rencontre de deux ou plusieurs voies publiques, qu’il y ait des feux, des panneaux ou rien du tout.",
+      "tip": "Deux routes qui se rencontrent = un carrefour.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 2.9 (texte identique dans la version de base et la version Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le terme « carrefour » désigne le lieu de rencontre de deux ou plusieurs voies publiques.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-100003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "definition-agglomeration",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Comment sait-on qu’on entre dans une agglomération au sens du code de la route ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Par un signal F1, F1a ou F1b",
+          "isCorrect": true,
+          "explanation": "Les accès de l’agglomération sont indiqués par ces signaux."
+        },
+        {
+          "id": "B",
+          "text": "Dès qu’on voit des maisons",
+          "isCorrect": false,
+          "explanation": "Non : il faut des immeubles bâtis ET l’accès indiqué par un signal F1, F1a ou F1b."
+        },
+        {
+          "id": "C",
+          "text": "Par un signal F3",
+          "isCorrect": false,
+          "explanation": "Non : les signaux F3, F3a ou F3b indiquent la sortie de l’agglomération."
+        }
+      ],
+      "explanation": "L’agglomération comprend des immeubles bâtis, et ses accès sont indiqués par les signaux F1, F1a ou F1b. Ses sorties sont indiquées par les signaux F3, F3a ou F3b.",
+      "tip": "F1 = j’entre, F3 = je sors.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 2.12 (texte identique dans la version de base et la version Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le terme « agglomération » désigne un espace qui comprend des immeubles bâtis et dont les accès sont indiqués par les signaux F1, F1a ou F1b et les sorties par les signaux F3, F3a ou F3b.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-100004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "definition-usager",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Un piéton qui marche sur le trottoir est un « usager » au sens du code de la route.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": true,
+          "explanation": "Oui : est usager toute personne qui utilise la voie publique, à pied ou en véhicule."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": false,
+          "explanation": "Si : la définition vise toute personne qui utilise la voie publique, pas seulement les conducteurs."
+        }
+      ],
+      "explanation": "Le terme « usager » désigne toute personne qui utilise la voie publique : piétons, cyclistes, conducteurs…",
+      "tip": "Usager = tout le monde sur la voie publique.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 2.45 (texte identique dans la version de base et la version Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le terme « usager » désigne toute personne qui utilise la voie publique.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-100005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "definition-conducteur",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Une personne qui guide des bestiaux sur la voie publique est considérée comme un « conducteur ».",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": true,
+          "explanation": "Oui : la définition inclut la personne qui guide ou garde des animaux de trait, de charge, de monture ou des bestiaux."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": false,
+          "explanation": "Si : le règlement le prévoit expressément."
+        }
+      ],
+      "explanation": "Est conducteur toute personne qui assure la direction d’un véhicule, mais aussi celle qui guide ou garde des animaux de trait, de charge, de monture ou des bestiaux.",
+      "tip": "Conducteur = véhicule OU animaux.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 2.13 (texte identique dans la version de base et la version Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le terme « conducteur » désigne toute personne qui assure la direction d'un véhicule ou qui guide ou garde des animaux de trait, de charge, de monture ou des bestiaux.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-100006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "definition-piste-cyclable",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "La piste cyclable fait partie de la chaussée.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non : le règlement précise que la piste cyclable ne fait pas partie de la chaussée."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact : la piste cyclable ne fait pas partie de la chaussée."
+        }
+      ],
+      "explanation": "La piste cyclable est une partie de la voie publique, mais elle ne fait pas partie de la chaussée.",
+      "tip": "Voie publique = chaussée + trottoir + piste cyclable + …",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 2.7 (texte identique dans la version de base et la version Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "La piste cyclable ne fait pas partie de la chaussée.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-100007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "definition-rond-point",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Au sens du code de la route, de quels signaux les voies d’accès d’un rond-point sont-elles pourvues ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Des signaux B1 ou B5",
+          "isCorrect": true,
+          "explanation": "C’est ce que prévoit la définition du rond-point."
+        },
+        {
+          "id": "B",
+          "text": "Des signaux B9",
+          "isCorrect": false,
+          "explanation": "Non : B9 signale une voie prioritaire."
+        },
+        {
+          "id": "C",
+          "text": "D’aucun signal particulier",
+          "isCorrect": false,
+          "explanation": "Non : la définition exige des signaux B1 ou B5 aux voies d’accès."
+        }
+      ],
+      "explanation": "Un rond-point est une voirie à sens unique autour d’un dispositif central matérialisé, signalé par des signaux D5, et dont les voies d’accès sont pourvues des signaux B1 ou B5.",
+      "tip": "Pour entrer dans un rond-point : B1 ou B5.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 2.39 (texte identique dans la version de base et la version Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le terme « rond-point » désigne une voirie où la circulation s'effectue en un seul sens autour d'un dispositif central matérialisé, signalé par des signaux D5 et dont les voies d'accès sont pourvues des signaux B1 ou B5.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-100008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "priorite-de-droite",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "À un carrefour sans signalisation particulière, à qui devez-vous en principe céder le passage ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Au conducteur qui vient à ma droite",
+          "isCorrect": true,
+          "explanation": "C’est la règle générale de la priorité de droite."
+        },
+        {
+          "id": "B",
+          "text": "Au conducteur qui vient à ma gauche",
+          "isCorrect": false,
+          "explanation": "Non : la règle générale vise le conducteur qui vient de droite."
+        },
+        {
+          "id": "C",
+          "text": "Au véhicule le plus grand",
+          "isCorrect": false,
+          "explanation": "Non : la taille du véhicule ne donne aucune priorité."
+        }
+      ],
+      "explanation": "Tout conducteur doit céder le passage à celui qui vient à sa droite, sauf exceptions (rond-point, conducteur venant d’un sens interdit, signaux B1 ou B5, sortie d’un chemin de terre ou d’un sentier…).",
+      "tip": "Sans panneau : « la droite a la priorité ».",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12.3.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit céder le passage à celui qui vient à sa droite, sauf s'il circule dans un rond-point ou si le conducteur qui vient de droite vient d'un sens interdit.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-100009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "priorite-rond-point",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Vous circulez dans un rond-point. Selon la règle de la priorité de droite, devez-vous céder le passage au conducteur qui arrive à votre droite pour y entrer ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, la priorité de droite ne s’applique pas à celui qui circule dans le rond-point",
+          "isCorrect": true,
+          "explanation": "Le règlement prévoit l’exception « sauf s’il circule dans un rond-point »."
+        },
+        {
+          "id": "B",
+          "text": "Oui, la priorité de droite s’applique toujours",
+          "isCorrect": false,
+          "explanation": "Non : le conducteur qui circule dans un rond-point fait exception."
+        },
+        {
+          "id": "C",
+          "text": "Oui, mais seulement la nuit",
+          "isCorrect": false,
+          "explanation": "Non : le règlement ne fait aucune distinction de ce genre."
+        }
+      ],
+      "explanation": "La priorité de droite ne s’impose pas au conducteur qui circule dans un rond-point. De plus, les voies d’accès d’un rond-point sont pourvues de signaux B1 ou B5.",
+      "tip": "Dans le rond-point, on ne cède pas à droite.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12.3.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit céder le passage à celui qui vient à sa droite, sauf s'il circule dans un rond-point ou si le conducteur qui vient de droite vient d'un sens interdit.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-100010",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "priorite-sens-interdit",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Un conducteur arrive à votre droite en sortant d’une rue qu’il emprunte en sens interdit. Devez-vous lui céder le passage en vertu de la priorité de droite ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "La priorité de droite ne joue pas en faveur d’un conducteur qui vient d’un sens interdit."
+        },
+        {
+          "id": "B",
+          "text": "Oui, il vient de droite",
+          "isCorrect": false,
+          "explanation": "Non : le règlement exclut le conducteur qui vient d’un sens interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, s’il klaxonne",
+          "isCorrect": false,
+          "explanation": "Non : cela ne crée aucune priorité."
+        }
+      ],
+      "explanation": "La priorité de droite ne profite pas au conducteur qui vient d’un sens interdit. Restez toutefois prudent : un conducteur qui doit céder le passage ne peut poursuivre sa marche que sans risque d’accident (art. 12.5).",
+      "tip": "Sens interdit = pas de priorité de droite.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12.3.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit céder le passage à celui qui vient à sa droite, sauf s'il circule dans un rond-point ou si le conducteur qui vient de droite vient d'un sens interdit.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-100011",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "priorite-signal-b1-b5",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Vous débouchez d’une rue pourvue d’un signal B1 (triangle sur pointe). À qui devez-vous céder le passage ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À tout autre conducteur circulant sur la voie que j’aborde",
+          "isCorrect": true,
+          "explanation": "C’est ce que prévoit le règlement, qu’il vienne de droite ou de gauche."
+        },
+        {
+          "id": "B",
+          "text": "Seulement aux conducteurs venant de ma droite",
+          "isCorrect": false,
+          "explanation": "Non : avec un B1, on cède à tous les conducteurs de la voie abordée."
+        },
+        {
+          "id": "C",
+          "text": "À personne si la voie paraît dégagée",
+          "isCorrect": false,
+          "explanation": "Non : l’obligation existe ; on ne repart que sans risque d’accident."
+        }
+      ],
+      "explanation": "Le conducteur qui débouche d’une voie pourvue d’un signal B1 ou B5 doit céder le passage à tout autre conducteur circulant sur la voie publique ou la chaussée qu’il aborde.",
+      "tip": "B1 ou B5 devant moi = je cède à tout le monde sur la route que j’aborde.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12.3.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Toutefois, le conducteur doit céder le passage à tout autre conducteur circulant sur la voie publique ou la chaussée qu'il aborde : a) lorsqu'il débouche d'une voie publique ou d'une chaussée pourvue d'un signal B 1 (triangle sur pointe) ou d'un signal B 5 (stop) ; b) lorsqu'il débouche d'un chemin de terre ou d'un sentier sur une voie publique pourvue d'une chaussée.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-100012",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "priorite-chemin-de-terre",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Vous débouchez d’un chemin de terre sur une voie publique pourvue d’une chaussée. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Céder le passage à tout conducteur circulant sur cette voie",
+          "isCorrect": true,
+          "explanation": "C’est l’une des exceptions à la priorité de droite prévues par le règlement."
+        },
+        {
+          "id": "B",
+          "text": "Appliquer la priorité de droite",
+          "isCorrect": false,
+          "explanation": "Non : venant d’un chemin de terre, on cède le passage à tous."
+        },
+        {
+          "id": "C",
+          "text": "Passer en premier si je viens de droite",
+          "isCorrect": false,
+          "explanation": "Non : venir de droite ne suffit pas quand on débouche d’un chemin de terre."
+        }
+      ],
+      "explanation": "Le conducteur qui débouche d’un chemin de terre ou d’un sentier sur une voie publique pourvue d’une chaussée doit céder le passage à tout autre conducteur circulant sur cette voie.",
+      "tip": "Chemin de terre ou sentier → je cède.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12.3.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "b) lorsqu'il débouche d'un chemin de terre ou d'un sentier sur une voie publique pourvue d'une chaussée.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-100013",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "priorite-vehicules-sur-rails",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Un tram arrive. Que prévoit le code de la route ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tout usager doit lui céder le passage et s’écarter de la voie ferrée dès que possible",
+          "isCorrect": true,
+          "explanation": "C’est la règle de l’article 12.1."
+        },
+        {
+          "id": "B",
+          "text": "Le tram doit céder le passage aux voitures venant de droite",
+          "isCorrect": false,
+          "explanation": "Non : tout usager doit céder le passage aux véhicules sur rails."
+        },
+        {
+          "id": "C",
+          "text": "Seuls les piétons doivent lui céder le passage",
+          "isCorrect": false,
+          "explanation": "Non : l’obligation vise tout usager."
+        }
+      ],
+      "explanation": "Tout usager doit céder le passage aux véhicules sur rails et s’écarter de la voie ferrée dès que possible.",
+      "tip": "Sur rails = toujours prioritaire.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout usager doit céder le passage aux véhicules sur rails ; à cette fin, il doit s'écarter de la voie ferrée dès que possible.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-100014",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "priorite-manoeuvre",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Parmi ces actions, laquelle est considérée comme une « manœuvre » qui oblige à céder le passage aux autres usagers ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quitter un emplacement de stationnement",
+          "isCorrect": true,
+          "explanation": "C’est une manœuvre citée par le règlement."
+        },
+        {
+          "id": "B",
+          "text": "Rouler tout droit sur sa bande de circulation",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas une manœuvre au sens du règlement."
+        },
+        {
+          "id": "C",
+          "text": "S’arrêter à un feu rouge",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas une manœuvre au sens du règlement."
+        }
+      ],
+      "explanation": "Le conducteur qui veut exécuter une manœuvre doit céder le passage aux autres usagers. Sont notamment des manœuvres : changer de bande ou de file, traverser la chaussée, quitter un stationnement ou y entrer, déboucher d’une propriété riveraine, faire demi-tour ou marche arrière.",
+      "tip": "Je manœuvre → je cède.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui veut exécuter une manoeuvre doit céder le passage aux autres usagers. (Sont notamment considérées comme manoeuvres : changer de bande de circulation ou de file, traverser la chaussée, quitter un emplacement de stationnement ou y entrer, déboucher d'une propriété riveraine, effectuer un demi-tour ou une marche arrière.)",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-100015",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "priorite-trottoir-piste",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Vous sortez d’un garage et devez traverser une piste cyclable. Un cycliste y circule. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je lui cède le passage",
+          "isCorrect": true,
+          "explanation": "Le conducteur qui traverse une piste cyclable cède le passage aux usagers qui y circulent."
+        },
+        {
+          "id": "B",
+          "text": "Il doit s’arrêter pour me laisser passer",
+          "isCorrect": false,
+          "explanation": "Non : c’est l’inverse."
+        },
+        {
+          "id": "C",
+          "text": "Celui qui vient de droite passe en premier",
+          "isCorrect": false,
+          "explanation": "Non : ici, la règle est de céder le passage aux usagers de la piste."
+        }
+      ],
+      "explanation": "Le conducteur qui traverse un trottoir ou une piste cyclable doit céder le passage aux usagers qui y circulent conformément au règlement.",
+      "tip": "Je traverse un trottoir ou une piste → je cède.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12.4bis",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui traverse un trottoir ou une piste cyclable, doit céder le passage aux usagers de la route qui, conformément au présent arrêté, circulent sur le trottoir ou la piste cyclable.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-100016",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "priorite-reprise-marche",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Le conducteur qui doit céder le passage peut poursuivre sa marche dès qu’il a ralenti, même si un autre usager arrive vite.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non : il ne peut poursuivre que sans risque d’accident, en tenant compte de la position, de la vitesse et de la distance des autres usagers."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact : ralentir ne suffit pas, il faut pouvoir passer sans risque d’accident."
+        }
+      ],
+      "explanation": "Celui qui doit céder le passage ne peut repartir que s’il peut le faire sans risque d’accident, compte tenu de la position, de la vitesse et de la distance des autres usagers.",
+      "tip": "Céder = ne repartir que sans risque.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12.5",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui doit céder le passage ne peut poursuivre sa marche que s'il peut le faire sans risque d'accident, compte tenu de la position des autres usagers, de leur vitesse et de la distance à laquelle ils se trouvent.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-100017",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-b1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Que signifie le signal B1 (triangle sur pointe) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Céder le passage",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le règlement."
+        },
+        {
+          "id": "B",
+          "text": "Marquer l’arrêt et céder le passage",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal B5 (stop)."
+        },
+        {
+          "id": "C",
+          "text": "Voie prioritaire",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal B9."
+        }
+      ],
+      "explanation": "Le signal B1 signifie « céder le passage ». Il n’impose pas, à lui seul, un arrêt complet, contrairement au signal B5.",
+      "tip": "B1 = je cède ; B5 = je m’arrête ET je cède.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 67.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B1 […] Céder le passage.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-100018",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-b5",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Que signifie le signal B5 (stop) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Marquer l’arrêt et céder le passage",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le règlement."
+        },
+        {
+          "id": "B",
+          "text": "Céder le passage, sans obligation de s’arrêter",
+          "isCorrect": false,
+          "explanation": "Non : c’est le signal B1. Le B5 impose de marquer l’arrêt."
+        },
+        {
+          "id": "C",
+          "text": "Ralentir uniquement",
+          "isCorrect": false,
+          "explanation": "Non : le B5 impose de marquer l’arrêt et de céder le passage."
+        }
+      ],
+      "explanation": "Le signal B5 signifie « marquer l’arrêt et céder le passage ».",
+      "tip": "STOP = arrêt + céder.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 67.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B5 […] Marquer l'arrêt et céder le passage.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-100019",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-b17",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Que signifie le signal B17 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Carrefour où la priorité de droite est applicable",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le règlement."
+        },
+        {
+          "id": "B",
+          "text": "Fin de voie prioritaire",
+          "isCorrect": false,
+          "explanation": "Non : c’est le signal B11."
+        },
+        {
+          "id": "C",
+          "text": "Passage étroit",
+          "isCorrect": false,
+          "explanation": "Non : ce sont les signaux B19 et B21."
+        }
+      ],
+      "explanation": "Le signal B17 annonce un carrefour où la priorité de droite est applicable.",
+      "tip": "B17 = attention, priorité de droite au prochain carrefour.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 67.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B 17 […] Carrefour où la priorité de droite est applicable.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-100020",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-b9-b11",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Quel signal indique la fin d’une voie prioritaire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B11",
+          "isCorrect": true,
+          "explanation": "Le signal B11 signifie « fin de voie prioritaire »."
+        },
+        {
+          "id": "B",
+          "text": "B9",
+          "isCorrect": false,
+          "explanation": "Non : B9 signifie « voie prioritaire »."
+        },
+        {
+          "id": "C",
+          "text": "B15",
+          "isCorrect": false,
+          "explanation": "Non : B15 signifie « priorité de passage »."
+        }
+      ],
+      "explanation": "B9 signale une voie prioritaire ; B11 en signale la fin.",
+      "tip": "B9 début, B11 fin.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 67.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B 9 […] Voie prioritaire. B 11 […] Fin de voie prioritaire.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-100021",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "signal-b19-b21",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Devant un passage étroit signalé par le signal B19, que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Céder le passage aux conducteurs venant en sens opposé",
+          "isCorrect": true,
+          "explanation": "C’est la signification du signal B19."
+        },
+        {
+          "id": "B",
+          "text": "Passer en priorité sur les conducteurs venant en sens opposé",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal B21."
+        },
+        {
+          "id": "C",
+          "text": "Klaxonner avant de m’engager",
+          "isCorrect": false,
+          "explanation": "Non : le signal B19 impose de céder le passage aux conducteurs venant en sens opposé."
+        }
+      ],
+      "explanation": "Le signal B19 annonce un passage étroit où il faut céder le passage aux conducteurs venant en sens opposé. Le signal B21 donne au contraire la priorité de passage.",
+      "tip": "B19 = je cède ; B21 = je passe.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 67.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B 19 […] Passage étroit. Obligation de céder le passage aux conducteurs venant en sens opposé. B 21 […] Passage étroit. Priorité de passage par rapport aux conducteurs venant en sens opposé.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-100022",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vitesse-agglomeration-flandre",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, quelle est la vitesse maximale de principe dans une agglomération (sauf autre limite indiquée par un signal C43) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50 km/h",
+          "isCorrect": true,
+          "explanation": "C’est la limite prévue à l’article 11.1 pour la Région flamande."
+        },
+        {
+          "id": "B",
+          "text": "30 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, la règle générale est 50 km/h ; une autre limite peut être imposée par un signal C43."
+        },
+        {
+          "id": "C",
+          "text": "70 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 70 km/h concerne, en Flandre, les routes hors agglomération."
+        }
+      ],
+      "explanation": "En Région flamande, la vitesse est limitée à 50 km/h dans les agglomérations, sauf limite inférieure ou supérieure imposée ou permise par un signal C43.",
+      "tip": "Flandre, agglomération : 50.",
+      "difficulty": 1,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.1 (Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "11.1. Dans les agglomérations, la vitesse est limitée à 50 km à l'heure. Toutefois, sur certaines voies publiques, une limitation de vitesse inférieure ou supérieure peut être imposée ou permise par le signal C43.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-100023",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vitesse-hors-agglomeration-flandre",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, hors agglomération, sur une route ordinaire (ni autoroute, ni route à chaussées séparées autrement que par des marques routières) et sans signal C43, quelle est la vitesse maximale pour une voiture ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "70 km/h",
+          "isCorrect": true,
+          "explanation": "En Région flamande, la limite est de 70 km/h sur ces voies ; 90 km/h seulement si un signal C43 l’indique."
+        },
+        {
+          "id": "B",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, 90 km/h n’est permis sur ces voies que si un signal C43 l’indique."
+        },
+        {
+          "id": "C",
+          "text": "120 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 120 km/h concerne notamment les autoroutes."
+        }
+      ],
+      "explanation": "En Région flamande, hors agglomération, la limite est de 70 km/h sur les voies visées ; elle peut être de 90 km/h seulement lorsqu’un panneau C43 l’indique.",
+      "tip": "Flandre, hors agglomération : 70, sauf panneau 90.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.2, 3° (Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "3° à 70 km à l'heure : a) sur les voies publiques divisées en quatre bandes de circulation ou plus dont deux au moins sont affectées à chaque sens de circulation et dont les sens de circulation sont séparés par des marques routières ; b) sur les autres voies publiques. […] 2° à 90 km à l'heure, à condition que la vitesse soit limitée à 90 km à l'heure par un panneau indicateur C43.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-100024",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vitesse-autoroute",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Quelle est la vitesse maximale de principe sur autoroute pour une voiture de catégorie B ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "120 km/h",
+          "isCorrect": true,
+          "explanation": "C’est la limite prévue pour les autoroutes."
+        },
+        {
+          "id": "B",
+          "text": "130 km/h",
+          "isCorrect": false,
+          "explanation": "Non : le règlement prévoit 120 km/h."
+        },
+        {
+          "id": "C",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 90 km/h vise notamment les véhicules de plus de 3,5 tonnes et les autobus."
+        }
+      ],
+      "explanation": "Sur autoroute, la vitesse est limitée à 120 km/h ; elle est limitée à 90 km/h pour les véhicules de plus de 3,5 tonnes et les autobus.",
+      "tip": "Autoroute : 120.",
+      "difficulty": 1,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.2, 1°, a) (versions de base et régionales)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "En dehors des agglomérations, la vitesse est limitée : 1° à 120 km à l'heure : a) sur les autoroutes ; Toutefois, la vitesse des véhicules et trains de véhicules dont la masse maximale autorisée est supérieure à 3,5 tonnes et des autobus y est limitée à 90 km à l'heure.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-100025",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vitesse-adaptee",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Le conducteur doit en toute circonstance pouvoir s’arrêter devant un obstacle prévisible.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": true,
+          "explanation": "Oui : c’est une obligation de l’article 10.1, 3°."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": false,
+          "explanation": "Si : le règlement impose de pouvoir s’arrêter devant un obstacle prévisible en toute circonstance."
+        }
+      ],
+      "explanation": "Rouler sous la limite ne suffit pas : la vitesse doit permettre de s’arrêter devant un obstacle prévisible, en toute circonstance.",
+      "tip": "Je dois toujours pouvoir m’arrêter devant ce que je peux prévoir.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 10.1, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur doit en toute circonstance pouvoir s'arrêter devant un obstacle prévisible.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-100026",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vitesse-adaptee-conditions",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Respecter la limite de vitesse indiquée suffit toujours à respecter le code de la route.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non : la vitesse doit aussi être adaptée aux usagers, au temps, aux lieux, à la circulation, à la visibilité, à la route et au véhicule."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact : il faut en plus adapter sa vitesse aux circonstances."
+        }
+      ],
+      "explanation": "Le conducteur doit régler sa vitesse selon les autres usagers (surtout les plus vulnérables), les conditions climatiques, les lieux, la densité de circulation, la visibilité, l’état de la route et de son véhicule.",
+      "tip": "La limite est un maximum, pas un objectif.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 10.1, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit régler sa vitesse dans la mesure requise par la présence d'autres usagers et en particulier les plus vulnérables, les conditions climatiques, la disposition des lieux, leur encombrement, la densité de la circulation, le champ de visibilité, l'état de la route, l'état et le chargement de son véhicule ; sa vitesse ne peut être ni une cause d'accident, ni une gêne pour la circulation.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-100027",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vitesse-anormalement-reduite",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Rouler sans raison valable à une vitesse anormalement réduite qui gêne les autres conducteurs est…",
+      "options": [
+        {
+          "id": "A",
+          "text": "Interdit",
+          "isCorrect": true,
+          "explanation": "L’article 10.2 l’interdit."
+        },
+        {
+          "id": "B",
+          "text": "Autorisé, car rouler lentement est toujours prudent",
+          "isCorrect": false,
+          "explanation": "Non : sans raison valable, c’est interdit quand cela gêne la marche normale des autres."
+        },
+        {
+          "id": "C",
+          "text": "Autorisé uniquement sur autoroute",
+          "isCorrect": false,
+          "explanation": "Non : le règlement ne prévoit pas cette exception."
+        }
+      ],
+      "explanation": "Il est interdit de gêner la marche normale des autres conducteurs en roulant sans raison valable à une vitesse anormalement réduite, ou en freinant soudainement sans raison de sécurité.",
+      "tip": "Ni trop vite, ni anormalement lentement sans raison.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 10.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Aucun conducteur ne peut gêner la marche normale des autres conducteurs en circulant sans raison valable à une vitesse anormalement réduite ou en exerçant un freinage soudain non exigé par des raisons de sécurité.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-100028",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vitesse-hors-agglomeration-wallonie",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Wallonie, hors agglomération, sur une route ordinaire sans signal particulier, quelle est la vitesse maximale pour une voiture ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90 km/h",
+          "isCorrect": true,
+          "explanation": "C’est la limite de l’article 11.2, 2°, version Région wallonne."
+        },
+        {
+          "id": "B",
+          "text": "70 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Wallonie, 70 km/h vise la chaussée à voie centrale."
+        },
+        {
+          "id": "C",
+          "text": "120 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 120 km/h vise notamment les autoroutes."
+        }
+      ],
+      "explanation": "En Wallonie, hors agglomération, la vitesse est limitée à 90 km/h sur les autres voies publiques, sauf limite inférieure (signal C43, chaussée à voie centrale…).",
+      "tip": "Wallonie, hors agglomération : 90.",
+      "difficulty": 2,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.2, 2° (Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "11.2. En dehors des agglomérations, la vitesse est limitée : […] 2° à 90 km à l'heure : a) sur les voies publiques divisées en quatre bandes de circulation ou plus dont deux au moins sont affectées à chaque sens de circulation et dont les sens de circulation sont séparés par des marques routières ; b) sur les autres voies publiques.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-100029",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vitesse-voie-centrale-wallonie",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Wallonie, quelle est la vitesse maximale sur une chaussée à voie centrale ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "70 km/h",
+          "isCorrect": true,
+          "explanation": "C’est la limite de l’article 11.2, 3°, version Région wallonne."
+        },
+        {
+          "id": "B",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : sur la chaussée à voie centrale, la limite est de 70 km/h."
+        },
+        {
+          "id": "C",
+          "text": "50 km/h",
+          "isCorrect": false,
+          "explanation": "Non : la limite prévue est de 70 km/h, sauf limite inférieure."
+        }
+      ],
+      "explanation": "En Wallonie, la vitesse est limitée à 70 km/h sur la chaussée à voie centrale, sauf limite inférieure imposée par un signal C43 ou liée au véhicule.",
+      "tip": "Voie centrale : 70.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.2, 3° (Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "3° à 70 km/h sur la chaussée à voie centrale.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-100030",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vitesse-agglomeration-wallonie",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Wallonie, quelle est la vitesse maximale de principe dans une agglomération (sauf autre limite indiquée par un signal C43) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50 km/h",
+          "isCorrect": true,
+          "explanation": "C’est la limite de l’article 11.1, version Région wallonne."
+        },
+        {
+          "id": "B",
+          "text": "30 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Wallonie, la règle générale est 50 km/h ; une autre limite peut être indiquée par un signal C43."
+        },
+        {
+          "id": "C",
+          "text": "70 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 70 km/h vise la chaussée à voie centrale."
+        }
+      ],
+      "explanation": "En Wallonie, la vitesse est limitée à 50 km/h dans les agglomérations, sauf limite inférieure ou supérieure imposée ou permise par un signal C43.",
+      "tip": "Wallonie, agglomération : 50.",
+      "difficulty": 1,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.1 (Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "11.1. Dans les agglomérations, la vitesse est limitée à 50 km à l'heure. Toutefois, sur certaines voies publiques, une limitation de vitesse inférieure ou supérieure peut être imposée ou permise par le signal C43.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-100031",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vitesse-agglomeration-bruxelles",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Région de Bruxelles-Capitale, quelle est la vitesse maximale de principe dans une agglomération (sauf autre limite indiquée par un signal C43) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 km/h",
+          "isCorrect": true,
+          "explanation": "C’est la limite de l’article 11.1, version Région de Bruxelles-Capitale."
+        },
+        {
+          "id": "B",
+          "text": "50 km/h",
+          "isCorrect": false,
+          "explanation": "Non : à Bruxelles, la règle générale en agglomération est 30 km/h ; une autre limite peut être indiquée par un signal C43."
+        },
+        {
+          "id": "C",
+          "text": "20 km/h",
+          "isCorrect": false,
+          "explanation": "Non : la règle générale est 30 km/h."
+        }
+      ],
+      "explanation": "En Région de Bruxelles-Capitale, la vitesse est limitée à 30 km/h dans les agglomérations, sauf limite inférieure ou supérieure imposée ou permise par un signal C43.",
+      "tip": "Bruxelles, agglomération : 30.",
+      "difficulty": 1,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.1 (Région de Bruxelles-Capitale)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "11.1. Dans les agglomérations, la vitesse est limitée à 30 km à l'heure. Toutefois, sur certaines voies publiques, une limitation de vitesse inférieure ou supérieure peut être imposée ou permise par le signal C43.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-100032",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vitesse-hors-agglomeration-bruxelles",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Région de Bruxelles-Capitale, hors agglomération, sur une route ordinaire sans signal particulier, quelle est la vitesse maximale pour une voiture ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "70 km/h",
+          "isCorrect": true,
+          "explanation": "C’est la limite de l’article 11.2, 2°, version Région de Bruxelles-Capitale."
+        },
+        {
+          "id": "B",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : à Bruxelles, la limite prévue sur ces voies est de 70 km/h."
+        },
+        {
+          "id": "C",
+          "text": "50 km/h",
+          "isCorrect": false,
+          "explanation": "Non : la limite prévue est de 70 km/h, sauf signal C43."
+        }
+      ],
+      "explanation": "En Région de Bruxelles-Capitale, hors agglomération, la vitesse est limitée à 70 km/h sur les voies visées, sauf limitation imposée ou permise par un signal C43.",
+      "tip": "Bruxelles, hors agglomération : 70.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.2, 2° (Région de Bruxelles-Capitale)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "2° à 70 km à l'heure : a) sur les voies publiques divisées en quatre bandes de circulation ou plus dont deux au moins sont affectées à chaque sens de circulation et dont les sens de circulation sont séparés par des marques routières ; b) sur les autres voies publiques.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-DIST-100033",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "distances",
+      "subchapter": null,
+      "topic": "distance-securite",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le code de la route, la distance à garder avec le véhicule qui vous précède doit être…",
+      "options": [
+        {
+          "id": "A",
+          "text": "Suffisante, compte tenu de ma vitesse",
+          "isCorrect": true,
+          "explanation": "C’est la formulation de l’article 10.1, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Toujours de 10 mètres",
+          "isCorrect": false,
+          "explanation": "Non : l’article 10.1, 2° parle d’une distance suffisante compte tenu de la vitesse, pas d’une distance fixe."
+        },
+        {
+          "id": "C",
+          "text": "Inutile si je suis attentif",
+          "isCorrect": false,
+          "explanation": "Non : l’obligation existe toujours."
+        }
+      ],
+      "explanation": "Le conducteur doit, compte tenu de sa vitesse, maintenir une distance de sécurité suffisante avec le véhicule qui le précède. Plus on roule vite, plus la distance doit être grande.",
+      "tip": "Plus vite = plus loin derrière.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 10.1, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur doit, compte tenu de sa vitesse, maintenir entre son véhicule et celui qui le précède une distance de sécurité suffisante.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-DIST-100034",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "distances",
+      "subchapter": null,
+      "topic": "distance-poids-lourds-hors-agglomeration",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Hors agglomération, quel intervalle minimal les véhicules de plus de 7,5 tonnes ou de plus de 7 mètres doivent-ils maintenir entre eux ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50 mètres au moins",
+          "isCorrect": true,
+          "explanation": "C’est l’intervalle prévu à l’article 18.2."
+        },
+        {
+          "id": "B",
+          "text": "15 mètres au moins",
+          "isCorrect": false,
+          "explanation": "Non : 15 mètres concerne les véhicules de plus de 7,5 tonnes sur les ponts (art. 18.1)."
+        },
+        {
+          "id": "C",
+          "text": "Aucun intervalle n’est imposé",
+          "isCorrect": false,
+          "explanation": "Non : le règlement impose 50 mètres au moins."
+        }
+      ],
+      "explanation": "Hors agglomération, les véhicules de plus de 7,5 tonnes ou de plus de 7 mètres doivent maintenir entre eux un intervalle d’au moins 50 mètres. Sur les ponts, les véhicules de plus de 7,5 tonnes gardent au moins 15 mètres.",
+      "tip": "Gros véhicules hors agglomération : 50 m entre eux.",
+      "difficulty": 4,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 18.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "En dehors des agglomérations les conducteurs de véhicules et trains de véhicules dont la masse maximale autorisée dépasse 7,5 tonnes ou dont la longueur dépasse 7 mètres, doivent maintenir entre eux un intervalle de 50 mètres au moins.",
+          "noteExtrait": "Texte cité sans les mentions de modification (références AR entre chevrons et numéros de version)."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    }
+  ]
+}

@@ -488,7 +488,7 @@ def permis_chapitres(_m):
     items = []
     for c in ref["chapitres"]:
         n = sum(1 for q in publiables if q["chapter"] == c["slug"])
-        etat = f"{n} question{'s' if n > 1 else ''} validée{'s' if n > 1 else ''}" if n else "En préparation"
+        etat = f"{n} question{'s' if n > 1 else ''}" if n else "En préparation"
         items.append(
             f'<li class="chapitre-permis"><span class="chapitre-permis__num" aria-hidden="true">{c["numero"]:02d}</span>'
             f'<span class="chapitre-permis__texte"><strong>{e(c["titre"])}</strong><span>{e(c["contenu"])}</span></span>'

@@ -2,7 +2,7 @@
   "_commentaire": "Référentiel de la rubrique « Permis de conduire – Théorie ». Classification interne, non officielle (cahier des charges D1). Statut de la rubrique : brouillon | revue (aperçu privé seulement) | test | publie.",
   "version": "1.0.0",
   "rubrique": {
-    "statut": "revue",
+    "statut": "test",
     "statuts_publies": [
       "test",
       "publie"

@@ -1,0 +1,815 @@
+{
+  "_commentaire": "lot 04 (Bruxelles). Rédigés à partir de l'arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 (Code bruxellois de la voie publique), Justel mise à jour au 29-06-2026, lu le 02-12-2026. Applicables à partir du 1er juin 2027 (art. 26). Validées par la fondatrice le 02-12-2026 (préproduction, version de test) ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-VITESSE-400001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "bru-vitesse-agglomeration",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Région de Bruxelles-Capitale, quelle est la vitesse maximale de principe dans une agglomération (sauf autre limite indiquée par la signalisation) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 km/h",
+          "isCorrect": true,
+          "explanation": "C’est la limite de l’article 7, 2°."
+        },
+        {
+          "id": "B",
+          "text": "50 km/h",
+          "isCorrect": false,
+          "explanation": "Non : à Bruxelles, la règle générale en agglomération est 30 km/h ; une autre limite peut être indiquée par la signalisation."
+        },
+        {
+          "id": "C",
+          "text": "20 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 20 km/h vise les zones de rencontre."
+        }
+      ],
+      "explanation": "À Bruxelles, la vitesse est limitée à 30 km/h dans les agglomérations, sauf limite inférieure ou supérieure imposée ou permise par des signaux routiers.",
+      "tip": "Bruxelles, agglomération : 30.",
+      "difficulty": 1,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 relatif au Code bruxellois de la voie publique (Justel, mise à jour au 29-06-2026), art. 7, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/08/29/2024009236/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "dans les agglomérations, à 30 km à l'heure ; toutefois, sur certaines voies publiques, une limitation de vitesse inférieure ou supérieure peut être imposée ou permise par des signaux routiers ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-400002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "bru-vitesse-hors-agglomeration",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Région de Bruxelles-Capitale, hors agglomération, sur une route ordinaire sans signal particulier, quelle est la vitesse maximale pour une voiture ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "70 km/h",
+          "isCorrect": true,
+          "explanation": "C’est la limite de l’article 7, 1°, b)."
+        },
+        {
+          "id": "B",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : à Bruxelles, la limite sur ces voies est de 70 km/h."
+        },
+        {
+          "id": "C",
+          "text": "50 km/h",
+          "isCorrect": false,
+          "explanation": "Non : la limite est de 70 km/h, sauf autre signalisation."
+        }
+      ],
+      "explanation": "À Bruxelles, hors agglomération, la vitesse est limitée à 70 km/h sur les autres voies publiques, sauf autre limite indiquée par la signalisation.",
+      "tip": "Bruxelles, hors agglomération : 70.",
+      "difficulty": 2,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 relatif au Code bruxellois de la voie publique (Justel, mise à jour au 29-06-2026), art. 7, 1°, b)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/08/29/2024009236/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "en dehors des agglomérations : […] b) à 70 km à l'heure sur les autres voies publiques ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-400003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "bru-vitesse-separees",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Région de Bruxelles-Capitale, hors agglomération, sur une route à quatre bandes ou plus (deux par sens) dont les sens sont séparés autrement qu’avec des marques routières, quelle est la vitesse maximale pour une voiture ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "120 km/h",
+          "isCorrect": true,
+          "explanation": "C’est la limite de l’article 7, 1°, a)."
+        },
+        {
+          "id": "B",
+          "text": "70 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 70 km/h vise les autres voies publiques hors agglomération."
+        },
+        {
+          "id": "C",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 90 km/h vise sur ces routes les véhicules de plus de 3,5 tonnes, les autobus et les autocars."
+        }
+      ],
+      "explanation": "Hors agglomération, 120 km/h sur les voies à quatre bandes ou plus (deux par sens) dont les sens sont séparés autrement que par des marques routières ; 90 km/h pour les véhicules de plus de 3,5 tonnes, les autobus et les autocars.",
+      "tip": "Sens séparés physiquement : 120 ; sinon 70 à Bruxelles.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 relatif au Code bruxellois de la voie publique (Justel, mise à jour au 29-06-2026), art. 7, 1°, a)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/08/29/2024009236/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "à 120 km à l'heure sur les voies publiques divisées en quatre bandes de circulation ou plus dont deux au moins sont affectées à chaque sens de circulation, pour autant que les sens de circulation soient séparés autrement qu'avec des marques routières ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-400004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "bru-vitesse-zone-rencontre",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Région de Bruxelles-Capitale, quelle est la vitesse maximale dans une zone de rencontre ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20 km/h",
+          "isCorrect": true,
+          "explanation": "C’est la limite de l’article 7, 5°."
+        },
+        {
+          "id": "B",
+          "text": "30 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 30 km/h vise notamment l’agglomération et les zones cyclables."
+        },
+        {
+          "id": "C",
+          "text": "À la vitesse du pas",
+          "isCorrect": false,
+          "explanation": "Non : la vitesse du pas vise les zones piétonnes, les rues réservées aux jeux et les rues scolaires."
+        }
+      ],
+      "explanation": "À Bruxelles, la vitesse est limitée à 20 km/h dans les zones de rencontre (signaux R5 et R7).",
+      "tip": "Zone de rencontre : 20.",
+      "difficulty": 2,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 relatif au Code bruxellois de la voie publique (Justel, mise à jour au 29-06-2026), art. 7, 5°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/08/29/2024009236/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "dans les zones de rencontre délimitées par les signaux R5 et R7 à 20 km à l'heure ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-400005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "bru-vitesse-du-pas",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Région de Bruxelles-Capitale, à quelle vitesse un véhicule autorisé peut-il circuler au maximum dans une zone piétonne ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À la vitesse du pas",
+          "isCorrect": true,
+          "explanation": "C’est l’article 7, 6°."
+        },
+        {
+          "id": "B",
+          "text": "20 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 20 km/h vise les zones de rencontre."
+        },
+        {
+          "id": "C",
+          "text": "30 km/h",
+          "isCorrect": false,
+          "explanation": "Non : dans une zone piétonne, c’est la vitesse du pas."
+        }
+      ],
+      "explanation": "À Bruxelles, la vitesse est limitée à la vitesse du pas dans les zones piétonnes, les rues réservées aux jeux et les rues scolaires.",
+      "tip": "Piétons, jeux, école : au pas.",
+      "difficulty": 2,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 relatif au Code bruxellois de la voie publique (Justel, mise à jour au 29-06-2026), art. 7, 6°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/08/29/2024009236/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "dans les zones piétonnes délimitées par les signaux R14 et R15, les rues réservées aux jeux délimitées par le signal routier C1 associé au panneau additionnel M63, et les rues scolaires délimitées par le signal routier C1 associé au panneau additionnel M65, à la vitesse du pas."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-400006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "bru-vitesse-zone-cyclable",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "En Région de Bruxelles-Capitale, la vitesse est limitée à 30 km/h dans une zone cyclable signalée par les signaux R17 et R19.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": true,
+          "explanation": "Oui : c’est l’article 7, 4°."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": false,
+          "explanation": "Si : la limite est de 30 km/h dans ces zones cyclables."
+        }
+      ],
+      "explanation": "À Bruxelles, la vitesse est limitée à 30 km/h notamment dans les zones cyclables (R17 et R19) et sur les voies munies de dispositifs surélevés annoncés par la signalisation.",
+      "tip": "Zone cyclable : 30.",
+      "difficulty": 2,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 relatif au Code bruxellois de la voie publique (Justel, mise à jour au 29-06-2026), art. 7, 4° et 7°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/08/29/2024009236/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "4° dans les zones cyclables signalées par les signaux routier R17 et R19, à 30 km à l'heure ; […] 7° sur les voies publiques munies de dispositifs surélevés, qui sont annoncés par les signaux A14 et F87, ou qui, aux carrefours sont seulement annoncés par un signal A14, à 30 km à l'heure."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-400007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "bru-agent-bras-leve",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "À Bruxelles, un agent qualifié lève le bras verticalement. Vous êtes déjà à l’intérieur du carrefour. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "J’évacue le carrefour le plus vite possible",
+          "isCorrect": true,
+          "explanation": "C’est l’article 4, § 2, 1°."
+        },
+        {
+          "id": "B",
+          "text": "Je m’arrête au milieu du carrefour",
+          "isCorrect": false,
+          "explanation": "Non : ceux qui sont déjà dans le carrefour doivent l’évacuer."
+        },
+        {
+          "id": "C",
+          "text": "Je fais marche arrière",
+          "isCorrect": false,
+          "explanation": "Non : il faut évacuer le carrefour."
+        }
+      ],
+      "explanation": "Le bras levé verticalement signifie que tous les usagers doivent s’arrêter ; ceux qui sont déjà dans le carrefour doivent l’évacuer le plus vite possible.",
+      "tip": "Bras levé : arrêt, sauf pour sortir du carrefour.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 relatif au Code bruxellois de la voie publique (Justel, mise à jour au 29-06-2026), art. 4, § 2, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/08/29/2024009236/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "le bras levé verticalement. Cela signifie que tous les usagers doivent s'arrêter. Ceux qui se trouvent déjà à l'intérieur d'un carrefour doivent l'évacuer le plus vite possible ;"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-400008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "bru-agent-feu-rouge",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Un agent qualifié balance transversalement un feu rouge dans votre direction. Que signifie ce geste ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je dois m’arrêter",
+          "isCorrect": true,
+          "explanation": "C’est l’article 4, § 2, 3° : les usagers vers lesquels le feu est dirigé doivent s’arrêter."
+        },
+        {
+          "id": "B",
+          "text": "Je peux passer prudemment",
+          "isCorrect": false,
+          "explanation": "Non : c’est un ordre d’arrêt."
+        },
+        {
+          "id": "C",
+          "text": "Je dois accélérer",
+          "isCorrect": false,
+          "explanation": "Non : c’est un ordre d’arrêt."
+        }
+      ],
+      "explanation": "Le balancement transversal d’un feu rouge signifie que les usagers vers lesquels le feu est dirigé doivent s’arrêter.",
+      "tip": "Feu rouge balancé vers moi = stop.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 relatif au Code bruxellois de la voie publique (Justel, mise à jour au 29-06-2026), art. 4, § 2, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/08/29/2024009236/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "le balancement transversal d'un feu rouge. Cela signifie que les usagers vers lesquels le feu est dirigé doivent s'arrêter."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-400009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "bru-disque-fleche",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "À Bruxelles, comment régler le disque de stationnement ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Placer la flèche sur le trait qui suit celui du moment de mon arrivée",
+          "isCorrect": true,
+          "explanation": "C’est l’article 11, § 4."
+        },
+        {
+          "id": "B",
+          "text": "Placer la flèche sur l’heure de mon départ",
+          "isCorrect": false,
+          "explanation": "Non : on se base sur le moment de l’arrivée."
+        },
+        {
+          "id": "C",
+          "text": "Placer la flèche sur le trait qui précède mon heure d’arrivée",
+          "isCorrect": false,
+          "explanation": "Non : c’est le trait qui suit le moment de l’arrivée."
+        }
+      ],
+      "explanation": "Le conducteur place la flèche du disque sur le trait qui suit celui du moment de son arrivée. Il est interdit d’indiquer des informations inexactes ou de les modifier avant d’avoir quitté l’emplacement.",
+      "tip": "Disque : le trait juste après mon heure d’arrivée.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 relatif au Code bruxellois de la voie publique (Justel, mise à jour au 29-06-2026), art. 11, § 4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/08/29/2024009236/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur positionne la flèche du disque de stationnement sur le trait qui suit celui du moment de son arrivée."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-400010",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "bru-disque-horaire",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "À Bruxelles, dans une zone de stationnement à durée limitée sans indication particulière, pendant combien de temps au maximum pouvez-vous stationner avec le disque ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deux heures",
+          "isCorrect": true,
+          "explanation": "C’est l’article 11, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Trois heures",
+          "isCorrect": false,
+          "explanation": "Non : trois heures vise les véhicules à des fins publicitaires."
+        },
+        {
+          "id": "C",
+          "text": "Sans limite",
+          "isCorrect": false,
+          "explanation": "Non : la durée maximale est de deux heures, sauf indication contraire."
+        }
+      ],
+      "explanation": "Sauf modalités particulières indiquées, le disque est obligatoire de 9 h à 18 h, sauf le dimanche et les jours fériés, pour une durée maximale de deux heures.",
+      "tip": "Disque : 2 h maximum, 9 h – 18 h, pas le dimanche.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 relatif au Code bruxellois de la voie publique (Justel, mise à jour au 29-06-2026), art. 11, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/08/29/2024009236/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Sauf si des modalités particulières sont indiquées sur la signalisation, l'usage du disque est obligatoire de 9 heures à 18 heures, sauf le dimanche et les jours fériés, et pour une durée maximale de deux heures."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-400011",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "bru-horodateur-hors-usage",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "À Bruxelles, l’horodateur le plus proche est hors d’usage. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Utiliser le disque de stationnement",
+          "isCorrect": true,
+          "explanation": "C’est l’article 12, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Stationner gratuitement sans rien apposer",
+          "isCorrect": false,
+          "explanation": "Non : il faut alors utiliser le disque de stationnement."
+        },
+        {
+          "id": "C",
+          "text": "Laisser un mot sur le pare-brise",
+          "isCorrect": false,
+          "explanation": "Non : le texte prévoit l’usage du disque."
+        }
+      ],
+      "explanation": "Lorsque le parcomètre ou l’horodateur le plus proche est hors d’usage, on utilise le disque de stationnement selon les règles habituelles du disque.",
+      "tip": "Horodateur en panne → disque.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 relatif au Code bruxellois de la voie publique (Justel, mise à jour au 29-06-2026), art. 12, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/08/29/2024009236/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque le parcomètre ou l'horodateur le plus proche est hors d'usage, le disque de stationnement est employé suivant les modalités de l'article 11 du présent arrêté."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-400012",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "bru-chargement-arrimage",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "À Bruxelles, votre chargement gêne votre visibilité vers l’arrière et dépasse sur votre plaque d’immatriculation. Est-ce permis ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "Le chargement ne peut ni nuire à la visibilité du conducteur, ni masquer la plaque d’immatriculation (art. 16, § 1er)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si je roule lentement",
+          "isCorrect": false,
+          "explanation": "Non : la vitesse ne change rien à ces règles."
+        },
+        {
+          "id": "C",
+          "text": "Oui, en agglomération uniquement",
+          "isCorrect": false,
+          "explanation": "Non : le texte ne prévoit pas cette exception."
+        }
+      ],
+      "explanation": "Le chargement doit être disposé pour ne pas nuire à la visibilité du conducteur, ne pas être dangereux, ne pas traîner ou tomber, ne pas compromettre la stabilité, ni masquer les feux, les catadioptres et la plaque d’immatriculation.",
+      "tip": "Chargement : je vois, je suis vu, rien ne tombe.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 relatif au Code bruxellois de la voie publique (Justel, mise à jour au 29-06-2026), art. 16, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/08/29/2024009236/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le chargement d'un véhicule est disposé de telle sorte que, dans des conditions de route normales, il ne puisse : 1° nuire à la visibilité du conducteur ; […] 4° traîner ou tomber sur la voie publique ; 5° compromettre la stabilité du véhicule ; 6° masquer les feux, les catadioptres et le numéro d'immatriculation."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : dépassement de la vitesse maximale = grave (autosecurite.be, catégorie B, consulté le 02-12-2026) ; autres = ordinaire.",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité et date du 1er juin 2027 à confirmer)."
+      }
+    }
+  ]
+}

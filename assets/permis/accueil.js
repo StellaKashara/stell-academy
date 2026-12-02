@@ -21,7 +21,7 @@ function afficherEtat() {
   const relecture = D.relecture?.length || 0;
   const demo = relecture ? 0 : D.demo.length;
   $("permis-compte").innerHTML = n
-    ? `<strong>${n} question${n > 1 ? "s" : ""} validée${n > 1 ? "s" : ""}</strong> disponible${n > 1 ? "s" : ""}.`
+    ? `<strong>${n} question${n > 1 ? "s" : ""}</strong> rédigée${n > 1 ? "s" : ""} à partir des textes officiels. Les questions proposées dépendent de ta région et des règles en vigueur (de nouveaux codes s’appliquent à partir du 1er juin 2027).`
     : "<strong>Les premières questions validées arrivent bientôt.</strong>";
   if (n || relecture || demo) {
     $("permis-cta").innerHTML = `<a class="bouton bouton--nude" href="entrainement/">${n || relecture ? "Commencer un entraînement gratuit" : "Essayer l’entraînement (démonstration)"}</a>
