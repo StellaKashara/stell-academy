@@ -1,0 +1,695 @@
+{
+  "_commentaire": "Lot 12 — zones et usagers particuliers, code de la route de 1975 (3 régions, jusqu'au 31 mai 2027). Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-VITESSE-930001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "zone-rencontre-20-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, quelle est la vitesse maximale dans une zone résidentielle ou une zone de rencontre ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20 km/h",
+          "isCorrect": true,
+          "explanation": "C’est l’article 22bis, 3°."
+        },
+        {
+          "id": "B",
+          "text": "30 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 30 km/h vise notamment les zones 30 et les zones cyclables."
+        },
+        {
+          "id": "C",
+          "text": "À l’allure du pas",
+          "isCorrect": false,
+          "explanation": "Non : selon les règles actuelles, la limite y est de 20 km/h."
+        }
+      ],
+      "explanation": "Dans les zones résidentielles et les zones de rencontre, la vitesse est limitée à 20 km/h (règles actuelles).",
+      "tip": "Zone résidentielle ou de rencontre : 20.",
+      "difficulty": 2,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 22bis, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Dans les zones résidentielles et dans les zones de rencontre : […] 3° la vitesse est limitée à 20 km à l'heure ;"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-930002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "zone-rencontre-pietons-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Dans une zone résidentielle, des enfants jouent sur la chaussée. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ne pas les mettre en danger ni les gêner, redoubler de prudence et au besoin m’arrêter",
+          "isCorrect": true,
+          "explanation": "C’est l’article 22bis, 1° et 2°."
+        },
+        {
+          "id": "B",
+          "text": "Klaxonner pour qu’ils dégagent",
+          "isCorrect": false,
+          "explanation": "Non : les jeux y sont autorisés ; c’est au conducteur de s’adapter."
+        },
+        {
+          "id": "C",
+          "text": "Passer, car la chaussée est réservée aux véhicules",
+          "isCorrect": false,
+          "explanation": "Non : les piétons peuvent y utiliser toute la largeur de la voie publique."
+        }
+      ],
+      "explanation": "Dans les zones résidentielles et de rencontre, les piétons peuvent utiliser toute la largeur de la voie publique et les jeux sont autorisés ; les conducteurs ne les mettent pas en danger, ne les gênent pas et redoublent de prudence en présence d’enfants.",
+      "tip": "Zone résidentielle : les piétons d’abord.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 22bis, 1° et 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "1° les piétons peuvent utiliser toute la largeur de la voie publique ; les jeux y sont également autorisés ; 2° les conducteurs ne peuvent mettre les piétons en danger ni les gêner ; au besoin, ils doivent s'arrêter. Ils doivent en outre redoubler de prudence en présence d'enfants."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-930003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "zone-rencontre-stationnement-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Dans une zone résidentielle, où pouvez-vous stationner ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seulement aux emplacements marqués d’un « P » ou là où un signal l’autorise",
+          "isCorrect": true,
+          "explanation": "C’est l’article 22bis, 4°."
+        },
+        {
+          "id": "B",
+          "text": "Partout, à droite de la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : le stationnement y est interdit sauf aux emplacements prévus."
+        },
+        {
+          "id": "C",
+          "text": "Nulle part, même aux emplacements marqués",
+          "isCorrect": false,
+          "explanation": "Non : il est permis aux emplacements marqués « P » ou autorisés par un signal."
+        }
+      ],
+      "explanation": "Dans une zone résidentielle ou de rencontre, le stationnement est interdit sauf aux emplacements marqués d’un « P » (marques ou revêtement différent) ou là où un signal l’autorise ; on peut s’y ranger à droite ou à gauche.",
+      "tip": "Zone résidentielle : stationnement seulement sur les « P ».",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 22bis, 4°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "a) le stationnement est interdit sauf : - aux emplacements qui sont délimités par des marques routières ou un revêtement de couleur différente et sur lesquels est reproduite la lettre « P » ; - aux endroits où un signal routier l'autorise."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-930004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "zone-30-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, quelle est la vitesse maximale dans une zone délimitée par les signaux F4a et F4b ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 km/h",
+          "isCorrect": true,
+          "explanation": "C’est l’article 22quater."
+        },
+        {
+          "id": "B",
+          "text": "20 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 20 km/h vise les zones résidentielles et de rencontre."
+        },
+        {
+          "id": "C",
+          "text": "50 km/h",
+          "isCorrect": false,
+          "explanation": "Non : dans ces zones, la limite est de 30 km/h."
+        }
+      ],
+      "explanation": "Dans les zones délimitées par les signaux F4a (début) et F4b (fin), la vitesse est limitée à 30 km/h.",
+      "tip": "Zone F4a : 30.",
+      "difficulty": 1,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 22quater",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Dans les zones délimitées par les signaux routiers F 4a et F 4b, la vitesse est limitée à 30 km à l'heure."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-930005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "ralentisseur-30-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, à quelle vitesse maximale devez-vous franchir un dispositif surélevé annoncé par la signalisation ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 km/h",
+          "isCorrect": true,
+          "explanation": "C’est l’article 22ter.1, 1°."
+        },
+        {
+          "id": "B",
+          "text": "50 km/h",
+          "isCorrect": false,
+          "explanation": "Non : le franchissement ne peut pas dépasser 30 km/h."
+        },
+        {
+          "id": "C",
+          "text": "20 km/h",
+          "isCorrect": false,
+          "explanation": "Non : le texte fixe 30 km/h au maximum."
+        }
+      ],
+      "explanation": "On approche un dispositif surélevé annoncé (signaux A14 et F87, ou A14 seul aux carrefours, ou dans une zone F4a-F4b) avec prudence et à allure modérée, pour le franchir à 30 km/h au maximum.",
+      "tip": "Ralentisseur : 30 maximum.",
+      "difficulty": 2,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 22ter.1, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "les conducteurs doivent approcher ces dispositifs en redoublant de prudence et à allure modérée, de manière à franchir ceux-ci à une vitesse n'excédant pas 30 km à l'heure ;"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-930006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "zone-cyclable-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En voiture dans une zone cyclable, que devez-vous respecter ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ne pas dépasser les cyclistes et ne jamais rouler à plus de 30 km/h",
+          "isCorrect": true,
+          "explanation": "C’est l’article 22novies."
+        },
+        {
+          "id": "B",
+          "text": "Je n’ai pas le droit d’y entrer",
+          "isCorrect": false,
+          "explanation": "Non : la zone cyclable est accessible aux véhicules à moteur."
+        },
+        {
+          "id": "C",
+          "text": "Je peux dépasser les cyclistes à 30 km/h",
+          "isCorrect": false,
+          "explanation": "Non : les véhicules à moteur ne peuvent pas y dépasser les cyclistes."
+        }
+      ],
+      "explanation": "Une zone cyclable est accessible aux véhicules à moteur, mais ils ne peuvent pas y dépasser les cyclistes et ne peuvent jamais y rouler à plus de 30 km/h.",
+      "tip": "Zone cyclable : derrière les vélos, 30 maximum.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 22novies",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Toute zone cyclable est accessible aux véhicules à moteur. Ils ne peuvent toutefois pas dépasser les cyclistes. La vitesse ne peut jamais y être supérieure à 30 km/h."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-930007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "rue-scolaire-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Vous êtes autorisé à circuler dans une rue scolaire. Comment devez-vous rouler ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Au pas, en cédant le passage aux piétons et aux cyclistes",
+          "isCorrect": true,
+          "explanation": "C’est l’article 22undecies."
+        },
+        {
+          "id": "B",
+          "text": "À 30 km/h maximum",
+          "isCorrect": false,
+          "explanation": "Non : dans une rue scolaire, on circule au pas."
+        },
+        {
+          "id": "C",
+          "text": "Normalement, si je suis autorisé",
+          "isCorrect": false,
+          "explanation": "Non : même autorisé, on roule au pas et on cède le passage."
+        }
+      ],
+      "explanation": "Dans une rue scolaire, seuls les piétons, cycles et speed pedelecs circulent librement ; les véhicules autorisés y roulent au pas, cèdent le passage aux piétons et aux cyclistes et, au besoin, s’arrêtent.",
+      "tip": "Rue scolaire : au pas.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 22undecies",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les conducteurs qui circulent dans la rue scolaire le font au pas ; ils cèdent le passage aux piétons et aux cyclistes, leur cèdent la priorité et, au besoin, s'arrêtent."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-930008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "vehicule-prioritaire-sirene-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Vous entendez la sirène d’un véhicule prioritaire qui approche. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dégager immédiatement, céder le passage et au besoin m’arrêter",
+          "isCorrect": true,
+          "explanation": "C’est l’article 38."
+        },
+        {
+          "id": "B",
+          "text": "Continuer, s’il n’a pas allumé ses feux bleus",
+          "isCorrect": false,
+          "explanation": "Non : dès que l’avertisseur sonore spécial signale son approche, il faut dégager."
+        },
+        {
+          "id": "C",
+          "text": "Accélérer pour ne pas le gêner",
+          "isCorrect": false,
+          "explanation": "Non : il faut dégager et céder le passage."
+        }
+      ],
+      "explanation": "Dès qu’un véhicule prioritaire signale son approche avec l’avertisseur sonore spécial, tout usager doit immédiatement dégager et céder le passage, au besoin en s’arrêtant.",
+      "tip": "Sirène : je dégage.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 38",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Dès que l'approche d'un véhicule prioritaire est signalée par l'avertisseur sonore spécial, tout usager doit immédiatement dégager et céder le passage ; au besoin, il doit s'arrêter."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-TRANSP-930009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "transports-en-commun",
+      "subchapter": null,
+      "topic": "bus-scolaire-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Un véhicule de transport scolaire allume tous ses feux indicateurs de direction. Que signifie ce signal ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Des enfants vont monter ou descendre : je ralentis fortement et au besoin je m’arrête",
+          "isCorrect": true,
+          "explanation": "C’est l’article 39bis.2."
+        },
+        {
+          "id": "B",
+          "text": "Il est en panne",
+          "isCorrect": false,
+          "explanation": "Non : pour un transport scolaire, ce signal annonce l’embarquement ou le débarquement d’enfants."
+        },
+        {
+          "id": "C",
+          "text": "Il va démarrer",
+          "isCorrect": false,
+          "explanation": "Non : il signale que des enfants vont monter ou descendre."
+        }
+      ],
+      "explanation": "À l’approche d’un véhicule de transport scolaire, on redouble de prudence ; quand il allume tous ses indicateurs de direction, des enfants vont monter ou descendre : on ralentit fortement et, au besoin, on s’arrête.",
+      "tip": "Bus scolaire qui clignote de partout → enfants : je ralentis fort.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 39bis.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les conducteurs doivent redoubler de prudence à l'approche d'un véhicule signalé conformément au 1 ci-dessus. Ils doivent en outre ralentir fortement leur allure et au besoin s'arrêter lorsque le conducteur du véhicule ainsi signalé, fait fonctionner tous les feux indicateurs de direction, signifiant de la sorte que les enfants vont embarquer ou débarquer."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-TRANSP-930010",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "transports-en-commun",
+      "subchapter": null,
+      "topic": "bus-quitte-arret-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En agglomération, un autobus arrêté met son clignotant pour repartir. Vous suivez la même direction. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je le laisse quitter son arrêt, en ralentissant et au besoin en m’arrêtant",
+          "isCorrect": true,
+          "explanation": "C’est l’article 39."
+        },
+        {
+          "id": "B",
+          "text": "Je passe : il doit me céder le passage car il manœuvre",
+          "isCorrect": false,
+          "explanation": "Non : en agglomération, dans ce cas, c’est l’autobus qui peut repartir."
+        },
+        {
+          "id": "C",
+          "text": "Je klaxonne pour qu’il attende",
+          "isCorrect": false,
+          "explanation": "Non : il faut le laisser repartir."
+        }
+      ],
+      "explanation": "En agglomération, le conducteur qui suit la même direction qu’un autobus ou un trolleybus doit le laisser quitter son arrêt quand il l’indique avec ses clignotants, en ralentissant et au besoin en s’arrêtant.",
+      "tip": "En ville, bus qui clignote pour repartir → je le laisse partir.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 39",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Dans les agglomérations, tout conducteur qui suit la même direction qu'un autobus ou un trolleybus, doit permettre au conducteur de cet autobus ou de ce trolleybus de quitter son point d'arrêt lorsqu'il a indiqué, au moyen des feux indicateurs de direction, son intention de remettre son véhicule en mouvement. A cette fin, il doit ralentir et, au besoin, s'arrêter."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
