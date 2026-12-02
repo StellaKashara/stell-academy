@@ -367,3 +367,19 @@ test("Examens : bilan des réponses (ordinaires, aggravées, omises) puis score 
   assert.deepEqual(b, { bonnes: 46, ordinaires: 3, aggravees: 1, omises: 0 });
   assert.equal(scoreExamen(b, PROFIL_TEST).output.score, 42);
 });
+
+// ---------- Brouillons réels : structure correcte, jamais publiables avant validation ----------
+test("Brouillons : chaque fichier de questions est techniquement correct et rien n'est publiable sans validation", () => {
+  const dossier = new URL("../_source/permis/questions/", import.meta.url);
+  const ids = new Set();
+  for (const f of fs.readdirSync(dossier).filter((x) => x.endsWith(".json"))) {
+    const qs = JSON.parse(fs.readFileSync(new URL(f, dossier), "utf8")).questions;
+    for (const q of qs) {
+      assert.deepEqual(controleTechnique(q), [], `${f} ${q.id}`);
+      assert.equal(ids.has(q.id), false, `identifiant en double : ${q.id}`);
+      ids.add(q.id);
+      if (q.status !== "published") assert.equal(publiable(q).ok, false, q.id);
+      if (q.demo !== true) assert.ok(q.sources.length > 0 && q.sources.every((s) => s.reference && s.url && s.consulteLe), `${q.id} : source exacte obligatoire`);
+    }
+  }
+});
