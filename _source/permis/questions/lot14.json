@@ -1,0 +1,626 @@
+{
+  "_commentaire": "Lot 14 — place sur la voie publique, éclairage, code de la route de 1975 (3 régions, jusqu'au 31 mai 2027). Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-POSIT-950001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "tenir-droite-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Sur une chaussée ordinaire, où devez-vous vous tenir ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le plus près possible du bord droit",
+          "isCorrect": true,
+          "explanation": "C’est l’article 9.3.1."
+        },
+        {
+          "id": "B",
+          "text": "Au milieu de la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : on se tient le plus près possible du bord droit."
+        },
+        {
+          "id": "C",
+          "text": "Là où je veux, si personne ne me suit",
+          "isCorrect": false,
+          "explanation": "Non : l’obligation existe toujours, sauf exceptions prévues."
+        }
+      ],
+      "explanation": "Tout conducteur se tient le plus près possible du bord droit de la chaussée, sauf sur les places, dans l’anneau d’un rond-point (s’il n’y a pas de partie réservée) ou pour suivre les signaux F13 et F15.",
+      "tip": "On roule à droite.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 9.3.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur circulant sur la chaussée, doit se tenir le plus près possible du bord droit de celle-ci, sauf sur les places ou s'il s'agit de se conformer aux indications des signaux F 13 et F 15."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-POSIT-950002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "ilot-gauche-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "De quel côté devez-vous laisser un îlot directionnel ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À ma gauche",
+          "isCorrect": true,
+          "explanation": "C’est l’article 9.6 (sauf réglementation locale ou signal D1)."
+        },
+        {
+          "id": "B",
+          "text": "À ma droite",
+          "isCorrect": false,
+          "explanation": "Non : on laisse l’îlot directionnel à sa gauche."
+        },
+        {
+          "id": "C",
+          "text": "Du côté le plus court",
+          "isCorrect": false,
+          "explanation": "Non : on le laisse à sa gauche."
+        }
+      ],
+      "explanation": "Tout conducteur laisse à sa gauche les bornes et les îlots directionnels, sauf réglementation locale ; un signal D1 peut imposer le côté de passage.",
+      "tip": "Îlot : je le laisse à ma gauche.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 9.6",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit laisser à sa gauche les dispositifs destinés à canaliser la circulation, notamment les bornes et les îlots directionnels, sauf réglementation locale."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-POSIT-950003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "agglo-bande-destination-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En agglomération, sur une chaussée à sens unique divisée en bandes, quelle bande pouvez-vous emprunter ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Celle qui convient le mieux à ma destination",
+          "isCorrect": true,
+          "explanation": "C’est l’article 9.4."
+        },
+        {
+          "id": "B",
+          "text": "Uniquement celle de droite",
+          "isCorrect": false,
+          "explanation": "Non : en agglomération, dans ce cas, on choisit la bande qui convient le mieux à sa destination."
+        },
+        {
+          "id": "C",
+          "text": "Uniquement celle de gauche",
+          "isCorrect": false,
+          "explanation": "Non : on choisit la bande qui convient le mieux à sa destination."
+        }
+      ],
+      "explanation": "En agglomération, sur les chaussées à sens unique divisées en bandes, et sur les chaussées à deux sens d’au moins quatre bandes, on peut emprunter la bande qui convient le mieux à sa destination.",
+      "tip": "En ville, plusieurs bandes : je prends celle de ma direction.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 9.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Dans les agglomérations les conducteurs peuvent emprunter la bande qui convient le mieux à leur destination : 1° sur les chaussées à sens unique divisées en bandes de circulation ; 2° sur les chaussées à deux sens de circulation divisées en quatre bandes de circulation ou plus, dont deux au moins sont affectées à chaque sens de circulation."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-POSIT-950004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "bande-arret-urgence-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En cas de bouchon sur l’autoroute, pouvez-vous rouler sur la bande d’arrêt d’urgence pour atteindre la sortie ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "Elle est réservée aux véhicules prioritaires en mission urgente, aux services requis et aux dépanneuses (art. 9.7)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si je roule lentement",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, avec les feux de détresse",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        }
+      ],
+      "explanation": "Il est interdit de circuler sur la bande d’arrêt d’urgence, sauf pour les véhicules prioritaires en mission urgente, les personnes ou services requis par le ministère public ou la police, et les dépanneuses qui se rendent sur un incident.",
+      "tip": "Bande d’arrêt d’urgence : pas pour moi.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 9.7",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit de circuler sur la bande d'arrêt d'urgence sauf : 1° pour les véhicules prioritaires qui accomplissent une mission urgente ; 2° pour les personnes ou les services requis par le ministère public, la police fédérale ou locale […] ; 3° pour les dépanneuses […]."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-POSIT-950005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "couloir-secours-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "File sur une chaussée à deux bandes : vous êtes sur la bande de droite. Que faites-vous pour le couloir de secours ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je serre à droite",
+          "isCorrect": true,
+          "explanation": "C’est l’article 9.8, 1°."
+        },
+        {
+          "id": "B",
+          "text": "Je serre à gauche",
+          "isCorrect": false,
+          "explanation": "Non : ce sont les conducteurs de la bande de gauche qui serrent à gauche."
+        },
+        {
+          "id": "C",
+          "text": "Je reste au milieu",
+          "isCorrect": false,
+          "explanation": "Non : je serre à droite pour ouvrir le couloir."
+        }
+      ],
+      "explanation": "En cas de file sur une chaussée à deux bandes, ceux de gauche serrent à gauche et ceux de droite serrent à droite, pour créer un couloir de secours entre eux.",
+      "tip": "Gauche à gauche, droite à droite.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 9.8, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "lorsque la voie publique comprend une chaussée composée de deux bandes de circulation, les conducteurs qui circulent sur la bande de gauche serrent à gauche et les conducteurs qui circulent sur la bande de droite serrent à droite de manière à créer entre eux un couloir de secours ;"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-POSIT-950006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "tirette-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Circulation fortement ralentie, votre bande se termine : où vous intercalez-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seulement juste devant le rétrécissement",
+          "isCorrect": true,
+          "explanation": "C’est la tirette (art. 12bis)."
+        },
+        {
+          "id": "B",
+          "text": "Dès que je vois la fin de la bande annoncée",
+          "isCorrect": false,
+          "explanation": "Non : en circulation fortement ralentie, seulement juste devant le rétrécissement."
+        },
+        {
+          "id": "C",
+          "text": "Je dois attendre qu’il n’y ait plus personne",
+          "isCorrect": false,
+          "explanation": "Non : les conducteurs de la bande libre cèdent tour à tour la priorité."
+        }
+      ],
+      "explanation": "Quand la circulation est fortement ralentie, ceux dont la bande prend fin s’intercalent seulement juste devant le rétrécissement ; ceux de la bande libre leur cèdent tour à tour la priorité.",
+      "tip": "Tirette : un de chaque côté, au rétrécissement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12bis",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les conducteurs qui, lorsque la circulation est fortement ralentie, circulent sur une bande de circulation qui prend fin ou sur laquelle la circulation est interrompue, peuvent s'intercaler sur la bande libre adjacente seulement juste devant le rétrécissement. Les conducteurs qui circulent sur cette bande libre, doivent céder tour à tour, juste devant le rétrécissement, la priorité à un conducteur qui s'intercale ;"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-950007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cycliste-moins-10-ans-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, jusqu’à quel âge un enfant à vélo peut-il rouler sur le trottoir en toutes circonstances ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Moins de 10 ans",
+          "isCorrect": true,
+          "explanation": "C’est l’article 9.1.2, 5° (le Code de la voie publique portera cet âge à moins de 12 ans à partir de juin 2027)."
+        },
+        {
+          "id": "B",
+          "text": "Moins de 16 ans",
+          "isCorrect": false,
+          "explanation": "Non : selon les règles actuelles, c’est moins de 10 ans."
+        },
+        {
+          "id": "C",
+          "text": "Jamais",
+          "isCorrect": false,
+          "explanation": "Non : les cyclistes de moins de 10 ans peuvent emprunter les trottoirs en toutes circonstances."
+        }
+      ],
+      "explanation": "Selon les règles actuelles, les cyclistes de moins de 10 ans peuvent emprunter en toutes circonstances les trottoirs et les accotements en saillie.",
+      "tip": "Aujourd’hui : vélo sur le trottoir avant 10 ans.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 9.1.2, 5°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les cyclistes âgés de moins de 10 ans peuvent emprunter en toutes circonstances les trottoirs et les accotements en saillie."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-950008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "feux-arret-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "La nuit, votre voiture est stationnée dans une rue sans éclairage public. Quels feux doivent la signaler ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les feux de position à l’avant et les feux rouges à l’arrière",
+          "isCorrect": true,
+          "explanation": "C’est l’article 31.1.1 (obligatoire si l’éclairage public ne permet pas de voir le véhicule à environ 100 m)."
+        },
+        {
+          "id": "B",
+          "text": "Les feux de route",
+          "isCorrect": false,
+          "explanation": "Non : à l’arrêt ou en stationnement, ce sont les feux de position et les feux rouges arrière."
+        },
+        {
+          "id": "C",
+          "text": "Aucun feu",
+          "isCorrect": false,
+          "explanation": "Non : sans éclairage public suffisant, le véhicule doit être signalé."
+        }
+      ],
+      "explanation": "La nuit (ou quand on ne voit plus à environ 200 m), un véhicule à moteur à l’arrêt ou en stationnement est signalé par ses feux de position à l’avant et ses feux rouges à l’arrière, sauf si l’éclairage public permet de bien le voir à environ 100 m. En agglomération, un feu de stationnement côté chaussée peut suffire dans certains cas.",
+      "tip": "Garé la nuit sans éclairage : feux de position.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 31.1.1 et 31.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Véhicules à moteur, à l'exception des cyclomoteurs à deux roues, selon l'équipement prescrit : à l'avant, par un ou deux feux de position blancs ou jaunes ; à l'arrière, par un ou deux feux rouges. […] 31.2. L'utilisation des feux prescrits par l'article 31.1. n'est obligatoire que si l'éclairage public ne permet pas d'apercevoir distinctement le véhicule à une distance d'environ 100 mètres."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-950009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "feu-stationnement-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, quand peut-on utiliser le feu de stationnement à la place des feux de position ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En agglomération, véhicule rangé parallèlement à la chaussée, sans remorque, du côté de l’axe de la chaussée",
+          "isCorrect": true,
+          "explanation": "C’est l’article 31.1.1, 3°."
+        },
+        {
+          "id": "B",
+          "text": "Partout, en toutes circonstances",
+          "isCorrect": false,
+          "explanation": "Non : seulement en agglomération et dans ces conditions."
+        },
+        {
+          "id": "C",
+          "text": "Uniquement sur autoroute",
+          "isCorrect": false,
+          "explanation": "Non : c’est en agglomération."
+        }
+      ],
+      "explanation": "En agglomération, les feux de position et feux rouges arrière peuvent être remplacés par le feu de stationnement placé du côté de l’axe de la chaussée, si le véhicule est rangé parallèlement à la chaussée et sans remorque.",
+      "tip": "Feu de stationnement : en ville, côté rue.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 31.1.1, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "dans les agglomérations, les feux de position et les feux rouges arrière peuvent être remplacés par un feu de stationnement lorsque le véhicule est rangé parallèlement à l'axe de la chaussée et qu'aucune remorque n'y est accouplée. Seul le feu de stationnement qui se trouve du côté de l'axe de la chaussée peut être utilisé."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
