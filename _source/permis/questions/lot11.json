@@ -1,0 +1,1454 @@
+{
+  "_commentaire": "Lot 11 — signalisation, Code de la voie publique (3 régions, à partir du 1er juin 2027). Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-SIGNAL-920001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-c1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal C1 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sens interdit à tout conducteur",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal C1."
+        },
+        {
+          "id": "B",
+          "text": "Accès interdit, dans les deux sens, à tout conducteur",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C3."
+        },
+        {
+          "id": "C",
+          "text": "Fin de toutes les interdictions locales imposées aux véhicules en mouvement",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C46."
+        }
+      ],
+      "explanation": "Le signal C1 signifie : sens interdit à tout conducteur.",
+      "tip": "C1 : je ne peux pas entrer dans ce sens.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 66, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C1 […] sens interdit à tout conducteur."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-c3",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal C3 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accès interdit, dans les deux sens, à tout conducteur",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal C3."
+        },
+        {
+          "id": "B",
+          "text": "Sens interdit à tout conducteur",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C1."
+        },
+        {
+          "id": "C",
+          "text": "Accès interdit aux piétons",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C19."
+        }
+      ],
+      "explanation": "Le signal C3 signifie : accès interdit, dans les deux sens, à tout conducteur.",
+      "tip": "C3 : personne n’entre.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 66, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C3 […] accès interdit, dans les deux sens, à tout conducteur."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-c31",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal C31 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accès interdit aux autocaravanes",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal C31."
+        },
+        {
+          "id": "B",
+          "text": "Accès interdit aux véhicules qui tirent une remorque de camping",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C30."
+        },
+        {
+          "id": "C",
+          "text": "Accès interdit aux autobus et autocars",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C23."
+        }
+      ],
+      "explanation": "Le signal C31 signifie : accès interdit aux autocaravanes.",
+      "tip": "C31 : pas d’autocaravanes.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 66, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C31 […] accès interdit aux autocaravanes."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-c33",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal C33 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À partir du signal et jusqu'au prochain carrefour inclus, interdiction pour les conducteurs de faire demi-tour",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal C33."
+        },
+        {
+          "id": "B",
+          "text": "Interdiction de tourner dans le sens indiqué par la flèche",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C32."
+        },
+        {
+          "id": "C",
+          "text": "Interdiction de dépasser par la gauche",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C35."
+        }
+      ],
+      "explanation": "Le signal C33 interdit de faire demi-tour, à partir du signal et jusqu’au prochain carrefour inclus.",
+      "tip": "C33 : pas de demi-tour jusqu’au prochain carrefour compris.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 66, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C33 […] à partir du signal et jusqu'au prochain carrefour inclus, interdiction pour les conducteurs de faire demi-tour."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-c47",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal C47 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Interdiction de passer sans payer",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal C47."
+        },
+        {
+          "id": "B",
+          "text": "Accès interdit à tout conducteur",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C3."
+        },
+        {
+          "id": "C",
+          "text": "Fin de toutes les interdictions locales",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C46."
+        }
+      ],
+      "explanation": "Le signal C47 signifie : interdiction de passer sans payer.",
+      "tip": "C47 : péage.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 66, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C47 […] interdiction de passer sans payer."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-c43-fin-agglomeration",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, une limitation C43 cesse-t-elle de s’appliquer au signal de fin d’agglomération ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui",
+          "isCorrect": true,
+          "explanation": "L’article 66, § 2, prévoit que l’interdiction ne vaut plus à l’endroit où un signal indique la fin d’une agglomération."
+        },
+        {
+          "id": "B",
+          "text": "Non, elle vaut jusqu’au prochain carrefour quoi qu’il arrive",
+          "isCorrect": false,
+          "explanation": "Non : elle cesse notamment au signal de fin d’agglomération."
+        },
+        {
+          "id": "C",
+          "text": "Non, elle vaut jusqu’à la fin de la commune",
+          "isCorrect": false,
+          "explanation": "Non : elle cesse notamment au signal de fin d’agglomération."
+        }
+      ],
+      "explanation": "Le C43 vaut à partir du signal et jusqu’au prochain carrefour inclus ; il ne vaut plus là où un autre signal impose une autre limite, ni là où un signal indique la fin de l’agglomération.",
+      "tip": "C43 : jusqu’au carrefour suivant, à un autre C43 ou à la sortie d’agglomération.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 66, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C43 à partir du signal et jusqu'au prochain carrefour inclus, interdiction de circuler à une vitesse supérieure à celle qui est indiquée. Toutefois, l'interdiction ne vaut plus : 1° à l'endroit où une autre limitation de vitesse est d'application en vertu d'un signal ; 2° à l'endroit où un signal indique la fin d'une agglomération."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-c46",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal C46 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fin de toutes les interdictions locales imposées aux véhicules en mouvement",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal C46."
+        },
+        {
+          "id": "B",
+          "text": "Fin de la limitation de vitesse prévue par le signal C43",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C45."
+        },
+        {
+          "id": "C",
+          "text": "Interdiction de passer sans payer",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal C47."
+        }
+      ],
+      "explanation": "Le signal C46 signifie : fin de toutes les interdictions locales imposées aux véhicules en mouvement.",
+      "tip": "C46 : toutes les interdictions locales se terminent.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 66, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "C46 […] fin de toutes les interdictions locales imposées aux véhicules en mouvement."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-d5",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal D5 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rond-point. Sens giratoire obligatoire dans le sens indiqué par les flèches",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal D5."
+        },
+        {
+          "id": "B",
+          "text": "Obligation de suivre la direction indiquée par la flèche",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal D1."
+        },
+        {
+          "id": "C",
+          "text": "Piste cyclable",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal D7."
+        }
+      ],
+      "explanation": "Le signal D5 signifie : rond-point. Sens giratoire obligatoire dans le sens indiqué par les flèches.",
+      "tip": "D5 : je tourne dans le sens des flèches.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 67, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "D5 […] rond-point. Sens giratoire obligatoire dans le sens indiqué par les flèches."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-d17",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal D17 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Usage obligatoire des feux de croisement",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal D17."
+        },
+        {
+          "id": "B",
+          "text": "Fin de l’usage obligatoire des feux de croisement",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal D18."
+        },
+        {
+          "id": "C",
+          "text": "Usage obligatoire des feux de brouillard",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas la signification de ce signal."
+        }
+      ],
+      "explanation": "Le signal D17 signifie : usage obligatoire des feux de croisement.",
+      "tip": "D17 : feux de croisement obligatoires.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 67, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "D17 […] usage obligatoire des feux de croisement."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920010",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-d18",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal D18 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fin de l'usage obligatoire des feux de croisement, sans préjudice de l'article 44",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal D18."
+        },
+        {
+          "id": "B",
+          "text": "Usage obligatoire des feux de croisement",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal D17."
+        },
+        {
+          "id": "C",
+          "text": "Fin de piste cyclable",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal D8."
+        }
+      ],
+      "explanation": "Le signal D18 signifie : fin de l'usage obligatoire des feux de croisement, sans préjudice de l'article 44.",
+      "tip": "D18 : fin de l’obligation des feux de croisement (les règles générales d’éclairage restent).",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 67, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "D18 […] fin de l'usage obligatoire des feux de croisement, sans préjudice de l'article 44."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920011",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-e1",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal E1 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stationnement interdit",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal E1."
+        },
+        {
+          "id": "B",
+          "text": "Arrêt et stationnement interdits",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal E3."
+        },
+        {
+          "id": "C",
+          "text": "Stationnement autorisé",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal E9."
+        }
+      ],
+      "explanation": "Le signal E1 signifie : stationnement interdit.",
+      "tip": "E1 : arrêt permis, stationnement interdit.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 68, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "E1 […] stationnement interdit."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920012",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-e3",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal E3 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arrêt et stationnement interdits",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal E3."
+        },
+        {
+          "id": "B",
+          "text": "Stationnement interdit",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal E1."
+        },
+        {
+          "id": "C",
+          "text": "Stationnement autorisé",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal E9."
+        }
+      ],
+      "explanation": "Le signal E3 signifie : arrêt et stationnement interdits.",
+      "tip": "E3 : ni arrêt ni stationnement.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 68, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "E3 […] arrêt et stationnement interdits."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920013",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signaux-e-portee",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, un signal E1 placé à droite de la rue interdit-il aussi le stationnement du côté gauche ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, il vaut du côté où il est placé",
+          "isCorrect": true,
+          "explanation": "C’est l’article 68, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Oui, il vaut des deux côtés",
+          "isCorrect": false,
+          "explanation": "Non : il vaut du côté de la voie publique où il est placé."
+        },
+        {
+          "id": "C",
+          "text": "Oui, sur toute la commune",
+          "isCorrect": false,
+          "explanation": "Non : il vaut du côté où il est placé, jusqu’au prochain carrefour inclus ou une autre signalisation."
+        }
+      ],
+      "explanation": "Les signaux d’arrêt et de stationnement valent du côté de la voie publique où ils sont placés, à partir du signal jusqu’au prochain carrefour inclus ou jusqu’à une autre signalisation d’arrêt et de stationnement.",
+      "tip": "Panneau E : de son côté, jusqu’au prochain carrefour.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 68, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les signaux relatifs à l'arrêt et au stationnement ont effet du côté de la voie publique où ils sont placés et à partir du signal jusqu'au prochain carrefour inclus ou jusqu'à une autre signalisation routière relative à l'arrêt et au stationnement."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920014",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-a14",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal A14 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dispositif surélevé",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal A14."
+        },
+        {
+          "id": "B",
+          "text": "Chaussée glissante",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A15."
+        },
+        {
+          "id": "C",
+          "text": "Revêtement irrégulier ou en mauvais état",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A13."
+        }
+      ],
+      "explanation": "Le signal A14 signifie : dispositif surélevé.",
+      "tip": "A14 : ralentisseur.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 64, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A14 […] dispositif surélevé."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920015",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-a15",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal A15 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chaussée glissante",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal A15."
+        },
+        {
+          "id": "B",
+          "text": "Verglas ou neige",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A16."
+        },
+        {
+          "id": "C",
+          "text": "Projection de gravillons",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A17."
+        }
+      ],
+      "explanation": "Le signal A15 signifie : chaussée glissante.",
+      "tip": "A15 : chaussée glissante.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 64, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A15 […] chaussée glissante."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920016",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-a16",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal A16 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Verglas ou neige",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal A16."
+        },
+        {
+          "id": "B",
+          "text": "Chaussée glissante",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A15."
+        },
+        {
+          "id": "C",
+          "text": "Brouillard",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A18."
+        }
+      ],
+      "explanation": "Le signal A16 signifie : verglas ou neige.",
+      "tip": "A16 : verglas ou neige.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 64, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A16 […] verglas ou neige."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920017",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-a23",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal A23 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Endroit spécialement fréquenté par des enfants",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal A23."
+        },
+        {
+          "id": "B",
+          "text": "Passage pour piétons",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A21."
+        },
+        {
+          "id": "C",
+          "text": "Endroit spécialement fréquenté par des cavaliers",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A24."
+        }
+      ],
+      "explanation": "Le signal A23 signifie : endroit spécialement fréquenté par des enfants.",
+      "tip": "A23 : enfants.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 64, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A23 […] endroit spécialement fréquenté par des enfants."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920018",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-a32",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal A32 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "File",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal A32."
+        },
+        {
+          "id": "B",
+          "text": "Travaux",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A31."
+        },
+        {
+          "id": "C",
+          "text": "Accident",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A34."
+        }
+      ],
+      "explanation": "Le signal A32 signifie : file.",
+      "tip": "A32 : bouchon devant.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 64, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A32 […] file."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920019",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-a41",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal A41 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Passage à niveau avec barrières",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal A41."
+        },
+        {
+          "id": "B",
+          "text": "Passage à niveau sans barrières",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A43."
+        },
+        {
+          "id": "C",
+          "text": "Passage à niveau à voie unique",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A45."
+        }
+      ],
+      "explanation": "Le signal A41 signifie : passage à niveau avec barrières.",
+      "tip": "A41 : passage à niveau avec barrières.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 64, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A41 […] passage à niveau avec barrières."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920020",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-a43",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal A43 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Passage à niveau sans barrières",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal A43."
+        },
+        {
+          "id": "B",
+          "text": "Passage à niveau avec barrières",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A41."
+        },
+        {
+          "id": "C",
+          "text": "Croisement de la voie publique par des voies ferrées établies sur la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A49."
+        }
+      ],
+      "explanation": "Le signal A43 signifie : passage à niveau sans barrières.",
+      "tip": "A43 : passage à niveau sans barrières.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 64, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A43 […] passage à niveau sans barrières."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-SIGNAL-920021",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "signalisation",
+      "subchapter": null,
+      "topic": "cvp-signal-a51",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le signal A51 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Danger non défini par un symbole spécial. Un panneau additionnel indique la nature du danger",
+          "isCorrect": true,
+          "explanation": "C’est la signification donnée par le texte pour le signal A51."
+        },
+        {
+          "id": "B",
+          "text": "Accident",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A34."
+        },
+        {
+          "id": "C",
+          "text": "Travaux",
+          "isCorrect": false,
+          "explanation": "Non : c’est la signification du signal A31."
+        }
+      ],
+      "explanation": "Le signal A51 signifie : danger non défini par un symbole spécial. Un panneau additionnel indique la nature du danger.",
+      "tip": "A51 : danger ; le panneau en dessous dit lequel.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 64, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A51 […] danger non défini par un symbole spécial. Un panneau additionnel indique la nature du danger."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
