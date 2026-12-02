@@ -159,9 +159,10 @@ function terminer(raison) {
   const historique = lire().examens || [];
   const precedent = [...historique].reverse().find((x) => x.complet && x.region === instantane.region);
   modifier((d) => {
+    d.seances += 1;
     d.examens = [...(d.examens || []), { ...instantane, complet, raison, score: r?.output.score ?? null, sur: profil.nombre_questions, reussi: r?.output.reussi ?? false, ...b, dureeS: duree, demo: DEMO || undefined }].slice(-100);
     for (const j of journal) {
-      if (j.etat !== "ignoree") d.reponses.push({ questionId: j.q.id, variantGroup: j.q.variantGroup, topic: j.q.topic, chapter: j.q.chapter, correct: j.etat === "correcte", date: jour, examen: true, demo: DEMO || undefined });
+      if (j.etat !== "ignoree") d.reponses.push({ questionId: j.q.id, variantGroup: j.q.variantGroup, topic: j.q.topic, chapter: j.q.chapter, correct: j.etat === "correcte", grave: j.q.severity === "aggravated", date: jour, examen: true, demo: DEMO || undefined });
       if (j.etat === "incorrecte") d.revision[j.q.id] = apresErreur(jour);
       else if (j.etat === "correcte" && d.revision[j.q.id]) d.revision[j.q.id] = apresReussite(d.revision[j.q.id], jour);
     }

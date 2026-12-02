@@ -1,0 +1,62 @@
+chemin: permis/progression/
+titre: Ma progression — Permis de conduire – Théorie — Stell’ A-cademy
+description: Ton tableau de bord pour la théorie du permis : réussite, maîtrise par chapitre, examens blancs, erreurs à revoir et programme de révision.
+menu: permis
+rubrique: permis
+---
+<section class="sombre hero hero--page" aria-labelledby="titre-progression">
+  <div class="conteneur">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="{{racine}}">Accueil</a></li>
+        <li><a href="{{racine}}permis/">Permis de conduire – Théorie</a></li>
+        <li aria-current="page">Ma progression</li>
+      </ol>
+    </nav>
+    <div class="hero__grille hero__grille--bas">
+      <div class="hero__texte">
+        <p class="surtitre">Permis de conduire – Théorie</p>
+        <h1 id="titre-progression" class="grand">Ma <em>progression.</em></h1>
+      </div>
+      <div class="empile">
+        <p class="chapeau">Où tu en es, ce que tu maîtrises et ce qu’il faut revoir en priorité.</p>
+        <p class="note">Calculé sur ton appareil à partir de tes réponses. Rien n’est envoyé.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc outil-bloc" aria-label="Tableau de bord">
+  <div class="conteneur">
+    <p class="avertissement" id="bandeau-demo" hidden><strong>Aperçu privé — démonstration.</strong> Les chiffres viennent de questions fictives.</p>
+    <div class="outil__resultats" aria-labelledby="titre-bord">
+      <div class="impression-entete" aria-hidden="true">
+        <p class="impression-entete__nom">Stell’&nbsp;A-cademy · Permis de conduire – Théorie · Ma progression</p>
+        <p data-impression-date></p>
+      </div>
+      <h2 id="titre-bord" class="outil__titre">Tableau de bord</h2>
+      <div id="res"></div>
+      <p class="avertissement" role="note"><strong>Indicateurs pédagogiques.</strong> Ils t’aident à t’organiser : ils ne sont ni officiels, ni une prédiction de ton résultat à l’examen.</p>
+      <div class="actions sans-impression">
+        <button type="button" class="bouton bouton--plein" id="pdf">Télécharger le PDF</button>
+        <button type="button" class="bouton bouton--trait" id="imprimer">Imprimer</button>
+      </div>
+    </div>
+
+    <form class="outil__saisie" id="plan" novalidate aria-labelledby="titre-plan">
+      <h2 id="titre-plan" class="outil__titre">Mon programme de révision</h2>
+      <div class="champs-duo">
+        <label class="champ">Durée
+          <select name="jours"><option value="3">3 jours</option><option value="7" selected>7 jours</option><option value="14">14 jours</option><option value="30">30 jours</option></select></label>
+        <label class="champ">Temps par jour
+          <select name="minutes"><option>15</option><option selected>30</option><option>45</option><option>60</option><option>90</option><option>120</option></select></label>
+        <label class="champ">Mon niveau
+          <select name="niveau"><option value="debutant">Débutant</option><option value="intermediaire" selected>Intermédiaire</option><option value="avance">Avancé</option></select></label>
+      </div>
+      <div id="res-plan" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+{{permis-donnees}}
+<script type="module" src="{{racine}}assets/permis/progression.js"></script>

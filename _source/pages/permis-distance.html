@@ -1,0 +1,54 @@
+chemin: permis/distance-de-reaction/
+titre: Distance de réaction — Permis de conduire – Théorie — Stell’ A-cademy
+description: Calcule la distance parcourue pendant ton temps de réaction, selon ta vitesse : un outil pédagogique pour comprendre les distances de sécurité.
+menu: permis
+rubrique: permis
+---
+<section class="sombre hero hero--page" aria-labelledby="titre-distance">
+  <div class="conteneur">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="{{racine}}">Accueil</a></li>
+        <li><a href="{{racine}}permis/">Permis de conduire – Théorie</a></li>
+        <li aria-current="page">Distance de réaction</li>
+      </ol>
+    </nav>
+    <div class="hero__grille hero__grille--bas">
+      <div class="hero__texte">
+        <p class="surtitre">Permis de conduire – Théorie · Comprendre</p>
+        <h1 id="titre-distance" class="grand">Distance <em>de réaction.</em></h1>
+      </div>
+      <div class="empile">
+        <p class="chapeau">Avant même de freiner, ta voiture avance pendant que tu réagis. Choisis une vitesse et un temps de réaction pour voir combien de mètres tu parcours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc outil-bloc" aria-label="Calculateur">
+  <div class="conteneur outil">
+    <form class="outil__saisie" id="form-distance" novalidate aria-labelledby="titre-saisie">
+      <h2 id="titre-saisie" class="outil__titre">Tes hypothèses</h2>
+      <div class="champs-duo">
+        <label class="champ">Vitesse <select name="vitesse" id="vitesse"></select></label>
+        <label class="champ">Temps de réaction supposé <select name="temps" id="temps"></select></label>
+      </div>
+      <p class="note">Le temps de réaction dépend de chacun et de la situation (fatigue, distraction, téléphone…). Ces valeurs sont des exemples.</p>
+    </form>
+    <div class="outil__resultats" aria-labelledby="titre-resultats">
+      <div class="impression-entete" aria-hidden="true">
+        <p class="impression-entete__nom">Stell’&nbsp;A-cademy · Distance de réaction</p>
+        <p data-impression-date></p>
+      </div>
+      <h2 id="titre-resultats" class="outil__titre">Résultat</h2>
+      <div id="res" aria-live="polite"></div>
+      <p class="avertissement" role="note"><strong>Outil pédagogique.</strong> Il calcule seulement la distance parcourue pendant le temps de réaction. Ce n’est ni une distance de sécurité réglementaire, ni la distance d’arrêt complète : le freinage s’ajoute encore.</p>
+      <div class="actions outil__actions sans-impression">
+        <button type="button" class="bouton bouton--plein" id="pdf">Télécharger le PDF</button>
+        <button type="button" class="bouton bouton--trait" id="imprimer">Imprimer</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/permis/distance.js"></script>

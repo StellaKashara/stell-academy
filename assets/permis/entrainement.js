@@ -146,7 +146,7 @@ function enregistrer(reponse) {
   const jour = aujourdhui();
   modifier((d) => {
     if (c.etat !== "ignoree") {
-      d.reponses.push({ questionId: courante.id, variantGroup: courante.variantGroup, topic: courante.topic, chapter: courante.chapter, correct: c.etat === "correcte", date: jour, demo: DEMO || undefined });
+      d.reponses.push({ questionId: courante.id, variantGroup: courante.variantGroup, topic: courante.topic, chapter: courante.chapter, correct: c.etat === "correcte", grave: courante.severity === "aggravated", date: jour, demo: DEMO || undefined });
     }
     if (c.etat === "incorrecte") d.revision[courante.id] = apresErreur(jour);
     else if (c.etat === "correcte" && d.revision[courante.id]) d.revision[courante.id] = apresReussite(d.revision[courante.id], jour);

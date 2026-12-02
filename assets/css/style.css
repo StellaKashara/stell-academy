@@ -1215,3 +1215,13 @@ a:hover { color: var(--texte); }
 .permis-modes { padding-left: 18px; display: flex; flex-direction: column; gap: 4px; }
 .permis-chrono { font-weight: 700; font-variant-numeric: tabular-nums; }
 .segment input:disabled + span { opacity: .45; cursor: not-allowed; }
+.permis-conditions, .permis-badges { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; color: var(--texte-2); }
+.permis-badges { flex-direction: row; flex-wrap: wrap; gap: 8px; }
+.permis-badges li { padding: 6px 12px; border: 1px solid var(--filet-clair); border-radius: 999px; }
+.permis-badges li.obtenue, .permis-conditions li.ok { color: var(--texte); font-weight: 600; }
+.permis-badges li.obtenue { border-color: var(--texte); }
+.permis-espaces { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px; }
+.permis-espaces a { display: flex; flex-direction: column; gap: 8px; height: 100%; padding: 22px; border: 1px solid var(--filet-clair); background: var(--surface); color: var(--texte); text-decoration: none; transition: border-color .15s; }
+.permis-espaces a:hover, .permis-espaces a:focus-visible { border-color: var(--texte); }
+.permis-espaces strong { font-family: var(--police-titre); font-size: 24px; font-weight: 400; }
+.permis-espaces span { font-size: 15px; color: var(--texte-2); }
