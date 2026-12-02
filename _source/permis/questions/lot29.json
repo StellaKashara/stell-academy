@@ -1,0 +1,1422 @@
+{
+  "_commentaire": "Lot 29 — questions illustrées (carrefours), Code de la voie publique, 3 régions, à partir du 1er juin 2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-PRIO-994201",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "droite-simple-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration (carrefour sans feux, panneaux ni agent), la voiture A va tout droit et la voiture B arrive de la droite de A. Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B",
+          "isCorrect": true,
+          "explanation": "B vient de la droite de A : A doit lui céder la priorité."
+        },
+        {
+          "id": "B",
+          "text": "A",
+          "isCorrect": false,
+          "explanation": "Non : B vient de la droite de A."
+        },
+        {
+          "id": "C",
+          "text": "Le premier arrivé",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas une règle du code ; ici, priorité de droite."
+        }
+      ],
+      "explanation": "Sans signalisation, on cède la priorité à celui qui vient de droite (article 11, § 2).",
+      "tip": "Rien n’est indiqué ? Je regarde à droite.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix sans feux, sans panneaux et sans agent. La voiture A arrive du sud et va tout droit. La voiture B arrive de l’est (à droite de A) et va tout droit.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "nord"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "est",
+            "vers": "ouest"
+          }
+        ]
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit céder la priorité à celui qui vient à sa droite."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-droite-simple",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-994202",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "gauche-simple-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration (carrefour sans feux, panneaux ni agent), la voiture B arrive de la gauche de A. Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A",
+          "isCorrect": true,
+          "explanation": "A vient de la droite de B : B doit céder la priorité à A."
+        },
+        {
+          "id": "B",
+          "text": "B",
+          "isCorrect": false,
+          "explanation": "Non : c’est B qui a A à sa droite."
+        },
+        {
+          "id": "C",
+          "text": "Celui qui roule le plus vite",
+          "isCorrect": false,
+          "explanation": "Non : la vitesse ne donne aucune priorité."
+        }
+      ],
+      "explanation": "Sans signalisation, chacun cède la priorité à celui qui vient de sa droite : ici, B cède la priorité à A (article 11, § 2).",
+      "tip": "L’autre m’a à sa droite ? Je passe (prudemment).",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix sans feux, sans panneaux et sans agent. La voiture A arrive du sud et va tout droit. La voiture B arrive de l’ouest (à gauche de A) et va tout droit.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "nord"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "ouest",
+            "vers": "est"
+          }
+        ]
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit céder la priorité à celui qui vient à sa droite."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-gauche-simple",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-994203",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "trois-vehicules-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration (carrefour sans feux, panneaux ni agent), trois voitures vont tout droit. Dans quel ordre passent-elles ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C, puis B, puis A",
+          "isCorrect": true,
+          "explanation": "C n’a personne à sa droite ; B cède à C ; A cède à B."
+        },
+        {
+          "id": "B",
+          "text": "A, puis B, puis C",
+          "isCorrect": false,
+          "explanation": "Non : A a B à sa droite."
+        },
+        {
+          "id": "C",
+          "text": "B, puis A, puis C",
+          "isCorrect": false,
+          "explanation": "Non : B a C à sa droite."
+        }
+      ],
+      "explanation": "Priorité de droite pour chacun : C n’a personne à sa droite et passe ; B (qui a C à sa droite) passe ensuite ; A (qui a B à sa droite) passe en dernier (article 11, § 2).",
+      "tip": "Je cherche celui qui n’a personne à sa droite.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix sans feux, sans panneaux et sans agent. A arrive du sud, B de l’est, C du nord ; les trois vont tout droit. Personne n’arrive de l’ouest.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "nord"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "est",
+            "vers": "ouest"
+          },
+          {
+            "id": "C",
+            "genre": "voiture",
+            "depuis": "nord",
+            "vers": "sud"
+          }
+        ]
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit céder la priorité à celui qui vient à sa droite."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-trois-vehicules",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-994204",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "T-droite-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, carrefour en T sans feux, panneaux ni agent. La voiture A va tout droit d’ouest en est ; la voiture B sort de la rue du sud pour tourner à gauche. Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B, car il vient de la droite de A",
+          "isCorrect": true,
+          "explanation": "Même dans un T, sans signalisation, la priorité de droite s’applique."
+        },
+        {
+          "id": "B",
+          "text": "A, car il est sur la route qui continue",
+          "isCorrect": false,
+          "explanation": "Non : la forme du carrefour ne donne pas la priorité ; sans signalisation, c’est la droite."
+        },
+        {
+          "id": "C",
+          "text": "A, car B tourne à gauche",
+          "isCorrect": false,
+          "explanation": "Non : B vient de la droite de A."
+        }
+      ],
+      "explanation": "Dans un carrefour en T sans signalisation, la route « qui continue » n’est pas prioritaire : on applique la priorité de droite (article 11, § 2).",
+      "tip": "En T, sans panneau : la droite d’abord, même pour celui qui va tout droit.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "T",
+        "description": "Carrefour en T sans feux, panneaux ni agent. A arrive de l’ouest et va tout droit vers l’est. B arrive du sud (à droite de A) et tourne à gauche vers l’ouest.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "ouest",
+            "vers": "est"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "ouest"
+          }
+        ]
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit céder la priorité à celui qui vient à sa droite."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-T-droite",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-994205",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "gauche-face-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, la voiture A tourne à gauche ; la voiture B arrive en face et va tout droit. Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B",
+          "isCorrect": true,
+          "explanation": "Celui qui tourne à gauche cède le passage à celui qui vient en face."
+        },
+        {
+          "id": "B",
+          "text": "A",
+          "isCorrect": false,
+          "explanation": "Non : A tourne à gauche et doit céder la priorité à B."
+        },
+        {
+          "id": "C",
+          "text": "Celui qui a mis son clignotant en premier",
+          "isCorrect": false,
+          "explanation": "Non : le clignotant ne donne aucune priorité."
+        }
+      ],
+      "explanation": "Celui qui tourne à gauche cède la priorité aux conducteurs qui viennent en sens inverse (article 19, § 3, 4°).",
+      "tip": "Je tourne à gauche : ceux d’en face d’abord.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix sans feux, sans panneaux et sans agent. A arrive du sud et tourne à gauche vers l’ouest. B arrive du nord, en face de A, et va tout droit vers le sud.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "ouest"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "nord",
+            "vers": "sud"
+          }
+        ]
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 19, § 3, 4°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui tourne à gauche doit : […] 4° céder la priorité aux conducteurs venant en sens inverse sur la chaussée qu'il s'apprête à quitter"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-gauche-face",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-994206",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "gauche-face-droite-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, A tourne à gauche et B, qui arrive en face, tourne à droite : les deux veulent entrer dans la même rue (à l’ouest). Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B",
+          "isCorrect": true,
+          "explanation": "A tourne à gauche : il cède le passage à B qui vient en sens inverse."
+        },
+        {
+          "id": "B",
+          "text": "A",
+          "isCorrect": false,
+          "explanation": "Non : A tourne à gauche."
+        },
+        {
+          "id": "C",
+          "text": "Les deux en même temps",
+          "isCorrect": false,
+          "explanation": "Non : ils entrent dans la même rue ; A doit attendre."
+        }
+      ],
+      "explanation": "Celui qui tourne à gauche cède la priorité aux conducteurs venant en sens inverse, même s’ils tournent (article 19, § 3, 4°).",
+      "tip": "À gauche, j’attends ceux d’en face.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix sans feux, sans panneaux et sans agent. A arrive du sud et tourne à gauche vers l’ouest. B arrive du nord et tourne à droite vers l’ouest.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "ouest"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "nord",
+            "vers": "ouest"
+          }
+        ]
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 19, § 3, 4°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui tourne à gauche doit : […] 4° céder la priorité aux conducteurs venant en sens inverse sur la chaussée qu'il s'apprête à quitter"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-gauche-face-droite",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-994207",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "b1-gauche-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, un signal B1 (triangle sur pointe) se trouve sur la route de A. B arrive de la gauche de A. Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B",
+          "isCorrect": true,
+          "explanation": "Avec le B1, A doit céder la priorité à tous ceux qui circulent sur la route qu’il aborde, de gauche comme de droite."
+        },
+        {
+          "id": "B",
+          "text": "A, car B vient de sa gauche",
+          "isCorrect": false,
+          "explanation": "Non : le B1 supprime la priorité de droite pour A."
+        },
+        {
+          "id": "C",
+          "text": "Celui qui arrive en premier",
+          "isCorrect": false,
+          "explanation": "Non : A doit céder la priorité."
+        }
+      ],
+      "explanation": "Le signal B1 signifie « céder la priorité » : A cède la priorité aux conducteurs de la route qu’il aborde, de droite comme de gauche (article 65, § 2).",
+      "tip": "Triangle sur pointe : je cède à tout le monde.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix. Un signal B1 (triangle pointe en bas) est placé sur la route de A. A arrive du sud et va tout droit. B arrive de l’ouest (à gauche de A) et va tout droit.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "nord"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "ouest",
+            "vers": "est"
+          }
+        ],
+        "panneaux": {
+          "sud": "B1"
+        }
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 65, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B1 céder la priorité. B5 marquer l'arrêt et céder la priorité."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-b1-gauche",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-994208",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "b1-chez-b-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, B arrive de la droite de A, mais un signal B1 se trouve sur la route de B. Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A",
+          "isCorrect": true,
+          "explanation": "B a un B1 : il doit céder la priorité à A, même si A vient de sa gauche."
+        },
+        {
+          "id": "B",
+          "text": "B, car il vient de droite",
+          "isCorrect": false,
+          "explanation": "Non : le B1 de B l’emporte sur la priorité de droite."
+        },
+        {
+          "id": "C",
+          "text": "Les deux s’arrêtent",
+          "isCorrect": false,
+          "explanation": "Non : B cède le passage, A passe."
+        }
+      ],
+      "explanation": "Le signal B1 placé sur la route de B l’oblige à céder la priorité à A, même si B vient de la droite (article 65, § 2).",
+      "tip": "Je regarde d’abord les panneaux, ensuite la droite.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix. A arrive du sud et va tout droit, sans panneau. B arrive de l’est (à droite de A) et va tout droit ; un signal B1 est placé sur la route de B.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "nord"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "est",
+            "vers": "ouest"
+          }
+        ],
+        "panneaux": {
+          "est": "B1"
+        }
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 65, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B1 céder la priorité. B5 marquer l'arrêt et céder la priorité."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-b1-chez-b",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-994209",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "b5-stop-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, un signal STOP (B5) se trouve sur la route de A. La voie est libre à gauche, B arrive de la droite. Que doit faire A ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Marquer l’arrêt, puis céder la priorité à B",
+          "isCorrect": true,
+          "explanation": "Le B5 impose l’arrêt et l’obligation de céder la priorité."
+        },
+        {
+          "id": "B",
+          "text": "Ralentir et passer si B est encore loin, sans s’arrêter",
+          "isCorrect": false,
+          "explanation": "Non : au B5, l’arrêt est obligatoire."
+        },
+        {
+          "id": "C",
+          "text": "Passer, car il est sur la route principale",
+          "isCorrect": false,
+          "explanation": "Non : A a un STOP."
+        }
+      ],
+      "explanation": "Le signal B5 signifie « marquer l’arrêt et céder la priorité » (article 65, § 2).",
+      "tip": "STOP : arrêt complet, puis je cède.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix. Un signal STOP (B5) est placé sur la route de A. A arrive du sud et va tout droit. B arrive de l’est (à droite de A) et va tout droit.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "nord"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "est",
+            "vers": "ouest"
+          }
+        ],
+        "panneaux": {
+          "sud": "B5"
+        }
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 65, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B1 céder la priorité. B5 marquer l'arrêt et céder la priorité."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-b5-stop",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-994210",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "b9-prioritaire-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, A roule sur une voie prioritaire (B9). B arrive de la droite, où se trouve un signal B1. Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A",
+          "isCorrect": true,
+          "explanation": "A est sur une voie prioritaire et B a un B1 : B cède le passage."
+        },
+        {
+          "id": "B",
+          "text": "B, car il vient de droite",
+          "isCorrect": false,
+          "explanation": "Non : B a un signal B1."
+        },
+        {
+          "id": "C",
+          "text": "Celui qui klaxonne",
+          "isCorrect": false,
+          "explanation": "Non : le klaxon ne donne aucune priorité."
+        }
+      ],
+      "explanation": "B9 indique une voie prioritaire ; B, devant un B1, doit céder la priorité (article 65, § 2).",
+      "tip": "Losange jaune : je suis prioritaire (mais je reste prudent).",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix. A arrive du sud et va tout droit ; un signal B9 (losange jaune, voie prioritaire) est placé sur sa route. B arrive de l’est (à droite de A) avec un signal B1 et va tout droit.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "nord"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "est",
+            "vers": "ouest"
+          }
+        ],
+        "panneaux": {
+          "sud": "B9",
+          "est": "B1"
+        }
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 65, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B1 céder la priorité. […] B9 voie prioritaire."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-b9-prioritaire",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-994211",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "rond-point-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, A veut entrer dans le rond-point ; B y circule déjà et arrive de la gauche de A. Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B",
+          "isCorrect": true,
+          "explanation": "Celui qui entre dans le rond-point cède le passage à celui qui y circule."
+        },
+        {
+          "id": "B",
+          "text": "A, car B vient de sa gauche",
+          "isCorrect": false,
+          "explanation": "Non : à l’entrée du rond-point, A doit céder la priorité."
+        },
+        {
+          "id": "C",
+          "text": "Le plus rapide",
+          "isCorrect": false,
+          "explanation": "Non : A doit céder la priorité."
+        }
+      ],
+      "explanation": "Celui qui accède à un rond-point cède la priorité aux conducteurs qui y circulent (article 11, § 2, 3°).",
+      "tip": "Rond-point : ceux qui tournent dedans d’abord.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "rond-point",
+        "description": "Rond-point avec un signal B1 à l’entrée de A. A arrive du sud et veut entrer pour sortir à l’est. B circule déjà dans l’anneau et arrive de la gauche de A.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "est"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "anneau": "ouest"
+          }
+        ],
+        "panneaux": {
+          "sud": "B1"
+        }
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 2, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "3° le conducteur qui accède à un rond-point doit céder la priorité aux conducteurs qui y circulent."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-rond-point",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-994212",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "chemin-de-terre-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, A sort d’un chemin de terre ; B arrive de la gauche de A sur la route asphaltée. Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B",
+          "isCorrect": true,
+          "explanation": "En débouchant d’un chemin de terre, A cède le passage à tous ceux qui circulent sur la route."
+        },
+        {
+          "id": "B",
+          "text": "A, car B vient de sa gauche",
+          "isCorrect": false,
+          "explanation": "Non : venant d’un chemin de terre, A doit céder la priorité."
+        },
+        {
+          "id": "C",
+          "text": "A, car il est arrivé avant",
+          "isCorrect": false,
+          "explanation": "Non : A doit céder la priorité."
+        }
+      ],
+      "explanation": "Celui qui débouche d’un chemin de terre ou d’un sentier cède la priorité aux usagers de la route qu’il aborde (article 11, § 2, 1°).",
+      "tip": "Je sors d’un chemin de terre : je cède à tous.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix. A arrive du sud par un chemin de terre (en brun) et va tout droit. B arrive de l’ouest (à gauche de A) sur la route asphaltée.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "nord"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "ouest",
+            "vers": "est"
+          }
+        ],
+        "cheminDeTerre": "sud"
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 2, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "1° le conducteur qui débouche d'un chemin de terre ou d'un sentier sur une voie publique autre qu'un chemin de terre ou un sentier doit céder la priorité aux usagers qui y circulent"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-chemin-de-terre",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-994213",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "tram-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, un tram (B) arrive de la gauche de A. Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le tram B",
+          "isCorrect": true,
+          "explanation": "Tout usager cède le passage aux véhicules sur rails."
+        },
+        {
+          "id": "B",
+          "text": "A, car le tram vient de sa gauche",
+          "isCorrect": false,
+          "explanation": "Non : on cède le passage au tram, d’où qu’il vienne."
+        },
+        {
+          "id": "C",
+          "text": "Celui qui arrive le premier",
+          "isCorrect": false,
+          "explanation": "Non : le tram a la priorité."
+        }
+      ],
+      "explanation": "Tout usager cède la priorité aux véhicules sur rails, même s’ils viennent de gauche (article 11, § 3, 1°).",
+      "tip": "Tram = toujours prioritaire.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix sans feux, sans panneaux et sans agent. A arrive du sud et va tout droit. Un tram B arrive de l’ouest (à gauche de A) sur ses rails et va tout droit.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "nord"
+          },
+          {
+            "id": "B",
+            "genre": "tram",
+            "depuis": "ouest",
+            "vers": "est"
+          }
+        ],
+        "rails": "est-ouest"
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 3, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "1° tout usager doit céder la priorité aux véhicules sur rails ; à cette fin, il doit s'écarter de la voie ferrée dès que possible"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-tram",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-994214",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "ambulance-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, une ambulance (B), feux bleus et sirène en marche, arrive de la gauche de A. Que doit faire A ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dégager le passage, lui céder la priorité et s’arrêter au besoin",
+          "isCorrect": true,
+          "explanation": "C’est l’obligation à l’égard d’un véhicule prioritaire qui utilise sa sirène."
+        },
+        {
+          "id": "B",
+          "text": "Passer, car l’ambulance vient de sa gauche",
+          "isCorrect": false,
+          "explanation": "Non : on cède le passage au véhicule prioritaire."
+        },
+        {
+          "id": "C",
+          "text": "Accélérer pour passer avant elle",
+          "isCorrect": false,
+          "explanation": "Non : il faut dégager et céder la priorité."
+        }
+      ],
+      "explanation": "À l’approche d’un véhicule prioritaire avec feux bleus et sirène, tout usager dégage immédiatement le passage, lui cède la priorité et s’arrête au besoin (article 11, § 3, 2°).",
+      "tip": "Sirène : je dégage.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix sans feux, sans panneaux et sans agent. A arrive du sud et va tout droit. Une ambulance B, feux bleus et sirène en marche, arrive de l’ouest (à gauche de A).",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "nord"
+          },
+          {
+            "id": "B",
+            "genre": "ambulance",
+            "depuis": "ouest",
+            "vers": "est"
+          }
+        ]
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 3, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "2° à l'approche d'un véhicule prioritaire qui fait usage des feux bleus clignotants et de l'avertisseur sonore spécial, tout usager doit immédiatement dégager le passage, céder la priorité et, au besoin, s'arrêter"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-ambulance",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-994215",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "velo-piste-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, A tourne à droite ; le cycliste B roule tout droit sur la piste cyclable, à sa droite. Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le cycliste B",
+          "isCorrect": true,
+          "explanation": "A change de direction : il cède le passage au cycliste qui va tout droit sur la piste."
+        },
+        {
+          "id": "B",
+          "text": "A, car il a mis son clignotant",
+          "isCorrect": false,
+          "explanation": "Non : le clignotant ne donne aucune priorité."
+        },
+        {
+          "id": "C",
+          "text": "A, car le cycliste n’est pas sur la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : la piste fait partie de la même voie publique."
+        }
+      ],
+      "explanation": "Celui qui change de direction cède la priorité aux usagers de la voie publique qu’il quitte, comme le cycliste sur la piste (article 19, § 1er, 1°).",
+      "tip": "Je tourne à droite : je regarde la piste cyclable (angle mort).",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix sans feux, sans panneaux et sans agent. A arrive du sud et tourne à droite vers l’est. Le cycliste B roule tout droit vers le nord sur la piste cyclable (en rouge) qui longe la route de A, à sa droite.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "est"
+          },
+          {
+            "id": "B",
+            "genre": "velo",
+            "depuis": "sud",
+            "vers": "nord",
+            "piste": true
+          }
+        ],
+        "pisteCyclable": "sud"
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 19, § 1er, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui change de direction doit : 1° céder la priorité aux usagers qui circulent sur la même voie publique que celle qu'il est sur le point de quitter"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-velo-piste",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-994216",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "pieton-tourner-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, le feu est vert pour A, qui tourne à droite. Un piéton traverse la rue dans laquelle A va s’engager. Que doit faire A ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Laisser passer le piéton avant de s’engager",
+          "isCorrect": true,
+          "explanation": "Celui qui tourne cède le passage aux piétons qui traversent la rue où il s’engage."
+        },
+        {
+          "id": "B",
+          "text": "Passer, puisque son feu est vert",
+          "isCorrect": false,
+          "explanation": "Non : le feu vert ne dispense pas de céder la priorité au piéton."
+        },
+        {
+          "id": "C",
+          "text": "Klaxonner pour que le piéton se presse",
+          "isCorrect": false,
+          "explanation": "Non : il faut le laisser traverser."
+        }
+      ],
+      "explanation": "Même au feu vert, celui qui tourne cède la priorité aux piétons qui traversent la chaussée dans laquelle il s’engage (article 19, § 1er, 2°).",
+      "tip": "Je tourne : piétons d’abord, même au vert.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix avec un feu vert pour A. A arrive du sud et tourne à droite vers l’est. Un piéton traverse sur le passage pour piétons de la rue de l’est.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "est"
+          }
+        ],
+        "feux": {
+          "sud": "vert"
+        },
+        "pietons": [
+          "est"
+        ]
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 19, § 1er, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui change de direction doit : […] 2° céder la priorité aux piétons qui traversent la chaussée sur laquelle il va s'engager"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-pieton-tourner",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}

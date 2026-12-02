@@ -3,7 +3,9 @@
 // Règle d'or : une question n'apparaît sur le site que si TOUT est complet et validé par un humain.
 // Ce module est pur (sans accès au DOM ni au réseau) : il est utilisé par les tests et par l'interface.
 
-export const VERSION_MOTEUR = "permis-validation 1.0.0";
+import { controleScene } from "./scenes.js";
+
+export const VERSION_MOTEUR = "permis-validation 1.1.0";
 
 /** Étapes du processus (M4). Seul « published » est visible par les élèves. */
 export const STATUTS = ["draft", "technical_check", "review", "approved", "published", "suspended", "archived"];
@@ -51,6 +53,7 @@ export function controleTechnique(q) {
   if ((q.type === "single_choice" || q.type === "true_false") && bonnes !== 1) p.push("exactement une bonne réponse attendue");
   if (q.type === "multiple_choice" && bonnes < 1) p.push("au moins une bonne réponse attendue");
   if (q.type === "true_false" && opts.length !== 2) p.push("vrai/faux : deux réponses exactement");
+  if (q.illustration !== null && q.illustration !== undefined) for (const x of controleScene(q.illustration)) p.push(`illustration : ${x}`);
   if (q.effectiveFrom !== null && !dateISO(q.effectiveFrom)) p.push("date d'effet invalide");
   if (q.effectiveUntil !== null && !dateISO(q.effectiveUntil)) p.push("date de fin invalide");
   if (q.effectiveFrom && q.effectiveUntil && q.effectiveUntil <= q.effectiveFrom) p.push("date de fin avant la date d'effet");
