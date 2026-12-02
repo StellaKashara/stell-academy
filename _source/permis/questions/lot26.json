@@ -1,0 +1,1093 @@
+{
+  "_commentaire": "Lot 26 — vitesse, code de la route de 1975 (art. 10, 11 ; versions régionales comparées ; art. 68.3), jusqu'au 31-05-2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-VITESSE-993001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "autoroute-camions-90-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, quelle est la vitesse maximale sur autoroute pour un camion de plus de 3,5 tonnes ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. Sur autoroute : 120 km/h, mais 90 km/h pour les véhicules de plus de 3,5 t et les autobus, et 100 km/h pour les autocars équipés d’un limiteur réglé à 100 km/h et de ceintures à toutes les places."
+        },
+        {
+          "id": "B",
+          "text": "120 km/h",
+          "isCorrect": false,
+          "explanation": "Non : sur autoroute, c’est 90 km/h pour les véhicules de plus de 3,5 t et les autobus."
+        },
+        {
+          "id": "C",
+          "text": "100 km/h",
+          "isCorrect": false,
+          "explanation": "Non : sur autoroute, c’est 90 km/h pour les véhicules de plus de 3,5 t et les autobus."
+        }
+      ],
+      "explanation": "Sur autoroute : 120 km/h, mais 90 km/h pour les véhicules de plus de 3,5 t et les autobus, et 100 km/h pour les autocars équipés d’un limiteur réglé à 100 km/h et de ceintures à toutes les places.",
+      "tip": "Autoroute, plus de 3,5 t : 90.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.2, 1°, a) (texte identique dans les versions Région wallonne, Région de Bruxelles-Capitale et Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Toutefois, la vitesse des véhicules et trains de véhicules dont la masse maximale autorisée est supérieure à 3,5 tonnes et des autobus y est limitée à 90 km à l'heure."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "autoroute-autocar-100-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, sur autoroute, quelle est la vitesse maximale d’un autocar dont toutes les places ont une ceinture et dont le limiteur est réglé à 100 km/h ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "100 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. Sur autoroute, les autocars équipés de ceintures à toutes les places et d’un limiteur réglé à 100 km/h peuvent rouler à 100 km/h ; les autobus sont limités à 90 km/h."
+        },
+        {
+          "id": "B",
+          "text": "120 km/h",
+          "isCorrect": false,
+          "explanation": "Non : c’est 100 km/h pour ces autocars."
+        },
+        {
+          "id": "C",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : c’est 100 km/h pour ces autocars."
+        }
+      ],
+      "explanation": "Sur autoroute, les autocars équipés de ceintures à toutes les places et d’un limiteur réglé à 100 km/h peuvent rouler à 100 km/h ; les autobus sont limités à 90 km/h.",
+      "tip": "Autocar équipé : 100.",
+      "difficulty": 4,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.2, 1°, a) (texte identique dans les versions Région wallonne, Région de Bruxelles-Capitale et Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "La vitesse des autocars dont toutes les places assises sont équipées d'une ceinture de sécurité et avec un limiteur de vitesse réglé sur une vitesse maximale de 100 km/h, y est limitée à 100 km à l'heure"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "route-separee-120-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, hors agglomération, sur une route à quatre bandes ou plus (deux par sens) dont les sens sont séparés autrement que par des marques au sol (par exemple une berme centrale), quelle est la vitesse maximale pour une voiture ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "120 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. Hors agglomération, sur une route à 2 × 2 bandes ou plus dont les sens sont séparés autrement que par des marques routières, la vitesse maximale est de 120 km/h (90 km/h pour les plus de 3,5 t, autobus et autocars)."
+        },
+        {
+          "id": "B",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : c’est 120 km/h sur ce type de route."
+        },
+        {
+          "id": "C",
+          "text": "70 km/h",
+          "isCorrect": false,
+          "explanation": "Non : c’est 120 km/h sur ce type de route."
+        }
+      ],
+      "explanation": "Hors agglomération, sur une route à 2 × 2 bandes ou plus dont les sens sont séparés autrement que par des marques routières, la vitesse maximale est de 120 km/h (90 km/h pour les plus de 3,5 t, autobus et autocars).",
+      "tip": "2 × 2 bandes séparées physiquement : 120.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.2, 1°, b) (texte identique dans les versions Région wallonne, Région de Bruxelles-Capitale et Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "b) sur les voies publiques divisées en quatre bandes de circulation ou plus dont deux au moins sont affectées à chaque sens de circulation, pour autant que les sens de circulation soient séparés autrement qu'avec des marques routières."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "autobus-75-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, hors autoroute, sur une route ordinaire, quelle est la vitesse maximale d’un autobus ou d’un autocar ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "75 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. Les autobus et autocars sont limités à 75 km/h, sauf sur les autoroutes, les routes à 2 × 2 bandes séparées physiquement et les routes à 2 × 2 bandes séparées par des marques."
+        },
+        {
+          "id": "B",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : c’est 75 km/h pour les autobus et autocars sur ces routes."
+        },
+        {
+          "id": "C",
+          "text": "60 km/h",
+          "isCorrect": false,
+          "explanation": "Non : c’est 75 km/h pour les autobus et autocars sur ces routes."
+        }
+      ],
+      "explanation": "Les autobus et autocars sont limités à 75 km/h, sauf sur les autoroutes, les routes à 2 × 2 bandes séparées physiquement et les routes à 2 × 2 bandes séparées par des marques.",
+      "tip": "Bus et cars sur route ordinaire : 75.",
+      "difficulty": 4,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.3, 1° (texte identique dans les versions Région wallonne, Région de Bruxelles-Capitale et Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "1° à 75 km à l'heure pour les autobus et les autocars sauf sur les voies visées au 11.2.1° et 11.2.2°a)"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "lourds-60-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, sur une route ordinaire hors agglomération, quelle est la vitesse maximale d’un camion de plus de 7,5 tonnes ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. Les véhicules de plus de 7,5 t (sur pneus) sont limités à 60 km/h, sauf sur les autoroutes et les routes à 2 × 2 bandes ou plus."
+        },
+        {
+          "id": "B",
+          "text": "75 km/h",
+          "isCorrect": false,
+          "explanation": "Non : c’est 60 km/h pour les véhicules de plus de 7,5 t sur ces routes."
+        },
+        {
+          "id": "C",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : c’est 60 km/h pour les véhicules de plus de 7,5 t sur ces routes."
+        }
+      ],
+      "explanation": "Les véhicules de plus de 7,5 t (sur pneus) sont limités à 60 km/h, sauf sur les autoroutes et les routes à 2 × 2 bandes ou plus.",
+      "tip": "Plus de 7,5 t sur route ordinaire : 60.",
+      "difficulty": 4,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.3, 2° (texte identique dans les versions Région wallonne, Région de Bruxelles-Capitale et Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "2° à 60 km à l'heure pour les autres véhicules et trains de véhicules à bandages pneumatiques dont la masse maximale autorisée est supérieure à 7,5 tonnes, sauf sur les voies visées au 11.2.1° et 11.2.2°a)"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "cyclomoteur-b-45-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, quelle est la vitesse maximale d’un cyclomoteur de classe B ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "45 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. Les cyclomoteurs de classe B sont limités à 45 km/h, ceux de classe A à 25 km/h."
+        },
+        {
+          "id": "B",
+          "text": "25 km/h",
+          "isCorrect": false,
+          "explanation": "Non : c’est 45 km/h pour la classe B."
+        },
+        {
+          "id": "C",
+          "text": "50 km/h",
+          "isCorrect": false,
+          "explanation": "Non : c’est 45 km/h pour la classe B."
+        }
+      ],
+      "explanation": "Les cyclomoteurs de classe B sont limités à 45 km/h, ceux de classe A à 25 km/h.",
+      "tip": "Cyclo B : 45. Cyclo A : 25.",
+      "difficulty": 2,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.3, 4° (texte identique dans les versions Région wallonne, Région de Bruxelles-Capitale et Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "4° à 45 km à l'heure pour les cyclomoteurs classe B"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "cyclomoteur-a-25-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, quelle est la vitesse maximale d’un cyclomoteur de classe A ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. Les cyclomoteurs de classe A sont limités à 25 km/h, ceux de classe B à 45 km/h."
+        },
+        {
+          "id": "B",
+          "text": "45 km/h",
+          "isCorrect": false,
+          "explanation": "Non : c’est 25 km/h pour la classe A."
+        },
+        {
+          "id": "C",
+          "text": "30 km/h",
+          "isCorrect": false,
+          "explanation": "Non : c’est 25 km/h pour la classe A."
+        }
+      ],
+      "explanation": "Les cyclomoteurs de classe A sont limités à 25 km/h, ceux de classe B à 45 km/h.",
+      "tip": "Cyclo A : 25.",
+      "difficulty": 2,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.3, 5° (texte identique dans les versions Région wallonne, Région de Bruxelles-Capitale et Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "5° à 25 km à l'heure pour les cyclomoteurs classe A."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "c43-fin-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, jusqu’où s’applique une limitation de vitesse imposée par un signal C43 (sans signal de fin) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jusqu’au prochain carrefour inclus (ou jusqu’à un autre C43, ou un signal de début ou de fin d’agglomération ou de zone)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 68.3."
+        },
+        {
+          "id": "B",
+          "text": "Jusqu’à la fin de la commune",
+          "isCorrect": false,
+          "explanation": "Non : jusqu’au prochain carrefour inclus, sauf autre signal."
+        },
+        {
+          "id": "C",
+          "text": "Sur 1 kilomètre",
+          "isCorrect": false,
+          "explanation": "Non : jusqu’au prochain carrefour inclus, sauf autre signal."
+        }
+      ],
+      "explanation": "Une limitation C43 vaut à partir du signal jusqu’au prochain carrefour inclus, ou jusqu’à un autre signal C43, ou jusqu’au signal de début ou de fin d’une agglomération, d’une zone résidentielle, de rencontre ou piétonne.",
+      "tip": "C43 : jusqu’au prochain carrefour (inclus).",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 68.3 (texte identique dans la version de base et la version Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A partir du signal jusqu'au prochain carrefour inclus, ou jusqu'à chaque signal C43 avec ou sans validité zonale, ou jusqu'au signal indiquant le début ou la fin d'une agglomération, d'une zone résidentielle, d'une zone de rencontre ou d'une zone piétonne, interdiction de circuler a une vitesse supérieure à celle qui est indiquée."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "animaux-ralentir-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, vous approchez de chevaux sur la route et ils montrent des signes de frayeur. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "M’arrêter",
+          "isCorrect": true,
+          "explanation": "C’est l’article 10.3."
+        },
+        {
+          "id": "B",
+          "text": "Klaxonner pour les écarter",
+          "isCorrect": false,
+          "explanation": "Non : il faut s’arrêter."
+        },
+        {
+          "id": "C",
+          "text": "Les dépasser rapidement",
+          "isCorrect": false,
+          "explanation": "Non : il faut s’arrêter."
+        }
+      ],
+      "explanation": "On ralentit à l’approche d’animaux sur la voie publique, et on s’arrête s’ils montrent des signes de frayeur.",
+      "tip": "Animal effrayé : je m’arrête.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 10.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit ralentir lorsqu'il approche d'animaux de trait, de charge et de monture, ou de bestiaux se trouvant sur la voie publique. Il doit s'arrêter lorsque ces animaux montrent des signes de frayeur."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993010",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "feux-stop-ralentir-1975",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon les règles actuelles, aucun conducteur ne peut freiner brusquement sans raison de sécurité, ni rouler anormalement lentement sans raison valable.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": true,
+          "explanation": "Exact. Vrai : le freinage soudain non exigé par la sécurité et la vitesse anormalement réduite sans raison valable sont interdits ; pour ralentir nettement, on l’indique avec les feux-stop."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": false,
+          "explanation": "Non. Vrai : le freinage soudain non exigé par la sécurité et la vitesse anormalement réduite sans raison valable sont interdits ; pour ralentir nettement, on l’indique avec les feux-stop."
+        }
+      ],
+      "explanation": "Vrai : le freinage soudain non exigé par la sécurité et la vitesse anormalement réduite sans raison valable sont interdits ; pour ralentir nettement, on l’indique avec les feux-stop.",
+      "tip": "Pas de freinage brusque inutile.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 10.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui veut ralentir de façon notable l'allure de son véhicule doit indiquer cette intention au moyen des feux-stop lorsque le véhicule en est pourvu ou, sinon, et si possible, par un geste du bras."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993011",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "inciter-vitesse-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, est-il permis de pousser un autre conducteur à rouler trop vite (par exemple en le défiant) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, c’est interdit",
+          "isCorrect": true,
+          "explanation": "C’est l’article 10.4."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si c’est hors agglomération",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit partout."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si je suis passager",
+          "isCorrect": false,
+          "explanation": "Non : il est interdit d’inciter un conducteur à une vitesse excessive."
+        }
+      ],
+      "explanation": "Il est interdit d’inciter ou de provoquer un conducteur à rouler à une vitesse excessive.",
+      "tip": "On ne pousse personne à la vitesse.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 10.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit d'inciter ou de provoquer un conducteur à circuler à une vitesse excessive."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993012",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "wal-d9-30-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Wallonie, selon les règles actuelles, quelle est la vitesse maximale sur une partie de la voie publique réservée aux piétons et cyclistes (signal D9 ou D10) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Wallonie, la vitesse est limitée à 30 km/h sur les parties de la voie publique réservées aux piétons et cyclistes (D9 ou D10)."
+        },
+        {
+          "id": "B",
+          "text": "20 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Wallonie, c’est 30 km/h."
+        },
+        {
+          "id": "C",
+          "text": "50 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Wallonie, c’est 30 km/h."
+        }
+      ],
+      "explanation": "En Wallonie, la vitesse est limitée à 30 km/h sur les parties de la voie publique réservées aux piétons et cyclistes (D9 ou D10).",
+      "tip": "Wallonie, D9/D10 : 30.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.1 (Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "La vitesse est limitée à 30 km/h sur les parties de la voie publique réservées à la circulation des piétons et cyclistes indiquées par le signal D9 ou D10."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993013",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "wal-2x2-marques-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Wallonie, selon les règles actuelles, hors agglomération, sur une route à 2 × 2 bandes dont les sens sont séparés seulement par des marques au sol, quelle est la vitesse maximale ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Wallonie, une route à 2 × 2 bandes séparées seulement par des marques routières est limitée à 90 km/h (120 km/h si les sens sont séparés autrement)."
+        },
+        {
+          "id": "B",
+          "text": "120 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Wallonie, c’est 90 km/h sur ce type de route."
+        },
+        {
+          "id": "C",
+          "text": "70 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Wallonie, c’est 90 km/h sur ce type de route."
+        }
+      ],
+      "explanation": "En Wallonie, une route à 2 × 2 bandes séparées seulement par des marques routières est limitée à 90 km/h (120 km/h si les sens sont séparés autrement).",
+      "tip": "Wallonie, 2 × 2 avec simple marquage : 90.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.2, 2°, a) (Région wallonne)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "2° à 90 km à l'heure : a) sur les voies publiques divisées en quatre bandes de circulation ou plus dont deux au moins sont affectées à chaque sens de circulation et dont les sens de circulation sont séparés par des marques routières"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993014",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "bru-2x2-marques-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Région de Bruxelles-Capitale, selon les règles actuelles, hors agglomération, sur une route à 2 × 2 bandes dont les sens sont séparés seulement par des marques au sol, quelle est la vitesse maximale ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "70 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Région de Bruxelles-Capitale, une route à 2 × 2 bandes séparées seulement par des marques routières est limitée à 70 km/h hors agglomération."
+        },
+        {
+          "id": "B",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Région bruxelloise, c’est 70 km/h sur ce type de route."
+        },
+        {
+          "id": "C",
+          "text": "120 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Région bruxelloise, c’est 70 km/h sur ce type de route."
+        }
+      ],
+      "explanation": "En Région de Bruxelles-Capitale, une route à 2 × 2 bandes séparées seulement par des marques routières est limitée à 70 km/h hors agglomération.",
+      "tip": "Bruxelles, 2 × 2 avec simple marquage : 70.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.2, 2°, a) (Région de Bruxelles-Capitale)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "2° à 70 km à l'heure : a) sur les voies publiques divisées en quatre bandes de circulation ou plus dont deux au moins sont affectées à chaque sens de circulation et dont les sens de circulation sont séparés par des marques routières"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993015",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vlg-2x2-marques-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, selon les règles actuelles, hors agglomération, sur une route à 2 × 2 bandes dont les sens sont séparés seulement par des marques au sol, sans signal C43, quelle est la vitesse maximale ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "70 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Flandre, une route à 2 × 2 bandes séparées seulement par des marques routières est limitée à 70 km/h hors agglomération ; 90 km/h seulement si un signal C43 l’indique."
+        },
+        {
+          "id": "B",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, c’est 70 km/h (90 km/h seulement si un signal C43 l’indique)."
+        },
+        {
+          "id": "C",
+          "text": "120 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, c’est 70 km/h (90 km/h seulement si un signal C43 l’indique)."
+        }
+      ],
+      "explanation": "En Flandre, une route à 2 × 2 bandes séparées seulement par des marques routières est limitée à 70 km/h hors agglomération ; 90 km/h seulement si un signal C43 l’indique.",
+      "tip": "Flandre, 2 × 2 avec simple marquage : 70 (sauf C43 90).",
+      "difficulty": 4,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.2, 3°, a) (Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "3° à 70 km à l'heure : a) sur les voies publiques divisées en quatre bandes de circulation ou plus dont deux au moins sont affectées à chaque sens de circulation et dont les sens de circulation sont séparés par des marques routières"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993016",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vlg-90-c43-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, selon les règles actuelles, hors agglomération, quand pouvez-vous rouler à 90 km/h sur une route ordinaire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seulement si un signal C43 indique 90 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Flandre, hors agglomération, la limite est de 70 km/h ; on ne peut rouler à 90 km/h que si un signal C43 l’indique."
+        },
+        {
+          "id": "B",
+          "text": "Toujours, c’est la limite normale",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, la limite normale est 70 km/h ; 90 km/h seulement si un C43 l’indique."
+        },
+        {
+          "id": "C",
+          "text": "Jamais",
+          "isCorrect": false,
+          "explanation": "Non : c’est possible si un signal C43 indique 90 km/h."
+        }
+      ],
+      "explanation": "En Flandre, hors agglomération, la limite est de 70 km/h ; on ne peut rouler à 90 km/h que si un signal C43 l’indique.",
+      "tip": "Flandre : 90 seulement avec un panneau 90.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 11.2, 2° (Région flamande)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "2° à 90 km à l'heure , à condition que la vitesse soit limitée à 90 km à l'heure par un panneau indicateur C43"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}

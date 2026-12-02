@@ -1,0 +1,1077 @@
+{
+  "_commentaire": "Lot 27 — vitesse, nouveaux textes régionaux (Wallonie art. 6-7, Bruxelles art. 7-8, Flandre art. 10-12), à partir du 1er juin 2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-VITESSE-993201",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "wal-chemin-reserve-30",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Wallonie, à partir de juin 2027, quelle est la vitesse maximale sur un chemin réservé ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Wallonie, la vitesse est limitée à 30 km/h sur les chemins réservés, les zones cyclables, les dispositifs surélevés et les parties de voie publique signalées D9, D11 ou R12."
+        },
+        {
+          "id": "B",
+          "text": "20 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Wallonie, c’est 30 km/h."
+        },
+        {
+          "id": "C",
+          "text": "50 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Wallonie, c’est 30 km/h."
+        }
+      ],
+      "explanation": "En Wallonie, la vitesse est limitée à 30 km/h sur les chemins réservés, les zones cyclables, les dispositifs surélevés et les parties de voie publique signalées D9, D11 ou R12.",
+      "tip": "Wallonie, chemin réservé : 30.",
+      "difficulty": 2,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement wallon du 17 juillet 2025 relatif aux règles régionalisées du Code de la voie publique (Justel, mise à jour au 01-07-2026), art. 6, § 4, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2025/07/17/2025006266/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "§ 4. La vitesse est limitée à 30 km/h : 1° sur les chemins réservés visés à l'article 28 du Code de la voie publique"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993202",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "wal-d9-d11-30",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Wallonie, à partir de juin 2027, quelle est la vitesse maximale sur une partie de la voie publique signalée par D9 ou D11 ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Wallonie, la vitesse est limitée à 30 km/h sur les parties de voie publique signalées D9, D11 ou R12."
+        },
+        {
+          "id": "B",
+          "text": "20 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Wallonie, c’est 30 km/h."
+        },
+        {
+          "id": "C",
+          "text": "45 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Wallonie, c’est 30 km/h."
+        }
+      ],
+      "explanation": "En Wallonie, la vitesse est limitée à 30 km/h sur les parties de voie publique signalées D9, D11 ou R12.",
+      "tip": "Wallonie, D9/D11 : 30.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement wallon du 17 juillet 2025 relatif aux règles régionalisées du Code de la voie publique (Justel, mise à jour au 01-07-2026), art. 6, § 4, 4°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2025/07/17/2025006266/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "4° sur les parties de voie publique indiquée par le signal D9, D11, R12."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993203",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "wal-rue-jeu-pas",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Wallonie, à partir de juin 2027, à quelle vitesse un véhicule autorisé roule-t-il au maximum dans une rue réservée au jeu ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À l’allure du pas",
+          "isCorrect": true,
+          "explanation": "Exact. En Wallonie, la vitesse est limitée à l’allure du pas dans les zones piétonnes, les rues réservées au jeu et les rues scolaires."
+        },
+        {
+          "id": "B",
+          "text": "20 km/h",
+          "isCorrect": false,
+          "explanation": "Non : 20 km/h, c’est la zone de rencontre."
+        },
+        {
+          "id": "C",
+          "text": "30 km/h",
+          "isCorrect": false,
+          "explanation": "Non : c’est l’allure du pas."
+        }
+      ],
+      "explanation": "En Wallonie, la vitesse est limitée à l’allure du pas dans les zones piétonnes, les rues réservées au jeu et les rues scolaires.",
+      "tip": "Rue réservée au jeu : au pas.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement wallon du 17 juillet 2025 relatif aux règles régionalisées du Code de la voie publique (Justel, mise à jour au 01-07-2026), art. 6, § 6, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2025/07/17/2025006266/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "§ 6. La vitesse est limitée à l'allure du pas : 1° dans les zones piétonnes […] 2° dans les rues réservées au jeu […] 3° dans les rues scolaires"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993204",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "wal-lourds-60",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Wallonie, à partir de juin 2027, sur une route ordinaire hors agglomération, quelle est la vitesse maximale d’un camion de plus de 7,5 tonnes ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Wallonie, hors agglomération sur les routes ordinaires, les autobus et autocars sont limités à 75 km/h et les véhicules de plus de 7,5 t à 60 km/h."
+        },
+        {
+          "id": "B",
+          "text": "75 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Wallonie, c’est 60 km/h sur ces routes."
+        },
+        {
+          "id": "C",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Wallonie, c’est 60 km/h sur ces routes."
+        }
+      ],
+      "explanation": "En Wallonie, hors agglomération sur les routes ordinaires, les autobus et autocars sont limités à 75 km/h et les véhicules de plus de 7,5 t à 60 km/h.",
+      "tip": "Wallonie, plus de 7,5 t : 60.",
+      "difficulty": 4,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement wallon du 17 juillet 2025 relatif aux règles régionalisées du Code de la voie publique (Justel, mise à jour au 01-07-2026), art. 7, § 1er, 4°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2025/07/17/2025006266/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "4° à 60 km/h pour les autres véhicules et trains de véhicules à bandage pneumatiques dont la masse maximale autorisée est supérieure à 7,5 tonnes sur les voies publiques visées au point 3°"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993205",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "wal-bus-75",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Wallonie, à partir de juin 2027, sur une route ordinaire hors agglomération, quelle est la vitesse maximale d’un autobus ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "75 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Wallonie, hors agglomération sur les routes ordinaires, les autobus et autocars sont limités à 75 km/h."
+        },
+        {
+          "id": "B",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Wallonie, c’est 75 km/h."
+        },
+        {
+          "id": "C",
+          "text": "70 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Wallonie, c’est 75 km/h."
+        }
+      ],
+      "explanation": "En Wallonie, hors agglomération sur les routes ordinaires, les autobus et autocars sont limités à 75 km/h.",
+      "tip": "Wallonie, bus : 75.",
+      "difficulty": 4,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement wallon du 17 juillet 2025 relatif aux règles régionalisées du Code de la voie publique (Justel, mise à jour au 01-07-2026), art. 7, § 1er, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2025/07/17/2025006266/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "3° à 75 km/h pour les autobus et les autocars sur les voies publiques visées à l'article 6 § 2, 2°, b"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993206",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "WAL"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "wal-moto-files",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Wallonie, à partir de juin 2027, un motocycliste qui circule entre deux files doit respecter quelles limites ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50 km/h au maximum et pas plus de 20 km/h de plus que les files",
+          "isCorrect": true,
+          "explanation": "Exact. En Wallonie, entre deux files, le motocycliste ne dépasse pas 50 km/h ni 20 km/h de plus que les véhicules des files."
+        },
+        {
+          "id": "B",
+          "text": "70 km/h au maximum",
+          "isCorrect": false,
+          "explanation": "Non : 50 km/h au maximum."
+        },
+        {
+          "id": "C",
+          "text": "Aucune limite particulière",
+          "isCorrect": false,
+          "explanation": "Non : 50 km/h et 20 km/h d’écart au maximum."
+        }
+      ],
+      "explanation": "En Wallonie, entre deux files, le motocycliste ne dépasse pas 50 km/h ni 20 km/h de plus que les véhicules des files.",
+      "tip": "Moto entre les files : 50, +20.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement wallon du 17 juillet 2025 relatif aux règles régionalisées du Code de la voie publique (Justel, mise à jour au 01-07-2026), art. 7, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2025/07/17/2025006266/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les motocyclettes qui circulent entre deux bandes de circulation ou files conformément à l'article 17, § 2, 6°, du Code de la voie publique, ne dépassent pas la vitesse de 50 km/h et la différence de vitesse entre le motocycliste et les véhicules qui se trouvent sur ces bandes de circulation ou files ne peut pas y être supérieure à 20 km/h."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993207",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "bru-chemin-reserve-30",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Région de Bruxelles-Capitale, à partir de juin 2027, quelle est la vitesse maximale sur un chemin réservé (signaux R9 et R11) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Région de Bruxelles-Capitale, la vitesse est limitée à 30 km/h sur les chemins réservés délimités par R9 et R11."
+        },
+        {
+          "id": "B",
+          "text": "20 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Région bruxelloise, c’est 30 km/h."
+        },
+        {
+          "id": "C",
+          "text": "50 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Région bruxelloise, c’est 30 km/h."
+        }
+      ],
+      "explanation": "En Région de Bruxelles-Capitale, la vitesse est limitée à 30 km/h sur les chemins réservés délimités par R9 et R11.",
+      "tip": "Bruxelles, chemin réservé : 30.",
+      "difficulty": 2,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 relatif au Code bruxellois de la voie publique (Justel, mise à jour au 29-06-2026), art. 7, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/08/29/2024009236/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "3° sur les chemins réservés aux véhicules agricoles, piétons, cyclistes, cavaliers et conducteurs de speedpedelecs délimités par les signaux R9 et R11, à 30 km à l'heure"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993208",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "bru-bus-70",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Région de Bruxelles-Capitale, à partir de juin 2027, quelle est en principe la vitesse maximale des autobus et autocars, hors routes à 2 × 2 bandes séparées physiquement ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "70 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Région de Bruxelles-Capitale, les autobus et autocars sont limités à 70 km/h, sauf sur les routes à 2 × 2 bandes séparées autrement que par des marques (et sauf autocars équipés autorisés à 100 km/h)."
+        },
+        {
+          "id": "B",
+          "text": "75 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Région bruxelloise, c’est 70 km/h."
+        },
+        {
+          "id": "C",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Région bruxelloise, c’est 70 km/h."
+        }
+      ],
+      "explanation": "En Région de Bruxelles-Capitale, les autobus et autocars sont limités à 70 km/h, sauf sur les routes à 2 × 2 bandes séparées autrement que par des marques (et sauf autocars équipés autorisés à 100 km/h).",
+      "tip": "Bruxelles, bus : 70.",
+      "difficulty": 4,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 relatif au Code bruxellois de la voie publique (Justel, mise à jour au 29-06-2026), art. 8, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/08/29/2024009236/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "1° à 70 km à l'heure pour les autobus et les autocars sauf sur les voies publiques divisées en quatre bandes de circulation ou plus dont deux au moins sont affectées à chaque sens de circulation, pour autant que les sens de circulation soient séparés autrement qu'avec des marques routières"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993209",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "bru-engins-20",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Région de Bruxelles-Capitale, à partir de juin 2027, quelle est la vitesse maximale d’un engin de déplacement motorisé (trottinette électrique, par exemple) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Région de Bruxelles-Capitale, les engins de déplacement motorisés sont limités à 20 km/h."
+        },
+        {
+          "id": "B",
+          "text": "25 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Région bruxelloise, c’est 20 km/h."
+        },
+        {
+          "id": "C",
+          "text": "30 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Région bruxelloise, c’est 20 km/h."
+        }
+      ],
+      "explanation": "En Région de Bruxelles-Capitale, les engins de déplacement motorisés sont limités à 20 km/h.",
+      "tip": "Bruxelles, trottinette : 20.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 relatif au Code bruxellois de la voie publique (Justel, mise à jour au 29-06-2026), art. 8, 4°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/08/29/2024009236/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "4° à 20 km à l'heure pour les engins de déplacement motorisé"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993210",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "bru-lourds-60",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Région de Bruxelles-Capitale, à partir de juin 2027, quelle est la vitesse maximale d’un camion de plus de 7,5 tonnes, hors routes à 2 × 2 bandes séparées physiquement ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Région de Bruxelles-Capitale, les véhicules de plus de 7,5 t sont limités à 60 km/h, sauf sur les routes à 2 × 2 bandes séparées autrement que par des marques."
+        },
+        {
+          "id": "B",
+          "text": "70 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Région bruxelloise, c’est 60 km/h."
+        },
+        {
+          "id": "C",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Région bruxelloise, c’est 60 km/h."
+        }
+      ],
+      "explanation": "En Région de Bruxelles-Capitale, les véhicules de plus de 7,5 t sont limités à 60 km/h, sauf sur les routes à 2 × 2 bandes séparées autrement que par des marques.",
+      "tip": "Bruxelles, plus de 7,5 t : 60.",
+      "difficulty": 4,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 relatif au Code bruxellois de la voie publique (Justel, mise à jour au 29-06-2026), art. 8, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/08/29/2024009236/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "2° à 60 km à l'heure pour les autres véhicules et trains de véhicules à bandages pneumatiques dont la masse maximale autorisée est supérieure à 7,5 tonnes, sauf sur les voies publiques divisées en quatre bandes de circulation ou plus […] séparés autrement qu'avec des marques routières"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993211",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vlg-chemin-reserve-30",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, à partir de juin 2027, quelle est la vitesse maximale sur un chemin réservé ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Flandre, la vitesse est limitée à 30 km/h dans les zones cyclables, sur les dispositifs surélevés et sur les chemins réservés."
+        },
+        {
+          "id": "B",
+          "text": "20 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, c’est 30 km/h."
+        },
+        {
+          "id": "C",
+          "text": "50 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, c’est 30 km/h."
+        }
+      ],
+      "explanation": "En Flandre, la vitesse est limitée à 30 km/h dans les zones cyclables, sur les dispositifs surélevés et sur les chemins réservés.",
+      "tip": "Flandre, chemin réservé : 30.",
+      "difficulty": 2,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand (Justel, mise à jour au 10-07-2026), art. 10, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/07/19/2024008489/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Art. 10. La vitesse est limitée à 30 km/h : 1° dans les zones cyclables ; 2° sur les dispositifs surélevés ; 3° sur les chemins réservés."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993212",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vlg-rue-scolaire-pas",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, à partir de juin 2027, à quelle vitesse un véhicule autorisé roule-t-il au maximum dans une rue scolaire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À l’allure du pas",
+          "isCorrect": true,
+          "explanation": "Exact. En Flandre, la vitesse est limitée à l’allure du pas dans les rues scolaires, les zones piétonnes, les rues réservées au jeu et les zones de rencontre."
+        },
+        {
+          "id": "B",
+          "text": "20 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, c’est l’allure du pas."
+        },
+        {
+          "id": "C",
+          "text": "30 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, c’est l’allure du pas."
+        }
+      ],
+      "explanation": "En Flandre, la vitesse est limitée à l’allure du pas dans les rues scolaires, les zones piétonnes, les rues réservées au jeu et les zones de rencontre.",
+      "tip": "Flandre, rue scolaire : au pas.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand (Justel, mise à jour au 10-07-2026), art. 11, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/07/19/2024008489/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Art. 11. La vitesse est limitée à l'allure du pas : 1° dans les rues scolaires ; 2° dans les zones piétonnes ; 3° dans les rues réservées au jeu ; 4° dans les zones de rencontre"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993213",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vlg-pieton-pas",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, à partir de juin 2027, vous ne pouvez pas laisser la distance minimale en passant près d’un piéton. À quelle vitesse maximale pouvez-vous le longer ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À l’allure du pas",
+          "isCorrect": true,
+          "explanation": "Exact. En Flandre, si la distance minimale avec un piéton (1 m, 1,50 m hors agglomération) ne peut pas être respectée, on le longe à l’allure du pas."
+        },
+        {
+          "id": "B",
+          "text": "À 20 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, c’est l’allure du pas."
+        },
+        {
+          "id": "C",
+          "text": "À 30 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, c’est l’allure du pas."
+        }
+      ],
+      "explanation": "En Flandre, si la distance minimale avec un piéton (1 m, 1,50 m hors agglomération) ne peut pas être respectée, on le longe à l’allure du pas.",
+      "tip": "Flandre, trop près d’un piéton : au pas.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand (Justel, mise à jour au 10-07-2026), art. 11, 5°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/07/19/2024008489/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "5° en passant près d'un piéton lorsque la distance minimale, visée à l'article 34, § 2, alinéas 1er et 2, de l'arrêté royal du 3 juin 2024, ne peut pas être respectée."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993214",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vlg-cyclo-b-45",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, à partir de juin 2027, quelle est la vitesse maximale d’un engin de déplacement motorisé (trottinette électrique, par exemple) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Flandre, les cyclomoteurs de classe B sont limités à 45 km/h ; les cyclomoteurs de classe A et les engins de déplacement motorisés à 25 km/h."
+        },
+        {
+          "id": "B",
+          "text": "20 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, c’est 25 km/h."
+        },
+        {
+          "id": "C",
+          "text": "45 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, c’est 25 km/h."
+        }
+      ],
+      "explanation": "En Flandre, les cyclomoteurs de classe B sont limités à 45 km/h ; les cyclomoteurs de classe A et les engins de déplacement motorisés à 25 km/h.",
+      "tip": "Flandre, trottinette : 25.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand (Justel, mise à jour au 10-07-2026), art. 12, § 1er, 3° et 4°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/07/19/2024008489/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "3° 45 km/h, pour les cyclomoteurs de classe B ; 4° 25 km/h, pour les cyclomoteurs de classe A et les engins de déplacement motorisés"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993215",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vlg-remorquage-25",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, à partir de juin 2027, à quelle vitesse maximale peut-on remorquer un véhicule avec une attache de fortune ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Flandre, les véhicules qui utilisent une attache de fortune ou secondaire sont limités à 25 km/h."
+        },
+        {
+          "id": "B",
+          "text": "50 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, c’est 25 km/h."
+        },
+        {
+          "id": "C",
+          "text": "40 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, c’est 25 km/h."
+        }
+      ],
+      "explanation": "En Flandre, les véhicules qui utilisent une attache de fortune ou secondaire sont limités à 25 km/h.",
+      "tip": "Remorquage de fortune : 25.",
+      "difficulty": 3,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand (Justel, mise à jour au 10-07-2026), art. 12, § 2, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/07/19/2024008489/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "§ 2. La vitesse est limitée à 25 km/h : 1° pour les véhicules utilisant une attache de fortune ou une attache secondaire"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VITESSE-993216",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vitesse",
+      "subchapter": null,
+      "topic": "vlg-camions-90",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En Flandre, à partir de juin 2027, un signal autorise 120 km/h. Quelle est la vitesse maximale d’un camion de plus de 3,5 tonnes ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90 km/h",
+          "isCorrect": true,
+          "explanation": "Exact. En Flandre, les véhicules de plus de 3,5 t et les autobus sont limités à 90 km/h, même si un signal autorise une vitesse plus élevée."
+        },
+        {
+          "id": "B",
+          "text": "120 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, la limite de 90 km/h du véhicule reste d’application."
+        },
+        {
+          "id": "C",
+          "text": "100 km/h",
+          "isCorrect": false,
+          "explanation": "Non : en Flandre, la limite de 90 km/h du véhicule reste d’application."
+        }
+      ],
+      "explanation": "En Flandre, les véhicules de plus de 3,5 t et les autobus sont limités à 90 km/h, même si un signal autorise une vitesse plus élevée.",
+      "tip": "Flandre, plus de 3,5 t : 90 max.",
+      "difficulty": 4,
+      "severity": "aggravated",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "Arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand (Justel, mise à jour au 10-07-2026), art. 12, § 1er, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/07/19/2024008489/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "2° 90 km/h, pour les véhicules et les trains de véhicules dont la masse maximale autorisée est supérieure à 3,5 tonnes et pour les autobus ; […] Si un signal autorise une vitesse plus élevée, les limitations de vitesse visées à l'alinéa 1er restent d'application."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
