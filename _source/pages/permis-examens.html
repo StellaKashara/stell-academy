@@ -1,0 +1,100 @@
+chemin: permis/examens/
+titre: Examens blancs — Permis de conduire – Théorie — Stell’ A-cademy
+description: Examens blancs de 50 questions pour s’entraîner à la théorie du permis B en Belgique : mode accompagné ou progressif, score détaillé et corrections.
+menu: permis
+rubrique: permis
+---
+<section class="sombre hero hero--page" aria-labelledby="titre-examens">
+  <div class="conteneur">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="{{racine}}">Accueil</a></li>
+        <li><a href="{{racine}}permis/">Permis de conduire – Théorie</a></li>
+        <li aria-current="page">Examens blancs</li>
+      </ol>
+    </nav>
+    <div class="hero__grille hero__grille--bas">
+      <div class="hero__texte">
+        <p class="surtitre">Permis de conduire – Théorie</p>
+        <h1 id="titre-examens" class="grand">Examens <em>blancs.</em></h1>
+      </div>
+      <div class="empile">
+        <p class="chapeau">50 questions pour te mettre en situation. Tu vois ton score, tes points perdus et la correction de chaque question.</p>
+        <p class="note">Entraînement non officiel : il ne remplace pas l’examen et ne garantit pas la réussite.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc outil-bloc" aria-label="Examen blanc">
+  <div class="conteneur">
+    <noscript><p class="avertissement">Les examens blancs ont besoin de JavaScript.</p></noscript>
+    <p class="avertissement" id="bandeau-demo" hidden><strong>Aperçu privé — démonstration.</strong> Questions fictives, sans aucune règle de circulation : elles servent uniquement à tester le fonctionnement et ne seront jamais publiées.</p>
+
+    <form class="outil__saisie" id="reglages" novalidate aria-labelledby="titre-reglages">
+      <h2 id="titre-reglages" class="outil__titre">Ton examen blanc</h2>
+      <fieldset class="segment">
+        <legend>Région</legend>
+        <span id="regions"></span>
+      </fieldset>
+      <fieldset class="segment">
+        <legend>Mode</legend>
+        <label><input type="radio" name="mode" value="accompagne" checked><span>Accompagné</span></label>
+        <label><input type="radio" name="mode" value="progressif"><span>Progressif</span></label>
+        <label><input type="radio" name="mode" value="strict" disabled><span>Strict</span></label>
+      </fieldset>
+      <ul class="note permis-modes">
+        <li><strong>Accompagné</strong> : sans chrono, correction après chaque question.</li>
+        <li><strong>Progressif</strong> : chrono, questions de plus en plus difficiles, correction à la fin.</li>
+        <li><strong>Strict</strong> : indisponible pour l’instant. Il s’ouvrira quand les règles officielles de l’examen de ta région auront été vérifiées.</li>
+      </ul>
+      <div class="champs-duo">
+        <label class="champ">Série
+          <select name="serie" id="serie"><option value="">Nouvelle série au hasard</option></select></label>
+        <label class="champ" data-si="progressif" hidden>Durée
+          <select name="duree"><option value="20">20 minutes</option><option value="30" selected>30 minutes</option><option value="40">40 minutes</option></select></label>
+      </div>
+      <p class="note" id="info-reglages" role="status"></p>
+      <p class="zone-erreurs" id="err-reglages" hidden></p>
+      <div class="actions"><button type="button" class="bouton bouton--plein" id="commencer">Commencer l’examen blanc</button></div>
+    </form>
+
+    <section class="outil__saisie permis-quiz" id="quiz" hidden aria-labelledby="titre-question">
+      <div class="permis-quiz__tete">
+        <p class="note" id="progression"></p>
+        <p class="note permis-chrono" id="chrono" hidden role="timer"></p>
+      </div>
+      <div class="permis-barre" aria-hidden="true"><span id="barre"></span></div>
+      <h2 class="visuellement-cache" id="titre-question" tabindex="-1">Question</h2>
+      <p class="permis-quiz__enonce" id="question"></p>
+      <div id="reponse"></div>
+      <div class="actions">
+        <button type="button" class="bouton bouton--plein" id="valider">Valider</button>
+        <button type="button" class="bouton bouton--plein" id="suivante" hidden>Question suivante</button>
+        <button type="button" class="bouton bouton--trait" id="passer">Je ne sais pas</button>
+        <button type="button" class="bouton-lien" id="arreter">Arrêter l’examen</button>
+      </div>
+      <div id="retour" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="outil__resultats" id="resultats" hidden aria-labelledby="titre-resultats">
+      <div class="impression-entete" aria-hidden="true">
+        <p class="impression-entete__nom">Stell’&nbsp;A-cademy · Permis de conduire – Théorie · Examen blanc</p>
+        <p data-impression-date></p>
+      </div>
+      <h2 id="titre-resultats" class="outil__titre" tabindex="-1">Ton résultat</h2>
+      <div id="res"></div>
+      <p class="avertissement" role="note"><strong>Examen blanc non officiel.</strong> Les règles de calcul (50 questions, réussite à 41/50, 1 point par erreur, 5 points par erreur grave) sont des valeurs de référence en cours de vérification pour chaque région. Ce résultat ne garantit pas la réussite.</p>
+      <div class="actions sans-impression">
+        <button type="button" class="bouton bouton--plein" id="refaire">Nouvel examen blanc</button>
+        <a class="bouton bouton--trait" href="../entrainement/">Revoir mes erreurs</a>
+        <button type="button" class="bouton bouton--trait" id="pdf">Télécharger le PDF</button>
+        <button type="button" class="bouton bouton--trait" id="imprimer">Imprimer</button>
+      </div>
+      <p class="note sans-impression">Sur iPad ou iPhone, le menu « Partager » s’ouvre : choisis « Enregistrer dans Fichiers ».</p>
+    </section>
+  </div>
+</section>
+
+{{permis-donnees}}
+<script type="module" src="{{racine}}assets/permis/examens.js"></script>

@@ -57,7 +57,7 @@ test("Profils d'examen : aucun profil non vérifié ne peut activer le mode stri
 });
 
 // ---------- Pédagogie ----------
-test("Démonstration : les 46 questions sont techniquement correctes mais JAMAIS publiables", () => {
+test("Démonstration : les questions de démonstration sont techniquement correctes mais JAMAIS publiables", () => {
   assert.ok(DEMO.length >= 40);
   for (const q of DEMO) {
     assert.deepEqual(controleTechnique(q), [], q.id);
@@ -334,4 +334,36 @@ test("Construction : le site public ne contient aucune question non publiable ; 
     assert.equal(d.demo.length, 0, "jamais de démonstration sur le site public");
     for (const q of d.questions) assert.equal(publiable(q).ok, true);
   }
+});
+
+// ---------- Examens blancs G1, G4 ----------
+import { composerExamen, bilanReponses } from "../assets/permis/moteurs/examens.js";
+const PROFIL_BRU = PROFILS.find((p) => p.region === "BRU");
+
+test("Examens : 50 questions, séries fixes reproductibles, dynamiques variées, strict refusé si profil non vérifié", () => {
+  const qs = Array.from({ length: 120 }, (_, i) => qValide(i + 1));
+  const a = composerExamen(qs, PROFIL_BRU, { serie: 3 });
+  const b = composerExamen([...qs].reverse(), PROFIL_BRU, { serie: 3 });
+  assert.equal(a.output.questions.length, 50);
+  assert.equal(new Set(a.output.questions.map((q) => q.id)).size, 50);
+  assert.deepEqual(a.output.instantane.questions, b.output.instantane.questions);
+  assert.notDeepEqual(composerExamen(qs, PROFIL_BRU, { serie: 4 }).output.instantane.questions, a.output.instantane.questions);
+  assert.equal(composerExamen(qs, PROFIL_BRU, { mode: "strict" }).ok, false);
+  assert.equal(composerExamen(qs, { ...PROFIL_BRU, verifie: true }, { mode: "strict" }).ok, true);
+  const prog = composerExamen(qs, PROFIL_BRU, { mode: "progressif" }).output.questions.map((q) => q.difficulty);
+  assert.deepEqual(prog, [...prog].sort((x, y) => x - y));
+  const court = composerExamen(qs.slice(0, 30), PROFIL_BRU, {});
+  assert.equal(court.ok, false);
+  assert.equal(court.disponibles, 30);
+});
+
+test("Examens : bilan des réponses (ordinaires, aggravées, omises) puis score G3", () => {
+  const journal = [
+    ...Array(46).fill({ q: { severity: "ordinary" }, etat: "correcte" }),
+    ...Array(3).fill({ q: { severity: "ordinary" }, etat: "incorrecte" }),
+    { q: { severity: "aggravated" }, etat: "incorrecte" },
+  ];
+  const b = bilanReponses(journal);
+  assert.deepEqual(b, { bonnes: 46, ordinaires: 3, aggravees: 1, omises: 0 });
+  assert.equal(scoreExamen(b, PROFIL_TEST).output.score, 42);
 });

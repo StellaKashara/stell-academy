@@ -1212,3 +1212,6 @@ a:hover { color: var(--texte); }
 .permis-detail { border-bottom: 1px solid var(--filet-clair); padding: 10px 0; }
 .permis-detail summary { cursor: pointer; font-weight: 500; }
 @media (prefers-reduced-motion: reduce) { .permis-barre span { transition: none; } }
+.permis-modes { padding-left: 18px; display: flex; flex-direction: column; gap: 4px; }
+.permis-chrono { font-weight: 700; font-variant-numeric: tabular-nums; }
+.segment input:disabled + span { opacity: .45; cursor: not-allowed; }

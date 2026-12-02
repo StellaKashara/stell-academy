@@ -3,7 +3,7 @@
 // Si le navigateur refuse le stockage (navigation privée…), la rubrique fonctionne sans mémoire.
 
 const CLE = "stell-permis-v1";
-const VIDE = () => ({ version: 1, region: null, reponses: [], revision: {}, favoris: [], seances: 0 });
+const VIDE = () => ({ version: 1, region: null, reponses: [], revision: {}, favoris: [], seances: 0, examens: [] });
 const MAX_REPONSES = 5000; // limite de taille : les plus anciennes réponses sont oubliées
 
 export function lire() {

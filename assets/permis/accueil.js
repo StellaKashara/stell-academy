@@ -23,7 +23,8 @@ function afficherEtat() {
     ? `<strong>${n} question${n > 1 ? "s" : ""} validée${n > 1 ? "s" : ""}</strong> disponible${n > 1 ? "s" : ""}.`
     : "<strong>Les premières questions validées arrivent bientôt.</strong>";
   if (n || demo) {
-    $("permis-cta").innerHTML = `<a class="bouton bouton--nude" href="entrainement/">${n ? "Commencer un entraînement gratuit" : "Essayer l’entraînement (démonstration)"}</a>`;
+    $("permis-cta").innerHTML = `<a class="bouton bouton--nude" href="entrainement/">${n ? "Commencer un entraînement gratuit" : "Essayer l’entraînement (démonstration)"}</a>
+      <a class="bouton bouton--trait" href="examens/">Examens blancs</a>`;
   }
   if (!n && demo) {
     $("permis-compte").innerHTML += `<br><span class="badge-test badge-test--revue">Aperçu privé</span> ${demo} questions de démonstration au contenu fictif permettent de tester l’entraînement. Elles ne seront jamais publiées.`;
