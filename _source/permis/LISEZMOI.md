@@ -23,3 +23,9 @@
 
 ## Reporté (nécessite un serveur ou une décision)
 Comptes et synchronisation, administration en ligne, assistant IA, rappels par e-mail, paiements, horloge serveur des examens, néerlandais et autres langues, autres catégories.
+
+## Textes de référence (lus le 02-12-2026, versions consolidées Justel)
+- Jusqu’au 31 mai 2027 : arrêté royal du 1er décembre 1975 (code de la route), n° 1975120109, avec ses articles propres à chaque région. Questions : `effectiveUntil: "2027-06-01"`.
+- À partir du 1er juin 2027 : arrêté royal du 3 juin 2024 relatif au Code de la voie publique, n° 2024005817 (art. 86 : entrée en vigueur reportée au 1er juin 2027), et, pour la Wallonie, l’arrêté du Gouvernement wallon du 17 juillet 2025 relatif aux règles régionalisées, n° 2025006266 (art. 30 : 1er juin 2027). Questions : `effectiveFrom: "2027-06-01"`.
+- Bruxelles et Flandre : textes régionaux à partir du 1er juin 2027 pas encore lus.
+- Les brouillons et les dossiers de relecture restent hors du dépôt ; une question n’entre dans `questions/` qu’une fois validée.
