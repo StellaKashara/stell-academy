@@ -36,3 +36,9 @@ Les questions relues par la fondatrice mais pas encore validées par une personn
 `PERMIS_RELECTURE=<dossier> python3 _source/construire.py --apercu <sortie>`.
 Dans l’aperçu, `?date=AAAA-MM-JJ` permet de tester les règles qui entrent en vigueur plus tard (par exemple `?date=2027-06-01`).
 Gravité « grave » proposée pour les questions sur les limites de vitesse (dépassement de la vitesse maximale), « ordinaire » pour les autres : à confirmer par la personne agréée.
+
+## Pages générées et fonctions (02-12-2026)
+- `_source/permis_pages.py` : leçons par chapitre (`permis/lecons/<chapitre>/`, fiche PDF) et bibliothèque des panneaux (`permis/panneaux/`), générées par `construire.py` uniquement à partir des questions publiées et de leurs extraits officiels.
+- Entraînement : modes au hasard, chapitre, difficulté, sur mesure, erreurs à revoir, fautes graves, favoris, défi du jour ; lecture à voix haute (voix de l’appareil), texte agrandi et lecture facilitée (réglages gardés sur l’appareil).
+- `permis/situations/` : carrefour illustré, explications sourcées selon la date (règles actuelles / Code de la voie publique).
+- `permis/infos-examen/` : uniquement des informations vérifiées sur les sites officiels, avec leur source.
