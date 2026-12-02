@@ -407,3 +407,16 @@ test("Examens : ordre des réponses mélangé mais reproductible ; la bonne rép
   const vf = qValide(99, { type: "true_false", options: [{ id: "A", text: "Vrai", isCorrect: true, explanation: "x" }, { id: "B", text: "Faux", isCorrect: false, explanation: "y" }] });
   assert.deepEqual(ordreReponses(vf).map((o) => o.text), ["Vrai", "Faux"]);
 });
+
+test("Pages générées : une leçon par chapitre ayant des questions, bibliothèque des panneaux, aucun contenu non publié", async () => {
+  const racine = new URL("../", import.meta.url);
+  if (!REF.rubrique.statuts_publies.includes(REF.rubrique.statut)) return;
+  const pub = JSON.parse(fs.readFileSync(new URL("permis/entrainement/index.html", racine), "utf8").match(/id="permis-donnees">([\s\S]*?)<\/script>/)[1]).questions;
+  for (const c of REF.chapitres) {
+    const existe = fs.existsSync(new URL(`permis/lecons/${c.slug}/index.html`, racine));
+    assert.equal(existe, pub.some((q) => q.chapter === c.slug), c.slug);
+  }
+  const panneaux = fs.readFileSync(new URL("permis/panneaux/index.html", racine), "utf8");
+  assert.ok((panneaux.match(/class="panneau"/g) || []).length >= 20);
+  assert.equal(/Démonstration|demo/i.test(fs.readFileSync(new URL("permis/lecons/priorites/index.html", racine), "utf8")), false);
+});

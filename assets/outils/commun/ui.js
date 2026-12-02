@@ -167,7 +167,7 @@ export function blocCalcul(r, FORMULES, limites, version) {
  * Bouton « Télécharger le PDF » : crée un vrai fichier PDF sur l'appareil (aucun envoi).
  * Un éventuel bouton #imprimer garde l'impression classique, avec les détails ouverts.
  */
-export function brancherPDF(bouton, nomOutil, version, { zones = ["res"], imprimer: idImprimer = "imprimer" } = {}) {
+export function brancherPDF(bouton, nomOutil, version, { zones = ["res"], imprimer: idImprimer = "imprimer", entete = null } = {}) {
   const dateFR = () => new Date().toLocaleDateString("fr-BE");
   // Tout se fait sans attente dans le clic : Safari (iPad, iPhone) n'autorise un téléchargement
   // ou un nouvel onglet que pendant le geste de l'utilisateur.
@@ -176,7 +176,7 @@ export function brancherPDF(bouton, nomOutil, version, { zones = ["res"], imprim
     const avert = document.querySelector(".outil__resultats > .avertissement, #resultats > .avertissement");
     const octets = creerPDF({
       titre: nomOutil,
-      entete: [`Stell’ A-cademy · simulation du ${dateFR()} · moteur ${version}`, "Document pédagogique, non certifié : résultats indicatifs fondés sur les hypothèses saisies."],
+      entete: entete ? [`Stell’ A-cademy · ${dateFR()}`, ...entete] : [`Stell’ A-cademy · simulation du ${dateFR()} · moteur ${version}`, "Document pédagogique, non certifié : résultats indicatifs fondés sur les hypothèses saisies."],
       blocs: elements.flatMap((el) => extraireBlocs(el)),
       pied: avert ? avert.textContent.replace(/\s+/g, " ").trim() : "Outil pédagogique et informatif.",
     });
