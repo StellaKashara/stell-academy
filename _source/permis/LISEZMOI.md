@@ -28,5 +28,5 @@ Comptes et synchronisation, administration en ligne, assistant IA, rappels par e
 - Jusqu’au 31 mai 2027 : arrêté royal du 1er décembre 1975 (code de la route), n° 1975120109, avec ses articles propres à chaque région. Questions : `effectiveUntil: "2027-06-01"`.
 - À partir du 1er juin 2027 : arrêté royal du 3 juin 2024 relatif au Code de la voie publique, n° 2024005817 (art. 86 : entrée en vigueur reportée au 1er juin 2027), et, pour la Wallonie, l’arrêté du Gouvernement wallon du 17 juillet 2025 relatif aux règles régionalisées, n° 2025006266 (art. 30 : 1er juin 2027). Questions : `effectiveFrom: "2027-06-01"`.
 - Bruxelles : arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 (Code bruxellois de la voie publique), n° 2024009236 (art. 26 : 1er juin 2027).
-- Flandre : texte régional à partir du 1er juin 2027 pas encore lu.
+- Flandre : arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand, n° 2024008489 (art. 62 : 1er juin 2027, modifié par l’AGF du 26 juin 2026, n° 2026005267). Attention : en Flandre, zones de rencontre à l’allure du pas (20 km/h en Wallonie et à Bruxelles).
 - Les brouillons et les dossiers de relecture restent hors du dépôt ; une question n’entre dans `questions/` qu’une fois validée.
