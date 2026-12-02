@@ -6,7 +6,7 @@ import { scoreExamen } from "./moteurs/scoring.js";
 import { composerExamen, bilanReponses, ordreReponses, NB_SERIES_FIXES } from "./moteurs/examens.js";
 import { apresErreur, apresReussite } from "./moteurs/revision.js";
 import { lire, modifier, aujourdhui, donnees, contexte, banque as banqueDe, BANDEAUX } from "./stockage.js";
-import { correction, optionsHTML } from "./commun.js";
+import { correction, optionsHTML, lireAVoixHaute, voixDisponible, appliquerAffichage } from "./commun.js";
 import { esc, chiffre, chiffres, tableau, messages, brancherPDF } from "../outils/commun/ui.js";
 
 const VERSION = "permis-examens-ui 1.0.0";
@@ -24,6 +24,13 @@ const banque = (region) => banqueDe(D, region, aujourdhui(), { questionsApplicab
 const profilDe = (region) => D.profils.find((p) => p.region === region && p.categorie === "B");
 
 // ---------- Réglages ----------
+appliquerAffichage();
+$("ecoute").hidden = !voixDisponible();
+$("ecouter").addEventListener("click", () => {
+  if (mode === "strict") return; // aucune aide en mode strict (G5)
+  const q = examen[i];
+  lireAVoixHaute([q.question, ...ordreReponses(q).map((o, k) => `Réponse ${k + 1} : ${o.text}`)].join(". "));
+});
 $("bandeau-demo").hidden = !BANDEAUX[CONTEXTE];
 if (BANDEAUX[CONTEXTE]) $("bandeau-demo").innerHTML = BANDEAUX[CONTEXTE];
 const memo = lire();

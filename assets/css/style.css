@@ -1234,3 +1234,11 @@ a:hover { color: var(--texte); }
 .panneau { display: flex; gap: 14px; align-items: flex-start; padding: 12px 14px; border: 1px solid var(--filet-clair); background: var(--surface); }
 .panneau[hidden] { display: none; }
 .panneau__code { flex: 0 0 auto; min-width: 52px; text-align: center; font-weight: 700; padding: 4px 8px; border: 2px solid var(--texte); border-radius: 6px; }
+.permis-grand-texte .permis-quiz__enonce { font-size: clamp(26px, 4vw, 34px); }
+.permis-grand-texte .permis-option span, .permis-grand-texte .permis-correction, .permis-grand-texte .lecon-regle { font-size: 20px; }
+.permis-lisible .permis-quiz, .permis-lisible .permis-correction, .permis-lisible .lecon-regle { font-family: Verdana, Tahoma, Arial, sans-serif; letter-spacing: 0.03em; word-spacing: 0.12em; line-height: 1.7; }
+.permis-lisible .permis-quiz__enonce { font-family: Verdana, Tahoma, Arial, sans-serif; }
+.permis-ecoute { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.permis-affichage { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.scene-carrefour { margin: 0; max-width: 420px; }
+.scene-carrefour svg { width: 100%; height: auto; display: block; border-radius: 6px; }

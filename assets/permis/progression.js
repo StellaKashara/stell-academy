@@ -1,3 +1,4 @@
+import { appliquerAffichage } from "./commun.js";
 // Tableau de bord « Ma progression » (cahier des charges J1 à J7). Calculé sur l'appareil, rien n'est envoyé.
 import { maitriseNotion, niveau, indicePreparation, tresBonnePreparation, recompenses, planRevision, VERSION_MOTEUR } from "./moteurs/progression.js";
 import { aReviser } from "./moteurs/revision.js";
@@ -132,3 +133,5 @@ tableauDeBord();
 plan();
 document.querySelector("[data-impression-date]").textContent = new Date().toLocaleDateString("fr-BE");
 brancherPDF($("pdf"), "Permis de conduire – Théorie · Ma progression", VERSION_MOTEUR);
+
+appliquerAffichage();

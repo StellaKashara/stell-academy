@@ -27,3 +27,41 @@ export function correction(q, c, reponse) {
   </div>`;
 }
 
+
+// ---------- Accessibilité (cahier des charges C3.2, C3.3, C3.4) ----------
+/** Lecture à voix haute avec la voix de l'appareil (aucun service externe). */
+export function lireAVoixHaute(texte, vitesse = 1) {
+  if (!("speechSynthesis" in window)) return false;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(texte);
+  u.lang = "fr-BE";
+  u.rate = vitesse;
+  window.speechSynthesis.speak(u);
+  return true;
+}
+export const voixDisponible = () => typeof window !== "undefined" && "speechSynthesis" in window;
+
+/** Réglages d'affichage gardés sur l'appareil : texte agrandi, police plus lisible. */
+const CLE_AFFICHAGE = "stell-permis-affichage";
+export function appliquerAffichage() {
+  let r = {};
+  try { r = JSON.parse(localStorage.getItem(CLE_AFFICHAGE) || "{}"); } catch { r = {}; }
+  document.documentElement.classList.toggle("permis-grand-texte", !!r.grand);
+  document.documentElement.classList.toggle("permis-lisible", !!r.lisible);
+  return r;
+}
+export function brancherAffichage(conteneur) {
+  if (!conteneur) return;
+  const r = appliquerAffichage();
+  conteneur.innerHTML = `<label class="case"><input type="checkbox" data-aff="grand"${r.grand ? " checked" : ""}> Texte agrandi</label>
+    <label class="case"><input type="checkbox" data-aff="lisible"${r.lisible ? " checked" : ""}> Lecture facilitée (espacement, police simple)</label>`;
+  conteneur.addEventListener("change", (ev) => {
+    const cle = ev.target.dataset.aff;
+    if (!cle) return;
+    let x = {};
+    try { x = JSON.parse(localStorage.getItem(CLE_AFFICHAGE) || "{}"); } catch { x = {}; }
+    x[cle] = ev.target.checked;
+    try { localStorage.setItem(CLE_AFFICHAGE, JSON.stringify(x)); } catch { /* sans mémoire */ }
+    appliquerAffichage();
+  });
+}
