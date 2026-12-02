@@ -150,10 +150,15 @@ a:hover { color: var(--texte); }
 .visuellement-cache {
   position: absolute !important;
   width: 1px; height: 1px;
+  margin: -1px; padding: 0; border: 0;
   overflow: hidden;
   clip: rect(0 0 0 0);
+  clip-path: inset(50%);
   white-space: nowrap;
 }
+/* une légende masquée se place au coin de son groupe (sinon elle peut élargir la page sur mobile) */
+fieldset:has(> legend.visuellement-cache) { position: relative; }
+legend.visuellement-cache { top: 0; left: 0; }
 
 /* ---------- Mise en page ---------- */
 
@@ -873,6 +878,8 @@ a:hover { color: var(--texte); }
 .segment input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
 .segment span { display: inline-flex; align-items: center; min-height: 48px; padding: 10px 22px; border: 1px solid var(--texte); font-weight: 500; }
 .segment label + label span { border-left: 0; }
+.segment > span { display: flex; flex-wrap: wrap; border: 0; padding: 0; min-height: 0; }
+@media (max-width: 480px) { .segment label span { padding: 10px 14px; } }
 .segment input:checked + span { background: var(--texte); color: var(--fond); }
 .segment input:focus-visible + span { outline: 3px solid var(--lien); outline-offset: 3px; }
 
@@ -1242,3 +1249,8 @@ a:hover { color: var(--texte); }
 .permis-affichage { display: flex; flex-wrap: wrap; gap: 4px 20px; }
 .scene-carrefour { margin: 0; max-width: 420px; }
 .scene-carrefour svg { width: 100%; height: auto; display: block; border-radius: 6px; }
+
+/* Permis : illustrations de situations (carrefours vus du dessus) */
+.permis-scene { max-width: 420px; width: 100%; margin: 0 auto; border-radius: 12px; overflow: hidden; border: 1px solid var(--fond-alt); }
+.permis-scene[hidden] { display: none; }
+.permis-scene__svg { display: block; width: 100%; height: auto; }

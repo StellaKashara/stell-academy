@@ -9,6 +9,7 @@ import { distanceReaction, serie } from "../assets/permis/moteurs/distance.js";
 import { apresErreur, apresReussite, aReviser } from "../assets/permis/moteurs/revision.js";
 import { plusFortsRestes, serieAdaptative, serieSimple } from "../assets/permis/moteurs/adaptatif.js";
 import { maitriseNotion, niveau, indicePreparation, tresBonnePreparation, planRevision, recompenses } from "../assets/permis/moteurs/progression.js";
+import { controleScene, dessinerScene } from "../assets/permis/moteurs/scenes.js";
 
 const lire = (f) => JSON.parse(fs.readFileSync(new URL(`../_source/permis/${f}`, import.meta.url), "utf8"));
 const REF = lire("referentiel.json");
@@ -419,4 +420,31 @@ test("Pages générées : une leçon par chapitre ayant des questions, biblioth�
   const panneaux = fs.readFileSync(new URL("permis/panneaux/index.html", racine), "utf8");
   assert.ok((panneaux.match(/class="panneau"/g) || []).length >= 20);
   assert.equal(/Démonstration|demo/i.test(fs.readFileSync(new URL("permis/lecons/priorites/index.html", racine), "utf8")), false);
+});
+
+// ---------- Illustrations (carrefours) ----------
+const SCENE = { scene: "carrefour", forme: "croix", description: "Carrefour en croix : A au sud, B à l’est.",
+  vehicules: [{ id: "A", genre: "voiture", depuis: "sud", vers: "nord" }, { id: "B", genre: "voiture", depuis: "est", vers: "ouest" }] };
+test("scènes : une scène correcte donne un SVG accessible", () => {
+  assert.deepEqual(controleScene(SCENE), []);
+  const svg = dessinerScene(SCENE);
+  assert.match(svg, /^<svg/);
+  assert.match(svg, /role="img" aria-label="Carrefour en croix/);
+  assert.match(svg, /data-vehicule="A"/);
+});
+test("scènes : refus des descriptions incohérentes", () => {
+  assert.ok(controleScene({ ...SCENE, description: "" }).length);
+  assert.ok(controleScene({ ...SCENE, forme: "T", vehicules: [{ id: "A", genre: "voiture", depuis: "nord" }] }).length, "bras nord absent d'un T");
+  assert.ok(controleScene({ ...SCENE, panneaux: { sud: "Z9" } }).length, "panneau non dessinable");
+  assert.ok(controleScene({ ...SCENE, vehicules: [{ id: "A", genre: "voiture", depuis: "sud", vers: "sud" }] }).length, "demi-tour non dessiné");
+  assert.equal(dessinerScene({ ...SCENE, description: "" }), "");
+});
+test("scènes : une question avec une illustration invalide échoue au contrôle technique", () => {
+  const q = { ...lire("questions/lot01.json").questions[0], illustration: { ...SCENE, forme: "losange" } };
+  assert.ok(controleTechnique(q).some((x) => x.startsWith("illustration")));
+});
+test("scènes : toutes les illustrations publiées sont valides", () => {
+  for (const f of fs.readdirSync(new URL("../_source/permis/questions/", import.meta.url)).filter((x) => x.startsWith("lot"))) {
+    for (const q of lire(`questions/${f}`).questions) if (q.illustration) assert.deepEqual(controleScene(q.illustration), [], q.id);
+  }
 });

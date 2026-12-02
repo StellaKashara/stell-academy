@@ -1,6 +1,7 @@
 // Examens blancs de la rubrique « Permis de conduire – Théorie » (cahier des charges G1 à G6).
 // Score calculé sur l'appareil selon le profil de la région (valeurs de référence à vérifier).
 // Mode strict désactivé tant que le profil officiel n'est pas vérifié. Rien n'est envoyé.
+import { dessinerScene } from "./moteurs/scenes.js";
 import { questionsApplicables, dansPeriode, corriger } from "./moteurs/validation.js";
 import { scoreExamen } from "./moteurs/scoring.js";
 import { composerExamen, bilanReponses, ordreReponses, NB_SERIES_FIXES } from "./moteurs/examens.js";
@@ -95,6 +96,8 @@ function afficher() {
   $("progression").textContent = `Question ${i + 1} / ${examen.length} · ${NOM_MODE[mode]}`;
   $("barre").style.width = `${(100 * i) / examen.length}%`;
   $("question").textContent = q.question;
+  $("illustration").innerHTML = q.illustration ? dessinerScene(q.illustration) : "";
+  $("illustration").hidden = !q.illustration;
   // Réponses mélangées de façon reproductible (même ordre à chaque passage de la même question)
   $("reponse").innerHTML = optionsHTML(q, ordreReponses(q));
   $("retour").innerHTML = "";
@@ -202,7 +205,7 @@ function terminer(raison) {
   const lignesCh = Object.entries(parCh).map(([s, x]) => [esc(CHAPITRES[s]?.titre ?? s), `${x.c} / ${x.n}`]);
   const hist = [...(lire().examens || [])].filter((x) => x.region === instantane.region).slice(-10).reverse()
     .map((x) => [x.date, NOM_MODE[x.mode] ?? "", x.complet ? `${x.score} / ${x.sur}` : "interrompu", x.complet ? (x.reussi ? "Réussi" : "Non réussi") : "—"]);
-  const detail = journal.map((j, k) => `<details class="permis-detail"><summary>${k + 1}. ${{ correcte: "✓", incorrecte: "✗", ignoree: "–" }[j.etat]}${j.q.severity === "aggravated" && j.etat !== "correcte" ? " (grave)" : ""} ${esc(j.q.question)}</summary>${correction(j.q, j.c, j.reponse)}</details>`).join("");
+  const detail = journal.map((j, k) => `<details class="permis-detail"><summary>${k + 1}. ${{ correcte: "✓", incorrecte: "✗", ignoree: "–" }[j.etat]}${j.q.severity === "aggravated" && j.etat !== "correcte" ? " (grave)" : ""} ${esc(j.q.question)}</summary>${j.q.illustration ? `<div class="permis-scene">${dessinerScene(j.q.illustration)}</div>` : ""}${correction(j.q, j.c, j.reponse)}</details>`).join("");
 
   $("res").innerHTML = `${CONTEXTE === "demo" ? '<p class="avertissement">Démonstration : questions fictives, résultat sans valeur.</p>' : CONTEXTE === "relecture" ? '<p class="avertissement">Aperçu privé : questions en attente de validation par une personne agréée.</p>' : ""}
     ${chiffres(cartes)}
