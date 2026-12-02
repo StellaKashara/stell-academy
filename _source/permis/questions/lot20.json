@@ -1,0 +1,1103 @@
+{
+  "_commentaire": "Lot 20 — marques routières, code de la route de 1975 (art. 72 à 77, sans version régionale), 3 régions, jusqu'au 31-05-2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-MARQ-990601",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "ligne-continue-gauche-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, une ligne blanche continue sépare les deux sens de circulation. Pouvez-vous rouler à sa gauche ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, c’est interdit",
+          "isCorrect": true,
+          "explanation": "C’est l’article 72.2."
+        },
+        {
+          "id": "B",
+          "text": "Oui, pour dépasser un cycliste",
+          "isCorrect": false,
+          "explanation": "Non : on ne franchit pas une ligne continue et on ne roule pas à sa gauche."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si personne n’arrive en face",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        }
+      ],
+      "explanation": "On ne franchit pas une ligne continue et on ne circule pas à sa gauche quand elle sépare les deux sens de circulation.",
+      "tip": "Ligne continue : je reste à droite.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 72.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Une ligne continue signifie qu'il est interdit à tout conducteur de la franchir. En outre, il est interdit de circuler à gauche d'une ligne continue, lorsque celle-ci sépare les deux sens de circulation."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990602",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "ligne-discontinue-usages-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, dans quel cas NE pouvez-vous PAS franchir une ligne blanche discontinue ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pour rouler longtemps à gauche de la ligne sans dépasser personne",
+          "isCorrect": true,
+          "explanation": "Exact : on ne la franchit que pour dépasser, tourner à gauche, faire demi-tour ou changer de bande."
+        },
+        {
+          "id": "B",
+          "text": "Pour dépasser",
+          "isCorrect": false,
+          "explanation": "Si : c’est permis (article 72.3)."
+        },
+        {
+          "id": "C",
+          "text": "Pour tourner à gauche",
+          "isCorrect": false,
+          "explanation": "Si : c’est permis (article 72.3)."
+        }
+      ],
+      "explanation": "Une ligne discontinue ne se franchit que pour dépasser, tourner à gauche, faire demi-tour ou changer de bande.",
+      "tip": "Discontinue : dépasser, tourner à gauche, demi-tour, changer de bande.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 72.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Une ligne discontinue signifie qu'il est interdit à tout conducteur de la franchir, sauf pour dépasser, pour tourner à gauche, pour effectuer un demi-tour ou pour changer de bande."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990603",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "lignes-juxtaposees-retour-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, vous avez dépassé en franchissant une ligne discontinue juxtaposée à une ligne continue. Maintenant, la ligne continue est de votre côté. Pouvez-vous la franchir pour reprendre votre place ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui, pour reprendre ma place normale",
+          "isCorrect": true,
+          "explanation": "C’est l’article 72.4."
+        },
+        {
+          "id": "B",
+          "text": "Non, je dois rester à gauche jusqu’à la fin de la ligne continue",
+          "isCorrect": false,
+          "explanation": "Non : on peut les franchir à nouveau pour reprendre sa place."
+        },
+        {
+          "id": "C",
+          "text": "Seulement si je klaxonne",
+          "isCorrect": false,
+          "explanation": "Non : le klaxon n’a rien à voir."
+        }
+      ],
+      "explanation": "Celui qui a franchi des lignes juxtaposées pour dépasser peut les franchir à nouveau pour reprendre sa place normale sur la chaussée.",
+      "tip": "Dépassement commencé : je peux revenir.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 72.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les conducteurs qui ont franchi ces lignes pour effectuer un dépassement peuvent cependant les franchir à nouveau pour reprendre leur place normale sur la chaussée."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990604",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "marques-orange-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, dans une zone de travaux, il y a des lignes orange et d’anciennes lignes blanches au même endroit. Lesquelles suivez-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les lignes orange",
+          "isCorrect": true,
+          "explanation": "Les marques provisoires orange rendent sans effet les lignes blanches (article 73.4)."
+        },
+        {
+          "id": "B",
+          "text": "Les lignes blanches",
+          "isCorrect": false,
+          "explanation": "Non : les marques orange rendent les blanches sans effet."
+        },
+        {
+          "id": "C",
+          "text": "Celles que je préfère",
+          "isCorrect": false,
+          "explanation": "Non : ce sont les lignes orange qui comptent."
+        }
+      ],
+      "explanation": "Pendant des travaux, les lignes ou clous orange remplacent les lignes blanches tracées au même endroit ; ils ont la même signification (continue ou discontinue).",
+      "tip": "Travaux : l’orange l’emporte sur le blanc.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 73.1 et 73.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Des marques provisoires pour canaliser la circulation à l'occasion de travaux sont constituées soit par des lignes continues ou discontinues de couleur orange, soit par des clous de couleur orange. […] Les marques provisoires rendent sans effet les autres marques longitudinales de couleur blanche tracées au même endroit."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990605",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "clous-orange-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, des clous orange sont placés à des distances courtes et régulières les uns des autres. Que signifient-ils ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La même chose qu’une ligne blanche continue",
+          "isCorrect": true,
+          "explanation": "C’est l’article 73.2."
+        },
+        {
+          "id": "B",
+          "text": "La même chose qu’une ligne discontinue",
+          "isCorrect": false,
+          "explanation": "Non : une ligne discontinue de clous est faite de groupes séparés."
+        },
+        {
+          "id": "C",
+          "text": "Rien, ce sont des décorations de chantier",
+          "isCorrect": false,
+          "explanation": "Non : ils forment une ligne continue."
+        }
+      ],
+      "explanation": "Des clous orange réguliers forment une ligne continue ; des groupes de clous séparés forment une ligne discontinue.",
+      "tip": "Clous réguliers = continue.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 73.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Une ligne continue est constituée par des clous de couleur orange placés à des distances courtes et régulières les uns des autres. Cette ligne a la même signification que la ligne continue de couleur blanche"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990606",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "piste-cyclable-marquage-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, comment se reconnaît une piste cyclable marquée au sol ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deux lignes blanches discontinues parallèles, trop proches pour qu’une voiture y circule",
+          "isCorrect": true,
+          "explanation": "C’est l’article 74."
+        },
+        {
+          "id": "B",
+          "text": "Une ligne jaune continue",
+          "isCorrect": false,
+          "explanation": "Non : c’est deux lignes blanches discontinues parallèles."
+        },
+        {
+          "id": "C",
+          "text": "Des lignes obliques blanches",
+          "isCorrect": false,
+          "explanation": "Non : ce sont des zones d’évitement (article 77.4)."
+        }
+      ],
+      "explanation": "Une piste cyclable peut être délimitée par deux lignes blanches discontinues parallèles, trop proches pour la circulation des voitures.",
+      "tip": "Deux pointillés blancs serrés = piste cyclable.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 74",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "La partie de la voie publique délimitée par deux lignes discontinues parallèles de couleur blanche et n'ayant pas une largeur suffisante pour permettre la circulation des véhicules automobiles, constitue une piste cyclable."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990607",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "ligne-jaune-discontinue-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que signifie une ligne jaune discontinue tracée le long du bord du trottoir ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le stationnement est interdit le long de cette ligne",
+          "isCorrect": true,
+          "explanation": "C’est l’article 75.1, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Le stationnement est réservé aux taxis",
+          "isCorrect": false,
+          "explanation": "Non : le texte prévoit l’interdiction de stationner."
+        },
+        {
+          "id": "C",
+          "text": "Arrêt et stationnement autorisés sans limite",
+          "isCorrect": false,
+          "explanation": "Non : le stationnement y est interdit."
+        }
+      ],
+      "explanation": "Une ligne jaune discontinue le long du bord de la chaussée ou du trottoir interdit le stationnement le long de cette ligne.",
+      "tip": "Jaune discontinu = pas de stationnement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 75.1, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Une ligne discontinue de couleur jaune peut être tracée sur le bord réel de la chaussée, la bordure du trottoir ou d'un accotement en saillie. Le stationnement est interdit sur la chaussée le long de cette ligne de couleur jaune."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990608",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "bord-fictif-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, une large ligne blanche continue est tracée sur la chaussée et marque son bord fictif. À quoi sert la partie située au-delà ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À l’arrêt et au stationnement",
+          "isCorrect": true,
+          "explanation": "C’est l’article 75.2."
+        },
+        {
+          "id": "B",
+          "text": "À la circulation des cyclistes",
+          "isCorrect": false,
+          "explanation": "Non : elle est réservée à l’arrêt et au stationnement."
+        },
+        {
+          "id": "C",
+          "text": "Au dépassement par la droite",
+          "isCorrect": false,
+          "explanation": "Non : elle est réservée à l’arrêt et au stationnement."
+        }
+      ],
+      "explanation": "Au-delà d’une large ligne blanche continue qui marque le bord fictif de la chaussée, on trouve une bande réservée à l’arrêt et au stationnement (sauf sur autoroutes et routes pour automobiles).",
+      "tip": "Large ligne continue au bord = bande de stationnement.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 75.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Une large ligne continue de couleur blanche peut être tracée sur la chaussée pour marquer le bord fictif de celle-ci. La partie de la voie publique située au-delà de cette ligne est réservée à l'arrêt et au stationnement, sauf sur les autoroutes et les routes pour automobiles."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990609",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "passage-pietons-marquage-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, comment un passage pour piétons est-il marqué au sol ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Par des bandes blanches parallèles à l’axe de la chaussée",
+          "isCorrect": true,
+          "explanation": "C’est l’article 76.3."
+        },
+        {
+          "id": "B",
+          "text": "Par deux lignes de carrés blancs",
+          "isCorrect": false,
+          "explanation": "Non : ce sont les passages pour cyclistes (article 76.4)."
+        },
+        {
+          "id": "C",
+          "text": "Par une ligne de triangles blancs",
+          "isCorrect": false,
+          "explanation": "Non : c’est la ligne « cédez le passage » (article 76.2)."
+        }
+      ],
+      "explanation": "Les passages pour piétons sont faits de bandes blanches parallèles à l’axe de la chaussée.",
+      "tip": "Bandes blanches = piétons.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 76.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les passages pour piétons sont délimités par des bandes de couleur blanche, parallèles à l'axe de la chaussée."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990610",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "passage-cyclistes-marquage-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, comment un passage pour cyclistes est-il marqué au sol ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Par deux lignes discontinues de carrés ou de parallélogrammes blancs",
+          "isCorrect": true,
+          "explanation": "C’est l’article 76.4."
+        },
+        {
+          "id": "B",
+          "text": "Par des bandes blanches parallèles à l’axe de la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : ce sont les passages pour piétons."
+        },
+        {
+          "id": "C",
+          "text": "Par une ligne jaune",
+          "isCorrect": false,
+          "explanation": "Non : ce sont des carrés ou parallélogrammes blancs."
+        }
+      ],
+      "explanation": "Les passages pour cyclistes et cyclomoteurs à deux roues sont délimités par deux lignes discontinues de carrés ou de parallélogrammes blancs.",
+      "tip": "Carrés blancs = passage vélos.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 76.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les passages que les conducteurs de bicyclettes et de cyclomoteurs à deux roues doivent utiliser pour traverser la chaussée, sont délimités par deux lignes discontinues constituées par des carrés ou des parallélogrammes de couleur blanche."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990611",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "ligne-arret-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, à quoi sert une ligne blanche continue tracée en travers de la chaussée, à un stop ou à un feu ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À indiquer où s’arrêter",
+          "isCorrect": true,
+          "explanation": "C’est la ligne d’arrêt (article 76.1)."
+        },
+        {
+          "id": "B",
+          "text": "À indiquer un passage pour piétons",
+          "isCorrect": false,
+          "explanation": "Non : c’est la ligne d’arrêt."
+        },
+        {
+          "id": "C",
+          "text": "À indiquer la fin d’une zone 30",
+          "isCorrect": false,
+          "explanation": "Non : c’est la ligne d’arrêt."
+        }
+      ],
+      "explanation": "La ligne d’arrêt, blanche et continue, en travers de la chaussée, indique où s’arrêter devant un stop (B5) ou un feu.",
+      "tip": "Ligne en travers = je m’arrête là.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 76.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Une ligne d'arrêt constituée par une ligne blanche continue, tracée perpendiculairement au bord de la chaussée, indique l'endroit où les conducteurs doivent marquer l'arrêt imposé par un signal B 5 ou un signal lumineux de circulation."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990612",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "fleches-selection-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, vous êtes sur une bande marquée d’une flèche « tout droit », mais vous voulez tourner à gauche au carrefour. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Suivre la direction indiquée sur ma bande (tout droit)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 77.1."
+        },
+        {
+          "id": "B",
+          "text": "Tourner à gauche avec le clignotant",
+          "isCorrect": false,
+          "explanation": "Non : au carrefour, on suit la direction indiquée sur sa bande."
+        },
+        {
+          "id": "C",
+          "text": "M’arrêter au carrefour pour changer de bande",
+          "isCorrect": false,
+          "explanation": "Non : on suit la direction de sa bande."
+        }
+      ],
+      "explanation": "Les flèches de sélection indiquent la bande à suivre pour chaque direction ; au carrefour, on doit suivre la (ou une des) direction(s) indiquée(s) sur sa bande.",
+      "tip": "Ma bande, ma direction.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 77.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Des flèches de sélection de couleur blanche peuvent être tracées à l'approche d'un carrefour. Ces flèches marquent la bande de circulation que les conducteurs doivent suivre pour s'engager dans la direction indiquée par les flèches. En outre, au carrefour, les conducteurs doivent suivre la ou une des directions indiquées sur la bande de circulation dans laquelle ils se trouvent."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990613",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "fleches-rabattement-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, que vous annoncent des flèches de rabattement blanches tracées près d’une ligne discontinue ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La réduction du nombre de bandes utilisables dans mon sens",
+          "isCorrect": true,
+          "explanation": "C’est l’article 77.2."
+        },
+        {
+          "id": "B",
+          "text": "Une sortie d’autoroute",
+          "isCorrect": false,
+          "explanation": "Non : elles annoncent la réduction du nombre de bandes."
+        },
+        {
+          "id": "C",
+          "text": "Un rond-point",
+          "isCorrect": false,
+          "explanation": "Non : elles annoncent la réduction du nombre de bandes."
+        }
+      ],
+      "explanation": "Les flèches de rabattement annoncent la réduction du nombre de bandes de circulation dans le sens suivi.",
+      "tip": "Flèche de rabattement = une bande en moins.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 77.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "La ligne discontinue qui annonce l'approche d'une ligne continue peut être complétée par des flèches de rabattement de couleur blanche. Ces flèches annoncent la réduction du nombre de bandes de circulation qui peuvent être utilisées dans le sens suivi."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990614",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "zone-evitement-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, pouvez-vous vous arrêter un instant sur des lignes blanches obliques parallèles (zone d’évitement) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : on ne peut ni y circuler, ni s’y arrêter, ni y stationner",
+          "isCorrect": true,
+          "explanation": "C’est l’article 77.4."
+        },
+        {
+          "id": "B",
+          "text": "Oui, pour moins d’une minute",
+          "isCorrect": false,
+          "explanation": "Non : l’arrêt y est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, avec les feux de détresse",
+          "isCorrect": false,
+          "explanation": "Non : l’arrêt y est interdit."
+        }
+      ],
+      "explanation": "Sur les lignes obliques parallèles (îlots directionnels, zones d’évitement), il est interdit de circuler, de s’arrêter et de stationner.",
+      "tip": "Hachures blanches : on n’y va pas.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 77.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Des îlots directionnels et des zones d'évitement peuvent être marqués sur le sol par des lignes parallèles obliques de couleur blanche. Les conducteurs ne peuvent pas circuler, ni s'arrêter ni stationner sur ces marques."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990615",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "sas-velo-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, au feu rouge, il y a deux lignes d’arrêt avec un vélo dessiné entre elles. Où vous arrêtez-vous en voiture ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Devant la première ligne d’arrêt, avant la zone vélo",
+          "isCorrect": true,
+          "explanation": "C’est l’article 77.6."
+        },
+        {
+          "id": "B",
+          "text": "Dans la zone vélo, si elle est vide",
+          "isCorrect": false,
+          "explanation": "Non : elle est réservée aux cyclistes et cyclomoteurs à deux roues."
+        },
+        {
+          "id": "C",
+          "text": "Devant la seconde ligne d’arrêt",
+          "isCorrect": false,
+          "explanation": "Non : les autres conducteurs s’arrêtent devant la première ligne."
+        }
+      ],
+      "explanation": "La zone avancée pour cyclistes (entre deux lignes d’arrêt, avec un vélo dessiné) est réservée aux cyclistes et cyclomoteurs à deux roues pendant le rouge ; les autres s’arrêtent devant la première ligne.",
+      "tip": "Sas vélo : je m’arrête avant.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 77.6",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "La zone où aboutit une piste cyclable et qui est délimitée par deux lignes d'arrêt et dans laquelle le symbole d'une bicyclette est reproduit en couleur blanche, indique l'endroit où les cyclistes et conducteurs de cyclomoteurs a deux roues peuvent se ranger uniquement pendant la phase rouge des signaux lumineux de circulation. Pendant la phase rouge des signaux lumineux de circulation, les autres conducteurs doivent s'arrêter devant la première ligne d'arrêt."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990616",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "damier-1975",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon les règles actuelles, vous pouvez vous arrêter sur des marques en damier (carrés blancs) tracées au sol.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non. Faux : l’arrêt et le stationnement sont interdits sur les marques en damier (site spécial franchissable, passage à niveau…)."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact. Faux : l’arrêt et le stationnement sont interdits sur les marques en damier (site spécial franchissable, passage à niveau…)."
+        }
+      ],
+      "explanation": "Faux : l’arrêt et le stationnement sont interdits sur les marques en damier (site spécial franchissable, passage à niveau…).",
+      "tip": "Damier : jamais d’arrêt.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 77.8",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Des marques en damier composées de carrés blancs peuvent être apposées sur le sol. Elles délimitent : le site spécial franchissable réservé aux véhicules des services réguliers de transport en commun, l'espace qui relie ces sites entre eux ou indiquent le début ou la fin de ce site, un passage à niveau. L'arrêt et le stationnement sont interdits sur ces marques."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}

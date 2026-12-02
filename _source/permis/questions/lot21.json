@@ -1,0 +1,971 @@
+{
+  "_commentaire": "Lot 21 — marques routières, Code de la voie publique (art. 73 à 77), 3 régions, à partir du 1er juin 2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-MARQ-990801",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-jaune-continue",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie une ligne jaune CONTINUE tracée le long du bord du trottoir ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "L’arrêt et le stationnement sont interdits le long de cette ligne",
+          "isCorrect": true,
+          "explanation": "C’est l’article 73, § 1er, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Seul le stationnement est interdit ; l’arrêt reste permis",
+          "isCorrect": false,
+          "explanation": "Non : c’est le cas de la ligne jaune discontinue ; le long de la ligne continue, l’arrêt est aussi interdit."
+        },
+        {
+          "id": "C",
+          "text": "Le stationnement est réservé aux livraisons",
+          "isCorrect": false,
+          "explanation": "Non : le texte interdit l’arrêt et le stationnement."
+        }
+      ],
+      "explanation": "Ligne jaune (continue ou discontinue) le long du bord : stationnement interdit. Si elle est continue, l’arrêt est aussi interdit.",
+      "tip": "Jaune continu : ni arrêt ni stationnement.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 73, § 1er, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "une ligne continue ou discontinue de couleur jaune tracée sur le bord réel de la chaussée, la bordure du trottoir ou d'un accotement en saillie. Le stationnement sur la chaussée est interdit le long de ces lignes. L'arrêt sur la chaussée est également interdit le long de la ligne continue."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990802",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-jaune-discontinue",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, le long d’une ligne jaune DISCONTINUE, pouvez-vous vous arrêter un instant pour déposer un passager ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui : seul le stationnement y est interdit",
+          "isCorrect": true,
+          "explanation": "C’est l’article 73, § 1er, 2° : l’arrêt n’est interdit que le long de la ligne continue."
+        },
+        {
+          "id": "B",
+          "text": "Non : l’arrêt y est interdit",
+          "isCorrect": false,
+          "explanation": "Non : l’arrêt est interdit le long de la ligne jaune continue, pas de la discontinue."
+        },
+        {
+          "id": "C",
+          "text": "Oui, et je peux aussi y stationner",
+          "isCorrect": false,
+          "explanation": "Non : le stationnement y est interdit."
+        }
+      ],
+      "explanation": "Le long d’une ligne jaune discontinue, le stationnement est interdit mais l’arrêt reste permis.",
+      "tip": "Jaune discontinu : arrêt oui, stationnement non.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 73, § 1er, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le stationnement sur la chaussée est interdit le long de ces lignes. L'arrêt sur la chaussée est également interdit le long de la ligne continue."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990803",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-voie-centrale",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, sur une chaussée à voie centrale, comment s’appellent les parties situées au-delà des lignes discontinues des deux côtés ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Des bandes latérales",
+          "isCorrect": true,
+          "explanation": "C’est l’article 73, § 2, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Des bandes de stationnement",
+          "isCorrect": false,
+          "explanation": "Non : ce sont des bandes latérales."
+        },
+        {
+          "id": "C",
+          "text": "Des pistes cyclables obligatoires",
+          "isCorrect": false,
+          "explanation": "Non : ce sont des bandes latérales."
+        }
+      ],
+      "explanation": "Sur une chaussée à voie centrale, deux lignes discontinues de chaque côté délimitent les bords fictifs ; au-delà se trouvent les bandes latérales.",
+      "tip": "Voie centrale : au bord, bandes latérales.",
+      "difficulty": 4,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 73, § 2, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "deux lignes blanches parallèles discontinues de chaque côté de la chaussée, constituées à chaque fois de deux paires de traits courts, délimitent les bords fictifs de la chaussée à voie centrale. Les parties de la voie publique situées au-delà de ces marquages sont des bandes latérales."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990804",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-catadioptres",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, la nuit, de quelle couleur sont les dispositifs réfléchissants qui balisent le bord DROIT de la route ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rouge ou orange",
+          "isCorrect": true,
+          "explanation": "C’est l’article 73, § 3."
+        },
+        {
+          "id": "B",
+          "text": "Blanc",
+          "isCorrect": false,
+          "explanation": "Non : le blanc indique le bord de gauche."
+        },
+        {
+          "id": "C",
+          "text": "Bleu",
+          "isCorrect": false,
+          "explanation": "Non : rouge ou orange à droite, blanc à gauche."
+        }
+      ],
+      "explanation": "Les dispositifs réfléchissants rouges ou orange indiquent le bord de droite ; les blancs, le bord de gauche.",
+      "tip": "Droite : rouge/orange. Gauche : blanc.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 73, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les dispositifs rétroréfléchissants de couleur rouge ou orange indiquent le bord de droite et les dispositifs rétroréfléchissants de couleur blanche indiquent le bord de gauche."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990805",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-ligne-continue-gauche",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, une ligne blanche continue sépare les deux sens. Pouvez-vous rouler à sa gauche ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est l’article 74, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si personne n’arrive en face",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, sur une courte distance",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        }
+      ],
+      "explanation": "Il est interdit de franchir une ligne continue et de circuler à sa gauche quand elle sépare les deux sens de circulation.",
+      "tip": "Ligne continue : je reste de mon côté.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 74, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "il est interdit de circuler à gauche d'une ligne continue, lorsque celle-ci sépare les deux sens de circulation."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990806",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-bande-bus-autres",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, en voiture (non autorisée sur la bande bus), dans quel cas pouvez-vous circuler sur la bande bus ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pour contourner un obstacle sur la chaussée",
+          "isCorrect": true,
+          "explanation": "C’est l’article 74, § 5, 3°, a)."
+        },
+        {
+          "id": "B",
+          "text": "Pour éviter un embouteillage",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas un des cas prévus."
+        },
+        {
+          "id": "C",
+          "text": "Pour dépasser un autobus à l’arrêt",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas un des cas prévus."
+        }
+      ],
+      "explanation": "Une voiture peut utiliser la bande bus pour contourner un obstacle, pour tourner au prochain carrefour à partir de la ligne discontinue, la traverser dans un carrefour, ou la traverser pour entrer dans une propriété ou une place de stationnement.",
+      "tip": "Bande bus : seulement pour contourner, tourner ou traverser.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 74, § 5, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "les autres véhicules peuvent : a) circuler sur la bande bus pour contourner un obstacle en chaussée ; b) circuler sur la bande bus, à partir de la ligne discontinue visé au paragraphe 5, 1°, pour changer de direction au prochain carrefour ; c) traverser la bande bus dans un carrefour ; d) traverser la bande bus pour accéder à ou quitter une propriété riveraine ou un emplacement de stationnement situé le long de la bande bus."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990807",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-bande-bus-tourner",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, vous voulez tourner à droite au prochain carrefour et une bande bus longe votre bande. Pouvez-vous l’emprunter ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui, à partir de l’endroit où sa ligne devient discontinue",
+          "isCorrect": true,
+          "explanation": "C’est l’article 74, § 5, 3°, b)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, dès le début de la bande bus",
+          "isCorrect": false,
+          "explanation": "Non : seulement à partir de la ligne discontinue."
+        },
+        {
+          "id": "C",
+          "text": "Non, jamais",
+          "isCorrect": false,
+          "explanation": "Non : c’est permis à partir de la ligne discontinue."
+        }
+      ],
+      "explanation": "Pour changer de direction au prochain carrefour, on peut emprunter la bande bus à partir de l’endroit où sa ligne devient discontinue.",
+      "tip": "Bande bus : j’y entre à la ligne discontinue.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 74, § 5, 3°, b)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "circuler sur la bande bus, à partir de la ligne discontinue visé au paragraphe 5, 1°, pour changer de direction au prochain carrefour"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990808",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-piste-cyclable",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que délimitent deux lignes blanches discontinues parallèles ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Une piste cyclable",
+          "isCorrect": true,
+          "explanation": "C’est l’article 75."
+        },
+        {
+          "id": "B",
+          "text": "Une bande bus",
+          "isCorrect": false,
+          "explanation": "Non : la bande bus est délimitée par de larges lignes blanches ou un damier, avec le signal F17."
+        },
+        {
+          "id": "C",
+          "text": "Une zone d’évitement",
+          "isCorrect": false,
+          "explanation": "Non : une zone d’évitement est faite de lignes obliques parallèles."
+        }
+      ],
+      "explanation": "Deux lignes blanches discontinues parallèles délimitent une piste cyclable.",
+      "tip": "Deux pointillés parallèles = piste cyclable.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 75",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "La partie de la voie publique délimitée par deux lignes discontinues parallèles de couleur blanche constitue une piste cyclable."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990809",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-passage-pietons",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, comment est marqué un passage pour piétons ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Par des rectangles blancs parallèles à l’axe de la chaussée",
+          "isCorrect": true,
+          "explanation": "C’est l’article 76, § 3."
+        },
+        {
+          "id": "B",
+          "text": "Par deux lignes de petits carrés blancs",
+          "isCorrect": false,
+          "explanation": "Non : c’est un passage pour cyclistes sans priorité."
+        },
+        {
+          "id": "C",
+          "text": "Par une ligne en zigzag",
+          "isCorrect": false,
+          "explanation": "Non : le zigzag indique un endroit réservé à l’arrêt (bus)."
+        }
+      ],
+      "explanation": "Le passage pour piétons est marqué par des rectangles blancs parallèles à l’axe de la chaussée.",
+      "tip": "Rectangles blancs = piétons.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 76, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "un marquage constitué par des rectangles de couleur blanche, parallèles à l'axe de la chaussée, indique un passage pour piétons."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990810",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-passage-cyclistes-priorite",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifient deux lignes discontinues parallèles (sans petits carrés) qui traversent la chaussée ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un passage pour cyclistes et cyclomoteurs à deux roues AVEC priorité",
+          "isCorrect": true,
+          "explanation": "C’est l’article 76, § 4."
+        },
+        {
+          "id": "B",
+          "text": "Un passage pour cyclistes SANS priorité",
+          "isCorrect": false,
+          "explanation": "Non : le passage sans priorité est fait de petits carrés blancs."
+        },
+        {
+          "id": "C",
+          "text": "Un passage pour piétons",
+          "isCorrect": false,
+          "explanation": "Non : il est fait de rectangles blancs."
+        }
+      ],
+      "explanation": "Deux lignes discontinues parallèles : passage pour cyclistes avec priorité. Deux lignes de petits carrés blancs : passage sans priorité.",
+      "tip": "Carrés = sans priorité ; traits = avec priorité.",
+      "difficulty": 4,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 76, § 4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "deux lignes discontinues parallèles indiquent un passage pour cyclistes et conducteurs de cyclomoteurs à deux roues avec priorité."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990811",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-zigzag",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie une ligne blanche en zigzag accompagnée du mot « BUS » ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un arrêt réservé aux bus des services réguliers ; le stationnement y est interdit",
+          "isCorrect": true,
+          "explanation": "C’est l’article 77, § 9."
+        },
+        {
+          "id": "B",
+          "text": "Une place de stationnement pour autocars",
+          "isCorrect": false,
+          "explanation": "Non : le stationnement y est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Une bande bus",
+          "isCorrect": false,
+          "explanation": "Non : c’est un endroit réservé à l’arrêt des bus."
+        }
+      ],
+      "explanation": "Une ligne blanche en zigzag indique un endroit réservé à l’arrêt (avec « BUS » : arrêt de bus) ; le stationnement y est interdit.",
+      "tip": "Zigzag BUS : je ne m’y gare pas.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 77, § 9",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "une ligne blanche continue en zigzag indique l'endroit réservé pour l'arrêt. Le stationnement y est interdit ; le mot \" BUS \" qui peut compléter les marques en zig-zag indique qu'il s'agit d'un arrêt pour les véhicules des services réguliers de transport en commun."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990812",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-places-t-chaussee",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, des places de stationnement sont délimitées sur la chaussée par des marques en « T ». Font-elles partie de la chaussée ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui",
+          "isCorrect": true,
+          "explanation": "C’est l’article 77, § 5."
+        },
+        {
+          "id": "B",
+          "text": "Non, jamais",
+          "isCorrect": false,
+          "explanation": "Non : celles délimitées dans une bande de stationnement n’en font pas partie, mais celles en T sur la chaussée oui."
+        },
+        {
+          "id": "C",
+          "text": "Seulement la nuit",
+          "isCorrect": false,
+          "explanation": "Non : cela ne dépend pas de l’heure."
+        }
+      ],
+      "explanation": "Les places délimitées sur la chaussée (marques en T, en coin, ou revêtement de couleur avec un P) font partie de la chaussée ; celles délimitées dans une bande de stationnement n’en font pas partie.",
+      "tip": "Marques en T = sur la chaussée.",
+      "difficulty": 4,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 77, § 5",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les places de stationnement délimitées sur la chaussée par des marques en T, des marques en coin ou un revêtement de couleur différente sur lequel est indiquée la lettre P, font partie de la chaussée."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990813",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-sas-velo",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, au feu rouge, pouvez-vous placer votre voiture dans la zone marquée d’un vélo entre deux lignes d’arrêt ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : seuls les cyclistes et cyclomoteurs à deux roues peuvent s’y placer pendant le rouge",
+          "isCorrect": true,
+          "explanation": "C’est l’article 77, § 6."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si elle est vide",
+          "isCorrect": false,
+          "explanation": "Non : elle est réservée aux cyclistes et cyclomoteurs à deux roues."
+        },
+        {
+          "id": "C",
+          "text": "Oui, pour tourner à gauche",
+          "isCorrect": false,
+          "explanation": "Non : elle est réservée aux cyclistes et cyclomoteurs à deux roues."
+        }
+      ],
+      "explanation": "La zone avancée (vélo dessiné entre deux lignes d’arrêt) est réservée aux cyclistes et cyclomoteurs à deux roues pendant le rouge.",
+      "tip": "Sas vélo : pas pour les voitures.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 77, § 6",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "la zone délimitée par deux lignes d'arrêt et dans laquelle le symbole d'une bicyclette est reproduit en blanc, indique l'endroit où seuls les cyclistes et les conducteurs de cyclomoteurs à deux roues peuvent se placer pendant la phase rouge des signaux lumineux de circulation."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-990814",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "cvp-travaux-jaune",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, pendant des travaux, de quelle couleur sont les marques temporaires qui remplacent les lignes blanches ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jaune",
+          "isCorrect": true,
+          "explanation": "C’est l’article 77, § 10 (dans le code actuel de 1975, elles sont orange)."
+        },
+        {
+          "id": "B",
+          "text": "Orange",
+          "isCorrect": false,
+          "explanation": "Non : le Code de la voie publique prévoit des marques temporaires jaunes (l’orange, c’est le code actuel de 1975)."
+        },
+        {
+          "id": "C",
+          "text": "Rouge",
+          "isCorrect": false,
+          "explanation": "Non : elles sont jaunes."
+        }
+      ],
+      "explanation": "À partir de juin 2027, les marques temporaires de chantier sont jaunes et rendent sans effet les lignes blanches au même endroit.",
+      "tip": "Chantier (dès juin 2027) : le jaune l’emporte.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 77, § 10",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "A l'occasion de travaux des marques routières temporaires de couleur jaune peuvent remplacer des marques routières blanches; elles rendent sans effet les autres marques routières de couleur blanche tracées au même endroit."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
