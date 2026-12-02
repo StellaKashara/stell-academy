@@ -40,6 +40,11 @@ export function toutEffacer() {
 }
 
 export function aujourdhui() {
+  // Aperçu privé uniquement : ?date=AAAA-MM-JJ permet de tester les règles qui entrent en vigueur plus tard.
+  try {
+    const p = new URLSearchParams(window.location.search).get("date");
+    if (p && /^\d{4}-\d{2}-\d{2}$/.test(p) && donnees()?.apercu) return p;
+  } catch { /* ignoré */ }
   const d = new Date();
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 }
@@ -48,4 +53,31 @@ export function aujourdhui() {
 export function donnees() {
   const el = document.getElementById("permis-donnees");
   return el ? JSON.parse(el.textContent) : null;
+}
+
+/**
+ * Contexte des questions :
+ * - "publie" : questions validées (site public) ;
+ * - "relecture" : aperçu privé, questions relues par Stell’ A-cademy, en attente de la personne agréée ;
+ * - "demo" : aperçu privé, questions fictives.
+ */
+export function contexte(D) {
+  if (D.questions.length) return "publie";
+  if (D.relecture?.length) return "relecture";
+  if (D.demo.length) return "demo";
+  return "vide";
+}
+
+export const BANDEAUX = {
+  relecture: "<strong>Aperçu privé — en attente de validation.</strong> Ces questions sont rédigées à partir des textes officiels et relues par Stell’\u00a0A-cademy, mais pas encore validées par une personne agréée. Elles ne sont pas publiées sur le site.",
+  demo: "<strong>Aperçu privé — démonstration.</strong> Questions fictives, sans aucune règle de circulation : elles servent uniquement à tester le fonctionnement et ne seront jamais publiées.",
+};
+
+/** Banque de questions pour une région, selon le contexte. */
+export function banque(D, region, jour, { questionsApplicables, dansPeriode }) {
+  const c = contexte(D);
+  if (c === "publie") return questionsApplicables(D.questions, { aujourdhui: jour, region });
+  if (c === "relecture") return dansPeriode(D.relecture, { aujourdhui: jour, region });
+  if (c === "demo") return D.demo.filter((q) => q.regions.includes(region));
+  return [];
 }

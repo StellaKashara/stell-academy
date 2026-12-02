@@ -1,14 +1,16 @@
 // Tableau de bord « Ma progression » (cahier des charges J1 à J7). Calculé sur l'appareil, rien n'est envoyé.
 import { maitriseNotion, niveau, indicePreparation, tresBonnePreparation, recompenses, planRevision, VERSION_MOTEUR } from "./moteurs/progression.js";
 import { aReviser } from "./moteurs/revision.js";
-import { questionsApplicables } from "./moteurs/validation.js";
-import { lire, aujourdhui, donnees } from "./stockage.js";
+import { questionsApplicables, dansPeriode } from "./moteurs/validation.js";
+import { lire, aujourdhui, donnees, contexte, banque as banqueDe, BANDEAUX } from "./stockage.js";
 import { esc, chiffre, chiffres, tableau, messages, brancherPDF } from "../outils/commun/ui.js";
 
 const D = donnees();
 const $ = (id) => document.getElementById(id);
-const DEMO = D.questions.length === 0 && D.demo.length > 0;
-$("bandeau-demo").hidden = !DEMO;
+const CONTEXTE = contexte(D);
+const DEMO = CONTEXTE !== "publie";
+$("bandeau-demo").hidden = !BANDEAUX[CONTEXTE];
+if (BANDEAUX[CONTEXTE]) $("bandeau-demo").innerHTML = BANDEAUX[CONTEXTE];
 const pct = (x) => (x === null || x === undefined ? "données insuffisantes" : `${Math.round(x)} %`);
 const moyenne = (t) => (t.length ? t.reduce((a, b) => a + b, 0) / t.length : null);
 const ajouter = (iso, n) => { const d = new Date(`${iso}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
@@ -17,7 +19,7 @@ function tableauDeBord() {
   const m = lire();
   const auj = aujourdhui();
   const region = m.region;
-  const banque = DEMO ? D.demo.filter((q) => !region || q.regions.includes(region)) : questionsApplicables(D.questions, { aujourdhui: auj, region: region || "BRU" });
+  const banque = banqueDe(D, region || "BRU", auj, { questionsApplicables, dansPeriode });
   const rep = m.reponses.filter((r) => (DEMO ? r.demo : !r.demo));
   if (!rep.length) {
     $("res").innerHTML = `<p>Tu n’as encore répondu à aucune question. <a href="../entrainement/">Commence un entraînement</a> : ton tableau de bord se remplira au fil de tes réponses.</p>`;

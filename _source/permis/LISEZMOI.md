@@ -30,3 +30,9 @@ Comptes et synchronisation, administration en ligne, assistant IA, rappels par e
 - Bruxelles : arrêté du Gouvernement de la Région de Bruxelles-Capitale du 29 août 2024 (Code bruxellois de la voie publique), n° 2024009236 (art. 26 : 1er juin 2027).
 - Flandre : arrêté du Gouvernement flamand du 19 juillet 2024 établissant le code de la route flamand, n° 2024008489 (art. 62 : 1er juin 2027, modifié par l’AGF du 26 juin 2026, n° 2026005267). Attention : en Flandre, zones de rencontre à l’allure du pas (20 km/h en Wallonie et à Bruxelles).
 - Les brouillons et les dossiers de relecture restent hors du dépôt ; une question n’entre dans `questions/` qu’une fois validée.
+
+## Aperçu privé des questions en relecture
+Les questions relues par la fondatrice mais pas encore validées par une personne agréée ont le statut `review` et restent hors du dépôt. Elles n’apparaissent que dans l’aperçu privé :
+`PERMIS_RELECTURE=<dossier> python3 _source/construire.py --apercu <sortie>`.
+Dans l’aperçu, `?date=AAAA-MM-JJ` permet de tester les règles qui entrent en vigueur plus tard (par exemple `?date=2027-06-01`).
+Gravité « grave » proposée pour les questions sur les limites de vitesse (dépassement de la vitesse maximale), « ordinaire » pour les autres : à confirmer par la personne agréée.

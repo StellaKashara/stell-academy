@@ -383,3 +383,15 @@ test("Brouillons : chaque fichier de questions est techniquement correct et rien
     }
   }
 });
+
+test("Période : règles actuelles jusqu'au 31 mai 2027, nouvelles règles à partir du 1er juin 2027", async () => {
+  const { dansPeriode } = await import("../assets/permis/moteurs/validation.js");
+  const ancien = qValide(1, { effectiveFrom: null, effectiveUntil: "2027-06-01" });
+  const nouveau = qValide(2, { effectiveFrom: "2027-06-01" });
+  const ids = (jour) => dansPeriode([ancien, nouveau], { aujourdhui: jour, region: "BRU" }).map((q) => q.id);
+  assert.deepEqual(ids("2026-12-02"), [ancien.id]);
+  assert.deepEqual(ids("2027-05-31"), [ancien.id]);
+  assert.deepEqual(ids("2027-06-01"), [nouveau.id]);
+  // Une question en relecture n'est jamais publiable, même dans sa période
+  assert.equal(publiable(qValide(3, { status: "review" })).ok, false);
+});

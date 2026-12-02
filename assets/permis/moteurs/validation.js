@@ -82,18 +82,24 @@ export function publiable(q) {
 }
 
 /**
- * Questions utilisables aujourd'hui pour une région / catégorie / langue (P10 : non validées,
- * obsolètes et autres régions exclues ; M7 : jamais de mélange règles actuelles / futures).
+ * Filtre région / catégorie / langue / période (M7 : jamais de mélange règles actuelles / futures).
+ * effectiveFrom null = pas de date de début ; effectiveUntil exclusif.
+ */
+export function dansPeriode(questions, { aujourdhui, region, categorie = "B", langue = "fr-BE" }) {
+  return questions.filter((q) => q.regions.includes(region)
+    && q.licenseCategory === categorie
+    && q.language === langue
+    && (q.effectiveFrom === null || q.effectiveFrom <= aujourdhui)
+    && (q.effectiveUntil === null || aujourdhui < q.effectiveUntil));
+}
+
+/**
+ * Questions utilisables aujourd'hui sur le site (P10 : non validées, obsolètes et autres régions exclues).
  * @param {object[]} questions
  * @param {{ aujourdhui:string, region:string, categorie?:string, langue?:string }} f
  */
-export function questionsApplicables(questions, { aujourdhui, region, categorie = "B", langue = "fr-BE" }) {
-  return questions.filter((q) => publiable(q).ok
-    && q.regions.includes(region)
-    && q.licenseCategory === categorie
-    && q.language === langue
-    && q.effectiveFrom <= aujourdhui
-    && (q.effectiveUntil === null || aujourdhui < q.effectiveUntil));
+export function questionsApplicables(questions, f) {
+  return dansPeriode(questions.filter((q) => publiable(q).ok), f);
 }
 
 /** Correction d'une réponse (E6). reponse : id ou tableau d'ids ; null = question ignorée. */

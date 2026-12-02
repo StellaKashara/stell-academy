@@ -1,12 +1,12 @@
 // Entraînement de la rubrique « Permis de conduire – Théorie » (cahier des charges F1 à F7, E6).
 // Les questions viennent de la page (seulement les questions validées ; questions fictives en aperçu privé).
 // La progression est gardée sur l'appareil (stockage.js) ; rien n'est envoyé.
-import { questionsApplicables, corriger } from "./moteurs/validation.js";
+import { questionsApplicables, dansPeriode, corriger } from "./moteurs/validation.js";
 import { statsSeance } from "./moteurs/scoring.js";
 import { serieSimple, serieAdaptative } from "./moteurs/adaptatif.js";
 import { apresErreur, apresReussite, aReviser } from "./moteurs/revision.js";
 import { maitriseNotion } from "./moteurs/progression.js";
-import { lire, modifier, aujourdhui, donnees } from "./stockage.js";
+import { lire, modifier, aujourdhui, donnees, contexte, banque as banqueDe, BANDEAUX } from "./stockage.js";
 import { correction, optionsHTML } from "./commun.js";
 import { esc, chiffre, chiffres, tableau, messages, brancherPDF } from "../outils/commun/ui.js";
 
@@ -14,7 +14,8 @@ const VERSION = "permis-entrainement 1.0.0";
 const D = donnees();
 const $ = (id) => document.getElementById(id);
 const form = $("reglages");
-const DEMO = D.questions.length === 0 && D.demo.length > 0;
+const CONTEXTE = contexte(D);
+const DEMO = CONTEXTE !== "publie"; // réponses d’aperçu gardées à part de la vraie progression
 const CHAPITRES = Object.fromEntries(D.chapitres.map((c) => [c.slug, c]));
 const pct = (x) => (x === null ? "données insuffisantes" : `${Math.round(x)} %`);
 
@@ -23,12 +24,12 @@ let debutQuestion = 0, tempsActif = 0, enPause = false, chronoId = null, debutSe
 
 /** Questions utilisables pour la région choisie. */
 function banque(region) {
-  if (!DEMO) return questionsApplicables(D.questions, { aujourdhui: aujourdhui(), region });
-  return D.demo.filter((q) => q.regions.includes(region)); // aperçu privé : contenu fictif
+  return banqueDe(D, region, aujourdhui(), { questionsApplicables, dansPeriode });
 }
 
 // ---------- Réglages ----------
-$("bandeau-demo").hidden = !DEMO;
+$("bandeau-demo").hidden = !BANDEAUX[CONTEXTE];
+if (BANDEAUX[CONTEXTE]) $("bandeau-demo").innerHTML = BANDEAUX[CONTEXTE];
 const memo = lire();
 $("regions").innerHTML = D.regions.map((r) => `<label><input type="radio" name="region" value="${r.code}"${r.code === memo.region ? " checked" : ""}><span>${esc(r.nom)}</span></label>`).join("");
 $("chapitre").innerHTML = D.chapitres.map((c) => `<option value="${c.slug}">${c.numero}. ${esc(c.titre)}</option>`).join("");
@@ -237,7 +238,7 @@ function terminer() {
   if (faibles.length) conseils.push(`À retravailler en priorité : ${faibles.join(", ")}.`);
   if (!compte.incorrecte && !compte.ignoree && journal.length) conseils.push("Sans faute : continue avec une série plus longue ou un autre chapitre.");
   const detail = journal.map((j, k) => `<details class="permis-detail"><summary>${k + 1}. ${{ correcte: "✓", incorrecte: "✗", ignoree: "–" }[j.c.etat]} ${esc(j.q.question)}</summary>${correction(j.q, j.c, j.reponse)}</details>`).join("");
-  $("res").innerHTML = `${DEMO ? '<p class="avertissement">Démonstration : questions fictives, résultats sans valeur.</p>' : ""}
+  $("res").innerHTML = `${CONTEXTE === "demo" ? '<p class="avertissement">Démonstration : questions fictives, résultats sans valeur.</p>' : CONTEXTE === "relecture" ? '<p class="avertissement">Aperçu privé : questions en attente de validation par une personne agréée.</p>' : ""}
     ${chiffres([
       chiffre("Réussite", pct(s.reussite), `${compte.correcte} bonne${compte.correcte > 1 ? "s" : ""} réponse${compte.correcte > 1 ? "s" : ""} sur ${s.N}`, "chiffre--principal"),
       chiffre("Erreurs", String(compte.incorrecte), pct(s.erreur)),

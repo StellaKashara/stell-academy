@@ -1,11 +1,11 @@
 // Examens blancs de la rubrique « Permis de conduire – Théorie » (cahier des charges G1 à G6).
 // Score calculé sur l'appareil selon le profil de la région (valeurs de référence à vérifier).
 // Mode strict désactivé tant que le profil officiel n'est pas vérifié. Rien n'est envoyé.
-import { questionsApplicables, corriger } from "./moteurs/validation.js";
+import { questionsApplicables, dansPeriode, corriger } from "./moteurs/validation.js";
 import { scoreExamen } from "./moteurs/scoring.js";
 import { composerExamen, bilanReponses, NB_SERIES_FIXES } from "./moteurs/examens.js";
 import { apresErreur, apresReussite } from "./moteurs/revision.js";
-import { lire, modifier, aujourdhui, donnees } from "./stockage.js";
+import { lire, modifier, aujourdhui, donnees, contexte, banque as banqueDe, BANDEAUX } from "./stockage.js";
 import { correction, optionsHTML } from "./commun.js";
 import { esc, chiffre, chiffres, tableau, messages, brancherPDF } from "../outils/commun/ui.js";
 
@@ -13,19 +13,19 @@ const VERSION = "permis-examens-ui 1.0.0";
 const D = donnees();
 const $ = (id) => document.getElementById(id);
 const form = $("reglages");
-const DEMO = D.questions.length === 0 && D.demo.length > 0;
+const CONTEXTE = contexte(D);
+const DEMO = CONTEXTE !== "publie";
 const CHAPITRES = Object.fromEntries(D.chapitres.map((c) => [c.slug, c]));
 const NOM_MODE = { accompagne: "Accompagné", progressif: "Progressif", strict: "Strict" };
 
 let examen = null, i = 0, journal = [], valide = false, fin = 0, chronoId = null, debut = 0, instantane = null, mode = "accompagne", profil = null;
 
-const banque = (region) => (DEMO
-  ? D.demo.filter((q) => q.regions.includes(region)) // aperçu privé : questions fictives
-  : questionsApplicables(D.questions, { aujourdhui: aujourdhui(), region }));
+const banque = (region) => banqueDe(D, region, aujourdhui(), { questionsApplicables, dansPeriode });
 const profilDe = (region) => D.profils.find((p) => p.region === region && p.categorie === "B");
 
 // ---------- Réglages ----------
-$("bandeau-demo").hidden = !DEMO;
+$("bandeau-demo").hidden = !BANDEAUX[CONTEXTE];
+if (BANDEAUX[CONTEXTE]) $("bandeau-demo").innerHTML = BANDEAUX[CONTEXTE];
 const memo = lire();
 $("regions").innerHTML = D.regions.map((r) => `<label><input type="radio" name="region" value="${r.code}"${r.code === memo.region ? " checked" : ""}><span>${esc(r.nom)}</span></label>`).join("");
 $("serie").innerHTML += Array.from({ length: NB_SERIES_FIXES }, (_, k) => `<option value="${k + 1}">Série fixe n° ${k + 1}</option>`).join("");
@@ -197,7 +197,7 @@ function terminer(raison) {
     .map((x) => [x.date, NOM_MODE[x.mode] ?? "", x.complet ? `${x.score} / ${x.sur}` : "interrompu", x.complet ? (x.reussi ? "Réussi" : "Non réussi") : "—"]);
   const detail = journal.map((j, k) => `<details class="permis-detail"><summary>${k + 1}. ${{ correcte: "✓", incorrecte: "✗", ignoree: "–" }[j.etat]}${j.q.severity === "aggravated" && j.etat !== "correcte" ? " (grave)" : ""} ${esc(j.q.question)}</summary>${correction(j.q, j.c, j.reponse)}</details>`).join("");
 
-  $("res").innerHTML = `${DEMO ? '<p class="avertissement">Démonstration : questions fictives, résultat sans valeur.</p>' : ""}
+  $("res").innerHTML = `${CONTEXTE === "demo" ? '<p class="avertissement">Démonstration : questions fictives, résultat sans valeur.</p>' : CONTEXTE === "relecture" ? '<p class="avertissement">Aperçu privé : questions en attente de validation par une personne agréée.</p>' : ""}
     ${chiffres(cartes)}
     ${complet && o.score >= 0 ? `<p class="note">Le score tient compte des pénalités : ${o.pourcentageScore} % des points, mais ${o.pourcentageBonnes} % de bonnes réponses. Les deux chiffres sont différents, c’est normal.</p>` : ""}
     ${messages(avert, "alerte")}

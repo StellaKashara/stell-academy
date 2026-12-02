@@ -451,6 +451,19 @@ def permis_questions():
     return publiables, demo
 
 
+def permis_relecture():
+    """Aperçu privé uniquement : questions relues, en attente de validation par une personne agréée.
+    Elles restent HORS du dépôt public : dossier indiqué par la variable d'environnement PERMIS_RELECTURE."""
+    import os
+    dossier = os.environ.get("PERMIS_RELECTURE")
+    if not MODE_APERCU or not dossier:
+        return []
+    qs = []
+    for f in sorted(pathlib.Path(dossier).glob("*.json")):
+        qs += [q for q in json.loads(f.read_text(encoding="utf-8"))["questions"] if q.get("status") == "review"]
+    return qs
+
+
 def permis_donnees(_m):
     ref = permis_referentiel()
     profils = json.loads((PERMIS / "profils-examen.json").read_text(encoding="utf-8"))["profils"]
@@ -461,7 +474,9 @@ def permis_donnees(_m):
         "chapitres": [{k: c[k] for k in ("numero", "slug", "titre", "contenu")} for c in ref["chapitres"]],
         "profils": profils,
         "questions": publiables,
+        "relecture": permis_relecture(),
         "demo": demo,
+        "apercu": MODE_APERCU,
     }
     texte = json.dumps(donnees, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return f'<script type="application/json" id="permis-donnees">{texte}</script>'

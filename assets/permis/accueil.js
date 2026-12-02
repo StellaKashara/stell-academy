@@ -18,13 +18,17 @@ function afficherRegion() {
 
 function afficherEtat() {
   const n = D.questions.length;
-  const demo = D.demo.length;
+  const relecture = D.relecture?.length || 0;
+  const demo = relecture ? 0 : D.demo.length;
   $("permis-compte").innerHTML = n
     ? `<strong>${n} question${n > 1 ? "s" : ""} validée${n > 1 ? "s" : ""}</strong> disponible${n > 1 ? "s" : ""}.`
     : "<strong>Les premières questions validées arrivent bientôt.</strong>";
-  if (n || demo) {
-    $("permis-cta").innerHTML = `<a class="bouton bouton--nude" href="entrainement/">${n ? "Commencer un entraînement gratuit" : "Essayer l’entraînement (démonstration)"}</a>
+  if (n || relecture || demo) {
+    $("permis-cta").innerHTML = `<a class="bouton bouton--nude" href="entrainement/">${n || relecture ? "Commencer un entraînement gratuit" : "Essayer l’entraînement (démonstration)"}</a>
       <a class="bouton bouton--trait" href="examens/">Examens blancs</a>`;
+  }
+  if (!n && relecture) {
+    $("permis-compte").innerHTML += `<br><span class="badge-test badge-test--revue">Aperçu privé</span> ${relecture} questions rédigées à partir des textes officiels, relues par Stell’\u00a0A-cademy et en attente de validation par une personne agréée. Elles ne sont pas publiées.`;
   }
   if (!n && demo) {
     $("permis-compte").innerHTML += `<br><span class="badge-test badge-test--revue">Aperçu privé</span> ${demo} questions de démonstration au contenu fictif permettent de tester l’entraînement. Elles ne seront jamais publiées.`;
