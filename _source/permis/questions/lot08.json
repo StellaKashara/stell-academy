@@ -1,0 +1,1609 @@
+{
+  "_commentaire": "Lot 08 — code de la route de 1975 (3 régions, jusqu'au 31 mai 2027). Validées par la fondatrice le 02-12-2026 (préproduction, version de test) ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-POSIT-800001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "pn-barrieres",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "À un passage à niveau, les feux rouges clignotent mais les barrières sont encore levées. Pouvez-vous passer ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "Il est interdit de s’engager lorsque les feux rouges clignotants sont allumés (art. 20.3, 2°)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, tant que les barrières sont levées",
+          "isCorrect": false,
+          "explanation": "Non : les feux rouges clignotants suffisent à interdire le passage."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si je passe vite",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        }
+      ],
+      "explanation": "Il est interdit de s’engager sur un passage à niveau quand les barrières bougent ou sont fermées, quand les feux rouges clignotent ou quand le signal sonore fonctionne.",
+      "tip": "Feux rouges, sonnerie ou barrières qui bougent → je m’arrête.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 20.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit de s'engager sur un passage à niveau : 1° lorsque les barrières sont en mouvement ou fermées ; 2° lorsque les feux rouges clignotants sont allumés ; 3° lorsque le signal sonore fonctionne."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-POSIT-800002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "pn-encombrement",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "La circulation est bloquée juste après un passage à niveau. Pouvez-vous vous y engager ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, si je risque d’être immobilisé sur le passage",
+          "isCorrect": true,
+          "explanation": "C’est l’article 20.4."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si aucun train n’est en vue",
+          "isCorrect": false,
+          "explanation": "Non : on ne s’engage pas si l’on risque d’y rester immobilisé."
+        },
+        {
+          "id": "C",
+          "text": "Oui, avec les feux de détresse",
+          "isCorrect": false,
+          "explanation": "Non : on ne s’engage pas si l’on risque d’y rester immobilisé."
+        }
+      ],
+      "explanation": "Le conducteur ne peut pas s’engager sur un passage à niveau si l’encombrement est tel qu’il y serait vraisemblablement immobilisé.",
+      "tip": "Je ne m’arrête jamais sur les rails.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 20.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur ne peut s'engager sur un passage à niveau si l'encombrement de la circulation est tel qu'il serait vraisemblablement immobilisé sur ce passage."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-POSIT-800003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "pn-sans-barrieres",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Devant un passage à niveau sans barrières ni feux, que devez-vous faire avant de vous engager ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "M’assurer qu’aucun train ou tram n’approche",
+          "isCorrect": true,
+          "explanation": "C’est l’article 20.2."
+        },
+        {
+          "id": "B",
+          "text": "Rien de particulier",
+          "isCorrect": false,
+          "explanation": "Non : il faut s’assurer qu’aucun véhicule sur rails n’approche."
+        },
+        {
+          "id": "C",
+          "text": "Klaxonner et passer",
+          "isCorrect": false,
+          "explanation": "Non : il faut s’assurer qu’aucun véhicule sur rails n’approche."
+        }
+      ],
+      "explanation": "En approchant d’un passage à niveau, on redouble de prudence ; s’il n’a ni barrières ni feux (ou s’ils ne fonctionnent pas), on ne s’y engage qu’après s’être assuré qu’aucun véhicule sur rails n’approche.",
+      "tip": "Pas de barrière, pas de feu → je regarde des deux côtés.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 20.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "lorsque le passage à niveau n'est muni ni de barrières ni de signaux lumineux de circulation ou lorsque ces signaux ne fonctionnent pas, l'usager ne peut s'y engager qu'après s'être assuré qu'aucun véhicule sur rails n'approche."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-800004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "autoroute-vitesse-minimale",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Sauf signal C43, quelle est la vitesse minimale sur autoroute ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "70 km/h",
+          "isCorrect": true,
+          "explanation": "C’est l’article 21.2."
+        },
+        {
+          "id": "B",
+          "text": "50 km/h",
+          "isCorrect": false,
+          "explanation": "Non : le règlement prévoit 70 km/h."
+        },
+        {
+          "id": "C",
+          "text": "90 km/h",
+          "isCorrect": false,
+          "explanation": "Non : le règlement prévoit 70 km/h."
+        }
+      ],
+      "explanation": "Sauf limitation inférieure imposée par un signal C43, on ne peut pas rouler à moins de 70 km/h sur autoroute ; la vitesse doit toutefois rester adaptée aux circonstances.",
+      "tip": "Autoroute : au moins 70.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 21.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Sauf limitation inférieure imposée par le signal C 43, aucun conducteur ne peut circuler sur autoroute à une vitesse inférieure à 70 km à l'heure."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-800005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "autoroute-arret",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Sur autoroute, où peut-on s’arrêter (hors panne ou accident) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uniquement sur les aires de stationnement indiquées par le signal E9a",
+          "isCorrect": true,
+          "explanation": "C’est l’article 21.4, 4°."
+        },
+        {
+          "id": "B",
+          "text": "Sur la bande d’arrêt d’urgence, pour téléphoner",
+          "isCorrect": false,
+          "explanation": "Non : l’arrêt n’est permis que sur les aires indiquées par le signal E9a."
+        },
+        {
+          "id": "C",
+          "text": "Sur la bande de droite, avec les feux de détresse",
+          "isCorrect": false,
+          "explanation": "Non : l’arrêt y est interdit."
+        }
+      ],
+      "explanation": "Sur autoroute, l’arrêt et le stationnement sont interdits, sauf sur les aires de stationnement indiquées par le signal E9a.",
+      "tip": "Autoroute : on ne s’arrête que sur une aire.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 21.4, 4°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit sur les autoroutes : […] 4° de mettre un véhicule à l'arrêt ou en stationnement, sauf sur les aires de stationnement indiquées par le signal E 9a."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-800006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "autoroute-interdits-acces",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Qui n’a pas le droit d’accéder à l’autoroute ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les conducteurs de cyclomoteurs",
+          "isCorrect": true,
+          "explanation": "L’article 21.1 interdit l’accès aux piétons, cycles, cyclomoteurs et animaux, notamment."
+        },
+        {
+          "id": "B",
+          "text": "Les conducteurs de voitures de catégorie B",
+          "isCorrect": false,
+          "explanation": "Non : les voitures y ont accès."
+        },
+        {
+          "id": "C",
+          "text": "Les conducteurs de motocyclettes",
+          "isCorrect": false,
+          "explanation": "Non : ils ne figurent pas dans la liste des interdictions."
+        }
+      ],
+      "explanation": "L’accès aux autoroutes est notamment interdit aux piétons, aux cycles, aux cyclomoteurs, aux animaux, et aux véhicules qui ne peuvent atteindre 70 km/h en palier.",
+      "tip": "Autoroute : pas de piétons, vélos ni cyclomoteurs.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 21.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "L'accès aux autoroutes est interdit : - aux piétons, aux conducteurs de cycles, de cyclomoteurs et d'animaux ; - aux conducteurs de véhicules ou trains de véhicules qui ne peuvent atteindre en palier la vitesse de 70 km à l'heure ;"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COND-800007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "conditions-difficiles",
+      "subchapter": null,
+      "topic": "feux-200m",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En journée, à cause de la pluie, vous ne voyez plus distinctement à environ 200 mètres. Devez-vous allumer vos feux ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui",
+          "isCorrect": true,
+          "explanation": "Les feux sont obligatoires en toute circonstance où l’on ne voit plus distinctement à environ 200 mètres (art. 30)."
+        },
+        {
+          "id": "B",
+          "text": "Non, uniquement la nuit",
+          "isCorrect": false,
+          "explanation": "Non : la règle vaut aussi de jour quand la visibilité est réduite."
+        },
+        {
+          "id": "C",
+          "text": "Seulement les feux de détresse",
+          "isCorrect": false,
+          "explanation": "Non : ce sont les feux d’éclairage prévus qui doivent être utilisés."
+        }
+      ],
+      "explanation": "Les feux sont obligatoires entre la tombée et le lever du jour, et en toute circonstance où l’on ne voit plus distinctement jusqu’à environ 200 mètres.",
+      "tip": "On ne voit plus à 200 m → feux allumés.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 30",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Entre la tombée et le lever du jour ainsi qu'en toute circonstance où il n'est plus possible de voir distinctement jusqu'à une distance d'environ 200 mètres, les feux ci-après sont utilisés :"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-800008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "feux-route-croisement-50m",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "La nuit, vous suivez une voiture à 40 mètres. Quels feux devez-vous utiliser ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les feux de croisement",
+          "isCorrect": true,
+          "explanation": "Les feux de route sont remplacés par les feux de croisement quand on suit un véhicule à moins de 50 mètres (art. 30.1, 1°, c)."
+        },
+        {
+          "id": "B",
+          "text": "Les feux de route",
+          "isCorrect": false,
+          "explanation": "Non : à moins de 50 mètres, il faut passer en feux de croisement (sauf pendant un dépassement)."
+        },
+        {
+          "id": "C",
+          "text": "Les feux de brouillard avant",
+          "isCorrect": false,
+          "explanation": "Non : ils sont réservés au brouillard, à la neige ou à la forte pluie."
+        }
+      ],
+      "explanation": "Les feux de route sont éteints et remplacés par les feux de croisement notamment quand on suit un autre véhicule à moins de 50 mètres, sauf pendant un dépassement.",
+      "tip": "Moins de 50 m derrière quelqu’un → feux de croisement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 30.1, 1°, c)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les feux de route doivent toutefois être éteints et remplacés par les feux de croisement : […] c) lorsque le véhicule en suit un autre à une distance de moins de 50 mètres, sauf lorsqu'il effectue un dépassement ;"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-800009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "feux-route-ebloui",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "La nuit, un conducteur venant en face allume et éteint rapidement ses feux de route. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Passer en feux de croisement : il est ébloui",
+          "isCorrect": true,
+          "explanation": "C’est le signal prévu par l’article 30.1, 1°, a)."
+        },
+        {
+          "id": "B",
+          "text": "Lui répondre par un appel de phares",
+          "isCorrect": false,
+          "explanation": "Non : il faut éteindre ses feux de route."
+        },
+        {
+          "id": "C",
+          "text": "Allumer mes feux de brouillard",
+          "isCorrect": false,
+          "explanation": "Non : il faut passer en feux de croisement."
+        }
+      ],
+      "explanation": "À l’approche d’un usager venant en sens inverse, on remplace les feux de route par les feux de croisement, et en tout cas dès qu’un conducteur fait des appels de phares pour montrer qu’il est ébloui.",
+      "tip": "En face, on me fait des appels de phares → je baisse mes feux.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 30.1, 1°, a)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "à l'approche d'un usager venant en sens inverse, à la distance nécessaire pour que celui-ci puisse continuer sa marche aisément et sans danger, et en tout cas, dès qu'un conducteur allume et éteint successivement et rapidement ses feux de route pour faire comprendre qu'il est ébloui ;"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COND-800010",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "conditions-difficiles",
+      "subchapter": null,
+      "topic": "feu-brouillard-arriere",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Quand devez-vous allumer le feu de brouillard arrière ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En cas de brouillard ou de neige réduisant la visibilité à moins de 100 m environ, ou de forte pluie",
+          "isCorrect": true,
+          "explanation": "C’est l’article 30.1, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Chaque nuit",
+          "isCorrect": false,
+          "explanation": "Non : il ne peut être utilisé que dans les circonstances prévues."
+        },
+        {
+          "id": "C",
+          "text": "Dès qu’il pleut un peu",
+          "isCorrect": false,
+          "explanation": "Non : il vise la forte pluie, le brouillard ou la neige qui réduisent fortement la visibilité."
+        }
+      ],
+      "explanation": "Le feu de brouillard arrière doit être utilisé en cas de brouillard ou de neige réduisant la visibilité à moins de 100 m environ, ou en cas de forte pluie. Il est interdit dans les autres cas.",
+      "tip": "Brouillard arrière : seulement quand on y voit à moins de 100 m.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 30.1, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "lorsque le véhicule est muni de feux de brouillard arrière, ceux-ci doivent être utilisés en cas de brouillard ou de chute de neige réduisant la visibilité à moins de 100 m environ ainsi qu'en cas de forte pluie. Ces feux ne peuvent être utilisés en d'autres circonstances."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COND-800011",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "conditions-difficiles",
+      "subchapter": null,
+      "topic": "feu-brouillard-avant",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Les feux de brouillard avant peuvent être utilisés par temps clair, la nuit, pour mieux voir.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non : ils ne peuvent être utilisés qu’en cas de brouillard, de chute de neige ou de forte pluie."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact : ils sont réservés à ces conditions."
+        }
+      ],
+      "explanation": "Les feux de brouillard avant ne peuvent être utilisés qu’en cas de brouillard, de chute de neige ou de forte pluie.",
+      "tip": "Brouillard avant : brouillard, neige ou forte pluie seulement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 30.1, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les feux de brouillard avant ne peuvent être utilisés qu'en cas de brouillard, de chute de neige ou de forte pluie."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COMPORT-800012",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "comportement",
+      "subchapter": null,
+      "topic": "klaxon",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En agglomération, quand pouvez-vous utiliser l’avertisseur sonore (klaxon) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seulement pour éviter un accident, et brièvement",
+          "isCorrect": true,
+          "explanation": "C’est l’article 33.2 (hors agglomération, il peut aussi servir à avertir qu’on va dépasser)."
+        },
+        {
+          "id": "B",
+          "text": "Pour saluer quelqu’un",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas autorisé."
+        },
+        {
+          "id": "C",
+          "text": "Pour faire avancer la voiture de devant au feu vert",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas un avertissement nécessaire pour éviter un accident."
+        }
+      ],
+      "explanation": "Le klaxon ne sert qu’à éviter un accident (et, hors agglomération, à prévenir qu’on va dépasser), le plus brièvement possible. La nuit, sauf danger imminent, on le remplace par un appel de phares.",
+      "tip": "Klaxon = danger seulement.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 33.2 et 33.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les avertissements sonores doivent être aussi brefs que possible. Ils ne sont autorisés que pour donner un avertissement nécessaire en vue d'éviter un accident et, en dehors des agglomérations, s'il y a lieu d'avertir un conducteur qu'on se propose de dépasser. Entre la tombée et le lever du jour, sauf en cas de danger imminent, les avertissements sonores doivent être remplacés par l'emploi court et alterné des feux de route et des feux de croisement."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-800013",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "feux-detresse-usage",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Pouvez-vous allumer vos feux de détresse pour vous garer quelques minutes en double file ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "Ils ne servent que dans les cas prévus (notamment panne) ou pour signaler un risque d’accident imminent (art. 32bis)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si c’est court",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas un usage autorisé."
+        },
+        {
+          "id": "C",
+          "text": "Oui, en agglomération",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas un usage autorisé."
+        }
+      ],
+      "explanation": "Les feux de détresse (tous les clignotants en même temps) ne peuvent être utilisés que dans les cas prévus par le règlement (comme une panne) ou pour signaler un risque d’accident imminent.",
+      "tip": "Feux de détresse ≠ permis de stationner.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 32bis",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le dispositif permettant de faire fonctionner simultanément tous les indicateurs de direction d'un véhicule ne peut être utilisé que dans les cas prévus (aux articles 39bis.2. et 51) ou pour signaler aux autres usagers de la route le risque d'un accident imminent."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COMPORT-800014",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "comportement",
+      "subchapter": null,
+      "topic": "retroviseurs",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Comment devez-vous régler vos rétroviseurs ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pour surveiller, depuis mon siège, la circulation vers l’arrière et sur la gauche",
+          "isCorrect": true,
+          "explanation": "C’est l’article 34."
+        },
+        {
+          "id": "B",
+          "text": "Pour voir mes passagers",
+          "isCorrect": false,
+          "explanation": "Non : ils servent à surveiller la circulation."
+        },
+        {
+          "id": "C",
+          "text": "Peu importe, je tourne la tête",
+          "isCorrect": false,
+          "explanation": "Non : le règlement impose de les régler correctement."
+        }
+      ],
+      "explanation": "Le conducteur règle ses rétroviseurs pour surveiller, depuis son siège, la circulation vers l’arrière et sur la gauche, et voir notamment un véhicule qui a commencé à le dépasser.",
+      "tip": "Rétros réglés avant de partir.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 34",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur doit régler les miroirs rétroviseurs de telle manière qu'il puisse, de son siège, surveiller la circulation vers l'arrière et sur la gauche et notamment apercevoir un autre véhicule ayant commencé un dépassement par la gauche."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-ACCID-800015",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "triangle-distance",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Votre voiture est en panne sur une autoroute. À quelle distance minimale devez-vous placer le triangle de danger ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "100 mètres",
+          "isCorrect": true,
+          "explanation": "C’est l’article 51.2 (30 mètres sur les voies ordinaires)."
+        },
+        {
+          "id": "B",
+          "text": "30 mètres",
+          "isCorrect": false,
+          "explanation": "Non : 30 mètres vise les voies ordinaires."
+        },
+        {
+          "id": "C",
+          "text": "10 mètres",
+          "isCorrect": false,
+          "explanation": "Non : sur autoroute, c’est au moins 100 mètres."
+        }
+      ],
+      "explanation": "Le triangle de danger est placé avant le véhicule, presque vertical, à au moins 30 m sur les voies ordinaires et 100 m sur les autoroutes, visible à environ 50 m.",
+      "tip": "Triangle : 30 m (route), 100 m (autoroute).",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 51.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le triangle de danger est placé en deçà du véhicule dans une position sensiblement verticale, à une distance minimale de 30 mètres sur les voies ordinaires et de 100 mètres sur les autoroutes, et de sorte qu'il soit visible à une distance d'environ 50 mètres pour les conducteurs qui s'en approchent."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-ACCID-800016",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "veste-autoroute",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "En panne sur une autoroute, sur la bande d’arrêt d’urgence, vous sortez de votre voiture. Que devez-vous porter ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Une veste de sécurité rétroréfléchissante",
+          "isCorrect": true,
+          "explanation": "C’est l’article 51.4."
+        },
+        {
+          "id": "B",
+          "text": "Rien de particulier en journée",
+          "isCorrect": false,
+          "explanation": "Non : la veste est obligatoire dès qu’on sort du véhicule, de jour comme de nuit."
+        },
+        {
+          "id": "C",
+          "text": "Mon permis de conduire à la main",
+          "isCorrect": false,
+          "explanation": "Non : il faut porter une veste de sécurité rétroréfléchissante."
+        }
+      ],
+      "explanation": "Sur les autoroutes et routes pour automobiles, le conducteur d’un véhicule en panne rangé là où l’arrêt est interdit doit porter une veste de sécurité rétroréfléchissante dès qu’il sort.",
+      "tip": "Je sors sur l’autoroute → veste fluo d’abord.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 51.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Sur les autoroutes et routes pour automobiles, le conducteur d'un véhicule en panne qui est rangé à un endroit où l'arrêt et le stationnement sont interdits doit porter une veste de sécurité rétroréfléchissante dès qu'il sort de son véhicule."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-ACCID-800017",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "accident-materiel",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Accident avec seulement des dégâts matériels. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rester sur place pour faire les constatations ensemble (ou avec un agent en cas de désaccord)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 52.2."
+        },
+        {
+          "id": "B",
+          "text": "Repartir et appeler mon assurance plus tard",
+          "isCorrect": false,
+          "explanation": "Non : il faut rester sur place pour les constatations."
+        },
+        {
+          "id": "C",
+          "text": "Partir si les dégâts sont petits",
+          "isCorrect": false,
+          "explanation": "Non : l’obligation de rester sur place s’applique."
+        }
+      ],
+      "explanation": "En cas d’accident avec seulement des dégâts matériels : présenter sa carte d’identité si on le demande (plus de 15 ans) et rester sur place pour faire les constatations ensemble ou, en cas de désaccord, avec un agent qualifié.",
+      "tip": "Accrochage : on reste et on fait le constat.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 52.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Toute personne impliquée dans un accident ayant provoqué des dommages exclusivement matériels doit : 1° si elle est âgée de plus de quinze ans, présenter sa carte d'identité […] ; 2° rester sur place afin de faire en commun les constatations nécessaires, ou, à défaut d'accord entre les parties, de permettre à un agent qualifié de procéder à ces constatations."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-ACCID-800018",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "accidents",
+      "subchapter": null,
+      "topic": "accident-blesses",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Vous êtes impliqué dans un accident avec un blessé. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Porter secours si nécessaire et rester sur place pour les constatations d’un agent qualifié",
+          "isCorrect": true,
+          "explanation": "C’est l’article 52.3."
+        },
+        {
+          "id": "B",
+          "text": "Déplacer obligatoirement les véhicules",
+          "isCorrect": false,
+          "explanation": "Non : en cas de dommages corporels, le déplacement du véhicule n’est pas obligatoire (art. 52.1)."
+        },
+        {
+          "id": "C",
+          "text": "Partir dès que l’ambulance arrive",
+          "isCorrect": false,
+          "explanation": "Non : il faut rester pour les constatations."
+        }
+      ],
+      "explanation": "Dans un accident avec blessés : porter secours si nécessaire, présenter sa carte d’identité si on le demande, et rester sur place pour les constatations d’un agent qualifié (sauf pour aller chercher de l’aide).",
+      "tip": "Blessé : secours + je reste.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 52.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Toute personne impliquée dans un accident ayant provoqué des dommages corporels doit : 1° en cas de nécessité, porter secours aux blessés ; […] 3° rester sur place pour permettre à un agent qualifié de procéder aux constatations nécessaires."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-800019",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "ligne-continue",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Que signifie une ligne blanche continue ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Interdiction de la franchir",
+          "isCorrect": true,
+          "explanation": "C’est l’article 72.2."
+        },
+        {
+          "id": "B",
+          "text": "On peut la franchir pour dépasser",
+          "isCorrect": false,
+          "explanation": "Non : c’est la ligne discontinue qui permet de dépasser."
+        },
+        {
+          "id": "C",
+          "text": "Elle annonce un passage pour piétons",
+          "isCorrect": false,
+          "explanation": "Non : elle interdit de la franchir."
+        }
+      ],
+      "explanation": "Une ligne blanche continue ne peut pas être franchie ; et quand elle sépare les deux sens, il est interdit de circuler à sa gauche.",
+      "tip": "Ligne continue = mur.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 72.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Une ligne continue signifie qu'il est interdit à tout conducteur de la franchir. En outre, il est interdit de circuler à gauche d'une ligne continue, lorsque celle-ci sépare les deux sens de circulation."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-800020",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "ligne-discontinue",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Que signifie une ligne discontinue dont les traits deviennent plus courts et plus rapprochés ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elle annonce une ligne continue",
+          "isCorrect": true,
+          "explanation": "C’est l’article 72.3."
+        },
+        {
+          "id": "B",
+          "text": "Elle annonce la fin de l’agglomération",
+          "isCorrect": false,
+          "explanation": "Non : elle annonce une ligne continue."
+        },
+        {
+          "id": "C",
+          "text": "On peut la franchir sans restriction",
+          "isCorrect": false,
+          "explanation": "Non : une ligne discontinue ne se franchit que pour dépasser, tourner à gauche, faire demi-tour ou changer de bande."
+        }
+      ],
+      "explanation": "Une ligne discontinue se franchit seulement pour dépasser, tourner à gauche, faire demi-tour ou changer de bande. Des traits plus courts et plus rapprochés annoncent une ligne continue.",
+      "tip": "Traits qui se rapprochent → ligne continue en vue.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 72.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Une ligne discontinue signifie qu'il est interdit à tout conducteur de la franchir, sauf pour dépasser, pour tourner à gauche, pour effectuer un demi-tour ou pour changer de bande. Lorsque les traits de la ligne discontinue sont plus courts et plus rapprochés les uns des autres, ils annoncent l'approche d'une ligne continue."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-800021",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "lignes-juxtaposees",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Une ligne continue et une ligne discontinue sont côte à côte. De laquelle tenez-vous compte ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "De celle qui se trouve de mon côté",
+          "isCorrect": true,
+          "explanation": "C’est l’article 72.4."
+        },
+        {
+          "id": "B",
+          "text": "Toujours de la ligne continue",
+          "isCorrect": false,
+          "explanation": "Non : on tient compte de la ligne de son côté."
+        },
+        {
+          "id": "C",
+          "text": "Toujours de la ligne discontinue",
+          "isCorrect": false,
+          "explanation": "Non : on tient compte de la ligne de son côté."
+        }
+      ],
+      "explanation": "Quand une ligne continue et une ligne discontinue sont juxtaposées, chaque conducteur ne tient compte que de la ligne qui est de son côté ; après un dépassement, on peut les refranchir pour reprendre sa place.",
+      "tip": "Deux lignes côte à côte → je lis celle de mon côté.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 72.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsqu'une ligne continue et une ligne discontinue sont juxtaposées, le conducteur ne doit tenir compte que de la ligne qui se trouve de son côté."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MARQ-800022",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "marquages",
+      "subchapter": null,
+      "topic": "ligne-arret-triangles",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Que signifie une ligne transversale faite de triangles blancs ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "L’endroit où s’arrêter, s’il y a lieu, pour céder le passage (signal B1)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 76.2."
+        },
+        {
+          "id": "B",
+          "text": "L’endroit où marquer l’arrêt obligatoire d’un STOP",
+          "isCorrect": false,
+          "explanation": "Non : c’est la ligne d’arrêt continue (signal B5 ou feu)."
+        },
+        {
+          "id": "C",
+          "text": "Un passage pour piétons",
+          "isCorrect": false,
+          "explanation": "Non : le passage pour piétons est fait de bandes blanches parallèles à l’axe."
+        }
+      ],
+      "explanation": "La ligne d’arrêt continue indique où s’arrêter pour un STOP (B5) ou un feu. La ligne de triangles blancs indique où s’arrêter, s’il le faut, pour céder le passage (B1).",
+      "tip": "Triangles = céder ; ligne continue transversale = stop.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 76.1 et 76.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "76.1. Une ligne d'arrêt constituée par une ligne blanche continue, tracée perpendiculairement au bord de la chaussée, indique l'endroit où les conducteurs doivent marquer l'arrêt imposé par un signal B 5 ou un signal lumineux de circulation. 76.2. Une ligne transversale constituée par des triangles blancs, indique l'endroit où les conducteurs doivent, s'il y a lieu, s'arrêter pour céder le passage en vertu d'un signal B 1."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-TRANSP-800023",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "transports-en-commun",
+      "subchapter": null,
+      "topic": "bus-sans-refuge",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Un tram s’arrête au milieu de la rue, sans refuge, et des voyageurs descendent de votre côté. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je m’arrête pour les laisser rejoindre le trottoir, puis je repars à allure modérée",
+          "isCorrect": true,
+          "explanation": "C’est l’article 40.3.2."
+        },
+        {
+          "id": "B",
+          "text": "Je passe lentement entre les voyageurs",
+          "isCorrect": false,
+          "explanation": "Non : je dois m’arrêter."
+        },
+        {
+          "id": "C",
+          "text": "Je klaxonne pour qu’ils se dépêchent",
+          "isCorrect": false,
+          "explanation": "Non : je dois m’arrêter et les laisser passer en sécurité."
+        }
+      ],
+      "explanation": "Quand il n’y a pas de refuge à l’arrêt d’un transport en commun, le conducteur qui circule du côté où les voyageurs montent ou descendent doit s’arrêter, puis ne repartir qu’à allure modérée.",
+      "tip": "Arrêt sans refuge → je m’arrête pour les voyageurs.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 40.3.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsqu'au point d'arrêt d'un véhicule de transport en commun il n'existe pas de refuge, le conducteur qui circule du côté où s'effectue l'embarquement ou le débarquement des voyageurs doit leur permettre, soit d'accéder à ce véhicule, soit de gagner le trottoir […] en toute sécurité. A cette fin, il doit s'arrêter pour permettre l'embarquement et le débarquement, et ne peut se remettre en mouvement qu'à allure modérée."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": "2026-12-02",
+        "severitePropose": "Proposition à confirmer : ordinaire (ne porte pas sur une limite de vitesse).",
+        "validationAgreee": null,
+        "note": "Publiée en préproduction le 02-12-2026 à la demande et sous la responsabilité de la fondatrice ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
