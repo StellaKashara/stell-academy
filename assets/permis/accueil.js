@@ -27,8 +27,8 @@ function afficherEtat() {
     $("permis-cta").innerHTML = `<a class="bouton bouton--nude" href="entrainement/">${n || relecture ? "Commencer un entraînement gratuit" : "Essayer l’entraînement (démonstration)"}</a>
       <a class="bouton bouton--trait" href="examens/">Examens blancs</a>`;
   }
-  if (!n && relecture) {
-    $("permis-compte").innerHTML += `<br><span class="badge-test badge-test--revue">Aperçu privé</span> ${relecture} questions rédigées à partir des textes officiels, relues par Stell’\u00a0A-cademy et en attente de validation par une personne agréée. Elles ne sont pas publiées.`;
+  if (relecture) {
+    $("permis-compte").innerHTML += `<br><span class="badge-test badge-test--revue">Aperçu privé</span> ${relecture} nouvelles questions en relecture, visibles seulement dans cet aperçu.`;
   }
   if (!n && demo) {
     $("permis-compte").innerHTML += `<br><span class="badge-test badge-test--revue">Aperçu privé</span> ${demo} questions de démonstration au contenu fictif permettent de tester l’entraînement. Elles ne seront jamais publiées.`;

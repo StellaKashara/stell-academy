@@ -64,3 +64,20 @@ export function bilanReponses(journal) {
   }
   return b;
 }
+
+/**
+ * Ordre des réponses à l'examen : mélangé, mais toujours le même pour une question donnée
+ * (les séries restent comparables). Vrai / Faux garde son ordre naturel.
+ */
+export function ordreReponses(q) {
+  if (q.type === "true_false") return [...q.options];
+  let h = 0;
+  for (const c of `${q.id}@${q.version}`) h = (Math.imul(h, 31) + c.charCodeAt(0)) >>> 0;
+  const rng = graine(h);
+  const t = [...q.options];
+  for (let i = t.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [t[i], t[j]] = [t[j], t[i]];
+  }
+  return t;
+}

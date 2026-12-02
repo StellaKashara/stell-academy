@@ -62,22 +62,22 @@ export function donnees() {
  * - "demo" : aperçu privé, questions fictives.
  */
 export function contexte(D) {
+  if (D.relecture?.length) return "relecture"; // aperçu privé : questions publiées + questions en relecture
   if (D.questions.length) return "publie";
-  if (D.relecture?.length) return "relecture";
   if (D.demo.length) return "demo";
   return "vide";
 }
 
 export const BANDEAUX = {
-  relecture: "<strong>Aperçu privé — en attente de validation.</strong> Ces questions sont rédigées à partir des textes officiels et relues par Stell’\u00a0A-cademy, mais pas encore validées par une personne agréée. Elles ne sont pas publiées sur le site.",
+  relecture: "<strong>Aperçu privé — nouvelles questions en relecture.</strong> Les questions déjà publiées sont mélangées à de nouvelles questions rédigées à partir des textes officiels, pas encore validées. Ces dernières ne sont pas publiées sur le site.",
   demo: "<strong>Aperçu privé — démonstration.</strong> Questions fictives, sans aucune règle de circulation : elles servent uniquement à tester le fonctionnement et ne seront jamais publiées.",
 };
 
 /** Banque de questions pour une région, selon le contexte. */
 export function banque(D, region, jour, { questionsApplicables, dansPeriode }) {
-  const c = contexte(D);
-  if (c === "publie") return questionsApplicables(D.questions, { aujourdhui: jour, region });
-  if (c === "relecture") return dansPeriode(D.relecture, { aujourdhui: jour, region });
-  if (c === "demo") return D.demo.filter((q) => q.regions.includes(region));
+  const publiees = questionsApplicables(D.questions, { aujourdhui: jour, region });
+  const relecture = D.relecture?.length ? dansPeriode(D.relecture, { aujourdhui: jour, region }) : [];
+  if (publiees.length || relecture.length) return [...publiees, ...relecture];
+  if (D.demo.length) return D.demo.filter((q) => q.regions.includes(region));
   return [];
 }
