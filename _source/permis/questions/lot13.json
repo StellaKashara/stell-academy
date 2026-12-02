@@ -1,0 +1,620 @@
+{
+  "_commentaire": "Lot 13 — zones et usagers particuliers, Code de la voie publique (3 régions, à partir du 1er juin 2027). Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-VULN-940001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-zone-rencontre-priorite",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, en voiture dans une zone de rencontre, à qui devez-vous céder la priorité ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aux piétons, aux personnes qui jouent et aux cyclistes",
+          "isCorrect": true,
+          "explanation": "C’est l’article 26, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Seulement aux piétons",
+          "isCorrect": false,
+          "explanation": "Non : les véhicules motorisés doivent aussi céder la priorité aux cyclistes."
+        },
+        {
+          "id": "C",
+          "text": "À personne, si je roule au pas",
+          "isCorrect": false,
+          "explanation": "Non : il faut céder la priorité aux piétons, aux joueurs et aux cyclistes."
+        }
+      ],
+      "explanation": "Dans une zone de rencontre, les conducteurs cèdent la priorité aux piétons et aux personnes qui jouent ; les conducteurs de véhicules motorisés la cèdent en plus aux cyclistes ; au besoin, ils s’arrêtent.",
+      "tip": "Zone de rencontre : piétons, enfants et vélos d’abord.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 26, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les conducteurs qui y circulent doivent céder la priorité aux piétons et aux personnes qui y jouent et, au besoin, s'arrêter. Les conducteurs de véhicules motorisés qui y circulent doivent en outre céder la priorité aux conducteurs de cycles qui y circulent et, au besoin, s'arrêter."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-940002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-zone-rencontre-jouer",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon le Code de la voie publique, il est permis de jouer sur toute la largeur de la voie publique dans une zone de rencontre.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": true,
+          "explanation": "Oui : c’est l’article 26, § 1er (sans entraver la circulation sans nécessité)."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": false,
+          "explanation": "Si : le Code l’autorise."
+        }
+      ],
+      "explanation": "Dans une zone de rencontre, jouer est autorisé sur toute la largeur de la voie publique ; les joueurs et les piétons ne peuvent pas entraver la circulation sans nécessité.",
+      "tip": "Zone de rencontre : on peut y jouer.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 26, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Jouer y est autorisé sur toute la largeur de la voie publique. Les personnes qui y jouent et les piétons ne peuvent pas y entraver la circulation sans nécessité."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-940003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-rue-scolaire-acces",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, pouvez-vous traverser une rue scolaire en voiture pour gagner du temps ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, sauf si j’ai un laissez-passer (ou si je viens donner des soins à une personne qui s’y trouve)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 31, § 1er."
+        },
+        {
+          "id": "B",
+          "text": "Oui, au pas",
+          "isCorrect": false,
+          "explanation": "Non : l’accès est limité aux conducteurs cités par le Code."
+        },
+        {
+          "id": "C",
+          "text": "Oui, en dehors des heures de cours",
+          "isCorrect": false,
+          "explanation": "Non : le Code ne prévoit pas cette exception ; l’accès est limité aux conducteurs cités."
+        }
+      ],
+      "explanation": "Seuls ont accès à une rue scolaire : les cycles et speedpedelecs, les véhicules qui viennent donner des soins à une personne qui s’y trouve, et les détenteurs d’un laissez-passer (ainsi que les véhicules prioritaires quand leur mission le justifie).",
+      "tip": "Rue scolaire : vélos, soins et laissez-passer seulement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 31, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Seuls les conducteurs suivants ont accès à la rue scolaire : 1° les cycles et les speedpedelecs ; 2° les véhicules employés dans le cadre d'activités médicales ou de soins à domicile afin de donner des soins à une personne qui s'y trouve ; 3° les détenteurs d'un laissez-passer."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-940004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-zone-pietonne-acces",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, lequel de ces conducteurs a accès à une zone piétonne ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le conducteur d’un bus d’un service régulier de transport en commun",
+          "isCorrect": true,
+          "explanation": "C’est l’article 29, § 1er, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Tout conducteur qui cherche une place de stationnement",
+          "isCorrect": false,
+          "explanation": "Non : l’accès est limité aux conducteurs cités par le Code."
+        },
+        {
+          "id": "C",
+          "text": "Tout conducteur qui roule au pas",
+          "isCorrect": false,
+          "explanation": "Non : l’accès est limité aux conducteurs cités par le Code."
+        }
+      ],
+      "explanation": "Seuls ont accès à une zone piétonne : les cycles et speedpedelecs, les transports en commun réguliers, certaines livraisons d’absolue nécessité, les véhicules de travaux, les véhicules de soins et les détenteurs d’un laissez-passer (et les véhicules prioritaires si leur mission le justifie).",
+      "tip": "Zone piétonne : pas de voitures sans raison prévue.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 29, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Seuls les conducteurs suivants ont accès aux zones piétonnes : 1° les cycles et les speedpedelecs ; 2° les véhicules des services réguliers de transport en commun ; […] 6° les détenteurs d'un laissez-passer."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-940005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "cvp-vehicule-prioritaire-feu-rouge",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, à quelles conditions une ambulance en mission prioritaire peut-elle franchir un feu rouge ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À vitesse modérée, avec feux bleus et avertisseur sonore spécial, sans mettre les autres en danger",
+          "isCorrect": true,
+          "explanation": "C’est l’article 32, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Toujours, même sans feux bleus",
+          "isCorrect": false,
+          "explanation": "Non : les feux bleus clignotants et l’avertisseur sonore spécial sont nécessaires."
+        },
+        {
+          "id": "C",
+          "text": "Jamais",
+          "isCorrect": false,
+          "explanation": "Non : le Code le permet sous conditions."
+        }
+      ],
+      "explanation": "En mission prioritaire, un véhicule prioritaire peut franchir un feu rouge à vitesse modérée s’il utilise les feux bleus clignotants et l’avertisseur sonore spécial, et sans mettre en danger les autres usagers.",
+      "tip": "Prioritaire au rouge : bleu + sirène + prudence.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 32, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque la circulation est réglée par des signaux lumineux de circulation, le véhicule prioritaire en mission prioritaire peut franchir le feu rouge à vitesse modérée et à condition : 1° d'utiliser les feux bleus clignotants et l'avertisseur sonore spécial ; 2° de ne pas mettre en danger les autres usagers."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-940006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-distance-cycliste",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, en agglomération, quelle distance latérale minimale laisser en dépassant un cycliste ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 mètre",
+          "isCorrect": true,
+          "explanation": "C’est l’article 37, § 1er (1,50 m hors agglomération)."
+        },
+        {
+          "id": "B",
+          "text": "1,50 mètre",
+          "isCorrect": false,
+          "explanation": "Non : 1,50 m vise l’extérieur des agglomérations."
+        },
+        {
+          "id": "C",
+          "text": "50 centimètres",
+          "isCorrect": false,
+          "explanation": "Non : le Code prévoit au moins 1 m en agglomération."
+        }
+      ],
+      "explanation": "Le conducteur d’un véhicule à moteur laisse au moins 1 m entre son véhicule et un cycliste (ou un cyclomotoriste, ou un animal), et au moins 1,50 m hors agglomération ; sinon il ralentit et, au besoin, s’arrête.",
+      "tip": "Vélo : 1 m en ville, 1,50 m dehors.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 37, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur d'un véhicule à moteur, doit laisser une distance latérale d'au moins 1 m entre son véhicule et le cycliste, le conducteur de cyclomoteur à deux roues et les animaux de trait, de charge ou de monture. En dehors des agglomérations, cette distance est d'au moins 1,50 m."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-940007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cvp-distance-cycliste-impossible",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "La route est étroite et vous ne pouvez pas laisser la distance minimale prévue pour dépasser un cycliste. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je ralentis et, au besoin, je m’arrête",
+          "isCorrect": true,
+          "explanation": "C’est l’article 37, § 1er."
+        },
+        {
+          "id": "B",
+          "text": "Je dépasse quand même en klaxonnant",
+          "isCorrect": false,
+          "explanation": "Non : je dois ralentir et au besoin m’arrêter."
+        },
+        {
+          "id": "C",
+          "text": "Je fais signe au cycliste de se mettre sur le côté",
+          "isCorrect": false,
+          "explanation": "Non : c’est à moi de ralentir et au besoin de m’arrêter."
+        }
+      ],
+      "explanation": "Si la distance minimale ne peut pas être respectée, le conducteur doit ralentir pour dépasser ou croiser le cycliste et, au besoin, s’arrêter.",
+      "tip": "Pas la place → je reste derrière.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 37, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Si cette distance minimale ne peut être respectée, le conducteur doit ralentir pour dépasser ou croiser le cycliste, le conducteur de cyclomoteur à deux roues ou un animal de trait, de charge ou de monture et, au besoin, s'arrêter."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-940008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "cvp-route-automobiles-acces",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, qui n’a pas accès à une route pour automobiles ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les cyclomoteurs",
+          "isCorrect": true,
+          "explanation": "C’est l’article 25, § 1er, 3°."
+        },
+        {
+          "id": "B",
+          "text": "Les voitures",
+          "isCorrect": false,
+          "explanation": "Non : les voitures sont des véhicules à moteur autorisés."
+        },
+        {
+          "id": "C",
+          "text": "Les motocyclettes",
+          "isCorrect": false,
+          "explanation": "Non : elles ne figurent pas dans la liste des exclusions."
+        }
+      ],
+      "explanation": "Les routes pour automobiles sont réservées aux véhicules à moteur, à l’exception des quadricycles à moteur sans habitacle, des trains forains, des cyclomoteurs et des véhicules agricoles.",
+      "tip": "Route pour automobiles : pas de cyclomoteurs.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 25, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "L'accès aux routes pour automobiles est seulement autorisé aux véhicules à moteur. Toutefois, les véhicules suivants n'ont pas accès aux routes pour automobiles : 1° les quadricycles à moteur sans habitacle ; 2° les trains de véhicules forains ; 3° les cyclomoteurs ; 4° les véhicules agricoles."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-940009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "cvp-rond-point-bandes",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Rond-point à deux bandes : vous prenez la première sortie. Quelle bande devez-vous utiliser ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La bande de droite",
+          "isCorrect": true,
+          "explanation": "On ne peut utiliser une autre bande que celle de droite que si l’on ne sort pas à la première sortie (art. 27, § 1er)."
+        },
+        {
+          "id": "B",
+          "text": "La bande de gauche",
+          "isCorrect": false,
+          "explanation": "Non : pour sortir à la première sortie, on reste à droite."
+        },
+        {
+          "id": "C",
+          "text": "N’importe laquelle",
+          "isCorrect": false,
+          "explanation": "Non : pour la première sortie, il faut la bande de droite."
+        }
+      ],
+      "explanation": "Dans un rond-point à plusieurs bandes, on peut utiliser une autre bande que celle de droite seulement si l’on ne sort pas à la première sortie, et sans se rabattre sur la bande la plus à droite avant d’avoir dépassé la première sortie.",
+      "tip": "Première sortie → bande de droite.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 27, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Si, à l'approche d'un rond-point et dans celui-ci, il y a plus d'une bande de circulation dans le sens suivi, le conducteur peut circuler sur une autre bande de circulation que celle située à droite : 1° s'il ne quitte pas le rond-point à la première sortie ; 2° s'il ne s'engage pas sur la bande de circulation située le plus à droite de l'anneau du rond-point avant d'avoir dépassé la première sortie."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
