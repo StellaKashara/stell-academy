@@ -1,0 +1,1367 @@
+{
+  "_commentaire": "Lot 19 — croisements et dépassements, changements de direction, autoroutes ; Code de la voie publique (art. 16 à 19, 24 et 25), 3 régions, à partir du 1er juin 2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-CROISDEP-990401",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-croisement-etroit",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, la chaussée est trop étroite pour croiser facilement. Que pouvez-vous emprunter ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "L’accotement de plain-pied, la bande latérale ou la bande de stationnement",
+          "isCorrect": true,
+          "explanation": "C’est l’article 16, § 3."
+        },
+        {
+          "id": "B",
+          "text": "Le trottoir",
+          "isCorrect": false,
+          "explanation": "Non : le texte vise l’accotement de plain-pied, la bande latérale ou la bande de stationnement."
+        },
+        {
+          "id": "C",
+          "text": "La piste cyclable",
+          "isCorrect": false,
+          "explanation": "Non : le texte vise l’accotement de plain-pied, la bande latérale ou la bande de stationnement."
+        }
+      ],
+      "explanation": "Si la chaussée est trop étroite pour croiser aisément, on peut emprunter l’accotement de plain-pied, la bande latérale ou la bande de stationnement.",
+      "tip": "Croisement serré : accotement, bande latérale ou bande de stationnement.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 16, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque la largeur de la chaussée ne permet pas d'effectuer aisément le croisement, le conducteur peut emprunter l'accotement de plain-pied, la bande latérale ou la bande de stationnement."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990402",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-croisement-tram-gauche",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, un tram arrive en face sur la chaussée. Quand pouvez-vous le croiser par la gauche ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Si je ne peux pas le faire à droite (passage trop étroit, véhicule à l’arrêt ou en stationnement, obstacle fixe)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 16, § 4."
+        },
+        {
+          "id": "B",
+          "text": "Toujours, c’est la règle pour les trams",
+          "isCorrect": false,
+          "explanation": "Non : le croisement se fait à droite ; à gauche seulement dans ces cas."
+        },
+        {
+          "id": "C",
+          "text": "Jamais",
+          "isCorrect": false,
+          "explanation": "Non : c’est possible si l’on ne peut pas croiser à droite pour ces raisons."
+        }
+      ],
+      "explanation": "Le croisement se fait à droite. On peut croiser un tram par la gauche seulement si on ne peut pas le faire à droite (passage étroit, véhicule à l’arrêt ou en stationnement, obstacle fixe).",
+      "tip": "Tram en face : à gauche seulement si la droite est impossible.",
+      "difficulty": 4,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 16, § 4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui croise des véhicules sur rails qui empruntent la chaussée peut le faire à gauche, s'il ne peut le faire à droite en raison de l'étroitesse du passage ou de la présence d'un véhicule à l'arrêt ou en stationnement ou d'un obstacle fixe."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990403",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-depassement-mouvement",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon le Code de la voie publique, passer à côté d’une camionnette en stationnement est un dépassement.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non. Faux : le dépassement ne concerne que les conducteurs en mouvement."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact. Faux : le dépassement ne concerne que les conducteurs en mouvement."
+        }
+      ],
+      "explanation": "Faux : le dépassement ne concerne que les conducteurs en mouvement.",
+      "tip": "Dépasser = un véhicule qui roule.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 17, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le dépassement n'est à considérer qu'à l'égard des conducteurs en mouvement."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990404",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-cycliste-entre-files",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, dans un embouteillage, un cycliste remonte la file en passant entre deux files de voitures qui vont dans le même sens que lui. Est-ce permis ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui : ce n’est pas considéré comme un dépassement",
+          "isCorrect": true,
+          "explanation": "C’est l’article 17, § 2, 5°."
+        },
+        {
+          "id": "B",
+          "text": "Non : c’est un dépassement par la droite interdit",
+          "isCorrect": false,
+          "explanation": "Non : le texte le permet et ne le considère pas comme un dépassement."
+        },
+        {
+          "id": "C",
+          "text": "Seulement s’il descend de son vélo",
+          "isCorrect": false,
+          "explanation": "Non : le texte permet au cycliste de circuler entre deux files."
+        }
+      ],
+      "explanation": "Les cyclistes et les conducteurs de cyclomoteurs à deux roues peuvent rouler plus vite que les véhicules arrêtés ou lents, et aussi passer entre deux files qui vont dans le même sens : ce n’est pas un dépassement (sauf près des passages pour piétons et cyclistes non réglés).",
+      "tip": "Vélo qui remonte la file : c’est permis.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 17, § 2, 5°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "le fait que les cyclistes ou les conducteurs de cyclomoteurs à deux roues sur la chaussée circulent à une vitesse plus grande que les véhicules qui y sont immobilisés ou y circulent lentement. Dans ce cas, ils peuvent aussi circuler entre deux files où la circulation se fait dans le même sens que le leur"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990405",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-avant-depasser",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, laquelle de ces vérifications n’est PAS exigée avant de dépasser par la gauche ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Que le conducteur à dépasser m’a fait signe de passer",
+          "isCorrect": true,
+          "explanation": "Exact : ce n’est pas une condition du texte."
+        },
+        {
+          "id": "B",
+          "text": "Qu’aucun conducteur qui me suit n’a commencé un dépassement",
+          "isCorrect": false,
+          "explanation": "Si : c’est exigé (article 17, § 4, 1°, b)."
+        },
+        {
+          "id": "C",
+          "text": "Que je pourrai reprendre ma place à droite sans gêner les autres",
+          "isCorrect": false,
+          "explanation": "Si : c’est exigé (article 17, § 4, 1°, c)."
+        }
+      ],
+      "explanation": "Avant de dépasser par la gauche : voie libre sur une distance suffisante, personne derrière qui a déjà commencé à dépasser, possibilité de se rabattre sans gêner, dépassement en un temps très court, et clignotant à temps.",
+      "tip": "Devant libre, derrière libre, retour possible, rapide.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 17, § 4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Avant de dépasser par la gauche, tout conducteur doit : 1° s'assurer que : a) la voie est libre sur une distance suffisante […] b) aucun conducteur qui le suit n'a commencé un dépassement ; c) il a la possibilité de reprendre sa place à droite sans gêner les autres conducteurs ; d) il a la possibilité d'effectuer le dépassement en un temps très court"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990406",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-nouveau-depassement",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, sur une route à deux bandes dans votre sens, vous venez de dépasser et voulez aussitôt dépasser un autre véhicule. Devez-vous d’abord vous rabattre à droite ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, je peux enchaîner le nouveau dépassement en restant dans les bandes de mon sens",
+          "isCorrect": true,
+          "explanation": "C’est l’exception de l’article 17, § 6."
+        },
+        {
+          "id": "B",
+          "text": "Oui, toujours",
+          "isCorrect": false,
+          "explanation": "Non : le texte prévoit une exception pour un nouveau dépassement immédiat."
+        },
+        {
+          "id": "C",
+          "text": "Non, et je peux même utiliser la bande du sens inverse",
+          "isCorrect": false,
+          "explanation": "Non : on n’emprunte que les bandes affectées à son sens."
+        }
+      ],
+      "explanation": "On se rabat à droite dès que possible après un dépassement, sauf pour enchaîner aussitôt un nouveau dépassement sur une chaussée à sens unique ou à deux bandes ou plus dans son sens.",
+      "tip": "Deux bandes dans mon sens : je peux enchaîner.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 17, § 6",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Toutefois, le conducteur n'est pas tenu de reprendre sa place à droite s'il veut effectuer aussitôt un nouveau dépassement : 1° sur les chaussées à deux bandes de circulation ou plus dans le sens suivi, à condition de n'emprunter que les bandes affectées à la circulation dans le sens suivi ; 2° sur les chaussées à sens unique."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990407",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-tram-depasser",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, par quel côté dépassez-vous en principe un tram qui roule sur la chaussée ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Par la droite",
+          "isCorrect": true,
+          "explanation": "C’est l’article 17, § 8."
+        },
+        {
+          "id": "B",
+          "text": "Par la gauche",
+          "isCorrect": false,
+          "explanation": "Non : seulement dans les cas prévus (passage trop étroit, obstacle, sens unique)."
+        },
+        {
+          "id": "C",
+          "text": "On ne dépasse jamais un tram",
+          "isCorrect": false,
+          "explanation": "Non : on le dépasse par la droite."
+        }
+      ],
+      "explanation": "On dépasse un tram par la droite, qu’il roule ou qu’il soit arrêté pour les voyageurs ; par la gauche seulement si la droite est impossible ou, sur un sens unique, si la circulation le justifie.",
+      "tip": "Tram : je le dépasse par la droite.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 17, § 8",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le dépassement des véhicules sur rails qui empruntent la chaussée se fait à droite, que ces véhicules soient en mouvement, ou arrêtés pour l'embarquement ou le débarquement de voyageurs."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990408",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-depasser-passage-niveau",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, pouvez-vous dépasser sur un passage à niveau sans barrières ni feux ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est l’article 18, § 1er, 1°."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si aucun train n’est en vue",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, s’il s’agit d’un vélo",
+          "isCorrect": false,
+          "explanation": "Non : le dépassement d’un conducteur y est interdit."
+        }
+      ],
+      "explanation": "Le dépassement est interdit sur un passage à niveau signalé par A45 ou A47 qui n’a ni barrières ni feux.",
+      "tip": "Passage à niveau sans barrières : je ne dépasse pas.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 18, § 1er, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le dépassement d'un conducteur est interdit : 1° sur un passage à niveau signalé par le signal A45 ou A47, sauf si celui-ci est muni de barrières ou si la circulation y est réglée par des signaux lumineux de circulation"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990409",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-depasser-cote",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, dans un virage sans visibilité suffisante, pouvez-vous dépasser ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, sauf si je peux le faire sans franchir la ligne blanche continue du sens inverse",
+          "isCorrect": true,
+          "explanation": "C’est l’article 18, § 1er, 3°."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si je klaxonne",
+          "isCorrect": false,
+          "explanation": "Non : le dépassement est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, en accélérant fort",
+          "isCorrect": false,
+          "explanation": "Non : le dépassement est interdit."
+        }
+      ],
+      "explanation": "En approchant du sommet d’une côte et dans les virages sans visibilité suffisante, le dépassement est interdit, sauf sans franchir la ligne continue du sens inverse.",
+      "tip": "Virage ou côte sans visibilité : pas de dépassement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 18, § 1er, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "à l'approche du sommet d'une côte et dans les virages, lorsque la visibilité est insuffisante, sauf si le dépassement peut se faire sans franchir la ligne blanche continue délimitant la partie de la chaussée affectée à la circulation venant en sens inverse"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990410",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-depasser-qui-depasse",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, la voiture devant vous dépasse un cycliste. Il n’y a qu’une bande dans votre sens. Pouvez-vous dépasser cette voiture en même temps ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : on ne dépasse pas un conducteur qui en dépasse lui-même un autre",
+          "isCorrect": true,
+          "explanation": "C’est l’article 18, § 1er, 4°."
+        },
+        {
+          "id": "B",
+          "text": "Oui, puisqu’elle dépasse seulement un cycliste",
+          "isCorrect": false,
+          "explanation": "Non : le Code de la voie publique ne prévoit plus d’exception pour les cyclistes."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si la voie est libre en face",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit, sauf trois bandes ou plus dans votre sens."
+        }
+      ],
+      "explanation": "Dès juin 2027, il est interdit de dépasser un conducteur qui en dépasse lui-même un autre (quel qu’il soit), sauf s’il y a trois bandes ou plus dans votre sens.",
+      "tip": "Pas de dépassement « en double ».",
+      "difficulty": 4,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 18, § 1er, 4°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "lorsque le conducteur à dépasser dépasse lui-même un autre conducteur, sauf lorsque la chaussée comporte trois bandes de circulation ou plus, affectées à la circulation dans le sens suivi"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990411",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-depasser-passage-pietons",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, sans feux ni agent, la voiture devant vous ralentit en s’approchant d’un passage pour piétons. Pouvez-vous la dépasser ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est l’article 18, § 1er, 5°."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si je ne vois pas de piéton",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit dans ce cas."
+        },
+        {
+          "id": "C",
+          "text": "Oui, par la droite",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit dans ce cas."
+        }
+      ],
+      "explanation": "Il est interdit de dépasser un conducteur qui s’approche d’un passage pour piétons ou pour cyclistes (ou s’y arrête), là où il n’y a ni feux ni agent.",
+      "tip": "Passage piétons sans feux : je ne dépasse pas.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 18, § 1er, 5°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "lorsque le conducteur à dépasser s'approche de ou s'arrête devant un passage pour piétons ou d'un passage pour cyclistes et conducteurs de cyclomoteurs à deux roues aux endroits où la circulation n'est pas réglée par un agent qualifié ou par des signaux lumineux de circulation"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990412",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "cvp-depasser-pluie-camions",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, en cas de pluie, sur autoroute, quels conducteurs ne peuvent pas dépasser (sauf exceptions prévues) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ceux des véhicules de transport de marchandises de plus de 7,5 tonnes",
+          "isCorrect": true,
+          "explanation": "C’est l’article 18, § 1er, 7°."
+        },
+        {
+          "id": "B",
+          "text": "Ceux des voitures",
+          "isCorrect": false,
+          "explanation": "Non : l’interdiction vise les véhicules de marchandises de plus de 7,5 tonnes."
+        },
+        {
+          "id": "C",
+          "text": "Ceux des motos",
+          "isCorrect": false,
+          "explanation": "Non : l’interdiction vise les véhicules de marchandises de plus de 7,5 tonnes."
+        }
+      ],
+      "explanation": "En cas de précipitations, sur les autoroutes, routes pour automobiles et routes à quatre bandes ou plus, les véhicules de marchandises de plus de 7,5 tonnes ne peuvent pas dépasser (sauf véhicules sur une bande pour véhicules lents et véhicules agricoles).",
+      "tip": "Pluie : les camions de plus de 7,5 t ne dépassent pas.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 18, § 1er, 7°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "en cas de précipitations, sur les autoroutes, routes pour automobiles et routes à quatre bandes de circulation minimum avec ou sans terre-plein central, pour les conducteurs de véhicules et trains de véhicules affectés aux transport de marchandises dont la masse maximale autorisée est supérieure à 7,5 tonnes."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-990413",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "cvp-tourner-ceder-meme-voie",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, vous tournez à droite. Un cycliste continue tout droit sur la piste cyclable de la même route. Qui a la priorité ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le cycliste",
+          "isCorrect": true,
+          "explanation": "C’est l’article 19, § 1er, 1°."
+        },
+        {
+          "id": "B",
+          "text": "Moi, j’ai mis mon clignotant",
+          "isCorrect": false,
+          "explanation": "Non : le clignotant ne donne pas la priorité."
+        },
+        {
+          "id": "C",
+          "text": "Celui qui arrive en premier",
+          "isCorrect": false,
+          "explanation": "Non : celui qui change de direction cède la priorité."
+        }
+      ],
+      "explanation": "Celui qui change de direction cède la priorité aux usagers de la voie publique qu’il quitte (cyclistes, piétons…) et aux piétons qui traversent la chaussée où il s’engage.",
+      "tip": "Je tourne = je cède.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 19, § 1er, 1° et 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui change de direction doit : 1° céder la priorité aux usagers qui circulent sur la même voie publique que celle qu'il est sur le point de quitter ; 2° céder la priorité aux piétons qui traversent la chaussée sur laquelle il va s'engager"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-990414",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "cvp-droite-large-vehicule",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, votre véhicule est trop long pour tourner à droite en serrant le bord droit. Que pouvez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Me porter vers la gauche en gardant le clignotant droit, après avoir vérifié que personne derrière n’a commencé à me dépasser",
+          "isCorrect": true,
+          "explanation": "C’est l’article 19, § 2, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Mettre le clignotant gauche, puis tourner à droite",
+          "isCorrect": false,
+          "explanation": "Non : on garde le clignotant droit."
+        },
+        {
+          "id": "C",
+          "text": "Tourner sans clignotant",
+          "isCorrect": false,
+          "explanation": "Non : on garde le clignotant droit."
+        }
+      ],
+      "explanation": "Si les lieux et la taille du véhicule l’imposent, on peut se porter vers la gauche pour tourner à droite, en gardant le clignotant droit et après avoir vérifié que personne n’a commencé à dépasser.",
+      "tip": "Grand véhicule : je m’écarte, clignotant droit.",
+      "difficulty": 4,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 19, § 2, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur peut toutefois se porter vers la gauche lorsque la disposition des lieux et les dimensions du véhicule ou de son chargement ne permettent pas de serrer le bord droit de la chaussée, tout en utilisant ses feux d'indicateurs de direction de droite. Dans ce cas, il doit s'assurer au préalable qu'aucun conducteur qui le suit n'a commencé un dépassement"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-990415",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "cvp-gauche-sens-unique",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, sur une chaussée à sens unique, vous voulez tourner à gauche. Où vous placez-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le plus près possible du bord gauche",
+          "isCorrect": true,
+          "explanation": "C’est l’article 19, § 3, 3°."
+        },
+        {
+          "id": "B",
+          "text": "Le plus près possible du bord droit",
+          "isCorrect": false,
+          "explanation": "Non : on serre le bord gauche."
+        },
+        {
+          "id": "C",
+          "text": "Au milieu",
+          "isCorrect": false,
+          "explanation": "Non : on serre le plus possible le bord gauche."
+        }
+      ],
+      "explanation": "Pour tourner à gauche sur une chaussée à sens unique, on serre le plus possible le bord gauche.",
+      "tip": "Sens unique, à gauche : je serre à gauche.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 19, § 3, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "sur une chaussée à sens unique, serrer le plus possible le bord gauche de celle-ci sans gêner les conducteurs venant en sens inverse"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-990416",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "cvp-gauche-large",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, à un carrefour, comment tournez-vous à gauche ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aussi largement que possible, pour aborder par la droite la chaussée où je m’engage",
+          "isCorrect": true,
+          "explanation": "C’est l’article 19, § 3, 5°."
+        },
+        {
+          "id": "B",
+          "text": "En coupant au plus court",
+          "isCorrect": false,
+          "explanation": "Non : le virage à gauche se fait large."
+        },
+        {
+          "id": "C",
+          "text": "En passant par la gauche de la chaussée où je m’engage",
+          "isCorrect": false,
+          "explanation": "Non : on aborde la nouvelle chaussée par la droite."
+        }
+      ],
+      "explanation": "Aux carrefours, on tourne à gauche aussi largement que possible, pour aborder par la droite la chaussée dans laquelle on s’engage.",
+      "tip": "À gauche : virage large.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 19, § 3, 5°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "aux carrefours, exécuter le mouvement aussi large que possible de manière à aborder par la droite la chaussée dans laquelle il s'engage"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-990417",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "cvp-autoroute-bande-gauche-lourds",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, sur une autoroute à trois bandes ou plus dans un sens, quelle bande les véhicules de plus de 3,5 tonnes, les autobus et les autocars ne peuvent-ils pas utiliser ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La bande la plus à gauche",
+          "isCorrect": true,
+          "explanation": "C’est l’article 24, § 3."
+        },
+        {
+          "id": "B",
+          "text": "La bande la plus à droite",
+          "isCorrect": false,
+          "explanation": "Non : c’est la bande la plus à gauche qui leur est interdite."
+        },
+        {
+          "id": "C",
+          "text": "Aucune : toutes leur sont permises",
+          "isCorrect": false,
+          "explanation": "Non : la bande la plus à gauche leur est interdite."
+        }
+      ],
+      "explanation": "Sur une autoroute à trois bandes ou plus dans un sens, les autobus, autocars et véhicules de plus de 3,5 tonnes ne peuvent pas emprunter la bande la plus à gauche.",
+      "tip": "Plus de 3,5 t : jamais la bande de gauche (3 bandes et plus).",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 24, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque la chaussée d'une autoroute comporte trois bandes de circulation ou plus dans la direction suivie, les autobus, les autocars et les autres véhicules et trains de véhicules dont la masse maximale autorisée dépasse 3,5 tonnes ne peuvent pas emprunter la bande de circulation la plus à gauche de la chaussée."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-990418",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "cvp-autoroute-reparer",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, lequel de ces actes est interdit sur autoroute ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Réparer un véhicule",
+          "isCorrect": true,
+          "explanation": "C’est interdit par l’article 24, § 4, 5°."
+        },
+        {
+          "id": "B",
+          "text": "Rouler sur la bande de droite",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas interdit."
+        },
+        {
+          "id": "C",
+          "text": "Utiliser une sortie aménagée",
+          "isCorrect": false,
+          "explanation": "Non : on entre et on sort aux endroits aménagés."
+        }
+      ],
+      "explanation": "Sur autoroute, il est interdit d’emprunter les raccordements transversaux, de faire demi-tour, de faire marche arrière ou de rouler à contresens, de remorquer avec une attache de fortune et de réparer un véhicule.",
+      "tip": "Autoroute : pas de réparation sur place.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 24, § 4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit sur les autoroutes : 1° d'emprunter les raccordements transversaux ; 2° de faire demi-tour ; 3° de faire marche arrière ou de rouler en sens contraire au sens obligatoire ; 4° de remorquer un véhicule au moyen d'une attache de fortune ou d'une attache secondaire ; 5° de réparer un véhicule."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-990419",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "cvp-route-automobiles-demi-tour",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon le Code de la voie publique, sur une route pour automobiles, faire demi-tour est autorisé.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non. Faux : sur une route pour automobiles, comme sur l’autoroute, il est interdit d’emprunter les raccordements transversaux, de faire demi-tour, de faire marche arrière ou de rouler à contresens, et de remorquer avec une attache de fortune."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact. Faux : sur une route pour automobiles, comme sur l’autoroute, il est interdit d’emprunter les raccordements transversaux, de faire demi-tour, de faire marche arrière ou de rouler à contresens, et de remorquer avec une attache de fortune."
+        }
+      ],
+      "explanation": "Faux : sur une route pour automobiles, comme sur l’autoroute, il est interdit d’emprunter les raccordements transversaux, de faire demi-tour, de faire marche arrière ou de rouler à contresens, et de remorquer avec une attache de fortune.",
+      "tip": "Route pour automobiles : pas de demi-tour.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 25, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les dispositions de l'article 24, § 4, 1° à 4°, et § 5 sont applicables sur les routes pour automobiles."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-990420",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "cvp-autoroute-entree-sortie",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon le Code de la voie publique, vous pouvez quitter l’autoroute par un chemin de service non aménagé si cela vous fait gagner du temps.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non. Faux : on ne peut entrer sur l’autoroute ou en sortir qu’aux endroits spécialement aménagés."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact. Faux : on ne peut entrer sur l’autoroute ou en sortir qu’aux endroits spécialement aménagés."
+        }
+      ],
+      "explanation": "Faux : on ne peut entrer sur l’autoroute ou en sortir qu’aux endroits spécialement aménagés.",
+      "tip": "Autoroute : entrées et sorties aménagées.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 24, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les véhicules admis à la circulation sur les autoroutes ne peuvent y avoir accès ou en sortir qu'aux endroits spécialement aménagés à cet effet."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}

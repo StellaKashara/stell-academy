@@ -1,0 +1,1838 @@
+{
+  "_commentaire": "Lot 18 — priorités, manœuvres, croisements et dépassements, distances, autoroutes ; code de la route de 1975 (art. 12 à 22, sans version régionale), 3 régions, jusqu'au 31-05-2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-PRIO-990201",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "carrefour-degager-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, vous êtes déjà engagé dans un carrefour réglé par des feux et le feu passe au rouge pour vous. Que pouvez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dégager le carrefour, sauf si un feu rouge placé à ma droite sur la voie que je vais prendre me l’interdit",
+          "isCorrect": true,
+          "explanation": "C’est l’article 14.1."
+        },
+        {
+          "id": "B",
+          "text": "Rester immobile au milieu du carrefour jusqu’au prochain vert",
+          "isCorrect": false,
+          "explanation": "Non : le conducteur engagé peut dégager le carrefour."
+        },
+        {
+          "id": "C",
+          "text": "Faire marche arrière pour revenir derrière la ligne d’arrêt",
+          "isCorrect": false,
+          "explanation": "Non : le texte prévoit de dégager le carrefour, pas de reculer."
+        }
+      ],
+      "explanation": "Le conducteur déjà engagé dans un carrefour réglé par des feux ou un agent peut le dégager, sauf si un feu rouge placé à sa droite sur la voie qu’il va emprunter le lui interdit.",
+      "tip": "Engagé = je dégage (sauf feu rouge à ma droite).",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 14.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur engagé dans un carrefour où la circulation est réglée par un agent qualifié ou des signaux lumineux de circulation, peut dégager le carrefour sans attendre que la circulation soit ouverte dans le sens où il va s'engager, sauf si un feu rouge placé à sa droite sur la voie publique qu'il va emprunter le lui interdit."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-990202",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "carrefour-encombre-1975",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon les règles actuelles, le feu est vert, mais la file est arrêtée juste après le carrefour. Vous pouvez vous engager, puisque le feu est vert.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non. Faux : même au vert, on ne s’engage pas dans un carrefour si l’on risque d’y rester immobilisé et de bloquer la circulation transversale."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact. Faux : même au vert, on ne s’engage pas dans un carrefour si l’on risque d’y rester immobilisé et de bloquer la circulation transversale."
+        }
+      ],
+      "explanation": "Faux : même au vert, on ne s’engage pas dans un carrefour si l’on risque d’y rester immobilisé et de bloquer la circulation transversale.",
+      "tip": "Vert ne veut pas dire « bloquer le carrefour ».",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 14.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Même si des signaux lumineux de circulation l'y autorisent, un conducteur ne peut s'engager dans un carrefour si l'encombrement de la circulation est tel qu'il serait vraisemblablement immobilisé dans le carrefour, gênant ou empêchant ainsi la circulation dans les directions transversales."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-990203",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "carrefour-prudence-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, en abordant un carrefour, même si vous avez la priorité, que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Redoubler de prudence pour éviter tout accident",
+          "isCorrect": true,
+          "explanation": "C’est l’article 12.2."
+        },
+        {
+          "id": "B",
+          "text": "Accélérer pour le franchir le plus vite possible",
+          "isCorrect": false,
+          "explanation": "Non : il faut redoubler de prudence."
+        },
+        {
+          "id": "C",
+          "text": "Klaxonner systématiquement",
+          "isCorrect": false,
+          "explanation": "Non : le texte demande de redoubler de prudence, pas de klaxonner."
+        }
+      ],
+      "explanation": "Tout conducteur qui aborde un carrefour doit redoubler de prudence pour éviter tout accident, même s’il a la priorité.",
+      "tip": "Carrefour = prudence redoublée.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur abordant un carrefour doit redoubler de prudence pour éviter tout accident."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-990204",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "manoeuvre-fin-piste-cyclable-1975",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon les règles actuelles, un cycliste qui arrive à la fin d’une piste cyclable et continue tout droit sur la chaussée effectue une manœuvre et doit donc vous céder le passage.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non. Faux : emprunter la chaussée à la fin d’une piste cyclable en continuant tout droit n’est pas considéré comme une manœuvre."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact. Faux : emprunter la chaussée à la fin d’une piste cyclable en continuant tout droit n’est pas considéré comme une manœuvre."
+        }
+      ],
+      "explanation": "Faux : emprunter la chaussée à la fin d’une piste cyclable en continuant tout droit n’est pas considéré comme une manœuvre.",
+      "tip": "Fin de piste cyclable, tout droit : ce n’est pas une manœuvre.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "N'est pas considéré comme manoeuvre le fait d'emprunter la chaussée à la fin d'une piste cyclable en continuant à circuler tout droit"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-990205",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "tirette-tour-a-tour-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, circulation fortement ralentie : vous roulez sur la bande qui continue, et des conducteurs de la bande qui se termine veulent s’intercaler. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Céder tour à tour le passage à un conducteur qui s’intercale, juste devant le rétrécissement",
+          "isCorrect": true,
+          "explanation": "C’est le principe de la tirette (article 12bis)."
+        },
+        {
+          "id": "B",
+          "text": "Ne laisser passer personne : je suis sur la bande qui continue",
+          "isCorrect": false,
+          "explanation": "Non : les conducteurs de la bande libre cèdent tour à tour la priorité."
+        },
+        {
+          "id": "C",
+          "text": "Laisser passer tous les conducteurs de l’autre bande avant de continuer",
+          "isCorrect": false,
+          "explanation": "Non : c’est tour à tour : un conducteur qui s’intercale, puis un de la bande libre."
+        }
+      ],
+      "explanation": "Avec la tirette, les conducteurs de la bande libre cèdent tour à tour, juste devant le rétrécissement, la priorité à un conducteur qui s’intercale.",
+      "tip": "Tirette : un sur deux, juste devant le rétrécissement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12bis",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les conducteurs qui circulent sur cette bande libre, doivent céder tour à tour, juste devant le rétrécissement, la priorité à un conducteur qui s'intercale"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-990206",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "clignotant-arret-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, quand devez-vous arrêter votre clignotant après une manœuvre ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dès que le déplacement latéral ou le changement de direction est accompli",
+          "isCorrect": true,
+          "explanation": "C’est l’article 13."
+        },
+        {
+          "id": "B",
+          "text": "Après 10 secondes, quoi qu’il arrive",
+          "isCorrect": false,
+          "explanation": "Non : il cesse dès que le mouvement est accompli."
+        },
+        {
+          "id": "C",
+          "text": "Il peut rester allumé jusqu’au prochain carrefour",
+          "isCorrect": false,
+          "explanation": "Non : il cesse dès que le mouvement est accompli."
+        }
+      ],
+      "explanation": "Le clignotant s’enclenche suffisamment à temps et s’arrête dès que le déplacement latéral ou le changement de direction est accompli.",
+      "tip": "Manœuvre finie = clignotant coupé.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 13",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "le conducteur doit indiquer son intention suffisamment à temps au moyen des feux indicateurs de direction […] Cette indication doit cesser dès que le déplacement latéral ou la modification de direction est accompli."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-990207",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "rond-point-clignotant-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, quand devez-vous utiliser le clignotant dans un rond-point ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pour en sortir (pas pour y entrer)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 19.2, 1°."
+        },
+        {
+          "id": "B",
+          "text": "Pour y entrer (pas pour en sortir)",
+          "isCorrect": false,
+          "explanation": "Non : c’est l’inverse : pas de clignotant pour entrer, clignotant pour sortir."
+        },
+        {
+          "id": "C",
+          "text": "Jamais",
+          "isCorrect": false,
+          "explanation": "Non : sortir d’un rond-point implique l’usage du clignotant."
+        }
+      ],
+      "explanation": "Entrer dans un rond-point n’implique pas l’usage du clignotant ; en sortir l’implique.",
+      "tip": "Rond-point : clignotant à la sortie.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 19.2, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le fait d'entrer dans un rond-point constitue un changement de direction n'impliquant pas l'usage des indicateurs de direction. Le fait de sortir d'un rond-point est un changement de direction impliquant l'usage des indicateurs de direction."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-990208",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "gauche-sens-unique-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, sur une chaussée à sens unique, vous voulez tourner à gauche. Où vous placez-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le plus près possible du bord gauche de la chaussée",
+          "isCorrect": true,
+          "explanation": "C’est l’article 19.3, 2°, b)."
+        },
+        {
+          "id": "B",
+          "text": "Le plus près possible du bord droit",
+          "isCorrect": false,
+          "explanation": "Non : pour tourner à gauche sur un sens unique, on serre le bord gauche."
+        },
+        {
+          "id": "C",
+          "text": "Au milieu de la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : on serre le plus possible le bord gauche."
+        }
+      ],
+      "explanation": "Pour tourner à gauche sur une chaussée à sens unique, on serre le plus possible le bord gauche.",
+      "tip": "Sens unique, à gauche : je serre à gauche.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 19.3, 2°, b)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui tourne à gauche doit : […] b) sur une chaussée à sens unique, serrer le plus possible le bord gauche de celle-ci"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-990209",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "gauche-large-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, à un carrefour, comment effectuez-vous un virage à gauche ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aussi largement que possible, pour aborder par la droite la chaussée dans laquelle je m’engage",
+          "isCorrect": true,
+          "explanation": "C’est l’article 19.3, 5°."
+        },
+        {
+          "id": "B",
+          "text": "En coupant au plus court par la gauche de la chaussée où je m’engage",
+          "isCorrect": false,
+          "explanation": "Non : on tourne largement pour aborder la nouvelle chaussée par la droite."
+        },
+        {
+          "id": "C",
+          "text": "Rapidement, pour libérer le carrefour",
+          "isCorrect": false,
+          "explanation": "Non : le mouvement se fait à allure modérée et largement."
+        }
+      ],
+      "explanation": "Aux carrefours, on tourne à gauche aussi largement que possible, de manière à aborder par la droite la chaussée dans laquelle on s’engage (sauf circulation en bandes ou files).",
+      "tip": "À gauche : virage large.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 19.3, 5°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "aux carrefours, exécuter le mouvement aussi largement que possible de manière à aborder par la droite la chaussée dans laquelle il s'engage"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-990210",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "tourner-ceder-meme-voie-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, vous tournez à droite. Un cycliste roule tout droit sur la piste cyclable de la même route, à votre droite. Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le cycliste : je dois lui céder le passage",
+          "isCorrect": true,
+          "explanation": "C’est l’article 19.4."
+        },
+        {
+          "id": "B",
+          "text": "Moi, car j’ai mis mon clignotant",
+          "isCorrect": false,
+          "explanation": "Non : le clignotant ne donne aucune priorité."
+        },
+        {
+          "id": "C",
+          "text": "Moi, car le cycliste n’est pas sur la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : il faut céder le passage aux usagers des autres parties de la même voie publique."
+        }
+      ],
+      "explanation": "Celui qui change de direction cède le passage aux conducteurs et aux piétons qui circulent sur les autres parties de la même voie publique (piste cyclable, trottoir…).",
+      "tip": "Je tourne = je cède à ceux qui vont tout droit à côté de moi.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 19.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui change de direction doit céder le passage aux conducteurs et aux piétons qui circulent sur les autres parties de la même voie publique."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-MANOEUV-990211",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "manoeuvres",
+      "subchapter": null,
+      "topic": "tourner-bande-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, la circulation se fait en plusieurs bandes. Depuis quelle bande pouvez-vous tourner à droite ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seulement depuis la bande ou la file de droite",
+          "isCorrect": true,
+          "explanation": "C’est l’article 19.6."
+        },
+        {
+          "id": "B",
+          "text": "Depuis n’importe quelle bande, avec le clignotant",
+          "isCorrect": false,
+          "explanation": "Non : seulement depuis la bande ou la file de droite."
+        },
+        {
+          "id": "C",
+          "text": "Depuis la bande du milieu",
+          "isCorrect": false,
+          "explanation": "Non : seulement depuis la bande ou la file de droite."
+        }
+      ],
+      "explanation": "Quand la circulation se fait en bandes ou en files, on tourne à droite depuis la bande de droite, et à gauche depuis la bande de gauche.",
+      "tip": "Je tourne du côté de ma bande.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 19.6",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque la circulation s'effectue conformément aux dispositions de l'article 9.4. et 9.5. le conducteur ne peut tourner à droite que s'il se trouve dans la bande ou la file de droite, et à gauche que s'il se trouve dans la bande ou la file de gauche."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990212",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "croisement-accotement-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, la route est trop étroite pour croiser facilement une voiture qui arrive en face. Que pouvez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Emprunter l’accotement de plain-pied ou la bande latérale, sans mettre en danger ceux qui s’y trouvent",
+          "isCorrect": true,
+          "explanation": "C’est l’article 15.3."
+        },
+        {
+          "id": "B",
+          "text": "Monter sur le trottoir",
+          "isCorrect": false,
+          "explanation": "Non : le texte vise l’accotement de plain-pied ou la bande latérale."
+        },
+        {
+          "id": "C",
+          "text": "Klaxonner pour que l’autre recule",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas ce que prévoit le texte."
+        }
+      ],
+      "explanation": "Si la chaussée est trop étroite pour croiser aisément, on peut emprunter l’accotement de plain-pied ou la bande latérale, sans mettre en danger les usagers qui s’y trouvent.",
+      "tip": "Croisement serré : accotement de plain-pied, prudemment.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 15.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque la largeur de la chaussée ne permet pas d'effectuer aisément le croisement, le conducteur peut emprunter l'accotement de plain-pied ou la bande latérale, à condition de ne pas mettre en danger les usagers qui s'y trouvent."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990213",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "depassement-en-mouvement-1975",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon les règles actuelles, passer à côté d’une voiture en stationnement est un dépassement.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non. Faux : le dépassement ne concerne que les conducteurs en mouvement."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact. Faux : le dépassement ne concerne que les conducteurs en mouvement."
+        }
+      ],
+      "explanation": "Faux : le dépassement ne concerne que les conducteurs en mouvement.",
+      "tip": "Dépasser = un véhicule qui roule.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 16.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le dépassement n'est à considérer qu'à l'égard des conducteurs en mouvement."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990214",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "moto-entre-files-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, un motocycliste circule entre deux files de voitures à l’arrêt ou qui roulent lentement. Quelles limites doit-il respecter ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pas plus de 50 km/h, et pas plus de 20 km/h de plus que les véhicules des files",
+          "isCorrect": true,
+          "explanation": "C’est l’article 16.2bis."
+        },
+        {
+          "id": "B",
+          "text": "Pas plus de 30 km/h, quelle que soit la vitesse des files",
+          "isCorrect": false,
+          "explanation": "Non : le texte fixe 50 km/h au maximum et 20 km/h d’écart."
+        },
+        {
+          "id": "C",
+          "text": "Aucune : il dépasse comme n’importe quel véhicule",
+          "isCorrect": false,
+          "explanation": "Non : le texte fixe 50 km/h au maximum et 20 km/h d’écart."
+        }
+      ],
+      "explanation": "Le motocycliste qui roule entre deux files ralenties ne peut pas dépasser 50 km/h, ni rouler plus de 20 km/h plus vite que les files ; sur autoroute, il passe entre les deux bandes les plus à gauche.",
+      "tip": "Moto entre les files : 50 max, +20 max.",
+      "difficulty": 4,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 16.2bis",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Dans ce cas, le motocycliste ne peut toutefois dépasser la vitesse de 50 km à l'heure et la différence de vitesse entre le motocycliste et les véhicules qui se trouvent sur ces bandes de circulation ou files ne peut être supérieure à 20 km à l'heure. Sur les autoroutes et routes pour automobiles, il doit en outre rouler entre les deux bandes situées le plus à gauche."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990215",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "depassement-ecart-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, quand vous dépassez, comment devez-vous vous écarter du conducteur dépassé ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Autant que de besoin",
+          "isCorrect": true,
+          "explanation": "C’est l’article 16.5."
+        },
+        {
+          "id": "B",
+          "text": "Le moins possible, pour gagner du temps",
+          "isCorrect": false,
+          "explanation": "Non : il faut s’écarter autant que de besoin."
+        },
+        {
+          "id": "C",
+          "text": "Pas du tout s’il s’agit d’un cycliste",
+          "isCorrect": false,
+          "explanation": "Non : il faut s’écarter autant que de besoin, aussi pour un cycliste."
+        }
+      ],
+      "explanation": "Celui qui dépasse doit s’écarter autant que de besoin du conducteur dépassé.",
+      "tip": "Je dépasse large.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 16.5",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur qui effectue un dépassement doit s'écarter autant que de besoin du conducteur à dépasser"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990216",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "depassement-reprendre-droite-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, après un dépassement par la gauche, que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reprendre ma place à droite dès que possible, avec le clignotant (sauf nouveau dépassement immédiat dans les cas prévus)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 16.6."
+        },
+        {
+          "id": "B",
+          "text": "Rester à gauche jusqu’à la prochaine sortie",
+          "isCorrect": false,
+          "explanation": "Non : on reprend sa place à droite aussitôt que possible."
+        },
+        {
+          "id": "C",
+          "text": "Me rabattre sans clignotant",
+          "isCorrect": false,
+          "explanation": "Non : on indique son intention au moyen du clignotant."
+        }
+      ],
+      "explanation": "Après un dépassement par la gauche, on reprend sa place à droite dès que possible, en mettant le clignotant. Exception : un nouveau dépassement immédiat, sur une chaussée à sens unique ou à 4 bandes et plus (en restant dans son sens).",
+      "tip": "Dépassement fini = je me rabats.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 16.6",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Si le dépassement se fait par la gauche, le conducteur doit reprendre sa place à droite aussitôt qu'il peut le faire sans inconvénient […] Toutefois, le conducteur n'est pas tenu de reprendre sa place à droite s'il veut effectuer aussitôt un nouveau dépassement : […] 2° sur les chaussées à sens unique."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990217",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "depassement-cote-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, à l’approche du sommet d’une côte, la visibilité est insuffisante. Pouvez-vous dépasser une voiture ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, sauf si je peux le faire sans franchir la ligne blanche continue qui délimite la partie de chaussée réservée au sens inverse",
+          "isCorrect": true,
+          "explanation": "C’est l’article 17.2, 3°."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si je klaxonne avant",
+          "isCorrect": false,
+          "explanation": "Non : le dépassement est interdit dans ce cas."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si je vais vite",
+          "isCorrect": false,
+          "explanation": "Non : le dépassement est interdit dans ce cas."
+        }
+      ],
+      "explanation": "Près du sommet d’une côte et dans les virages sans visibilité suffisante, il est interdit de dépasser un véhicule à plus de deux roues (ou un véhicule à moteur à deux roues), sauf sans franchir la ligne continue du sens inverse.",
+      "tip": "Côte ou virage sans visibilité : pas de dépassement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 17.2, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "à l'approche du sommet d'une côte et dans les virages, lorsque la visibilité est insuffisante, sauf si le dépassement peut se faire sans franchir la ligne blanche continue délimitant la partie de la chaussée affectée à la circulation venant en sens inverse"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990218",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "depassement-double-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, sur une route à une bande dans votre sens, la voiture devant vous dépasse un camion. Pouvez-vous la dépasser en même temps ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est interdit par l’article 17.2, 4°."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si la voie est libre en face",
+          "isCorrect": false,
+          "explanation": "Non : dépasser un conducteur qui dépasse lui-même un véhicule (autre qu’un vélo, cyclomoteur ou moto à deux roues) est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, par la droite",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas un cas de dépassement par la droite."
+        }
+      ],
+      "explanation": "Il est interdit de dépasser un conducteur qui dépasse lui-même un véhicule autre qu’une bicyclette, un cyclomoteur ou une moto à deux roues, sauf s’il y a trois bandes ou plus dans votre sens.",
+      "tip": "Pas de dépassement « en double ».",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 17.2, 4°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "lorsque le conducteur à dépasser dépasse lui-même un véhicule autre qu'une bicyclette, un cyclomoteur à deux roues ou une motocyclette à deux roues, sauf lorsque la chaussée comporte trois bandes de circulation ou plus affectées à la circulation dans le sens suivi"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990219",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "depassement-passage-niveau-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, pouvez-vous dépasser une voiture sur un passage à niveau sans barrières ni feux ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est interdit par l’article 17.2, 1°."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si aucun train n’est en vue",
+          "isCorrect": false,
+          "explanation": "Non : le dépassement y est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si je roule lentement",
+          "isCorrect": false,
+          "explanation": "Non : le dépassement y est interdit."
+        }
+      ],
+      "explanation": "Il est interdit de dépasser (un véhicule à plus de deux roues ou un véhicule à moteur à deux roues) sur un passage à niveau sans barrières ni feux, signalé par A45 ou A47.",
+      "tip": "Passage à niveau sans barrières : je ne dépasse pas.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 17.2, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "sur un passage à niveau signalé par le signal A 45 ou A 47, sauf si celui-ci est muni de barrières ou si la circulation y est réglée par des signaux lumineux de circulation"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-990220",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "depassement-sureleve-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, pouvez-vous dépasser une voiture sur un dispositif surélevé (ralentisseur) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est interdit par l’article 17.2, 7°."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si elle roule très lentement",
+          "isCorrect": false,
+          "explanation": "Non : le dépassement y est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, en dehors des agglomérations",
+          "isCorrect": false,
+          "explanation": "Non : le dépassement y est interdit."
+        }
+      ],
+      "explanation": "Il est interdit de dépasser par la gauche un véhicule à plus de deux roues (ou un véhicule à moteur à deux roues) sur un dispositif surélevé.",
+      "tip": "Ralentisseur : pas de dépassement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 17.2, 7°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le dépassement par la gauche d'un véhicule attelé, d'un véhicule à moteur à deux roues ou d'un véhicule à plus de deux roues est interdit : […] 7° sur les dispositifs surélevés."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-DIST-990221",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "distances",
+      "subchapter": null,
+      "topic": "intervalle-pont-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, sur un pont, quel intervalle minimal les véhicules de plus de 7,5 tonnes doivent-ils garder entre eux ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 mètres",
+          "isCorrect": true,
+          "explanation": "C’est l’article 18.1."
+        },
+        {
+          "id": "B",
+          "text": "5 mètres",
+          "isCorrect": false,
+          "explanation": "Non : c’est 15 mètres au moins."
+        },
+        {
+          "id": "C",
+          "text": "50 mètres",
+          "isCorrect": false,
+          "explanation": "Non : 50 mètres, c’est hors agglomération (article 18.2)."
+        }
+      ],
+      "explanation": "Sur les ponts, les véhicules de plus de 7,5 tonnes gardent entre eux au moins 15 mètres.",
+      "tip": "Pont + plus de 7,5 t : 15 m.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 18.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Sur les ponts, les conducteurs de véhicules et trains de véhicules dont la masse maximale autorisée dépasse 7,5 tonnes, doivent maintenir entre eux un intervalle de 15 mètres au moins."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-DIST-990222",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "distances",
+      "subchapter": null,
+      "topic": "intervalle-convoi-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, hors agglomération, plusieurs voitures roulent ensemble en convoi pour faire le même trajet. Quel intervalle minimal doivent-elles garder entre elles ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50 mètres",
+          "isCorrect": true,
+          "explanation": "C’est l’article 18.3."
+        },
+        {
+          "id": "B",
+          "text": "10 mètres",
+          "isCorrect": false,
+          "explanation": "Non : c’est 50 mètres au moins."
+        },
+        {
+          "id": "C",
+          "text": "Aucun : elles peuvent rester groupées",
+          "isCorrect": false,
+          "explanation": "Non : c’est 50 mètres au moins."
+        }
+      ],
+      "explanation": "Hors agglomération, des véhicules automobiles qui roulent en convoi gardent entre eux au moins 50 mètres.",
+      "tip": "Convoi hors agglomération : 50 m.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 18.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "En dehors des agglomérations les conducteurs de véhicules automobiles circulant en convoi en vue d'un trajet à faire de conserve doivent maintenir entre eux un intervalle de 50 mètres au moins."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-990223",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "autoroute-camions-bandes-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, sur une autoroute à trois bandes ou plus dans un sens, quelles bandes les autocars et les véhicules de plus de 3,5 tonnes peuvent-ils utiliser ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seulement les deux bandes de droite (sauf signaux F13 et F15)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 21.3."
+        },
+        {
+          "id": "B",
+          "text": "Toutes les bandes",
+          "isCorrect": false,
+          "explanation": "Non : seulement les deux bandes de droite."
+        },
+        {
+          "id": "C",
+          "text": "Seulement la bande de gauche",
+          "isCorrect": false,
+          "explanation": "Non : seulement les deux bandes de droite."
+        }
+      ],
+      "explanation": "Sur une autoroute à trois bandes ou plus dans un sens, les autobus, autocars et véhicules de plus de 3,5 tonnes n’utilisent que les deux bandes de droite, sauf indication des signaux F13 et F15.",
+      "tip": "Plus de 3,5 t : les deux bandes de droite.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 21.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque la chaussée d'une autoroute comporte trois bandes de circulation ou plus dans la direction suivie, les autobus, les autocars et les autres véhicules et trains de véhicules dont la masse maximale autorisée dépasse 3,5 tonnes ne peuvent emprunter une autre bande qu'une des deux bandes situées du côté droit de la chaussée"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-990224",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "autoroute-interdits-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, vous avez raté votre sortie d’autoroute. Que pouvez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continuer jusqu’à la sortie suivante",
+          "isCorrect": true,
+          "explanation": "Demi-tour, marche arrière et raccordements transversaux sont interdits (article 21.4)."
+        },
+        {
+          "id": "B",
+          "text": "Faire marche arrière sur la bande d’arrêt d’urgence",
+          "isCorrect": false,
+          "explanation": "Non : la marche arrière est interdite sur autoroute."
+        },
+        {
+          "id": "C",
+          "text": "Faire demi-tour par un raccordement transversal",
+          "isCorrect": false,
+          "explanation": "Non : le demi-tour et les raccordements transversaux sont interdits."
+        }
+      ],
+      "explanation": "Sur autoroute, il est interdit d’emprunter les raccordements transversaux, de faire demi-tour, de faire marche arrière ou de rouler en sens contraire.",
+      "tip": "Sortie ratée : la suivante.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 21.4, 1° à 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit sur les autoroutes : 1° d'emprunter les raccordements transversaux; 2° de faire demi-tour; 3° de faire marche arrière ou de rouler en sens contraire au sens obligatoire"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-990225",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "autoroute-acces-amenages-1975",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon les règles actuelles, on ne peut entrer sur une autoroute ou en sortir qu’aux endroits spécialement aménagés pour cela.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": true,
+          "explanation": "Exact. Vrai : l’accès et la sortie ne sont permis qu’aux endroits spécialement aménagés."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": false,
+          "explanation": "Non. Vrai : l’accès et la sortie ne sont permis qu’aux endroits spécialement aménagés."
+        }
+      ],
+      "explanation": "Vrai : l’accès et la sortie ne sont permis qu’aux endroits spécialement aménagés.",
+      "tip": "Autoroute : entrées et sorties aménagées.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 21.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les véhicules admis à la circulation sur les autoroutes ne peuvent y avoir accès ou en sortir qu'aux endroits spécialement aménagés à cet effet."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-990226",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "route-automobiles-reservee-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, qui ne peut pas circuler sur une route pour automobiles ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un cyclomoteur",
+          "isCorrect": true,
+          "explanation": "Les cyclomoteurs en sont exclus (article 22.1)."
+        },
+        {
+          "id": "B",
+          "text": "Une voiture qui tire une remorque",
+          "isCorrect": false,
+          "explanation": "Non : les véhicules à moteur et leurs remorques y sont admis."
+        },
+        {
+          "id": "C",
+          "text": "Une moto",
+          "isCorrect": false,
+          "explanation": "Non : les véhicules à moteur y sont admis (sauf exceptions citées)."
+        }
+      ],
+      "explanation": "Les routes pour automobiles sont réservées aux véhicules à moteur et à leurs remorques, sauf cyclomoteurs, véhicules agricoles, trains de véhicules forains et quadricycles sans habitacle.",
+      "tip": "Route pour automobiles : pas de cyclomoteur.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 22.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "La circulation sur les routes pour automobiles est réservée aux véhicules à moteur ainsi qu'à leurs remorques, à l'exception des cyclomoteurs, des véhicules agricoles et des trains de véhicules forains (et des quadricycles sans habitacle)"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-AUTOR-990227",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "autoroutes",
+      "subchapter": null,
+      "topic": "route-automobiles-demi-tour-1975",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon les règles actuelles, sur une route pour automobiles, le demi-tour est autorisé, contrairement à l’autoroute.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non. Faux : les interdictions de l’autoroute (demi-tour, marche arrière, raccordements transversaux, arrêt hors aires E9a…) s’appliquent aussi aux routes pour automobiles."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact. Faux : les interdictions de l’autoroute (demi-tour, marche arrière, raccordements transversaux, arrêt hors aires E9a…) s’appliquent aussi aux routes pour automobiles."
+        }
+      ],
+      "explanation": "Faux : les interdictions de l’autoroute (demi-tour, marche arrière, raccordements transversaux, arrêt hors aires E9a…) s’appliquent aussi aux routes pour automobiles.",
+      "tip": "Route pour automobiles = mêmes interdits que l’autoroute.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 22.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les dispositions de l'article 21.4. et 21.6. sont applicables sur les routes pour automobiles."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
