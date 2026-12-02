@@ -395,3 +395,15 @@ test("Période : règles actuelles jusqu'au 31 mai 2027, nouvelles règles à pa
   // Une question en relecture n'est jamais publiable, même dans sa période
   assert.equal(publiable(qValide(3, { status: "review" })).ok, false);
 });
+
+test("Examens : ordre des réponses mélangé mais reproductible ; la bonne réponse n'est pas toujours la première", async () => {
+  const { ordreReponses } = await import("../assets/permis/moteurs/examens.js");
+  const qs = Array.from({ length: 60 }, (_, i) => qValide(i + 1, { options: [
+    { id: "A", text: "a", isCorrect: true, explanation: "x" }, { id: "B", text: "b", isCorrect: false, explanation: "y" },
+    { id: "C", text: "c", isCorrect: false, explanation: "z" }] }));
+  for (const q of qs) assert.deepEqual(ordreReponses(q).map((o) => o.id), ordreReponses(q).map((o) => o.id));
+  const premieres = qs.filter((q) => ordreReponses(q)[0].isCorrect).length;
+  assert.ok(premieres > 5 && premieres < 40, `bonne réponse en premier : ${premieres}/60`);
+  const vf = qValide(99, { type: "true_false", options: [{ id: "A", text: "Vrai", isCorrect: true, explanation: "x" }, { id: "B", text: "Faux", isCorrect: false, explanation: "y" }] });
+  assert.deepEqual(ordreReponses(vf).map((o) => o.text), ["Vrai", "Faux"]);
+});

@@ -3,7 +3,7 @@
 // Mode strict désactivé tant que le profil officiel n'est pas vérifié. Rien n'est envoyé.
 import { questionsApplicables, dansPeriode, corriger } from "./moteurs/validation.js";
 import { scoreExamen } from "./moteurs/scoring.js";
-import { composerExamen, bilanReponses, NB_SERIES_FIXES } from "./moteurs/examens.js";
+import { composerExamen, bilanReponses, ordreReponses, NB_SERIES_FIXES } from "./moteurs/examens.js";
 import { apresErreur, apresReussite } from "./moteurs/revision.js";
 import { lire, modifier, aujourdhui, donnees, contexte, banque as banqueDe, BANDEAUX } from "./stockage.js";
 import { correction, optionsHTML } from "./commun.js";
@@ -88,8 +88,8 @@ function afficher() {
   $("progression").textContent = `Question ${i + 1} / ${examen.length} · ${NOM_MODE[mode]}`;
   $("barre").style.width = `${(100 * i) / examen.length}%`;
   $("question").textContent = q.question;
-  // Ordre fixe des réponses en examen (pas de mélange : comparabilité des séries fixes)
-  $("reponse").innerHTML = optionsHTML(q, q.options);
+  // Réponses mélangées de façon reproductible (même ordre à chaque passage de la même question)
+  $("reponse").innerHTML = optionsHTML(q, ordreReponses(q));
   $("retour").innerHTML = "";
   $("valider").hidden = false; $("passer").hidden = false; $("suivante").hidden = true;
   $("titre-question").focus({ preventScroll: true });
