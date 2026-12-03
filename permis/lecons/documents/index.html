@@ -68,12 +68,10 @@
       <p class="note">Les règles ci-dessous sont résumées à partir des textes officiels cités. Elles valent pour les trois régions, sauf mention contraire. Le code de la route change le 1er juin 2027 : les deux versions sont présentées.</p>
       <section class="lecon-epoque" aria-labelledby="ep-2027">
       <h2 id="ep-2027" class="outil__titre">Nouveau Code de la voie publique <span class="note">(à partir du 1er juin 2027)</span></h2>
-      <article class="lecon-regle">
-        <h3>Permis provisoire B : dès 17 ans.</h3>
+      <article class="lecon-regle"><h3>Permis provisoire B : dès 17 ans.</h3>
         <p>L’âge minimal est de 17 ans pour les conducteurs titulaires d’un permis de conduire provisoire de catégorie B (sous réserve des règles régionales sur la formation et les examens).</p>
         <details><summary>Ce que dit le texte officiel</summary><blockquote>17 ans pour les conducteurs titulaires d&#x27;un permis de conduire provisoire de catégorie B visé à l&#x27;article 3 de l&#x27;arrêté royal du 10 juillet 2006 relatif au permis de conduire pour les véhicules de catégorie B ;</blockquote></details>
-        <p class="note">Source : AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 8, § 2, 7° · consultée le 2026-12-02</p>
-      </article>
+        <p class="note">Source : AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 8, § 2, 7° · consultée le 2026-12-02</p></article>
     </section>
     </div>
     <div class="actions sans-impression">
@@ -87,7 +85,9 @@
 <script type="module">
   import { brancherPDF } from "../../../assets/outils/commun/ui.js";
   import { dessinerScene } from "../../../assets/permis/moteurs/scenes.js";
+  import { preparerImagesPDF } from "../../../assets/outils/commun/pdf.js";
   for (const el of document.querySelectorAll("[data-scene]")) { try { const svg = dessinerScene(JSON.parse(el.dataset.scene)); if (svg) el.innerHTML = svg; } catch (x) {} }
+  preparerImagesPDF(document.getElementById("lecon"), [{ selecteur: ".lecon-scene .permis-scene", largeur: 190, px: 640 }, { selecteur: ".lecon-regle--panneau > img", largeur: 44, px: 200 }]);
   brancherPDF(document.getElementById("pdf"), "Permis – Documents et obligations", "permis", { zones: ["lecon"], entete: ["Fiche de révision – Permis de conduire – Théorie", "Exercices préparatoires, à vérifier avec une personne agréée."] });
 </script>
 </main>

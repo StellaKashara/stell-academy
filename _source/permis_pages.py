@@ -4,12 +4,28 @@
 Tout le contenu vient des questions PUBLIÉES et de leurs extraits de textes officiels : rien n'est inventé."""
 import html
 import json
+import pathlib
 import re
 
 e = lambda t: html.escape(str(t), quote=True)
 NOMS_REGIONS = {"BRU": "Bruxelles", "WAL": "Wallonie", "VLG": "Flandre"}
 FAMILLES = {"A": "Signaux de danger", "B": "Signaux de priorité", "C": "Signaux d’interdiction", "D": "Signaux d’obligation",
             "E": "Arrêt et stationnement", "F": "Signaux d’indication", "R": "Signaux à réglementation particulière"}
+IMAGES = json.loads((pathlib.Path(__file__).parent / "permis" / "panneaux-images.json").read_text(encoding="utf-8"))
+CREDIT_IMAGES = "Images des panneaux : modèles officiels belges, reproductions publiées sur Wikimedia Commons (via le paquet libre @road-signs/be). Une image n’est montrée que pour la période où son dessin correspond à la signification officielle."
+
+
+def image_panneau(code, ep, taille=96, classe=""):
+    """Image officielle d'un panneau pour une époque (« actuelles » ou « 2027 »), si la correspondance a été vérifiée."""
+    f = IMAGES["cvp" if ep == "2027" else "1975"].get(code)
+    return f'<img class="{classe}" src="{{{{racine}}}}assets/permis/panneaux/{f}.svg" alt="Signal {e(code)}" width="{taille}" height="{taille}" loading="lazy">' if f else ""
+
+
+def code_signal(q):
+    m = re.search(r"\bsignal ([A-F]\d{1,2}[a-d]?)\b", q["question"])
+    return m.group(1) if m else None
+
+
 EPOQUES = [("actuelles", "Règles actuelles", "jusqu’au 31 mai 2027"), ("2027", "Nouveau Code de la voie publique", "à partir du 1er juin 2027")]
 
 
@@ -52,12 +68,12 @@ def lecon(chapitre, questions):
                 continue
             vues.add(q["explanation"])
             s = q["sources"][0]
-            cartes.append(f'''<article class="lecon-regle">
-        <h3>{regions(q)}{e(q["tip"] or "")}</h3>
+            img = "" if q.get("illustration") else image_panneau(code_signal(q), cle) if code_signal(q) else ""
+            corps = f'''<h3>{regions(q)}{e(q["tip"] or "")}</h3>
         <p>{e(q["explanation"])}</p>
         <details><summary>Ce que dit le texte officiel</summary><blockquote>{e(s["extrait"])}</blockquote></details>
-        <p class="note">Source : {e(s["reference"])} · consultée le {e(s["consulteLe"])}</p>
-      </article>''')
+        <p class="note">Source : {e(s["reference"])} · consultée le {e(s["consulteLe"])}</p>'''
+            cartes.append(f'<article class="lecon-regle lecon-regle--panneau">{img}<div>{corps}</div></article>' if img else f'<article class="lecon-regle">{corps}</article>')
         # Situations dessinées : une par variante, avec la bonne réponse (dessin produit dans le navigateur par scenes.js)
         dessins, groupes = [], set()
         for q in qs:
@@ -97,7 +113,9 @@ def lecon(chapitre, questions):
 <script type="module">
   import {{ brancherPDF }} from "{{{{racine}}}}assets/outils/commun/ui.js";
   import {{ dessinerScene }} from "{{{{racine}}}}assets/permis/moteurs/scenes.js";
+  import {{ preparerImagesPDF }} from "{{{{racine}}}}assets/outils/commun/pdf.js";
   for (const el of document.querySelectorAll("[data-scene]")) {{ try {{ const svg = dessinerScene(JSON.parse(el.dataset.scene)); if (svg) el.innerHTML = svg; }} catch (x) {{}} }}
+  preparerImagesPDF(document.getElementById("lecon"), [{{ selecteur: ".lecon-scene .permis-scene", largeur: 190, px: 640 }}, {{ selecteur: ".lecon-regle--panneau > img", largeur: 44, px: 200 }}]);
   brancherPDF(document.getElementById("pdf"), {json.dumps("Permis – " + chapitre["titre"], ensure_ascii=False)}, "permis", {{ zones: ["lecon"], entete: ["Fiche de révision – Permis de conduire – Théorie", "Exercices préparatoires, à vérifier avec une personne agréée."] }});
 </script>'''
     return {"chemin": f"permis/lecons/{chapitre['slug']}/", "titre": f"{chapitre['titre']} — Leçon — Permis de conduire – Théorie — Stell’ A-cademy",
@@ -139,19 +157,34 @@ def panneaux(questions):
             par_famille.setdefault(c[0], []).append(c)
         sections = []
         for fam, cs in par_famille.items():
-            lignes = "".join(f'<li class="panneau" data-texte="{e((c + " " + trouves[(ep, c)][0]).lower())}"><span class="panneau__code">{e(c)}</span>'
+            lignes = "".join(f'<li class="panneau" data-texte="{e((c + " " + trouves[(ep, c)][0]).lower())}" data-pdf-texte="{e(c + " — " + trouves[(ep, c)][0])}">{image_panneau(c, ep, 56, "panneau__img")}<span class="panneau__code">{e(c)}</span>'
                              f'<span>{e(trouves[(ep, c)][0])}<br><span class="note">{e(trouves[(ep, c)][1])}</span></span></li>' for c in cs)
             sections.append(f'<h3>{FAMILLES.get(fam, fam)}</h3><ul class="panneaux">{lignes}</ul>')
         blocs.append(f'<section class="lecon-epoque"><h2 class="outil__titre">{titre} <span class="note">({periode})</span></h2>{"".join(sections)}</section>')
     contenu = f'''{hero("Bibliothèque des panneaux", "Permis de conduire – Théorie · Version de test", "La signification officielle des panneaux, par famille, avec la source de chaque définition.", [("Permis de conduire – Théorie", "permis/")])}
 <section class="bloc outil-bloc" aria-label="Panneaux"><div class="conteneur">
   {AVERT}
-  <p class="note">Les images des panneaux seront ajoutées après vérification de leur fidélité aux modèles officiels. Les codes (B1, C43…) sont ceux des textes officiels.</p>
+  <p class="note">Les codes (B1, C43…) sont ceux des textes officiels. {CREDIT_IMAGES} Certains panneaux changent de numéro ou de sens le 1er juin 2027 : vérifie toujours la période.</p>
   <label class="champ">Rechercher un panneau <input type="search" id="recherche-panneau" placeholder="Code ou mot (ex. C43, stationnement)" autocomplete="off"></label>
   <p class="note" id="compte-panneaux" role="status"></p>
-  {"".join(blocs)}
+  <div class="actions sans-impression">
+    <button type="button" class="bouton bouton--trait" id="pdf">Télécharger la fiche PDF des panneaux</button>
+    <button type="button" class="bouton bouton--trait" id="imprimer">Imprimer</button>
+  </div>
+  <p class="note sans-impression">La fiche reprend les panneaux affichés : utilise la recherche pour faire une fiche plus courte (par exemple « C » ou « stationnement »). Sur iPad ou iPhone, choisis « Enregistrer dans Fichiers ».</p>
+  <div class="outil__resultats" id="biblio">
+    <div class="impression-entete" aria-hidden="true"><p class="impression-entete__nom">Stell’&nbsp;A-cademy · Permis de conduire – Théorie · Panneaux</p><p data-impression-date></p></div>
+    {"".join(blocs)}
+    <p class="note">{CREDIT_IMAGES}</p>
+  </div>
   <div class="actions"><a class="bouton bouton--plein" href="{{{{racine}}}}permis/entrainement/?chapitre=signalisation">S’entraîner sur les panneaux</a></div>
 </div></section>
+<script type="module">
+  import {{ brancherPDF }} from "{{{{racine}}}}assets/outils/commun/ui.js";
+  import {{ preparerImagesPDF }} from "{{{{racine}}}}assets/outils/commun/pdf.js";
+  brancherPDF(document.getElementById("pdf"), "Permis – Panneaux", "permis", {{ zones: ["biblio"], entete: ["Fiche de révision des panneaux – Permis de conduire – Théorie", "Exercices préparatoires, à vérifier avec une personne agréée."] }});
+  preparerImagesPDF(document.getElementById("biblio"), [{{ selecteur: "li.panneau > img", largeur: 34, px: 160 }}]);
+</script>
 <script>
   (function () {{
     var champ = document.getElementById("recherche-panneau"), items = document.querySelectorAll(".panneau"), compte = document.getElementById("compte-panneaux");

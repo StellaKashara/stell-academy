@@ -478,6 +478,7 @@ def permis_donnees(_m):
         "relecture": permis_relecture(),
         "demo": demo,
         "apercu": MODE_APERCU,
+        "panneauxImages": {k: v for k, v in json.loads((PERMIS / "panneaux-images.json").read_text(encoding="utf-8")).items() if not k.startswith("_")},
     }
     texte = json.dumps(donnees, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return f'<script type="application/json" id="permis-donnees">{texte}</script>'

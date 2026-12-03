@@ -90,6 +90,7 @@ export function creerPDF(doc) {
   const W = A4.l, H = A4.h, M = MARGE, U = W - 2 * M;
   const BAS = M + 34; // zone réservée au pied de page
   const pages = [];
+  const images = [];
   let ops = [], y = 0;
   const texte = (x, yy, f, t, s, couleur = C.espresso) => ops.push(`BT ${rvb(couleur)} rg /${f} ${t} Tf ${x.toFixed(2)} ${yy.toFixed(2)} Td (${echapper(s)}) Tj ET`);
   const rect = (x, yy, w, h, couleur) => ops.push(`${rvb(couleur)} rg ${x.toFixed(2)} ${yy.toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)} re f`);
@@ -121,6 +122,20 @@ export function creerPDF(doc) {
   for (let k = 0; k < blocs.length; k++) {
     const b = blocs[k];
     if (b.type === "filet") { place(10); trait(M, y, W - M, y, C.beige, 0.6); y -= 10; continue; }
+
+    if (b.type === "image" && b.jpeg) {
+      // Image JPEG (déjà rastérisée), avec éventuellement un texte à droite
+      const lw = Math.min(b.largeur || 120, U), lh = lw * (b.h / b.w);
+      const ls = b.texte ? decouper(String(b.texte), 9, U - lw - 14) : [];
+      const h = Math.max(lh, ls.length * 12.5);
+      place(h + 10);
+      const nom = `Im${images.length + 1}`;
+      images.push({ nom, jpeg: b.jpeg, w: b.w, h: b.h });
+      ops.push(`q ${lw.toFixed(2)} 0 0 ${lh.toFixed(2)} ${M.toFixed(2)} ${(y - lh).toFixed(2)} cm /${nom} Do Q`);
+      ls.forEach((l, i) => texte(M + lw + 14, y - 11 - i * 12.5, i === 0 ? "F2" : "F1", 9, l, C.espresso));
+      y -= h + 10;
+      continue;
+    }
 
     if (b.type === "chiffres") {
       const items = (b.items || []).filter((i) => i.valeur);
@@ -234,7 +249,8 @@ export function creerPDF(doc) {
   const catalogue = ajouter(null);
   const arbre = ajouter(null);
   const polices = Object.entries(POLICES).map(([nom, base]) => [nom, ajouter(`<< /Type /Font /Subtype /Type1 /BaseFont /${base} /Encoding /WinAnsiEncoding >>`)]);
-  const ressources = `<< /Font << ${polices.map(([nom, id]) => `/${nom} ${id} 0 R`).join(" ")} >> >>`;
+  const xobjets = images.map((im) => [im.nom, ajouter(`<< /Type /XObject /Subtype /Image /Width ${im.w} /Height ${im.h} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${im.jpeg.length} >>\nstream\n${im.jpeg}\nendstream`)]);
+  const ressources = `<< /Font << ${polices.map(([nom, id]) => `/${nom} ${id} 0 R`).join(" ")} >>${xobjets.length ? ` /XObject << ${xobjets.map(([nom, id]) => `/${nom} ${id} 0 R`).join(" ")} >>` : ""} >>`;
   const kids = [];
   for (const p of pages) {
     const contenu = p.join("\n");
@@ -262,7 +278,9 @@ export function extraireBlocs(racine) {
   const visiter = (el) => {
     if (el.nodeType !== 1 || el.hidden) return;
     const tag = el.tagName.toLowerCase();
-    if (["svg", "script", "style", "button", "noscript", "input", "select"].includes(tag) || el.classList.contains("sans-impression") || el.classList.contains("visuellement-cache")) return;
+    if (el.__pdfImage) return blocs.push({ type: "image", ...el.__pdfImage });
+    if (tag === "li" && el.querySelector(":scope > img")?.__pdfImage) return blocs.push({ type: "image", ...el.querySelector(":scope > img").__pdfImage, texte: el.dataset.pdfTexte || txt(el) });
+    if (["svg", "img", "script", "style", "button", "noscript", "input", "select"].includes(tag) || el.classList.contains("sans-impression") || el.classList.contains("visuellement-cache")) return;
     if (/^h[1-6]$/.test(tag) || tag === "summary") return blocs.push({ type: "intertitre", texte: txt(el) });
     if (tag === "dl" && el.classList.contains("chiffres")) {
       blocs.push({ type: "chiffres", items: [...el.querySelectorAll(".chiffre")].map((c) => ({
@@ -284,6 +302,12 @@ export function extraireBlocs(racine) {
       const lib = el.querySelector(".barres__libelle"), val = el.querySelector(".barres__valeur");
       return blocs.push({ type: "puce", texte: lib && val ? `${txt(lib)} : ${txt(val)}` : txt(el) });
     }
+    if (tag === "figure" && el.classList.contains("lecon-scene")) {
+      const sc = el.querySelector(".permis-scene");
+      if (sc?.__pdfImage) blocs.push({ type: "image", ...sc.__pdfImage });
+      el.querySelectorAll("figcaption p").forEach((p) => blocs.push({ type: p.classList.contains("note") ? "note" : "texte", texte: txt(p) }));
+      return;
+    }
     if (tag === "figure") {
       const cap = el.querySelector("figcaption");
       if (cap) blocs.push({ type: "intertitre", texte: txt(cap) });
@@ -303,4 +327,38 @@ export function extraireBlocs(racine) {
   };
   [...racine.children].forEach(visiter);
   return blocs;
+}
+
+/**
+ * Prépare les images d'une zone pour le PDF (navigateur) : chaque <img> ou dessin SVG ciblé est converti en JPEG
+ * et gardé sur l'élément (el.__pdfImage). À lancer au chargement : le clic « PDF » reste alors instantané (iPad).
+ * cibles : [{ selecteur, largeur (points PDF), px (résolution) }]
+ */
+export async function preparerImagesPDF(racine, cibles) {
+  const charger = (src) => new Promise((ok, ko) => { const i = new Image(); i.onload = () => ok(i); i.onerror = ko; i.src = src; });
+  for (const { selecteur, largeur, px } of cibles) {
+    for (const el of racine.querySelectorAll(selecteur)) {
+      try {
+        let src, revoquer = null, porteur = el;
+        if (el.tagName.toLowerCase() === "img") src = el.currentSrc || el.src;
+        else {
+          const svg = el.querySelector("svg");
+          if (!svg) continue;
+          const copie = svg.cloneNode(true);
+          const vb = (svg.getAttribute("viewBox") || "0 0 400 400").split(/\s+/).map(Number);
+          copie.setAttribute("width", String(vb[2])); copie.setAttribute("height", String(vb[3]));
+          if (!copie.getAttribute("xmlns")) copie.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+          src = revoquer = URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(copie)], { type: "image/svg+xml" }));
+        }
+        const im = await charger(src);
+        const ratio = (im.naturalHeight || 1) / (im.naturalWidth || 1);
+        const w = px, h = Math.max(1, Math.round(px * ratio));
+        const c = Object.assign(document.createElement("canvas"), { width: w, height: h });
+        const g = c.getContext("2d");
+        g.fillStyle = "#fff"; g.fillRect(0, 0, w, h); g.drawImage(im, 0, 0, w, h);
+        porteur.__pdfImage = { jpeg: atob(c.toDataURL("image/jpeg", 0.88).split(",")[1]), w, h, largeur };
+        if (revoquer) URL.revokeObjectURL(revoquer);
+      } catch (x) { /* l'image restera absente du PDF, le texte est conservé */ }
+    }
+  }
 }
