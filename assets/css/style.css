@@ -1259,3 +1259,11 @@ legend.visuellement-cache { top: 0; left: 0; }
 .lecon-scene { margin: 0; padding: 14px; background: var(--surface); border: 1px solid var(--fond-alt); border-radius: 12px; display: flex; flex-direction: column; gap: 10px; }
 .lecon-scene figcaption p { margin: 0 0 6px; }
 @media print { .lecon-scene .permis-scene { max-width: 260px; } .lecon-scene { break-inside: avoid; } }
+/* Permis : images officielles des panneaux */
+.permis-scene--panneau { max-width: 170px; border: 0; background: transparent; }
+.permis-panneau-img { display: block; width: 100%; height: auto; max-width: 170px; margin: 0 auto; }
+.lecon-regle--panneau { display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: start; }
+.lecon-regle--panneau > img { width: 96px; height: auto; }
+.lecon-regle--panneau > div > :first-child { margin-top: 0; }
+.panneau__img { width: 56px; height: 56px; flex: none; object-fit: contain; }
+@media print { .permis-panneau-img, .lecon-regle--panneau > img, .panneau__img { break-inside: avoid; } }

@@ -65,3 +65,11 @@ export function brancherAffichage(conteneur) {
     appliquerAffichage();
   });
 }
+
+/** Image officielle du panneau cité dans la question (« signal X »), seulement si elle correspond à la période de la question. */
+export function imagePanneau(q, carte, racine = "../../") {
+  const m = /\bsignal ([A-F]\d{1,2}[a-d]?)\b/.exec(q.question || "");
+  if (!m || !carte) return "";
+  const fichier = carte[q.effectiveFrom === "2027-06-01" ? "cvp" : "1975"]?.[m[1]];
+  return fichier ? `<img class="permis-panneau-img" src="${racine}assets/permis/panneaux/${fichier}.svg" alt="Signal ${esc(m[1])}" width="140" height="140" loading="lazy">` : "";
+}

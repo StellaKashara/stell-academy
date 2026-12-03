@@ -9,7 +9,7 @@ import { graine } from "./moteurs/examens.js";
 import { apresErreur, apresReussite, aReviser } from "./moteurs/revision.js";
 import { maitriseNotion } from "./moteurs/progression.js";
 import { lire, modifier, aujourdhui, donnees, contexte, banque as banqueDe, BANDEAUX } from "./stockage.js";
-import { correction, optionsHTML, lireAVoixHaute, voixDisponible, brancherAffichage } from "./commun.js";
+import { correction, optionsHTML, lireAVoixHaute, voixDisponible, brancherAffichage, imagePanneau } from "./commun.js";
 import { esc, chiffre, chiffres, tableau, messages, brancherPDF } from "../outils/commun/ui.js";
 
 const VERSION = "permis-entrainement 1.0.0";
@@ -144,8 +144,10 @@ function afficherQuestion() {
   const ch = CHAPITRES[courante.chapter];
   $("meta").textContent = `${ch ? `${ch.numero}. ${ch.titre}` : ""} · difficulté ${courante.difficulty}/5`;
   $("question").textContent = courante.question;
-  $("illustration").innerHTML = courante.illustration ? dessinerScene(courante.illustration) : "";
-  $("illustration").hidden = !courante.illustration;
+  const imgP = courante.illustration ? "" : imagePanneau(courante, D.panneauxImages);
+  $("illustration").innerHTML = courante.illustration ? dessinerScene(courante.illustration) : imgP;
+  $("illustration").hidden = !courante.illustration && !imgP;
+  $("illustration").classList.toggle("permis-scene--panneau", !!imgP);
   $("reponse").innerHTML = optionsHTML(courante, ordre);
   $("retour").innerHTML = "";
   $("valider").hidden = false; $("passer").hidden = false; $("suivante").hidden = true;
@@ -259,7 +261,7 @@ function terminer() {
   if (compte.incorrecte) conseils.push(`${compte.incorrecte} erreur${compte.incorrecte > 1 ? "s" : ""} ajoutée${compte.incorrecte > 1 ? "s" : ""} à ta liste de révision : elle${compte.incorrecte > 1 ? "s" : ""} reviendr${compte.incorrecte > 1 ? "ont" : "a"} demain, puis dans 3, 7, 14 et 30 jours.`);
   if (faibles.length) conseils.push(`À retravailler en priorité : ${faibles.join(", ")}.`);
   if (!compte.incorrecte && !compte.ignoree && journal.length) conseils.push("Sans faute : continue avec une série plus longue ou un autre chapitre.");
-  const detail = journal.map((j, k) => `<details class="permis-detail"><summary>${k + 1}. ${{ correcte: "✓", incorrecte: "✗", ignoree: "–" }[j.c.etat]} ${esc(j.q.question)}</summary>${j.q.illustration ? `<div class="permis-scene">${dessinerScene(j.q.illustration)}</div>` : ""}${correction(j.q, j.c, j.reponse)}</details>`).join("");
+  const detail = journal.map((j, k) => `<details class="permis-detail"><summary>${k + 1}. ${{ correcte: "✓", incorrecte: "✗", ignoree: "–" }[j.c.etat]} ${esc(j.q.question)}</summary>${j.q.illustration ? `<div class="permis-scene">${dessinerScene(j.q.illustration)}</div>` : imagePanneau(j.q, D.panneauxImages) ? `<div class="permis-scene permis-scene--panneau">${imagePanneau(j.q, D.panneauxImages)}</div>` : ""}${correction(j.q, j.c, j.reponse)}</details>`).join("");
   $("res").innerHTML = `${CONTEXTE === "demo" ? '<p class="avertissement">Démonstration : questions fictives, résultats sans valeur.</p>' : CONTEXTE === "relecture" ? '<p class="avertissement">Aperçu privé : questions en attente de validation par une personne agréée.</p>' : ""}
     ${chiffres([
       chiffre("Réussite", pct(s.reussite), `${compte.correcte} bonne${compte.correcte > 1 ? "s" : ""} réponse${compte.correcte > 1 ? "s" : ""} sur ${s.N}`, "chiffre--principal"),

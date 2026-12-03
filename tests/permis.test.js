@@ -457,3 +457,18 @@ test("scènes : tronçon de route (bandes, bretelle, bande d'arrêt d'urgence)",
   assert.ok(controleScene({ ...r, bretelle: true }).length, "bretelle et bande d'arrêt d'urgence ensemble");
   assert.ok(controleScene({ ...r, vehicules: [{ id: "A", genre: "voiture", voie: 0, x: 120, vers: "insertion" }] }).length, "insertion hors bretelle");
 });
+
+// ---------- Images des panneaux ----------
+test("panneaux : chaque image de la correspondance existe et ne contient pas de script", () => {
+  const carte = lire("panneaux-images.json");
+  for (const per of ["1975", "cvp"]) for (const [code, f] of Object.entries(carte[per])) {
+    const svg = fs.readFileSync(new URL(`../assets/permis/panneaux/${f}.svg`, import.meta.url), "utf8");
+    assert.match(svg, /^<svg/, code);
+    assert.doesNotMatch(svg, /<script|\son[a-z]+=|javascript:/i, code);
+  }
+});
+test("panneaux : pas d'image pour un code dont le sens change et ne correspond pas au dessin", () => {
+  const carte = lire("panneaux-images.json");
+  for (const c of ["A27", "C22", "C23", "D10", "D11", "D13"]) assert.equal(carte["1975"][c], undefined, `1975 ${c}`);
+  for (const c of ["A9", "A29"]) assert.equal(carte.cvp[c], undefined, `CVP ${c}`);
+});

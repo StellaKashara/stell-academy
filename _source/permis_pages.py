@@ -4,12 +4,28 @@
 Tout le contenu vient des questions PUBLIÉES et de leurs extraits de textes officiels : rien n'est inventé."""
 import html
 import json
+import pathlib
 import re
 
 e = lambda t: html.escape(str(t), quote=True)
 NOMS_REGIONS = {"BRU": "Bruxelles", "WAL": "Wallonie", "VLG": "Flandre"}
 FAMILLES = {"A": "Signaux de danger", "B": "Signaux de priorité", "C": "Signaux d’interdiction", "D": "Signaux d’obligation",
             "E": "Arrêt et stationnement", "F": "Signaux d’indication", "R": "Signaux à réglementation particulière"}
+IMAGES = json.loads((pathlib.Path(__file__).parent / "permis" / "panneaux-images.json").read_text(encoding="utf-8"))
+CREDIT_IMAGES = "Images des panneaux : modèles officiels belges, reproductions publiées sur Wikimedia Commons (via le paquet libre @road-signs/be). Une image n’est montrée que pour la période où son dessin correspond à la signification officielle."
+
+
+def image_panneau(code, ep, taille=96, classe=""):
+    """Image officielle d'un panneau pour une époque (« actuelles » ou « 2027 »), si la correspondance a été vérifiée."""
+    f = IMAGES["cvp" if ep == "2027" else "1975"].get(code)
+    return f'<img class="{classe}" src="{{{{racine}}}}assets/permis/panneaux/{f}.svg" alt="Signal {e(code)}" width="{taille}" height="{taille}" loading="lazy">' if f else ""
+
+
+def code_signal(q):
+    m = re.search(r"\bsignal ([A-F]\d{1,2}[a-d]?)\b", q["question"])
+    return m.group(1) if m else None
+
+
 EPOQUES = [("actuelles", "Règles actuelles", "jusqu’au 31 mai 2027"), ("2027", "Nouveau Code de la voie publique", "à partir du 1er juin 2027")]
 
 
@@ -52,12 +68,12 @@ def lecon(chapitre, questions):
                 continue
             vues.add(q["explanation"])
             s = q["sources"][0]
-            cartes.append(f'''<article class="lecon-regle">
-        <h3>{regions(q)}{e(q["tip"] or "")}</h3>
+            img = "" if q.get("illustration") else image_panneau(code_signal(q), cle) if code_signal(q) else ""
+            corps = f'''<h3>{regions(q)}{e(q["tip"] or "")}</h3>
         <p>{e(q["explanation"])}</p>
         <details><summary>Ce que dit le texte officiel</summary><blockquote>{e(s["extrait"])}</blockquote></details>
-        <p class="note">Source : {e(s["reference"])} · consultée le {e(s["consulteLe"])}</p>
-      </article>''')
+        <p class="note">Source : {e(s["reference"])} · consultée le {e(s["consulteLe"])}</p>'''
+            cartes.append(f'<article class="lecon-regle lecon-regle--panneau">{img}<div>{corps}</div></article>' if img else f'<article class="lecon-regle">{corps}</article>')
         # Situations dessinées : une par variante, avec la bonne réponse (dessin produit dans le navigateur par scenes.js)
         dessins, groupes = [], set()
         for q in qs:
@@ -139,14 +155,14 @@ def panneaux(questions):
             par_famille.setdefault(c[0], []).append(c)
         sections = []
         for fam, cs in par_famille.items():
-            lignes = "".join(f'<li class="panneau" data-texte="{e((c + " " + trouves[(ep, c)][0]).lower())}"><span class="panneau__code">{e(c)}</span>'
+            lignes = "".join(f'<li class="panneau" data-texte="{e((c + " " + trouves[(ep, c)][0]).lower())}">{image_panneau(c, ep, 56, "panneau__img")}<span class="panneau__code">{e(c)}</span>'
                              f'<span>{e(trouves[(ep, c)][0])}<br><span class="note">{e(trouves[(ep, c)][1])}</span></span></li>' for c in cs)
             sections.append(f'<h3>{FAMILLES.get(fam, fam)}</h3><ul class="panneaux">{lignes}</ul>')
         blocs.append(f'<section class="lecon-epoque"><h2 class="outil__titre">{titre} <span class="note">({periode})</span></h2>{"".join(sections)}</section>')
     contenu = f'''{hero("Bibliothèque des panneaux", "Permis de conduire – Théorie · Version de test", "La signification officielle des panneaux, par famille, avec la source de chaque définition.", [("Permis de conduire – Théorie", "permis/")])}
 <section class="bloc outil-bloc" aria-label="Panneaux"><div class="conteneur">
   {AVERT}
-  <p class="note">Les images des panneaux seront ajoutées après vérification de leur fidélité aux modèles officiels. Les codes (B1, C43…) sont ceux des textes officiels.</p>
+  <p class="note">Les codes (B1, C43…) sont ceux des textes officiels. {CREDIT_IMAGES} Certains panneaux changent de numéro ou de sens le 1er juin 2027 : vérifie toujours la période.</p>
   <label class="champ">Rechercher un panneau <input type="search" id="recherche-panneau" placeholder="Code ou mot (ex. C43, stationnement)" autocomplete="off"></label>
   <p class="note" id="compte-panneaux" role="status"></p>
   {"".join(blocs)}
