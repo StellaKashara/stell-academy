@@ -1,0 +1,764 @@
+{
+  "_commentaire": "Lot 37 — cyclistes, cavaliers, groupes organisés, courses cyclistes, rétroviseurs, avertisseur ; Code de la voie publique (art. 35-39, 48, 49), 3 régions, à partir du 1er juin 2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-VULN-998201",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "velo-interdits-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, lequel de ces comportements est interdit à un motocycliste ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pousser un autre cyclomoteur en panne en roulant",
+          "isCorrect": true,
+          "explanation": "C’est interdit par l’article 35, § 1er, 3°."
+        },
+        {
+          "id": "B",
+          "text": "Porter des gants",
+          "isCorrect": false,
+          "explanation": "Non : c’est même obligatoire."
+        },
+        {
+          "id": "C",
+          "text": "Allumer son feu de croisement",
+          "isCorrect": false,
+          "explanation": "Non : c’est prévu."
+        }
+      ],
+      "explanation": "Cyclistes, cyclomotoristes et motocyclistes ne roulent pas sans tenir le guidon, sans les pieds sur les pédales ou repose-pieds, en se faisant remorquer ou pousser (ou en remorquant ou poussant un deux-roues), ni en tenant un animal en laisse.",
+      "tip": "Deux-roues : ni pousser, ni tirer, ni chien en laisse.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 35, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit aux conducteurs de cycles, de cyclomoteurs ou de motocyclettes de rouler : 1° sans tenir le guidon ; 2° sans avoir les pieds sur les pédales ou sur les repose-pieds ; 3° en se faisant remorquer ou pousser, ou en remorquant ou poussant un cycle, un cyclomoteur ou une motocyclette ; 4° en tenant un animal en laisse."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998202",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "velo-bande-bus-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, deux cyclistes autorisés sur une bande bus y roulent côte à côte. Un bus arrive derrière eux. Que doivent-ils faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se mettre en file et se tenir le plus à droite possible",
+          "isCorrect": true,
+          "explanation": "C’est l’article 35, § 3."
+        },
+        {
+          "id": "B",
+          "text": "Rien : ils peuvent rester côte à côte",
+          "isCorrect": false,
+          "explanation": "Non : ils se mettent en file à l’approche d’un véhicule."
+        },
+        {
+          "id": "C",
+          "text": "Quitter la bande bus",
+          "isCorrect": false,
+          "explanation": "Non : ils se mettent en file, à droite."
+        }
+      ],
+      "explanation": "Sur la bande bus, les cyclistes autorisés peuvent rouler à deux de front, mais se mettent en file, le plus à droite possible, à l’approche d’un véhicule venant de l’arrière.",
+      "tip": "Bande bus : à deux, puis en file si un véhicule arrive.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 35, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les cyclistes et les conducteurs de cyclomoteurs qui peuvent circuler sur la bande bus, peuvent y rouler à deux de front. Toutefois, ils doivent se mettre en file et se tenir le plus à droite possible à l'approche d'un véhicule venant de l'arrière."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998203",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "velo-passage-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, un cycliste sur une piste cyclable doit traverser la chaussée. Il y a un passage pour cyclistes. Doit-il l’utiliser ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui",
+          "isCorrect": true,
+          "explanation": "C’est l’article 35, § 4."
+        },
+        {
+          "id": "B",
+          "text": "Non, il traverse où il veut",
+          "isCorrect": false,
+          "explanation": "Non : il est tenu de l’emprunter."
+        },
+        {
+          "id": "C",
+          "text": "Seulement la nuit",
+          "isCorrect": false,
+          "explanation": "Non : il est tenu de l’emprunter."
+        }
+      ],
+      "explanation": "Le cycliste qui se trouve sur une piste cyclable (ou une partie D9/D11, ou une bande latérale) doit emprunter le passage pour cyclistes pour traverser la chaussée.",
+      "tip": "Passage vélo : obligatoire pour traverser.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 35, § 4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Quand il y a un passage pour cyclistes et conducteurs de cyclomoteurs à deux roues, les cyclistes et les conducteurs de cyclomoteurs à deux roues se trouvant sur la piste cyclable, la partie de la voie publique indiquée par les signaux D9 ou D11 ou la bande latérale, sont tenus de l'emprunter pour traverser la chaussée."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998204",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "velo-diagonale-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, à un carrefour, le feu vélo montre une bicyclette entourée de flèches. Que peuvent faire les cyclistes ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Traverser le carrefour en diagonale",
+          "isCorrect": true,
+          "explanation": "C’est l’article 35, § 5."
+        },
+        {
+          "id": "B",
+          "text": "Seulement tourner à droite",
+          "isCorrect": false,
+          "explanation": "Non : ils peuvent traverser en diagonale."
+        },
+        {
+          "id": "C",
+          "text": "Rien : ce feu concerne les voitures",
+          "isCorrect": false,
+          "explanation": "Non : il concerne les cyclistes et cyclomoteurs à deux roues."
+        }
+      ],
+      "explanation": "Avec un feu vélo dont la bicyclette est entourée de flèches, les cyclistes et cyclomoteurs à deux roues ont le vert dans toutes les directions en même temps et peuvent traverser le carrefour en diagonale.",
+      "tip": "Vélo entouré de flèches : diagonale permise.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 35, § 5",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Aux endroits où la circulation est réglée par des signaux lumineux de circulation avec la silhouette d'une bicyclette entourée de flèches, les cyclistes et conducteurs de cyclomoteurs à deux roues peuvent traverser le carrefour en diagonale."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998205",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cavaliers-file-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, hors agglomération, deux cavaliers roulent côte à côte. Vous arrivez derrière eux. Que doivent-ils faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Se mettre en file",
+          "isCorrect": true,
+          "explanation": "C’est l’article 36, § 6."
+        },
+        {
+          "id": "B",
+          "text": "Rien",
+          "isCorrect": false,
+          "explanation": "Non : hors agglomération, ils se mettent en file à l’approche d’un véhicule."
+        },
+        {
+          "id": "C",
+          "text": "Galoper pour s’écarter",
+          "isCorrect": false,
+          "explanation": "Non : ils se mettent en file."
+        }
+      ],
+      "explanation": "Les cavaliers peuvent rouler à deux de front sur la chaussée (sauf si le croisement est impossible) ; hors agglomération, ils se mettent en file à l’approche d’un véhicule venant de l’arrière. Le galop est interdit en agglomération.",
+      "tip": "Cavaliers : comme les vélos, en file hors agglo.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 36, § 6",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Sur la chaussée, les cavaliers peuvent circuler à deux de front sauf lorsque le croisement n'est pas possible. En outre, en dehors de l'agglomération, ils doivent se mettre en file à l'approche d'un véhicule venant de l'arrière."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998206",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "cheval-distance-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, hors agglomération, vous dépassez un cavalier. Quelle distance latérale minimale laissez-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,50 m",
+          "isCorrect": true,
+          "explanation": "C’est l’article 37, § 1er."
+        },
+        {
+          "id": "B",
+          "text": "1 m",
+          "isCorrect": false,
+          "explanation": "Non : 1 m, c’est en agglomération."
+        },
+        {
+          "id": "C",
+          "text": "50 cm",
+          "isCorrect": false,
+          "explanation": "Non : c’est 1,50 m hors agglomération."
+        }
+      ],
+      "explanation": "Le conducteur d’un véhicule à moteur laisse au moins 1 m (1,50 m hors agglomération) entre lui et un cycliste, un cyclomotoriste à deux roues ou un animal monté ; sinon il ralentit et s’arrête au besoin.",
+      "tip": "Cheval ou vélo : 1 m en ville, 1,50 m dehors.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 37, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur d'un véhicule à moteur, doit laisser une distance latérale d'au moins 1 m entre son véhicule et le cycliste, le conducteur de cyclomoteur à deux roues et les animaux de trait, de charge ou de monture. En dehors des agglomérations, cette distance est d'au moins 1,50 m."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998207",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "groupe-velos-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, à partir de combien de participants un groupe de cyclistes n’est-il plus tenu d’emprunter la piste cyclable ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "isCorrect": true,
+          "explanation": "C’est l’article 38, § 4."
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "isCorrect": false,
+          "explanation": "Non : dès juin 2027, c’est 10 participants (15 dans le code actuel)."
+        },
+        {
+          "id": "C",
+          "text": "50",
+          "isCorrect": false,
+          "explanation": "Non : c’est 10 participants."
+        }
+      ],
+      "explanation": "Un groupe d’au moins 10 cyclistes ou cyclomotoristes n’est pas tenu d’emprunter les pistes cyclables et peut rouler à deux de front sur la chaussée s’il reste groupé, sur la bande de droite.",
+      "tip": "Groupe de 10 vélos : chaussée possible.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 38, § 4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les cyclistes et les conducteurs de cyclomoteurs circulant en groupe de 10 participants au minimum ne sont pas tenus d'emprunter les pistes cyclables […] et peuvent rouler en permanence à deux de front sur la chaussée s'ils restent groupés."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998208",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "groupe-100-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, une balade réunit 180 cyclistes. Comment doivent-ils rouler ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En plusieurs groupes de 100 participants au maximum",
+          "isCorrect": true,
+          "explanation": "C’est l’article 38, § 2."
+        },
+        {
+          "id": "B",
+          "text": "En un seul groupe",
+          "isCorrect": false,
+          "explanation": "Non : au-delà de 100, ils se répartissent en groupes."
+        },
+        {
+          "id": "C",
+          "text": "Obligatoirement sur la piste cyclable",
+          "isCorrect": false,
+          "explanation": "Non : ils se répartissent en groupes de 100 au maximum."
+        }
+      ],
+      "explanation": "Au-delà de 100 participants, cyclistes et conducteurs de deux-roues motorisés se répartissent en groupes de 100 au maximum ; les groupes de plus de 50 sont accompagnés d’au moins deux signaleurs.",
+      "tip": "Plus de 100 : plusieurs groupes.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 38, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsqu'il y a plus de 100 participants, les cyclistes et les conducteurs de cyclomoteurs, motocyclettes, de tricycles ou quadricycles à moteur doivent se répartir en groupes de 100 participants au maximum."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998209",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "couper-groupe-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, un rang d’écoliers traverse devant vous. Pouvez-vous passer entre deux enfants du rang pour gagner du temps ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : il est interdit de couper un groupe organisé",
+          "isCorrect": true,
+          "explanation": "C’est l’article 39, § 1er."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si je roule au pas",
+          "isCorrect": false,
+          "explanation": "Non : il est interdit de couper le groupe."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si un espace est libre",
+          "isCorrect": false,
+          "explanation": "Non : il est interdit de couper le groupe."
+        }
+      ],
+      "explanation": "Il est interdit de couper un groupe organisé : rang scolaire, colonne militaire, cortège, rassemblement culturel, sportif ou touristique.",
+      "tip": "On ne coupe pas un rang d’écoliers.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 39, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit au conducteur de couper un groupe d'usagers organisé, tel qu'un rang scolaire, une colonne militaire en marche, un cortège, un rassemblement à l'occasion d'une manifestation culturelle, sportive ou touristique."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998210",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "course-cycliste-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, un véhicule avec un drapeau rouge annonce une course cycliste. Jusqu’à quand devez-vous rester arrêté ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jusqu’au passage du véhicule de fermeture avec un drapeau vert",
+          "isCorrect": true,
+          "explanation": "C’est l’article 39, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Jusqu’au passage du premier coureur",
+          "isCorrect": false,
+          "explanation": "Non : on attend le véhicule au drapeau vert."
+        },
+        {
+          "id": "C",
+          "text": "Pendant 5 minutes",
+          "isCorrect": false,
+          "explanation": "Non : on attend le véhicule au drapeau vert."
+        }
+      ],
+      "explanation": "À l’approche d’une course cycliste (véhicule au drapeau rouge), on s’écarte, on dégage la chaussée et on s’arrête jusqu’au passage du véhicule de fermeture au drapeau vert.",
+      "tip": "Drapeau rouge : stop. Drapeau vert : on repart.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 39, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout usager doit immédiatement s'écarter, dégager la chaussée autant que possible et s'arrêter : 1° à l'approche du véhicule d'ouverture […] qui annonce une caravane de course ou une caravane publicitaire au moyen d'un drapeau rouge ; […] Les conducteurs doivent rester à l'arrêt jusqu'à ce que le véhicule de fermeture […] qui annonce la fin de la caravane de course ou de la caravane publicitaire au moyen d'un drapeau vert, soit passé."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-998211",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "retroviseurs-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, comment devez-vous régler vos rétroviseurs (systèmes de vision indirecte) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pour surveiller, depuis mon siège, la circulation vers l’arrière et sur les côtés",
+          "isCorrect": true,
+          "explanation": "C’est l’article 49."
+        },
+        {
+          "id": "B",
+          "text": "Pour voir l’arrière du véhicule seulement",
+          "isCorrect": false,
+          "explanation": "Non : il faut surveiller l’arrière et les côtés."
+        },
+        {
+          "id": "C",
+          "text": "Comme je veux, ce n’est pas réglementé",
+          "isCorrect": false,
+          "explanation": "Non : le réglage est prévu par le code."
+        }
+      ],
+      "explanation": "Les rétroviseurs et autres systèmes de vision indirecte se règlent pour surveiller, depuis le siège, la circulation vers l’arrière et sur les côtés.",
+      "tip": "Rétros : arrière et côtés.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 49",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur doit régler les systèmes de vision indirecte de telle manière qu'il puisse, de son siège, surveiller la circulation vers l'arrière et sur les côtés."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
