@@ -1,0 +1,551 @@
+{
+  "_commentaire": "Lot 36 — cyclistes, groupes, motocyclistes, cavaliers ; code de la route de 1975 (art. 43, 43bis, 43ter, 55), 3 régions, jusqu'au 31-05-2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-VULN-998001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "velo-interdits-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, lequel de ces comportements est interdit à un cycliste ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rouler en tenant un chien en laisse",
+          "isCorrect": true,
+          "explanation": "C’est interdit par l’article 43.1."
+        },
+        {
+          "id": "B",
+          "text": "Rouler avec un feu avant blanc",
+          "isCorrect": false,
+          "explanation": "Non : c’est au contraire prévu la nuit."
+        },
+        {
+          "id": "C",
+          "text": "Tendre le bras pour annoncer qu’il tourne",
+          "isCorrect": false,
+          "explanation": "Non : c’est une façon d’annoncer une manœuvre."
+        }
+      ],
+      "explanation": "Il est interdit à un cycliste ou un cyclomotoriste de rouler sans tenir le guidon, sans les pieds sur les pédales ou repose-pieds, en se faisant remorquer ou en tenant un animal en laisse.",
+      "tip": "Vélo : mains au guidon, pieds aux pédales, pas de chien en laisse.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 43.1 (article sans version régionale)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit aux conducteurs de bicyclettes et de cyclomoteurs de rouler : 1° sans tenir le guidon; 2° sans avoir les pieds sur les pédales ou sur les repose-pieds; 3° en se faisant remorquer; 4° en tenant un animal en laisse."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "velo-remorque-file-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, des cyclistes roulent ensemble ; l’un d’eux tire une remorque. Peuvent-ils rouler à deux de front ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : ils doivent rouler en file",
+          "isCorrect": true,
+          "explanation": "C’est l’article 43.2."
+        },
+        {
+          "id": "B",
+          "text": "Oui, toujours",
+          "isCorrect": false,
+          "explanation": "Non : avec une remorque attelée, ils roulent en file."
+        },
+        {
+          "id": "C",
+          "text": "Oui, hors agglomération",
+          "isCorrect": false,
+          "explanation": "Non : avec une remorque attelée, ils roulent en file."
+        }
+      ],
+      "explanation": "Les cyclistes peuvent rouler à deux de front (sauf si le croisement est impossible), mais en file lorsqu’une remorque est attelée à un vélo, sur la bande bus ou le site spécial franchissable, et à l’approche d’un véhicule hors agglomération.",
+      "tip": "Remorque de vélo : en file.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 43.2 (article sans version régionale)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsqu'une remorque est attelée à une bicyclette, les cyclistes doivent rouler en file."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "velo-bande-bus-1975",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon les règles actuelles, selon les règles actuelles, deux cyclistes autorisés sur une bande bus peuvent y rouler côte à côte.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non. Faux : selon les règles actuelles, sur la bande bus ou le site spécial franchissable, les cyclistes circulent l’un derrière l’autre (dès juin 2027, ils pourront rouler à deux de front et se mettre en file à l’approche d’un véhicule)."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact. Faux : selon les règles actuelles, sur la bande bus ou le site spécial franchissable, les cyclistes circulent l’un derrière l’autre (dès juin 2027, ils pourront rouler à deux de front et se mettre en file à l’approche d’un véhicule)."
+        }
+      ],
+      "explanation": "Faux : selon les règles actuelles, sur la bande bus ou le site spécial franchissable, les cyclistes circulent l’un derrière l’autre (dès juin 2027, ils pourront rouler à deux de front et se mettre en file à l’approche d’un véhicule).",
+      "tip": "Bande bus aujourd’hui : vélos en file.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 43.2 (article sans version régionale)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque les cyclistes peuvent circuler sur la bande de circulation réservée aux véhicules des services réguliers de transport en commun […] ou sur un site spécial franchissable, ils doivent circuler l'un derrière l'autre."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "velo-passage-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, un cycliste sur une piste cyclable veut traverser la chaussée ; il y a un passage pour cyclistes. Que doit-il faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Emprunter le passage pour cyclistes, avec prudence, en tenant compte des véhicules qui s’approchent",
+          "isCorrect": true,
+          "explanation": "C’est l’article 43.3."
+        },
+        {
+          "id": "B",
+          "text": "Traverser où il veut",
+          "isCorrect": false,
+          "explanation": "Non : il doit emprunter le passage."
+        },
+        {
+          "id": "C",
+          "text": "S’engager sans regarder : il est prioritaire",
+          "isCorrect": false,
+          "explanation": "Non : il s’y engage avec prudence en tenant compte des véhicules."
+        }
+      ],
+      "explanation": "Le cycliste qui se trouve sur une piste cyclable doit emprunter le passage pour cyclistes quand il existe, et s’y engager avec prudence en tenant compte des véhicules qui s’approchent.",
+      "tip": "Passage vélo : il le prend, prudemment.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 43.3 (article sans version régionale)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Quand il existe un passage pour cyclistes et conducteurs de cyclomoteurs à deux roues, les cyclistes et les conducteurs de cyclomoteurs à deux roues se trouvant sur la piste cyclable sont tenus de l'emprunter. Ils ne peuvent s'y engager qu'avec prudence et en tenant compte des véhicules qui s'approchent."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "groupe-cyclistes-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, un groupe de 30 cyclotouristes roule à deux de front sur la chaussée, alors qu’une piste cyclable longe la route. Est-ce permis ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui, s’ils restent groupés",
+          "isCorrect": true,
+          "explanation": "C’est l’article 43bis.2.1."
+        },
+        {
+          "id": "B",
+          "text": "Non : ils doivent prendre la piste cyclable",
+          "isCorrect": false,
+          "explanation": "Non : un groupe de 15 à 50 n’est pas tenu d’emprunter la piste."
+        },
+        {
+          "id": "C",
+          "text": "Non : ils doivent rouler en file",
+          "isCorrect": false,
+          "explanation": "Non : ils peuvent rouler à deux de front s’ils restent groupés."
+        }
+      ],
+      "explanation": "Un groupe de 15 à 50 cyclotouristes n’est pas tenu d’emprunter la piste cyclable et peut rouler en permanence à deux de front sur la chaussée s’il reste groupé, sur la bande de droite (articles 43bis.2.1 et 43bis.4).",
+      "tip": "Grand groupe de vélos : chaussée, à deux de front.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 43bis.2.1 (article sans version régionale)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les cyclotouristes circulant en groupe de 15 participants au minimum à 50 au maximum ne sont pas tenus d'emprunter les pistes cyclables et peuvent rouler en permanence à deux de front sur la chaussée à condition de rester groupés."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "groupe-escorte-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, un groupe de cyclotouristes n’a qu’un seul véhicule d’escorte. Où se place-t-il ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Derrière le groupe, à environ 30 mètres",
+          "isCorrect": true,
+          "explanation": "C’est l’article 43bis.2.2."
+        },
+        {
+          "id": "B",
+          "text": "Devant le groupe",
+          "isCorrect": false,
+          "explanation": "Non : s’il n’y en a qu’un, il suit le groupe."
+        },
+        {
+          "id": "C",
+          "text": "Au milieu du groupe",
+          "isCorrect": false,
+          "explanation": "Non : il suit le groupe."
+        }
+      ],
+      "explanation": "Le véhicule d’escorte d’un groupe de cyclistes roule à environ 30 m ; s’il n’y en a qu’un, il suit le groupe.",
+      "tip": "Une seule escorte : derrière.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 43bis.2.2 (article sans version régionale)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Ils peuvent être précédés et suivis, à une distance de 30 mètres environ, par un véhicule automobile d'escorte; s'il n'y a qu'un seul véhicule d'escorte, celui-ci doit suivre le groupe."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "motos-groupe-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, des motocyclistes roulent en groupe sur une route à plusieurs bandes. Comment peuvent-ils se placer ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En deux rangs parallèles décalés, avec une distance de sécurité",
+          "isCorrect": true,
+          "explanation": "C’est l’article 43ter.1."
+        },
+        {
+          "id": "B",
+          "text": "Obligatoirement en file indienne",
+          "isCorrect": false,
+          "explanation": "Non : ils ne doivent pas circuler en file indienne sur une voie divisée en bandes."
+        },
+        {
+          "id": "C",
+          "text": "Côte à côte sur toute la largeur",
+          "isCorrect": false,
+          "explanation": "Non : deux rangs décalés, avec une distance de sécurité."
+        }
+      ],
+      "explanation": "Sur une voie divisée en bandes, un groupe de motocyclistes peut rouler en deux rangs parallèles décalés, en gardant une distance de sécurité ; sinon, pas plus de la moitié de la chaussée.",
+      "tip": "Motos en groupe : deux rangs décalés.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 43ter.1 (article sans version régionale)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Quand les motocyclistes roulent en groupe de deux minimum sur une voie publique divisée en bandes de circulation, ils ne doivent pas circuler en file indienne; ils peuvent être en deux rangs parallèles décalés, en respectant entre eux une distance de sécurité."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "galop-agglo-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, en agglomération, un cavalier peut-il faire galoper son cheval sur la voie publique ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est interdit par l’article 55.3."
+        },
+        {
+          "id": "B",
+          "text": "Oui, sur la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit en agglomération."
+        },
+        {
+          "id": "C",
+          "text": "Oui, s’il n’y a personne",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit en agglomération."
+        }
+      ],
+      "explanation": "En agglomération, il est interdit de laisser galoper les animaux attelés ou montés ; les cavaliers peuvent rouler à deux de front sur la chaussée.",
+      "tip": "En ville, pas de galop.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 55.3 (article sans version régionale)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Dans les agglomérations, il est interdit de laisser galoper les animaux attelés ou montés."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
