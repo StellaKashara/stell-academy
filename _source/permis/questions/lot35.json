@@ -1,0 +1,764 @@
+{
+  "_commentaire": "Lot 35 — feux de signalisation (flèches, vélos, bandes, piétons, clignotants), Code de la voie publique, 3 régions, à partir du 1er juin 2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-FEUX-997201",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "fleches-prevalent-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, vous voulez tourner à gauche. Le feu rond est vert, mais une flèche rouge vers la gauche est allumée. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je m’arrête : pour ma direction, la flèche prévaut sur le feu rond",
+          "isCorrect": true,
+          "explanation": "C’est l’article 57, § 3."
+        },
+        {
+          "id": "B",
+          "text": "Je passe : le feu rond est vert",
+          "isCorrect": false,
+          "explanation": "Non : pour la direction indiquée, la flèche prévaut."
+        },
+        {
+          "id": "C",
+          "text": "Je tourne en cédant la priorité",
+          "isCorrect": false,
+          "explanation": "Non : la flèche rouge interdit cette direction."
+        }
+      ],
+      "explanation": "Les feux en forme de flèche ont le même sens que les feux ronds, mais seulement pour la direction indiquée ; pour cette direction, ils prévalent sur les feux ronds.",
+      "tip": "Flèche pour ma direction : c’est elle qui compte.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 57, § 3, 1° et 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "1° les signaux lumineux en forme de flèche ont la même signification que les feux circulaires mais l'interdiction ou l'autorisation est limitée à la direction ou les directions indiquées par la flèche ou les flèches ; […] 3° Les feux en forme de flèche s'appliquent aux conducteurs qui roulent dans la direction indiquée. Pour eux, ces feux prévalent sur les feux circulaires tricolores."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-997202",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "feux-velo-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, un feu présente la silhouette d’une bicyclette. Qui doit le respecter ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seulement les cyclistes et les conducteurs de cyclomoteurs à deux roues",
+          "isCorrect": true,
+          "explanation": "C’est l’article 57, § 4, 1°."
+        },
+        {
+          "id": "B",
+          "text": "Tous les conducteurs",
+          "isCorrect": false,
+          "explanation": "Non : il ne concerne que cyclistes et cyclomoteurs à deux roues."
+        },
+        {
+          "id": "C",
+          "text": "Seulement les piétons",
+          "isCorrect": false,
+          "explanation": "Non : il concerne cyclistes et cyclomoteurs à deux roues."
+        }
+      ],
+      "explanation": "Les feux avec une silhouette de bicyclette ne concernent que les cyclistes et les cyclomoteurs à deux roues ; pour eux, ils prévalent sur les autres feux.",
+      "tip": "Feu vélo : pour les vélos (et cyclos à deux roues).",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 57, § 4, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "1° lorsque les feux présentent la silhouette éclairée d'une bicyclette, ils ne concernent que les cyclistes et les conducteurs de cyclomoteurs à deux roues. Pour eux, ces feux prévalent sur les feux circulaires tricolores ou en forme de flèche"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-997203",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "ordre-feux-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, dans un feu tricolore, où se trouve le feu rouge ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "En haut",
+          "isCorrect": true,
+          "explanation": "C’est l’article 57, § 5."
+        },
+        {
+          "id": "B",
+          "text": "Au milieu",
+          "isCorrect": false,
+          "explanation": "Non : au milieu, c’est le jaune-orange."
+        },
+        {
+          "id": "C",
+          "text": "En bas",
+          "isCorrect": false,
+          "explanation": "Non : en bas, c’est le vert."
+        }
+      ],
+      "explanation": "Dans un feu tricolore : rouge en haut, jaune-orange au milieu, vert en bas.",
+      "tip": "Rouge en haut.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 57, § 5",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "§ 5. Le feu rouge est placé au-dessus, le feu jaune-orange au milieu et le feu vert en-dessous."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-997204",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "croix-rouge-bande-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie une croix rouge au-dessus d’une bande de circulation ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sens interdit sur cette bande (sauf les cas prévus pour la bande d’arrêt d’urgence)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 59, 1°."
+        },
+        {
+          "id": "B",
+          "text": "Bande réservée aux bus",
+          "isCorrect": false,
+          "explanation": "Non : c’est un sens interdit sur la bande."
+        },
+        {
+          "id": "C",
+          "text": "Vitesse réduite sur la bande",
+          "isCorrect": false,
+          "explanation": "Non : c’est un sens interdit sur la bande."
+        }
+      ],
+      "explanation": "Croix rouge : bande interdite. Flèche verte vers le bas : bande autorisée. Flèche jaune-orange oblique : quitter la bande dans le sens indiqué.",
+      "tip": "Croix rouge : bande fermée.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 59, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "1° le feu rouge qui a la forme d'une croix signifie sens interdit sur la bande de circulation ou la partie de la voie publique, sauf dans les cas visés à l'article 9, § 4"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-997205",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "fleche-orange-oblique-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, au-dessus de votre bande s’allume une flèche jaune-orange oblique, pointe vers le bas. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je quitte la bande dans le sens indiqué",
+          "isCorrect": true,
+          "explanation": "C’est l’article 59, 3°."
+        },
+        {
+          "id": "B",
+          "text": "Je reste sur ma bande",
+          "isCorrect": false,
+          "explanation": "Non : la bande devient interdite, sauf pour la quitter."
+        },
+        {
+          "id": "C",
+          "text": "Je m’arrête immédiatement",
+          "isCorrect": false,
+          "explanation": "Non : on quitte la bande dans le sens indiqué."
+        }
+      ],
+      "explanation": "La flèche jaune-orange oblique vers le bas signifie que la bande est interdite, sauf pour la quitter dans le sens indiqué.",
+      "tip": "Flèche orange oblique : je change de bande.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 59, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "3° le feu jaune-orange, éventuellement clignotant, qui a la forme d'une flèche oblique dont la pointe est dirigée vers le bas, signifie sens interdit, sauf pour quitter la bande de circulation ou la partie de la voie publique dans le sens qui est indiqué par la flèche"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-997206",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "pieton-vert-clignotant-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie le feu vert pour piétons qui clignote ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "L’autorisation de traverser va prendre fin ; le rouge va vite apparaître",
+          "isCorrect": true,
+          "explanation": "C’est l’article 61, § 1er, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Les piétons sont prioritaires sur tout",
+          "isCorrect": false,
+          "explanation": "Non : il annonce la fin de l’autorisation."
+        },
+        {
+          "id": "C",
+          "text": "Le feu est en panne",
+          "isCorrect": false,
+          "explanation": "Non : il annonce la fin de l’autorisation."
+        }
+      ],
+      "explanation": "Pour les piétons : rouge = interdiction d’entamer la traversée ; vert = autorisation ; vert clignotant = l’autorisation va prendre fin.",
+      "tip": "Vert piéton qui clignote : bientôt rouge.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 61, § 1er, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "2° le feu vert signifie autorisation de traverser. Le clignotement du feu vert annonce que cette autorisation est sur le point de prendre fin et que le feu rouge va rapidement apparaître."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-997207",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "pieton-sans-feu-pieton-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, à un carrefour avec des feux pour les voitures, mais sans feux pour piétons, que doit suivre un piéton ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les feux qui règlent la circulation des véhicules",
+          "isCorrect": true,
+          "explanation": "C’est l’article 61, § 3."
+        },
+        {
+          "id": "B",
+          "text": "Rien : il traverse quand il veut",
+          "isCorrect": false,
+          "explanation": "Non : il suit les feux des véhicules."
+        },
+        {
+          "id": "C",
+          "text": "Seulement les passages pour piétons",
+          "isCorrect": false,
+          "explanation": "Non : il suit les feux des véhicules."
+        }
+      ],
+      "explanation": "S’il n’y a pas de feux pour piétons, les piétons suivent les feux qui règlent la circulation des véhicules.",
+      "tip": "Pas de feu piéton : il suit le feu des voitures.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 61, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "§ 3. S'il n'y a pas de signaux lumineux de circulation pour piétons, ces derniers doivent se conformer aux signaux lumineux... qui règlent la circulation des véhicules."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-997208",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "combine-orange-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, sur un feu combiné piéton-vélo, que signifie le feu jaune-orange pour un cycliste qui en est encore loin ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Interdiction de traverser",
+          "isCorrect": true,
+          "explanation": "C’est l’article 61, § 4, 2° (sauf s’il est trop près pour s’arrêter en sécurité)."
+        },
+        {
+          "id": "B",
+          "text": "Autorisation de traverser vite",
+          "isCorrect": false,
+          "explanation": "Non : c’est une interdiction de traverser."
+        },
+        {
+          "id": "C",
+          "text": "Il ne concerne que les piétons",
+          "isCorrect": false,
+          "explanation": "Non : le feu combiné concerne piétons, cyclistes et cyclomoteurs à deux roues."
+        }
+      ],
+      "explanation": "Sur un feu combiné piéton-vélo, le jaune-orange interdit de traverser, sauf pour le conducteur trop proche pour s’arrêter en sécurité.",
+      "tip": "Orange combiné : je m’arrête si je peux.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 61, § 4, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "2° le feu jaune-orange signifie interdiction de traverser. Le conducteur peut encore traverser quand il est tellement proche du feu qu'il n'est plus possible pour lui de s'arrêter devant en toute sécurité."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-997209",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "orange-clignotant-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie un feu jaune-orange clignotant ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "L’annonce d’un danger potentiel : je peux passer, les règles de priorité ne changent pas",
+          "isCorrect": true,
+          "explanation": "C’est l’article 62, § 1er."
+        },
+        {
+          "id": "B",
+          "text": "Arrêt obligatoire",
+          "isCorrect": false,
+          "explanation": "Non : on peut le franchir."
+        },
+        {
+          "id": "C",
+          "text": "Priorité pour moi",
+          "isCorrect": false,
+          "explanation": "Non : les règles de priorité ne changent pas."
+        }
+      ],
+      "explanation": "Le feu jaune-orange clignotant annonce un danger potentiel : on peut le franchir, et les règles de priorité ne changent pas.",
+      "tip": "Orange clignotant : danger possible, priorités normales.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 62, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "§ 1er. Un feu jaune-orange clignotant signifie l'annonce d'un danger potentiel. Les conducteurs peuvent le franchir. Les règles de priorité ne changent pas."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-997210",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "rouges-alternes-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifient deux feux rouges qui clignotent alternativement ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Interdiction pour tous de franchir la ligne d’arrêt (ou le signal)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 62, § 2."
+        },
+        {
+          "id": "B",
+          "text": "Passage autorisé avec prudence",
+          "isCorrect": false,
+          "explanation": "Non : c’est une interdiction de franchir."
+        },
+        {
+          "id": "C",
+          "text": "Seulement pour les camions",
+          "isCorrect": false,
+          "explanation": "Non : l’interdiction vaut pour tous les usagers."
+        }
+      ],
+      "explanation": "Deux feux rouges clignotant alternativement interdisent à tous les usagers de franchir la ligne d’arrêt ou le signal.",
+      "tip": "Deux rouges qui clignotent : stop.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 62, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "§ 2. Deux feux rouges clignotant alternativement signifient pour tous les usagers interdiction de franchir la ligne d'arrêt, ou, s'il n'y a pas de ligne d'arrêt, le signal lumineux même."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-FEUX-997211",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "feux",
+      "subchapter": null,
+      "topic": "blanc-clignotant-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, que signifie un feu blanc clignotant ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Autorisation de franchir le signal",
+          "isCorrect": true,
+          "explanation": "C’est l’article 62, § 3."
+        },
+        {
+          "id": "B",
+          "text": "Interdiction de passer",
+          "isCorrect": false,
+          "explanation": "Non : il autorise le passage."
+        },
+        {
+          "id": "C",
+          "text": "Panne du passage à niveau",
+          "isCorrect": false,
+          "explanation": "Non : il autorise le passage."
+        }
+      ],
+      "explanation": "Un feu blanc clignotant autorise à franchir le signal lumineux.",
+      "tip": "Blanc clignotant : je peux passer.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 62, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "§ 3. Un feu blanc clignotant signifie autorisation de franchir le signal lumineux."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
