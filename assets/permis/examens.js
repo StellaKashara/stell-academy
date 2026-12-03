@@ -7,7 +7,7 @@ import { scoreExamen } from "./moteurs/scoring.js";
 import { composerExamen, bilanReponses, ordreReponses, NB_SERIES_FIXES } from "./moteurs/examens.js";
 import { apresErreur, apresReussite } from "./moteurs/revision.js";
 import { lire, modifier, aujourdhui, donnees, contexte, banque as banqueDe, BANDEAUX } from "./stockage.js";
-import { correction, optionsHTML, lireAVoixHaute, voixDisponible, appliquerAffichage, imagePanneau } from "./commun.js";
+import { correction, optionsHTML, lireAVoixHaute, voixDisponible, appliquerAffichage, imagePanneau, imageSujet } from "./commun.js";
 import { esc, chiffre, chiffres, tableau, messages, brancherPDF } from "../outils/commun/ui.js";
 
 const VERSION = "permis-examens-ui 1.0.0";
@@ -96,7 +96,7 @@ function afficher() {
   $("progression").textContent = `Question ${i + 1} / ${examen.length} · ${NOM_MODE[mode]}`;
   $("barre").style.width = `${(100 * i) / examen.length}%`;
   $("question").textContent = q.question;
-  const imgP = q.illustration ? "" : imagePanneau(q, D.panneauxImages);
+  const imgP = q.illustration ? "" : (imagePanneau(q, D.panneauxImages) || imageSujet(q));
   $("illustration").innerHTML = q.illustration ? dessinerScene(q.illustration) : imgP;
   $("illustration").hidden = !q.illustration && !imgP;
   $("illustration").classList.toggle("permis-scene--panneau", !!imgP);
@@ -207,7 +207,7 @@ function terminer(raison) {
   const lignesCh = Object.entries(parCh).map(([s, x]) => [esc(CHAPITRES[s]?.titre ?? s), `${x.c} / ${x.n}`]);
   const hist = [...(lire().examens || [])].filter((x) => x.region === instantane.region).slice(-10).reverse()
     .map((x) => [x.date, NOM_MODE[x.mode] ?? "", x.complet ? `${x.score} / ${x.sur}` : "interrompu", x.complet ? (x.reussi ? "Réussi" : "Non réussi") : "—"]);
-  const detail = journal.map((j, k) => `<details class="permis-detail"><summary>${k + 1}. ${{ correcte: "✓", incorrecte: "✗", ignoree: "–" }[j.etat]}${j.q.severity === "aggravated" && j.etat !== "correcte" ? " (grave)" : ""} ${esc(j.q.question)}</summary>${j.q.illustration ? `<div class="permis-scene">${dessinerScene(j.q.illustration)}</div>` : imagePanneau(j.q, D.panneauxImages) ? `<div class="permis-scene permis-scene--panneau">${imagePanneau(j.q, D.panneauxImages)}</div>` : ""}${correction(j.q, j.c, j.reponse)}</details>`).join("");
+  const detail = journal.map((j, k) => `<details class="permis-detail"><summary>${k + 1}. ${{ correcte: "✓", incorrecte: "✗", ignoree: "–" }[j.etat]}${j.q.severity === "aggravated" && j.etat !== "correcte" ? " (grave)" : ""} ${esc(j.q.question)}</summary>${j.q.illustration ? `<div class="permis-scene">${dessinerScene(j.q.illustration)}</div>` : (imagePanneau(j.q, D.panneauxImages) || imageSujet(j.q)) ? `<div class="permis-scene permis-scene--panneau">${(imagePanneau(j.q, D.panneauxImages) || imageSujet(j.q))}</div>` : ""}${correction(j.q, j.c, j.reponse)}</details>`).join("");
 
   $("res").innerHTML = `${CONTEXTE === "demo" ? '<p class="avertissement">Démonstration : questions fictives, résultat sans valeur.</p>' : CONTEXTE === "relecture" ? '<p class="avertissement">Aperçu privé : questions en attente de validation par une personne agréée.</p>' : ""}
     ${chiffres(cartes)}

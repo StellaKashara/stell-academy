@@ -66,6 +66,17 @@ export function brancherAffichage(conteneur) {
   });
 }
 
+/** Image du sujet de la question (pictogramme, ou plaque neutre pour un signal sans image officielle vérifiée).
+ *  Choisie à la construction du site sur l'énoncé seul : elle ne donne jamais la réponse. */
+export function imageSujet(q, racine = "../../") {
+  if (q.picto) return `<img class="permis-panneau-img permis-picto-img" src="${racine}assets/permis/pictos/${esc(q.picto)}.svg" alt="" width="140" height="140" loading="lazy">`;
+  if (q.plaque) {
+    const t = String(q.plaque), taille = t.length <= 3 ? 26 : t.length <= 4 ? 22 : 15;
+    return `<svg class="permis-panneau-img" viewBox="0 0 96 96" role="img" aria-label="${t === "?" ? "Signal" : "Signal " + esc(t)} (illustration neutre)"><rect x="1" y="1" width="94" height="94" rx="14" fill="#F4EFE8"/><rect x="44" y="54" width="8" height="34" fill="#8A8F96"/><rect x="14" y="14" width="68" height="44" rx="8" fill="#fff" stroke="#2E211A" stroke-width="3"/><text x="48" y="${Math.round(36 + taille * 0.36)}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="${taille}" fill="#2E211A">${esc(t)}</text></svg>`;
+  }
+  return "";
+}
+
 /** Image officielle du panneau cité dans la question (« signal X »), seulement si elle correspond à la période de la question. */
 export function imagePanneau(q, carte, racine = "../../") {
   const m = /\bsignal ([A-F]\d{1,2}[a-d]?)\b/.exec(q.question || "");

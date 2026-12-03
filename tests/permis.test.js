@@ -490,3 +490,17 @@ test("leçons : chaque point a une illustration, et chaque image existe", () => 
   }
   assert.ok(n > 0);
 });
+
+test("exercices : l'image du sujet ne donne jamais la réponse (vitesse : compteur général, jamais un chiffre)", () => {
+  const html = fs.readFileSync(new URL("../permis/entrainement/index.html", import.meta.url), "utf8");
+  const D = JSON.parse(html.match(/<script type="application\/json" id="permis-donnees">([\s\S]*?)<\/script>/)[1]);
+  let n = 0;
+  for (const q of D.questions) {
+    if (q.illustration) continue;
+    n++;
+    assert.ok(q.picto || q.plaque, `${q.id} sans image`);
+    if (q.chapter === "vitesse") assert.ok(["vitesse-generale", "vitesse-pas"].includes(q.picto), `${q.id} : ${q.picto}`);
+    if (q.picto) assert.ok(fs.existsSync(new URL(`../assets/permis/pictos/${q.picto}.svg`, import.meta.url)), q.picto);
+  }
+  assert.ok(n > 0);
+});
