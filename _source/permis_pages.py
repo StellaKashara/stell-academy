@@ -6,6 +6,10 @@ import html
 import json
 import pathlib
 import re
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).parent / "permis" / "pictos"))
+from choisir import pictogramme  # noqa: E402
 
 e = lambda t: html.escape(str(t), quote=True)
 NOMS_REGIONS = {"BRU": "Bruxelles", "WAL": "Wallonie", "VLG": "Flandre"}
@@ -24,6 +28,36 @@ def image_panneau(code, ep, taille=96, classe=""):
 def code_signal(q):
     m = re.search(r"\bsignal ([A-F]\d{1,2}[a-d]?)\b", q["question"])
     return m.group(1) if m else None
+
+
+def signal_neutre(q):
+    """Plaque neutre portant le code du signal, quand aucune image officielle vérifiée n'existe pour cette période
+    (on ne redessine jamais un panneau officiel de mémoire)."""
+    m = re.search(r"\b([A-FMRZ]\d{1,2}[a-d]?)\b", q["question"])
+    t = m.group(1) if m else "Signal"
+    taille = 26 if len(t) <= 3 else 22 if len(t) <= 4 else 15
+    etiquette = f"Signal {t}" if m else "Signalisation"
+    return (f'<div class="lecon-regle__signal" role="img" aria-label="{e(etiquette)} (illustration neutre, pas le dessin officiel)">'
+            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96"><rect x="1" y="1" width="94" height="94" rx="14" fill="#F4EFE8"/>'
+            '<rect x="44" y="54" width="8" height="34" fill="#8A8F96"/><rect x="14" y="14" width="68" height="44" rx="8" fill="#fff" stroke="#2E211A" stroke-width="3"/>'
+            f'<text x="48" y="{36 + taille * 0.36:.0f}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="{taille}" fill="#2E211A">{e(t)}</text></svg></div>')
+
+
+def illustration(q, ep):
+    """Illustration d'un point de leçon : situation dessinée, sinon panneau officiel, sinon plaque neutre (signalisation), sinon pictogramme."""
+    if q.get("illustration"):
+        return ("scene", f'<div class="permis-scene lecon-regle__scene" data-scene="{e(json.dumps(q["illustration"], ensure_ascii=False))}"><p class="note">{e(q["illustration"]["description"])}</p></div>')
+    c = code_signal(q)
+    if not c and q["chapter"] == "signalisation":
+        # « Quel signal indique… ? » : le code est dans la bonne réponse (un seul code, sinon on n'en montre aucun)
+        codes = set(re.findall(r"\b([A-F]\d{1,2}[a-d]?)\b", " ".join(o["text"] for o in q["options"] if o["isCorrect"])))
+        c = codes.pop() if len(codes) == 1 else None
+    img = image_panneau(c, ep, classe="lecon-regle__img") if c else ""
+    if img:
+        return ("panneau", img)
+    if q["chapter"] == "signalisation":
+        return ("signal", signal_neutre(q))
+    return ("picto", f'<img class="lecon-regle__img lecon-regle__picto" src="{{{{racine}}}}assets/permis/pictos/{pictogramme(q)}.svg" alt="" width="96" height="96" loading="lazy">')
 
 
 EPOQUES = [("actuelles", "Règles actuelles", "jusqu’au 31 mai 2027"), ("2027", "Nouveau Code de la voie publique", "à partir du 1er juin 2027")]
@@ -68,25 +102,16 @@ def lecon(chapitre, questions):
                 continue
             vues.add(q["explanation"])
             s = q["sources"][0]
-            img = "" if q.get("illustration") else image_panneau(code_signal(q), cle) if code_signal(q) else ""
+            genre, illus = illustration(q, cle)
+            exemple = ""
+            if genre == "scene":
+                bonne = " · ".join(o["text"] for o in q["options"] if o["isCorrect"])
+                exemple = f'<p class="lecon-regle__exemple"><strong>Sur le dessin :</strong> {e(q["question"])} <strong>Réponse :</strong> {e(bonne)}</p>'
             corps = f'''<h3>{regions(q)}{e(q["tip"] or "")}</h3>
-        <p>{e(q["explanation"])}</p>
+        {exemple}<p>{e(q["explanation"])}</p>
         <details><summary>Ce que dit le texte officiel</summary><blockquote>{e(s["extrait"])}</blockquote></details>
         <p class="note">Source : {e(s["reference"])} · consultée le {e(s["consulteLe"])}</p>'''
-            cartes.append(f'<article class="lecon-regle lecon-regle--panneau">{img}<div>{corps}</div></article>' if img else f'<article class="lecon-regle">{corps}</article>')
-        # Situations dessinées : une par variante, avec la bonne réponse (dessin produit dans le navigateur par scenes.js)
-        dessins, groupes = [], set()
-        for q in qs:
-            if not q.get("illustration") or q["variantGroup"] in groupes:
-                continue
-            groupes.add(q["variantGroup"])
-            bonne = " · ".join(o["text"] for o in q["options"] if o["isCorrect"])
-            dessins.append(f'''<figure class="lecon-scene">
-        <div class="permis-scene" data-scene="{e(json.dumps(q["illustration"], ensure_ascii=False))}"><p class="note">{e(q["illustration"]["description"])}</p></div>
-        <figcaption><p>{e(q["question"])}</p><p><strong>Réponse :</strong> {e(bonne)}</p><p class="note">{e(q["explanation"])}</p></figcaption>
-      </figure>''')
-        if dessins:
-            cartes.append(f'<h3 class="lecon-scenes__titre">Situations dessinées</h3><div class="lecon-scenes">{"".join(dessins)}</div>')
+            cartes.append(f'<article class="lecon-regle lecon-regle--illus lecon-regle--{genre}">{illus}<div>{corps}</div></article>')
         blocs.append(f'''<section class="lecon-epoque" aria-labelledby="ep-{cle}">
       <h2 id="ep-{cle}" class="outil__titre">{titre} <span class="note">({periode})</span></h2>
       {"".join(cartes)}
@@ -115,7 +140,7 @@ def lecon(chapitre, questions):
   import {{ dessinerScene }} from "{{{{racine}}}}assets/permis/moteurs/scenes.js";
   import {{ preparerImagesPDF }} from "{{{{racine}}}}assets/outils/commun/pdf.js";
   for (const el of document.querySelectorAll("[data-scene]")) {{ try {{ const svg = dessinerScene(JSON.parse(el.dataset.scene)); if (svg) el.innerHTML = svg; }} catch (x) {{}} }}
-  preparerImagesPDF(document.getElementById("lecon"), [{{ selecteur: ".lecon-scene .permis-scene", largeur: 190, px: 640 }}, {{ selecteur: ".lecon-regle--panneau > img", largeur: 44, px: 200 }}]);
+  preparerImagesPDF(document.getElementById("lecon"), [{{ selecteur: ".lecon-regle > .permis-scene", largeur: 170, px: 600 }}, {{ selecteur: ".lecon-regle--panneau > img", largeur: 44, px: 200 }}, {{ selecteur: ".lecon-regle--picto > img", largeur: 36, px: 160 }}, {{ selecteur: ".lecon-regle > .lecon-regle__signal", largeur: 36, px: 160 }}]);
   brancherPDF(document.getElementById("pdf"), {json.dumps("Permis – " + chapitre["titre"], ensure_ascii=False)}, "permis", {{ zones: ["lecon"], entete: ["Fiche de révision – Permis de conduire – Théorie", "Exercices préparatoires, à vérifier avec une personne agréée."] }});
 </script>'''
     return {"chemin": f"permis/lecons/{chapitre['slug']}/", "titre": f"{chapitre['titre']} — Leçon — Permis de conduire – Théorie — Stell’ A-cademy",
