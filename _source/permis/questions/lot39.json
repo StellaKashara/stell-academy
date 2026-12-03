@@ -1,0 +1,912 @@
+{
+  "_commentaire": "Lot 39 — questions illustrées (carrefours et routes), Code de la voie publique, 3 régions, à partir du 1er juin 2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-PRIO-998601",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "gauche-droite-face-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration (carrefour sans feux, panneaux ni agent), A tourne à gauche, B arrive de la droite de A et va tout droit, C arrive en face de A et va tout droit. Dans quel ordre passent-ils ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C, puis B, puis A",
+          "isCorrect": true,
+          "explanation": "C n’a personne à sa droite ; B a C à sa droite ; A tourne à gauche et a B à sa droite."
+        },
+        {
+          "id": "B",
+          "text": "B, puis C, puis A",
+          "isCorrect": false,
+          "explanation": "Non : B doit céder la priorité à C, qui vient de sa droite."
+        },
+        {
+          "id": "C",
+          "text": "A, puis B, puis C",
+          "isCorrect": false,
+          "explanation": "Non : A doit céder la priorité à B (à sa droite) et à C (en face, puisqu’il tourne à gauche)."
+        }
+      ],
+      "explanation": "Priorité de droite pour chacun, et celui qui tourne à gauche cède la priorité à ceux d’en face : C passe, puis B, puis A (articles 11, § 2, et 19, § 3, 4°).",
+      "tip": "Je cherche celui qui n’a personne à sa droite ; celui qui tourne à gauche passe en dernier.",
+      "difficulty": 4,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix sans feux, sans panneaux et sans agent. A arrive du sud et tourne à gauche vers l’ouest. B arrive de l’est (à droite de A) et va tout droit. C arrive du nord (en face de A) et va tout droit.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "ouest"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "est",
+            "vers": "ouest"
+          },
+          {
+            "id": "C",
+            "genre": "voiture",
+            "depuis": "nord",
+            "vers": "sud"
+          }
+        ]
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 2, et 19, § 3, 4°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit céder la priorité à celui qui vient à sa droite. […] Le conducteur qui tourne à gauche doit : […] 4° céder la priorité aux conducteurs venant en sens inverse sur la chaussée qu'il s'apprête à quitter"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-gauche-droite-face",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-998602",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "droite-vs-gauche-meme-rue-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration (carrefour sans feux, panneaux ni agent), A tourne à droite et B, venant de la gauche de A, va tout droit : les deux vont dans la même rue (à l’est). Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A, car il vient de la droite de B",
+          "isCorrect": true,
+          "explanation": "B a A à sa droite : B cède le passage."
+        },
+        {
+          "id": "B",
+          "text": "B, car il va tout droit",
+          "isCorrect": false,
+          "explanation": "Non : aller tout droit ne donne pas la priorité ; A vient de la droite de B."
+        },
+        {
+          "id": "C",
+          "text": "B, car A tourne",
+          "isCorrect": false,
+          "explanation": "Non : ici, c’est la priorité de droite qui joue, et A est à droite de B."
+        }
+      ],
+      "explanation": "Aller tout droit ne donne aucune priorité : sans signalisation, B cède la priorité à A qui vient de sa droite (article 11, § 2).",
+      "tip": "Tout droit n’est pas prioritaire : je regarde la droite.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix sans feux, sans panneaux et sans agent. A arrive du sud et tourne à droite vers l’est. B arrive de l’ouest (à gauche de A) et va tout droit vers l’est.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "est"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "ouest",
+            "vers": "est"
+          }
+        ]
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit céder la priorité à celui qui vient à sa droite."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-droite-vs-gauche-meme-rue",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-998603",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "T-b1-tige-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration (carrefour en T), A sort de la rue du sud, où se trouve un signal B1, pour tourner à gauche. B arrive de l’est (à droite de A). Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B",
+          "isCorrect": true,
+          "explanation": "A a un B1 : il cède le passage à tous ceux de la route qu’il aborde."
+        },
+        {
+          "id": "B",
+          "text": "A, car il est arrivé avant",
+          "isCorrect": false,
+          "explanation": "Non : A a un signal B1."
+        },
+        {
+          "id": "C",
+          "text": "Celui qui roule le moins vite",
+          "isCorrect": false,
+          "explanation": "Non : A doit céder la priorité."
+        }
+      ],
+      "explanation": "Le signal B1 oblige A à céder la priorité aux conducteurs de la route qu’il aborde (article 65, § 2).",
+      "tip": "Triangle sur pointe : tout le monde avant moi.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "T",
+        "description": "Carrefour en T. A arrive du sud, avec un signal B1, et tourne à gauche vers l’ouest. B arrive de l’est (à droite de A) et va tout droit vers l’ouest.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "ouest"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "est",
+            "vers": "ouest"
+          }
+        ],
+        "panneaux": {
+          "sud": "B1"
+        }
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 65, § 2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "B1 céder la priorité."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-T-b1-tige",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-998604",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "rond-point-dedans-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, A circule déjà dans le rond-point ; B attend pour y entrer. Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A, qui circule dans le rond-point",
+          "isCorrect": true,
+          "explanation": "Celui qui est dans le rond-point a la priorité sur celui qui veut y entrer."
+        },
+        {
+          "id": "B",
+          "text": "B, car il vient de la droite de A",
+          "isCorrect": false,
+          "explanation": "Non : celui qui circule dans le rond-point ne cède pas le passage à droite."
+        },
+        {
+          "id": "C",
+          "text": "Celui qui a mis son clignotant",
+          "isCorrect": false,
+          "explanation": "Non : le clignotant ne donne aucune priorité."
+        }
+      ],
+      "explanation": "Celui qui accède à un rond-point cède la priorité aux conducteurs qui y circulent (article 11, § 2, 3°).",
+      "tip": "Dans le rond-point, je suis prioritaire (mais prudent).",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "rond-point",
+        "description": "Rond-point. A circule dans l’anneau. B arrive par l’entrée nord, avec un signal B1, et veut entrer.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "anneau": "est"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "nord",
+            "vers": "ouest"
+          }
+        ],
+        "panneaux": {
+          "nord": "B1"
+        }
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 2, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "3° le conducteur qui accède à un rond-point doit céder la priorité aux conducteurs qui y circulent."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-rond-point-dedans",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998605",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "pieton-sans-feu-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration (sans feux ni agent), A va tout droit ; un piéton est engagé sur le passage, de l’autre côté du carrefour. Que fait A ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Il approche à allure modérée et laisse passer le piéton",
+          "isCorrect": true,
+          "explanation": "Le piéton engagé sur le passage a la priorité."
+        },
+        {
+          "id": "B",
+          "text": "Il passe : le piéton doit attendre les voitures",
+          "isCorrect": false,
+          "explanation": "Non : il cède le passage au piéton engagé."
+        },
+        {
+          "id": "C",
+          "text": "Il klaxonne pour prévenir",
+          "isCorrect": false,
+          "explanation": "Non : il cède le passage au piéton."
+        }
+      ],
+      "explanation": "Le conducteur cède la priorité aux piétons engagés sur un passage ou sur le point de s’y engager (article 11, § 3, 5°).",
+      "tip": "Piéton sur le passage : il passe d’abord.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix sans feux, sans panneaux et sans agent. A arrive du sud et va tout droit vers le nord. Un piéton traverse sur le passage pour piétons du bras nord, juste après le carrefour.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "nord"
+          }
+        ],
+        "pietons": [
+          "nord"
+        ]
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 11, § 3, 5°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "5° le conducteur doit céder la priorité aux piétons qui se sont engagés sur un passage pour piétons ou sont sur le point de s'y engager."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-pieton-sans-feu",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998606",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "velo-distance-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, hors agglomération, A dépasse le cycliste B en ne laissant qu’un mètre entre eux. Est-ce suffisant ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : hors agglomération, il faut au moins 1,50 m",
+          "isCorrect": true,
+          "explanation": "1 m suffit en agglomération, pas hors agglomération."
+        },
+        {
+          "id": "B",
+          "text": "Oui : 1 m suffit partout",
+          "isCorrect": false,
+          "explanation": "Non : hors agglomération, c’est 1,50 m au moins."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si A klaxonne",
+          "isCorrect": false,
+          "explanation": "Non : le klaxon ne remplace pas la distance."
+        }
+      ],
+      "explanation": "On laisse au moins 1 m entre son véhicule et un cycliste, 1,50 m hors agglomération ; sinon on ralentit et on s’arrête au besoin (article 37, § 1er).",
+      "tip": "Vélo hors agglo : 1,50 m.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Route à deux sens, hors agglomération. A dépasse le cycliste B ; la distance entre eux est d’un mètre.",
+        "voiesD": 1,
+        "vehicules": [
+          {
+            "id": "B",
+            "genre": "velo",
+            "voie": 0,
+            "x": 230,
+            "decale": "droite"
+          },
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 228,
+            "decale": "gauche",
+            "vers": "tout-droit"
+          }
+        ],
+        "voiesG": 1
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 37, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur d'un véhicule à moteur, doit laisser une distance latérale d'au moins 1 m entre son véhicule et le cycliste […] En dehors des agglomérations, cette distance est d'au moins 1,50 m."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-velo-distance",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-998607",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "arret-bus-15m-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, A est stationné à 10 mètres d’un panneau d’arrêt de bus. Est-ce permis ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : il faut au moins 15 mètres de part et d’autre du panneau",
+          "isCorrect": true,
+          "explanation": "Le stationnement est interdit à moins de 15 m de l’arrêt."
+        },
+        {
+          "id": "B",
+          "text": "Oui, puisqu’il n’est pas devant le panneau",
+          "isCorrect": false,
+          "explanation": "Non : l’interdiction couvre 15 m de part et d’autre."
+        },
+        {
+          "id": "C",
+          "text": "Oui, s’il n’y a pas de bus en vue",
+          "isCorrect": false,
+          "explanation": "Non : l’interdiction vaut en permanence."
+        }
+      ],
+      "explanation": "Il est interdit de stationner à moins de 15 m de part et d’autre d’un arrêt de transport en commun ; avec un zigzag ou une avancée de trottoir, sur toute leur longueur (article 22, 1°, b).",
+      "tip": "Arrêt de bus : 15 m libres de chaque côté.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Rue à deux sens avec trottoirs. Un panneau d’arrêt de bus se trouve sur le trottoir. A est stationné à 10 mètres de ce panneau.",
+        "voiesD": 1,
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 170,
+            "decale": "droite"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "voie": -1,
+            "x": 100,
+            "vers": "tout-droit"
+          }
+        ],
+        "voiesG": 1,
+        "trottoirs": true,
+        "arretBus": 280,
+        "cote": {
+          "de": 195,
+          "a": 280,
+          "texte": "10 m"
+        }
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 22, 1°, b)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "b) à moins de 15 m de part et d'autre d'un panneau indiquant un point d'arrêt des services réguliers de transport en commun."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-arret-bus-15m",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-998608",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "stationnement-1m-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, A est garé à 50 cm derrière la voiture B. Est-ce permis ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : il faut au moins 1 mètre devant et derrière",
+          "isCorrect": true,
+          "explanation": "On laisse au moins 1 m devant et derrière un autre véhicule."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si B peut encore sortir",
+          "isCorrect": false,
+          "explanation": "Non : la distance minimale est d’1 m."
+        },
+        {
+          "id": "C",
+          "text": "Oui, en agglomération",
+          "isCorrect": false,
+          "explanation": "Non : la règle vaut partout."
+        }
+      ],
+      "explanation": "Il est interdit de stationner à moins d’1 m devant ou derrière un autre véhicule à l’arrêt ou en stationnement (article 22, 1°, a).",
+      "tip": "Stationnement : 1 m devant, 1 m derrière.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Rue à deux sens avec trottoirs. B est stationné. A est stationné juste derrière B, à 50 cm.",
+        "voiesD": 1,
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 150,
+            "decale": "droite"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 220,
+            "decale": "droite"
+          }
+        ],
+        "voiesG": 1,
+        "trottoirs": true,
+        "cote": {
+          "de": 176,
+          "a": 196,
+          "texte": "50 cm"
+        }
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 22, 1°, a)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "a) à moins d'1 m tant devant que derrière un autre véhicule à l'arrêt ou en stationnement"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-stationnement-1m",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-998609",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "depasser-passage-pietons-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, sans feux ni agent, B s’est arrêté devant un passage pour piétons. A arrive derrière B. Peut-il le dépasser ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "Il est interdit de dépasser un conducteur qui s’approche d’un passage pour piétons ou s’y arrête, sans feux ni agent."
+        },
+        {
+          "id": "B",
+          "text": "Oui, en passant à gauche",
+          "isCorrect": false,
+          "explanation": "Non : c’est justement interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, s’il ne voit pas de piéton",
+          "isCorrect": false,
+          "explanation": "Non : B peut cacher un piéton ; c’est interdit."
+        }
+      ],
+      "explanation": "Sans feux ni agent, il est interdit de dépasser un conducteur qui s’approche d’un passage pour piétons ou pour cyclistes, ou qui s’y arrête (article 18, § 1er, 5°).",
+      "tip": "Il s’arrête devant un passage ? Je m’arrête aussi.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Route à deux sens, sans feux. B est arrêté juste avant un passage pour piétons. A arrive derrière B.",
+        "voiesD": 1,
+        "vehicules": [
+          {
+            "id": "B",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 240
+          },
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 120
+          }
+        ],
+        "voiesG": 1,
+        "trottoirs": true,
+        "passagePietons": 272
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 18, § 1er, 5°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le dépassement d'un conducteur est interdit : […] 5° lorsque le conducteur à dépasser s'approche de ou s'arrête devant un passage pour piétons ou d'un passage pour cyclistes et conducteurs de cyclomoteurs à deux roues aux endroits où la circulation n'est pas réglée par un agent qualifié ou par des signaux lumineux de circulation"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-depasser-passage-pietons",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-TRANSP-998610",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "transports-en-commun",
+      "subchapter": null,
+      "topic": "bus-scolaire-cvp",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, un bus de transport scolaire B est arrêté avec tous ses clignotants allumés. A arrive derrière lui, du côté où les enfants montent et descendent. Que doit faire A ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "S’arrêter à l’arrière du bus",
+          "isCorrect": true,
+          "explanation": "C’est l’obligation à l’approche d’un bus scolaire dont tous les clignotants fonctionnent."
+        },
+        {
+          "id": "B",
+          "text": "Le dépasser lentement",
+          "isCorrect": false,
+          "explanation": "Non : il faut s’arrêter derrière le bus."
+        },
+        {
+          "id": "C",
+          "text": "Klaxonner pour prévenir les enfants",
+          "isCorrect": false,
+          "explanation": "Non : il faut s’arrêter derrière le bus."
+        }
+      ],
+      "explanation": "Dès juin 2027, celui qui circule du côté où les enfants montent ou descendent doit s’arrêter à l’arrière d’un bus scolaire dont tous les clignotants fonctionnent (article 34, § 3, 2°).",
+      "tip": "Bus scolaire qui clignote : je m’arrête derrière.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Rue à deux sens avec trottoirs. Un bus de transport scolaire B est arrêté au bord, tous ses clignotants allumés. A arrive derrière lui.",
+        "voiesD": 1,
+        "vehicules": [
+          {
+            "id": "B",
+            "genre": "bus",
+            "voie": 0,
+            "x": 220,
+            "clignotant": "detresse"
+          },
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 70
+          }
+        ],
+        "voiesG": 1,
+        "trottoirs": true
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 34, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le conducteur qui circule du côté où s'effectue l'embarquement ou le débarquement des voyageurs doit s'arrêter à l'arrière de ce véhicule pour leur permettre en toute sécurité, soit d'accéder à ce véhicule, soit de gagner le trottoir […] 2° à l'approche d'un véhicule affecté au transport scolaire dont tous les indicateurs de direction fonctionnent."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-bus-scolaire",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}

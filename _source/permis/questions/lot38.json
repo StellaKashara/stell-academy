@@ -1,0 +1,912 @@
+{
+  "_commentaire": "Lot 38 — questions illustrées (carrefours et routes), code de la route de 1975, 3 régions, jusqu'au 31-05-2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-PRIO-998401",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "gauche-droite-face-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration (carrefour sans feux, panneaux ni agent), A tourne à gauche, B arrive de la droite de A et va tout droit, C arrive en face de A et va tout droit. Dans quel ordre passent-ils ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C, puis B, puis A",
+          "isCorrect": true,
+          "explanation": "C n’a personne à sa droite ; B a C à sa droite ; A tourne à gauche et a B à sa droite."
+        },
+        {
+          "id": "B",
+          "text": "B, puis C, puis A",
+          "isCorrect": false,
+          "explanation": "Non : B doit céder le passage à C, qui vient de sa droite."
+        },
+        {
+          "id": "C",
+          "text": "A, puis B, puis C",
+          "isCorrect": false,
+          "explanation": "Non : A doit céder le passage à B (à sa droite) et à C (en face, puisqu’il tourne à gauche)."
+        }
+      ],
+      "explanation": "Priorité de droite pour chacun, et celui qui tourne à gauche cède le passage à ceux d’en face : C passe, puis B, puis A (articles 12.3.1 et 19.3, 3°).",
+      "tip": "Je cherche celui qui n’a personne à sa droite ; celui qui tourne à gauche passe en dernier.",
+      "difficulty": 4,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix sans feux, sans panneaux et sans agent. A arrive du sud et tourne à gauche vers l’ouest. B arrive de l’est (à droite de A) et va tout droit. C arrive du nord (en face de A) et va tout droit.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "ouest"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "est",
+            "vers": "ouest"
+          },
+          {
+            "id": "C",
+            "genre": "voiture",
+            "depuis": "nord",
+            "vers": "sud"
+          }
+        ]
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12.3.1 et 19.3, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit céder le passage à celui qui vient à sa droite, sauf s'il circule dans un rond-point ou si le conducteur qui vient de droite vient d'un sens interdit. […] Le conducteur qui tourne à gauche doit : […] 3° céder le passage aux conducteurs venant en sens inverse sur la chaussée qu'il s'apprête a quitter"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-gauche-droite-face",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-998402",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "droite-vs-gauche-meme-rue-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration (carrefour sans feux, panneaux ni agent), A tourne à droite et B, venant de la gauche de A, va tout droit : les deux vont dans la même rue (à l’est). Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A, car il vient de la droite de B",
+          "isCorrect": true,
+          "explanation": "B a A à sa droite : B cède le passage."
+        },
+        {
+          "id": "B",
+          "text": "B, car il va tout droit",
+          "isCorrect": false,
+          "explanation": "Non : aller tout droit ne donne pas la priorité ; A vient de la droite de B."
+        },
+        {
+          "id": "C",
+          "text": "B, car A tourne",
+          "isCorrect": false,
+          "explanation": "Non : ici, c’est la priorité de droite qui joue, et A est à droite de B."
+        }
+      ],
+      "explanation": "Aller tout droit ne donne aucune priorité : sans signalisation, B cède le passage à A qui vient de sa droite (article 12.3.1).",
+      "tip": "Tout droit n’est pas prioritaire : je regarde la droite.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix sans feux, sans panneaux et sans agent. A arrive du sud et tourne à droite vers l’est. B arrive de l’ouest (à gauche de A) et va tout droit vers l’est.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "est"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "ouest",
+            "vers": "est"
+          }
+        ]
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12.3.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit céder le passage à celui qui vient à sa droite, sauf s'il circule dans un rond-point ou si le conducteur qui vient de droite vient d'un sens interdit."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-droite-vs-gauche-meme-rue",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-998403",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "T-b1-tige-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration (carrefour en T), A sort de la rue du sud, où se trouve un signal B1, pour tourner à gauche. B arrive de l’est (à droite de A). Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B",
+          "isCorrect": true,
+          "explanation": "A a un B1 : il cède le passage à tous ceux de la route qu’il aborde."
+        },
+        {
+          "id": "B",
+          "text": "A, car il est arrivé avant",
+          "isCorrect": false,
+          "explanation": "Non : A a un signal B1."
+        },
+        {
+          "id": "C",
+          "text": "Celui qui roule le moins vite",
+          "isCorrect": false,
+          "explanation": "Non : A doit céder le passage."
+        }
+      ],
+      "explanation": "Celui qui débouche d’une route munie d’un B1 cède le passage à tous les conducteurs de la route qu’il aborde (article 12.3.1, a).",
+      "tip": "Triangle sur pointe : tout le monde avant moi.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "T",
+        "description": "Carrefour en T. A arrive du sud, avec un signal B1, et tourne à gauche vers l’ouest. B arrive de l’est (à droite de A) et va tout droit vers l’ouest.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "ouest"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "est",
+            "vers": "ouest"
+          }
+        ],
+        "panneaux": {
+          "sud": "B1"
+        }
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12.3.1, a)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Toutefois, le conducteur doit céder le passage à tout autre conducteur circulant sur la voie publique ou la chaussée qu'il aborde : a) lorsqu'il débouche d'une voie publique ou d'une chaussée pourvue d'un signal B 1 (triangle sur pointe) ou d'un signal B 5 (stop)"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-T-b1-tige",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-PRIO-998404",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "priorites",
+      "subchapter": null,
+      "topic": "rond-point-dedans-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration, A circule déjà dans le rond-point ; B attend pour y entrer. Qui passe en premier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A, qui circule dans le rond-point",
+          "isCorrect": true,
+          "explanation": "Celui qui est dans le rond-point a la priorité sur celui qui veut y entrer."
+        },
+        {
+          "id": "B",
+          "text": "B, car il vient de la droite de A",
+          "isCorrect": false,
+          "explanation": "Non : celui qui circule dans le rond-point ne cède pas le passage à droite."
+        },
+        {
+          "id": "C",
+          "text": "Celui qui a mis son clignotant",
+          "isCorrect": false,
+          "explanation": "Non : le clignotant ne donne aucune priorité."
+        }
+      ],
+      "explanation": "Celui qui circule dans un rond-point n’applique pas la priorité de droite, et celui qui entre (signal B1) lui cède le passage (article 12.3.1).",
+      "tip": "Dans le rond-point, je suis prioritaire (mais prudent).",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "rond-point",
+        "description": "Rond-point. A circule dans l’anneau. B arrive par l’entrée nord, avec un signal B1, et veut entrer.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "anneau": "est"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "depuis": "nord",
+            "vers": "ouest"
+          }
+        ],
+        "panneaux": {
+          "nord": "B1"
+        }
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 12.3.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur doit céder le passage à celui qui vient à sa droite, sauf s'il circule dans un rond-point ou si le conducteur qui vient de droite vient d'un sens interdit."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-rond-point-dedans",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998405",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "pieton-sans-feu-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration (sans feux ni agent), A va tout droit ; un piéton est engagé sur le passage, de l’autre côté du carrefour. Que fait A ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Il approche à allure modérée et laisse passer le piéton",
+          "isCorrect": true,
+          "explanation": "Le piéton engagé sur le passage a la priorité."
+        },
+        {
+          "id": "B",
+          "text": "Il passe : le piéton doit attendre les voitures",
+          "isCorrect": false,
+          "explanation": "Non : il cède le passage au piéton engagé."
+        },
+        {
+          "id": "C",
+          "text": "Il klaxonne pour prévenir",
+          "isCorrect": false,
+          "explanation": "Non : il cède le passage au piéton."
+        }
+      ],
+      "explanation": "Sans feux ni agent, on approche du passage pour piétons à allure modérée et on cède le passage aux piétons engagés ou sur le point de s’engager (article 40.4.2).",
+      "tip": "Piéton sur le passage : il passe d’abord.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "carrefour",
+        "forme": "croix",
+        "description": "Carrefour en croix sans feux, sans panneaux et sans agent. A arrive du sud et va tout droit vers le nord. Un piéton traverse sur le passage pour piétons du bras nord, juste après le carrefour.",
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "depuis": "sud",
+            "vers": "nord"
+          }
+        ],
+        "pietons": [
+          "nord"
+        ]
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 40.4.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Aux endroits où la circulation n'est réglée ni par un agent qualifié ni par des signaux lumineux de circulation, le conducteur ne peut s'approcher d'un passage pour piétons qu'à allure modérée. Il doit céder le passage aux piétons qui y sont engagés ou sont sur le point de s'y engager."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-pieton-sans-feu",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-998406",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "velo-distance-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration, hors agglomération, A dépasse le cycliste B en ne laissant qu’un mètre entre eux. Est-ce suffisant ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : hors agglomération, il faut au moins 1,50 m",
+          "isCorrect": true,
+          "explanation": "1 m suffit en agglomération, pas hors agglomération."
+        },
+        {
+          "id": "B",
+          "text": "Oui : 1 m suffit partout",
+          "isCorrect": false,
+          "explanation": "Non : hors agglomération, c’est 1,50 m au moins."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si A klaxonne",
+          "isCorrect": false,
+          "explanation": "Non : le klaxon ne remplace pas la distance."
+        }
+      ],
+      "explanation": "On laisse au moins 1 m entre son véhicule et un cycliste, 1,50 m hors agglomération (article 40ter).",
+      "tip": "Vélo hors agglo : 1,50 m.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Route à deux sens, hors agglomération. A dépasse le cycliste B ; la distance entre eux est d’un mètre.",
+        "voiesD": 1,
+        "vehicules": [
+          {
+            "id": "B",
+            "genre": "velo",
+            "voie": 0,
+            "x": 230,
+            "decale": "droite"
+          },
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 228,
+            "decale": "gauche",
+            "vers": "tout-droit"
+          }
+        ],
+        "voiesG": 1
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 40ter",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il doit laisser une distance latérale d'au moins un mètre entre son véhicule et le cycliste ou le conducteur de cyclomoteur à deux roues. En dehors des agglomérations, la distance latérale est d'au moins un mètre et demi."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-velo-distance",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-998407",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "arret-bus-15m-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration, A est stationné à 10 mètres d’un panneau d’arrêt de bus. Est-ce permis ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : il faut au moins 15 mètres de part et d’autre du panneau",
+          "isCorrect": true,
+          "explanation": "Le stationnement est interdit à moins de 15 m de l’arrêt."
+        },
+        {
+          "id": "B",
+          "text": "Oui, puisqu’il n’est pas devant le panneau",
+          "isCorrect": false,
+          "explanation": "Non : l’interdiction couvre 15 m de part et d’autre."
+        },
+        {
+          "id": "C",
+          "text": "Oui, s’il n’y a pas de bus en vue",
+          "isCorrect": false,
+          "explanation": "Non : l’interdiction vaut en permanence."
+        }
+      ],
+      "explanation": "Il est interdit de stationner à moins de 15 m de part et d’autre d’un panneau d’arrêt d’autobus, de trolleybus ou de tram (article 25.1, 2°).",
+      "tip": "Arrêt de bus : 15 m libres de chaque côté.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Rue à deux sens avec trottoirs. Un panneau d’arrêt de bus se trouve sur le trottoir. A est stationné à 10 mètres de ce panneau.",
+        "voiesD": 1,
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 170,
+            "decale": "droite"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "voie": -1,
+            "x": 100,
+            "vers": "tout-droit"
+          }
+        ],
+        "voiesG": 1,
+        "trottoirs": true,
+        "arretBus": 280,
+        "cote": {
+          "de": 195,
+          "a": 280,
+          "texte": "10 m"
+        }
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 25.1, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "2° à moins de 15 mètres de part et d'autre d'un panneau indiquant un arrêt d'autobus, de trolleybus ou de tram."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-arret-bus-15m",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-998408",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "stationnement-1m-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration, A est garé à 50 cm derrière la voiture B. Est-ce permis ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : il faut au moins 1 mètre devant et derrière",
+          "isCorrect": true,
+          "explanation": "On laisse au moins 1 m devant et derrière un autre véhicule."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si B peut encore sortir",
+          "isCorrect": false,
+          "explanation": "Non : la distance minimale est d’1 m."
+        },
+        {
+          "id": "C",
+          "text": "Oui, en agglomération",
+          "isCorrect": false,
+          "explanation": "Non : la règle vaut partout."
+        }
+      ],
+      "explanation": "Il est interdit de stationner à moins de 1 m devant ou derrière un autre véhicule à l’arrêt ou en stationnement (article 25.1, 1°).",
+      "tip": "Stationnement : 1 m devant, 1 m derrière.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Rue à deux sens avec trottoirs. B est stationné. A est stationné juste derrière B, à 50 cm.",
+        "voiesD": 1,
+        "vehicules": [
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 150,
+            "decale": "droite"
+          },
+          {
+            "id": "B",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 220,
+            "decale": "droite"
+          }
+        ],
+        "voiesG": 1,
+        "trottoirs": true,
+        "cote": {
+          "de": 176,
+          "a": 196,
+          "texte": "50 cm"
+        }
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 25.1, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "1° à moins de 1 mètre tant devant que derrière un autre véhicule à l'arrêt ou en stationnement"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-stationnement-1m",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-CROISDEP-998409",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "croisements-depassements",
+      "subchapter": null,
+      "topic": "depasser-passage-pietons-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration, sans feux ni agent, B s’est arrêté devant un passage pour piétons. A arrive derrière B. Peut-il le dépasser ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "Il est interdit de dépasser un conducteur qui s’approche d’un passage pour piétons ou s’y arrête, sans feux ni agent."
+        },
+        {
+          "id": "B",
+          "text": "Oui, en passant à gauche",
+          "isCorrect": false,
+          "explanation": "Non : c’est justement interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, s’il ne voit pas de piéton",
+          "isCorrect": false,
+          "explanation": "Non : B peut cacher un piéton ; c’est interdit."
+        }
+      ],
+      "explanation": "Sans feux ni agent, il est interdit de dépasser un conducteur qui s’approche d’un passage pour piétons ou pour cyclistes, ou qui s’y arrête : il cache peut-être quelqu’un (article 17.2, 5°).",
+      "tip": "Il s’arrête devant un passage ? Je m’arrête aussi.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Route à deux sens, sans feux. B est arrêté juste avant un passage pour piétons. A arrive derrière B.",
+        "voiesD": 1,
+        "vehicules": [
+          {
+            "id": "B",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 240
+          },
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 120
+          }
+        ],
+        "voiesG": 1,
+        "trottoirs": true,
+        "passagePietons": 272
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 17.2, 5°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le dépassement par la gauche d'un véhicule attelé, d'un véhicule à moteur à deux roues ou d'un véhicule à plus de deux roues est interdit : […] 5° Lorsque le conducteur à dépasser s'approche de ou s'arrête devant un passage pour piétons ou un passage pour cyclistes et conducteurs de cyclomoteurs à deux roues aux endroits où la circulation n'est pas réglée par un agent qualifié ou par des signaux lumineux de circulation."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-depasser-passage-pietons",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-TRANSP-998410",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "transports-en-commun",
+      "subchapter": null,
+      "topic": "bus-scolaire-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles : sur l’illustration, un bus de transport scolaire B est arrêté avec tous ses clignotants allumés. A arrive derrière lui. Que doit faire A ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Redoubler de prudence, ralentir fortement et s’arrêter au besoin",
+          "isCorrect": true,
+          "explanation": "Les enfants vont monter ou descendre."
+        },
+        {
+          "id": "B",
+          "text": "Le dépasser rapidement avant que les enfants descendent",
+          "isCorrect": false,
+          "explanation": "Non : il faut ralentir fortement et s’arrêter au besoin."
+        },
+        {
+          "id": "C",
+          "text": "Klaxonner pour prévenir les enfants",
+          "isCorrect": false,
+          "explanation": "Non : il faut ralentir fortement et s’arrêter au besoin."
+        }
+      ],
+      "explanation": "À l’approche d’un bus scolaire dont tous les clignotants fonctionnent, on redouble de prudence, on ralentit fortement et on s’arrête au besoin (article 39bis.2).",
+      "tip": "Bus scolaire qui clignote : je ralentis fortement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": {
+        "scene": "route",
+        "description": "Rue à deux sens avec trottoirs. Un bus de transport scolaire B est arrêté au bord, tous ses clignotants allumés. A arrive derrière lui.",
+        "voiesD": 1,
+        "vehicules": [
+          {
+            "id": "B",
+            "genre": "bus",
+            "voie": 0,
+            "x": 220,
+            "clignotant": "detresse"
+          },
+          {
+            "id": "A",
+            "genre": "voiture",
+            "voie": 0,
+            "x": 70
+          }
+        ],
+        "voiesG": 1,
+        "trottoirs": true
+      },
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 39bis.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les conducteurs doivent redoubler de prudence à l'approche d'un véhicule signalé conformément au 1 ci-dessus. Ils doivent en outre ralentir fortement leur allure et au besoin s'arrêter lorsque le conducteur du véhicule ainsi signalé, fait fonctionner tous les feux indicateurs de direction, signifiant de la sorte que les enfants vont embarquer ou débarquer."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": "illustre-route-bus-scolaire",
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
