@@ -113,7 +113,9 @@ def lecon(chapitre, questions):
 <script type="module">
   import {{ brancherPDF }} from "{{{{racine}}}}assets/outils/commun/ui.js";
   import {{ dessinerScene }} from "{{{{racine}}}}assets/permis/moteurs/scenes.js";
+  import {{ preparerImagesPDF }} from "{{{{racine}}}}assets/outils/commun/pdf.js";
   for (const el of document.querySelectorAll("[data-scene]")) {{ try {{ const svg = dessinerScene(JSON.parse(el.dataset.scene)); if (svg) el.innerHTML = svg; }} catch (x) {{}} }}
+  preparerImagesPDF(document.getElementById("lecon"), [{{ selecteur: ".lecon-scene .permis-scene", largeur: 190, px: 640 }}, {{ selecteur: ".lecon-regle--panneau > img", largeur: 44, px: 200 }}]);
   brancherPDF(document.getElementById("pdf"), {json.dumps("Permis – " + chapitre["titre"], ensure_ascii=False)}, "permis", {{ zones: ["lecon"], entete: ["Fiche de révision – Permis de conduire – Théorie", "Exercices préparatoires, à vérifier avec une personne agréée."] }});
 </script>'''
     return {"chemin": f"permis/lecons/{chapitre['slug']}/", "titre": f"{chapitre['titre']} — Leçon — Permis de conduire – Théorie — Stell’ A-cademy",
@@ -155,7 +157,7 @@ def panneaux(questions):
             par_famille.setdefault(c[0], []).append(c)
         sections = []
         for fam, cs in par_famille.items():
-            lignes = "".join(f'<li class="panneau" data-texte="{e((c + " " + trouves[(ep, c)][0]).lower())}">{image_panneau(c, ep, 56, "panneau__img")}<span class="panneau__code">{e(c)}</span>'
+            lignes = "".join(f'<li class="panneau" data-texte="{e((c + " " + trouves[(ep, c)][0]).lower())}" data-pdf-texte="{e(c + " — " + trouves[(ep, c)][0])}">{image_panneau(c, ep, 56, "panneau__img")}<span class="panneau__code">{e(c)}</span>'
                              f'<span>{e(trouves[(ep, c)][0])}<br><span class="note">{e(trouves[(ep, c)][1])}</span></span></li>' for c in cs)
             sections.append(f'<h3>{FAMILLES.get(fam, fam)}</h3><ul class="panneaux">{lignes}</ul>')
         blocs.append(f'<section class="lecon-epoque"><h2 class="outil__titre">{titre} <span class="note">({periode})</span></h2>{"".join(sections)}</section>')
@@ -165,9 +167,24 @@ def panneaux(questions):
   <p class="note">Les codes (B1, C43…) sont ceux des textes officiels. {CREDIT_IMAGES} Certains panneaux changent de numéro ou de sens le 1er juin 2027 : vérifie toujours la période.</p>
   <label class="champ">Rechercher un panneau <input type="search" id="recherche-panneau" placeholder="Code ou mot (ex. C43, stationnement)" autocomplete="off"></label>
   <p class="note" id="compte-panneaux" role="status"></p>
-  {"".join(blocs)}
+  <div class="actions sans-impression">
+    <button type="button" class="bouton bouton--trait" id="pdf">Télécharger la fiche PDF des panneaux</button>
+    <button type="button" class="bouton bouton--trait" id="imprimer">Imprimer</button>
+  </div>
+  <p class="note sans-impression">La fiche reprend les panneaux affichés : utilise la recherche pour faire une fiche plus courte (par exemple « C » ou « stationnement »). Sur iPad ou iPhone, choisis « Enregistrer dans Fichiers ».</p>
+  <div class="outil__resultats" id="biblio">
+    <div class="impression-entete" aria-hidden="true"><p class="impression-entete__nom">Stell’&nbsp;A-cademy · Permis de conduire – Théorie · Panneaux</p><p data-impression-date></p></div>
+    {"".join(blocs)}
+    <p class="note">{CREDIT_IMAGES}</p>
+  </div>
   <div class="actions"><a class="bouton bouton--plein" href="{{{{racine}}}}permis/entrainement/?chapitre=signalisation">S’entraîner sur les panneaux</a></div>
 </div></section>
+<script type="module">
+  import {{ brancherPDF }} from "{{{{racine}}}}assets/outils/commun/ui.js";
+  import {{ preparerImagesPDF }} from "{{{{racine}}}}assets/outils/commun/pdf.js";
+  brancherPDF(document.getElementById("pdf"), "Permis – Panneaux", "permis", {{ zones: ["biblio"], entete: ["Fiche de révision des panneaux – Permis de conduire – Théorie", "Exercices préparatoires, à vérifier avec une personne agréée."] }});
+  preparerImagesPDF(document.getElementById("biblio"), [{{ selecteur: "li.panneau > img", largeur: 34, px: 160 }}]);
+</script>
 <script>
   (function () {{
     var champ = document.getElementById("recherche-panneau"), items = document.querySelectorAll(".panneau"), compte = document.getElementById("compte-panneaux");

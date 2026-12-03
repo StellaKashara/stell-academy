@@ -42,3 +42,10 @@ Gravité « grave » proposée pour les questions sur les limites de vitesse (d�
 - Entraînement : modes au hasard, chapitre, difficulté, sur mesure, erreurs à revoir, fautes graves, favoris, défi du jour ; lecture à voix haute (voix de l’appareil), texte agrandi et lecture facilitée (réglages gardés sur l’appareil).
 - `permis/situations/` : carrefour illustré, explications sourcées selon la date (règles actuelles / Code de la voie publique).
 - `permis/infos-examen/` : uniquement des informations vérifiées sur les sites officiels, avec leur source.
+
+## Images des panneaux
+
+- Fichiers : `assets/permis/panneaux/*.svg` ; correspondance code → image par période : `_source/permis/panneaux-images.json`.
+- Origine : modèles officiels belges (arrêté royal du 3 juin 2024), reproductions SVG publiées sur Wikimedia Commons (catégorie « SVG road signs in Belgium »), reprises via le paquet npm `@road-signs/be` 0.1.2 (licence MIT). Licence de chaque fichier Commons à confirmer avant la mise en production.
+- Chaque image a été comparée à la signification officielle de chaque période. Une image n'est affichée que pour la période où elle correspond (ex. A9 « pont mobile » seulement pour le code de 1975 ; C22, C23, D10, D11, D13 seulement pour le Code de la voie publique). Les tests vérifient ces exclusions et l'absence de script dans les SVG.
+- PDF : `preparerImagesPDF` (assets/outils/commun/pdf.js) convertit les images et dessins en JPEG au chargement de la page ; la fiche PDF les intègre.
