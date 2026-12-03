@@ -472,3 +472,21 @@ test("panneaux : pas d'image pour un code dont le sens change et ne correspond p
   for (const c of ["A27", "C22", "C23", "D10", "D11", "D13"]) assert.equal(carte["1975"][c], undefined, `1975 ${c}`);
   for (const c of ["A9", "A29"]) assert.equal(carte.cvp[c], undefined, `CVP ${c}`);
 });
+
+test("leçons : chaque point a une illustration, et chaque image existe", () => {
+  const dossier = new URL("../permis/lecons/", import.meta.url);
+  let n = 0;
+  for (const slug of fs.readdirSync(dossier)) {
+    const f = new URL(`${slug}/index.html`, dossier);
+    if (!fs.existsSync(f)) continue;
+    const html = fs.readFileSync(f, "utf8");
+    for (const carte of html.match(/<article class="lecon-regle[^"]*"/g) || []) {
+      n++;
+      assert.match(carte, /lecon-regle--(scene|panneau|signal|picto)"/, `${slug} : point sans illustration`);
+    }
+    for (const [, chemin] of html.matchAll(/src="(?:\.\.\/)+(assets\/permis\/(?:pictos|panneaux)\/[^"]+)"/g)) {
+      assert.ok(fs.existsSync(new URL(`../${chemin}`, import.meta.url)), `${slug} : image manquante ${chemin}`);
+    }
+  }
+  assert.ok(n > 0);
+});
