@@ -41,6 +41,7 @@ Le dossier _source n'est pas publié par GitHub Pages (dossier commençant par �
 """
 from illustrations import illustration
 import permis_pages
+from choisir import pictogramme_quiz  # chemin ajouté par permis_pages
 import html as html_mod
 import json
 import pathlib
@@ -465,6 +466,20 @@ def permis_relecture():
     return qs
 
 
+def permis_image_quiz(q):
+    """Ajoute à une question l'image du sujet pour les exercices et examens (choisie sur l'énoncé seul, pour ne jamais trahir la réponse).
+    Ordre côté navigateur : situation dessinée, panneau officiel, puis cette image."""
+    if q.get("illustration"):
+        return q
+    q = dict(q)
+    if q["chapter"] == "signalisation":
+        m = re.search(r"\b([A-FMRZ]\d{1,2}[a-d]?)\b", q["question"])
+        q["plaque"] = m.group(1) if m else "?"
+    else:
+        q["picto"] = pictogramme_quiz(q)
+    return q
+
+
 def permis_donnees(_m):
     ref = permis_referentiel()
     profils = json.loads((PERMIS / "profils-examen.json").read_text(encoding="utf-8"))["profils"]
@@ -474,7 +489,7 @@ def permis_donnees(_m):
         "regions": ref["regions"],
         "chapitres": [{k: c[k] for k in ("numero", "slug", "titre", "contenu")} for c in ref["chapitres"]],
         "profils": profils,
-        "questions": publiables,
+        "questions": [permis_image_quiz(q) for q in publiables],
         "relecture": permis_relecture(),
         "demo": demo,
         "apercu": MODE_APERCU,

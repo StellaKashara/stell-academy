@@ -97,6 +97,23 @@ CORRECTIONS = {
 }
 
 
+def pictogramme_quiz(q):
+    """Version pour les exercices et examens : l'image ne doit JAMAIS trahir la réponse.
+    On ne regarde que l'énoncé (ni la bonne réponse, ni l'astuce, ni l'explication) ; pour la vitesse, toujours le compteur général."""
+    if q["chapter"] == "vitesse":
+        return "vitesse-pas" if re.search(r"allure du pas|au pas\b", q["question"].lower()) and "?" not in q["question"] else "vitesse-generale"
+    texte = q["question"].lower()
+    # Questions sur l'ASPECT (couleur, marquage, position d'un feu, feux à utiliser, accessoires) : une image du sujet montrerait la réponse.
+    if re.search(r"où se trouve|comment (on )?(reconna|est marqu|se reconna)|que délimit|de quelle couleur|quel feu apparaît|lequel de ces accessoires|quels feux", texte):
+        return "nuit" if "nuit" in texte else "regles"
+    if q["id"] in CORRECTIONS:
+        return CORRECTIONS[q["id"]]
+    for motif, picto, chapitres in REGLES:
+        if (chapitres is None or q["chapter"] in chapitres) and re.search(motif, texte):
+            return picto
+    return DEFAUT.get(q["chapter"], "regles")
+
+
 def pictogramme(q):
     """Nom du pictogramme pour une question publiée (jamais vide).
     On cherche d'abord dans la question et l'astuce (le sujet), puis dans l'explication."""

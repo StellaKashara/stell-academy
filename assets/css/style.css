@@ -1262,6 +1262,8 @@ legend.visuellement-cache { top: 0; left: 0; }
 /* Permis : images officielles des panneaux */
 .permis-scene--panneau { max-width: 170px; border: 0; background: transparent; }
 .permis-panneau-img { display: block; width: 100%; height: auto; max-width: 170px; margin: 0 auto; }
+.permis-picto-img { max-width: 120px; border-radius: 14px; }
+svg.permis-panneau-img { max-width: 120px; }
 /* Permis : chaque point de leçon a son illustration (dessin, panneau officiel, plaque neutre ou pictogramme) */
 .lecon-regle--illus { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; align-items: start; }
 .lecon-regle--illus > img, .lecon-regle__signal { width: 96px; height: auto; display: block; }
