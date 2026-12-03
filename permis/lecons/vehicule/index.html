@@ -254,6 +254,8 @@
 </section>
 <script type="module">
   import { brancherPDF } from "../../../assets/outils/commun/ui.js";
+  import { dessinerScene } from "../../../assets/permis/moteurs/scenes.js";
+  for (const el of document.querySelectorAll("[data-scene]")) { try { const svg = dessinerScene(JSON.parse(el.dataset.scene)); if (svg) el.innerHTML = svg; } catch (x) {} }
   brancherPDF(document.getElementById("pdf"), "Permis – Véhicule et équipements", "permis", { zones: ["lecon"], entete: ["Fiche de révision – Permis de conduire – Théorie", "Exercices préparatoires, à vérifier avec une personne agréée."] });
 </script>
 </main>

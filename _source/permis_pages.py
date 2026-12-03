@@ -58,6 +58,19 @@ def lecon(chapitre, questions):
         <details><summary>Ce que dit le texte officiel</summary><blockquote>{e(s["extrait"])}</blockquote></details>
         <p class="note">Source : {e(s["reference"])} · consultée le {e(s["consulteLe"])}</p>
       </article>''')
+        # Situations dessinées : une par variante, avec la bonne réponse (dessin produit dans le navigateur par scenes.js)
+        dessins, groupes = [], set()
+        for q in qs:
+            if not q.get("illustration") or q["variantGroup"] in groupes:
+                continue
+            groupes.add(q["variantGroup"])
+            bonne = " · ".join(o["text"] for o in q["options"] if o["isCorrect"])
+            dessins.append(f'''<figure class="lecon-scene">
+        <div class="permis-scene" data-scene="{e(json.dumps(q["illustration"], ensure_ascii=False))}"><p class="note">{e(q["illustration"]["description"])}</p></div>
+        <figcaption><p>{e(q["question"])}</p><p><strong>Réponse :</strong> {e(bonne)}</p><p class="note">{e(q["explanation"])}</p></figcaption>
+      </figure>''')
+        if dessins:
+            cartes.append(f'<h3 class="lecon-scenes__titre">Situations dessinées</h3><div class="lecon-scenes">{"".join(dessins)}</div>')
         blocs.append(f'''<section class="lecon-epoque" aria-labelledby="ep-{cle}">
       <h2 id="ep-{cle}" class="outil__titre">{titre} <span class="note">({periode})</span></h2>
       {"".join(cartes)}
@@ -83,6 +96,8 @@ def lecon(chapitre, questions):
 </section>
 <script type="module">
   import {{ brancherPDF }} from "{{{{racine}}}}assets/outils/commun/ui.js";
+  import {{ dessinerScene }} from "{{{{racine}}}}assets/permis/moteurs/scenes.js";
+  for (const el of document.querySelectorAll("[data-scene]")) {{ try {{ const svg = dessinerScene(JSON.parse(el.dataset.scene)); if (svg) el.innerHTML = svg; }} catch (x) {{}} }}
   brancherPDF(document.getElementById("pdf"), {json.dumps("Permis – " + chapitre["titre"], ensure_ascii=False)}, "permis", {{ zones: ["lecon"], entete: ["Fiche de révision – Permis de conduire – Théorie", "Exercices préparatoires, à vérifier avec une personne agréée."] }});
 </script>'''
     return {"chemin": f"permis/lecons/{chapitre['slug']}/", "titre": f"{chapitre['titre']} — Leçon — Permis de conduire – Théorie — Stell’ A-cademy",
