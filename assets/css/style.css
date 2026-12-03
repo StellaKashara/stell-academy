@@ -1254,3 +1254,8 @@ legend.visuellement-cache { top: 0; left: 0; }
 .permis-scene { max-width: 420px; width: 100%; margin: 0 auto; border-radius: 12px; overflow: hidden; border: 1px solid var(--fond-alt); }
 .permis-scene[hidden] { display: none; }
 .permis-scene__svg { display: block; width: 100%; height: auto; }
+/* Permis : situations dessinées dans les leçons */
+.lecon-scenes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 20px; margin: 8px 0 24px; }
+.lecon-scene { margin: 0; padding: 14px; background: var(--surface); border: 1px solid var(--fond-alt); border-radius: 12px; display: flex; flex-direction: column; gap: 10px; }
+.lecon-scene figcaption p { margin: 0 0 6px; }
+@media print { .lecon-scene .permis-scene { max-width: 260px; } .lecon-scene { break-inside: avoid; } }

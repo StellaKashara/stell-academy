@@ -123,7 +123,10 @@
         <p>Au passage à niveau, deux feux rouges clignotant alternativement interdisent de franchir ; le feu blanc lunaire clignotant autorise le passage.</p>
         <details><summary>Ce que dit le texte officiel</summary><blockquote>64.3. Un feu blanc lunaire clignotant placé aux passages à niveau signifie autorisation de franchir le signal.</blockquote></details>
         <p class="note">Source : AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 64.3 (texte identique dans la version de base et la version Région wallonne) · consultée le 2026-12-02</p>
-      </article>
+      </article><h3 class="lecon-scenes__titre">Situations dessinées</h3><div class="lecon-scenes"><figure class="lecon-scene">
+        <div class="permis-scene" data-scene="{&quot;scene&quot;: &quot;route&quot;, &quot;description&quot;: &quot;Route à deux bandes dans le même sens, circulation très lente. La bande de droite, celle de A, se termine plus loin (rétrécissement). B roule sur la bande de gauche.&quot;, &quot;voiesD&quot;: 2, &quot;vehicules&quot;: [{&quot;id&quot;: &quot;A&quot;, &quot;genre&quot;: &quot;voiture&quot;, &quot;voie&quot;: 0, &quot;x&quot;: 110, &quot;vers&quot;: &quot;tout-droit&quot;}, {&quot;id&quot;: &quot;B&quot;, &quot;genre&quot;: &quot;voiture&quot;, &quot;voie&quot;: 1, &quot;x&quot;: 160}, {&quot;id&quot;: &quot;C&quot;, &quot;genre&quot;: &quot;voiture&quot;, &quot;voie&quot;: 1, &quot;x&quot;: 60}], &quot;finVoie&quot;: true}"><p class="note">Route à deux bandes dans le même sens, circulation très lente. La bande de droite, celle de A, se termine plus loin (rétrécissement). B roule sur la bande de gauche.</p></div>
+        <figcaption><p>Selon les règles actuelles : sur l’illustration, la circulation est fortement ralentie et la bande de A se termine plus loin. Où A peut-il s’intercaler sur l’autre bande ?</p><p><strong>Réponse :</strong> Seulement juste devant le rétrécissement</p><p class="note">Quand la circulation est fortement ralentie, on reste sur la bande qui se termine et on s’intercale seulement juste devant le rétrécissement ; ceux de la bande libre laissent passer tour à tour (article 12bis).</p></figcaption>
+      </figure></div>
     </section><section class="lecon-epoque" aria-labelledby="ep-2027">
       <h2 id="ep-2027" class="outil__titre">Nouveau Code de la voie publique <span class="note">(à partir du 1er juin 2027)</span></h2>
       <article class="lecon-regle">
@@ -176,7 +179,10 @@
         <p>Toute circulation est interdite sur les voies ferrées établies en dehors de la chaussée.</p>
         <details><summary>Ce que dit le texte officiel</summary><blockquote>Toute circulation est interdite sur les voies ferrées établies en dehors de la chaussée.</blockquote></details>
         <p class="note">Source : AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 23, § 1er · consultée le 2026-12-02</p>
-      </article>
+      </article><h3 class="lecon-scenes__titre">Situations dessinées</h3><div class="lecon-scenes"><figure class="lecon-scene">
+        <div class="permis-scene" data-scene="{&quot;scene&quot;: &quot;route&quot;, &quot;description&quot;: &quot;Route à deux bandes dans le même sens, circulation très lente. La bande de droite, celle de A, se termine plus loin (rétrécissement). B roule sur la bande de gauche.&quot;, &quot;voiesD&quot;: 2, &quot;vehicules&quot;: [{&quot;id&quot;: &quot;A&quot;, &quot;genre&quot;: &quot;voiture&quot;, &quot;voie&quot;: 0, &quot;x&quot;: 110, &quot;vers&quot;: &quot;tout-droit&quot;}, {&quot;id&quot;: &quot;B&quot;, &quot;genre&quot;: &quot;voiture&quot;, &quot;voie&quot;: 1, &quot;x&quot;: 160}, {&quot;id&quot;: &quot;C&quot;, &quot;genre&quot;: &quot;voiture&quot;, &quot;voie&quot;: 1, &quot;x&quot;: 60}], &quot;finVoie&quot;: true}"><p class="note">Route à deux bandes dans le même sens, circulation très lente. La bande de droite, celle de A, se termine plus loin (rétrécissement). B roule sur la bande de gauche.</p></div>
+        <figcaption><p>Selon le Code de la voie publique (dès juin 2027) : sur l’illustration, la circulation est fortement ralentie et la bande de A se termine plus loin. Où A peut-il s’intercaler sur l’autre bande ?</p><p><strong>Réponse :</strong> Seulement juste devant le rétrécissement</p><p class="note">Quand la circulation est fortement ralentie, on reste sur la bande qui se termine et on s’intercale seulement juste devant le rétrécissement, avec le clignotant ; ceux de la bande libre laissent passer tour à tour (article 12).</p></figcaption>
+      </figure></div>
     </section>
     </div>
     <div class="actions sans-impression">
@@ -189,6 +195,8 @@
 </section>
 <script type="module">
   import { brancherPDF } from "../../../assets/outils/commun/ui.js";
+  import { dessinerScene } from "../../../assets/permis/moteurs/scenes.js";
+  for (const el of document.querySelectorAll("[data-scene]")) { try { const svg = dessinerScene(JSON.parse(el.dataset.scene)); if (svg) el.innerHTML = svg; } catch (x) {} }
   brancherPDF(document.getElementById("pdf"), "Permis – Position sur la chaussée", "permis", { zones: ["lecon"], entete: ["Fiche de révision – Permis de conduire – Théorie", "Exercices préparatoires, à vérifier avec une personne agréée."] });
 </script>
 </main>

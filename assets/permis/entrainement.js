@@ -42,6 +42,7 @@ const memo = lire();
 $("regions").innerHTML = D.regions.map((r) => `<label><input type="radio" name="region" value="${r.code}"${r.code === memo.region ? " checked" : ""}><span>${esc(r.nom)}</span></label>`).join("");
 $("chapitre").innerHTML = D.chapitres.map((c) => `<option value="${c.slug}">${c.numero}. ${esc(c.titre)}</option>`).join("");
 const params = new URLSearchParams(location.search);
+if (params.get("mode") === "illustrees") form.elements.mode.value = "illustrees";
 if (params.get("chapitre") && CHAPITRES[params.get("chapitre")]) {
   form.elements.mode.value = "chapitre";
   form.elements.chapitre.value = params.get("chapitre");
@@ -94,6 +95,7 @@ $("commencer").addEventListener("click", () => {
     const ids = new Set(aReviser(lire().revision, aujourdhui()));
     r = serieSimple(pool, N, (q) => ids.has(q.id));
   } else if (mode === "graves") r = serieSimple(pool, N, (q) => q.severity === "aggravated");
+  else if (mode === "illustrees") r = serieSimple(pool, N, (q) => !!q.illustration);
   else if (mode === "favoris") {
     const fav = new Set(lire().favoris);
     r = serieSimple(pool, N, (q) => fav.has(q.id));
