@@ -1,0 +1,1379 @@
+{
+  "_commentaire": "Lot 33 — agents qualifiés, signaleurs et hiérarchie, âges minimaux, stationnement, remorquage, voies ferrées ; Code de la voie publique (art. 4-6, 8, 22, 23, 40), 3 régions, à partir du 1er juin 2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-BASES-996201",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "cvp-agent-bras-leve",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, un agent lève le bras verticalement alors que vous êtes déjà dans le carrefour. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "J’évacue le carrefour le plus vite possible",
+          "isCorrect": true,
+          "explanation": "C’est l’article 4, § 2, 1°."
+        },
+        {
+          "id": "B",
+          "text": "Je m’arrête au milieu du carrefour",
+          "isCorrect": false,
+          "explanation": "Non : ceux qui sont déjà dans le carrefour l’évacuent."
+        },
+        {
+          "id": "C",
+          "text": "Je recule",
+          "isCorrect": false,
+          "explanation": "Non : on évacue le carrefour."
+        }
+      ],
+      "explanation": "Bras levé : tous les usagers s’arrêtent, sauf ceux qui sont déjà dans le carrefour, qui l’évacuent le plus vite possible.",
+      "tip": "Bras levé : stop, sauf si je suis déjà dedans.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 4, § 2, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "1° le bras levé verticalement. Cela signifie que tous les usagers doivent s'arrêter. Ceux qui se trouvent déjà à l'intérieur d'un carrefour doivent l'évacuer le plus vite possible"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-996202",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "cvp-agent-bras-tendus",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, un agent a les bras tendus horizontalement. Qui doit s’arrêter ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les usagers qui viennent d’une direction qui coupe celle indiquée par ses bras",
+          "isCorrect": true,
+          "explanation": "C’est l’article 4, § 2, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Tous les usagers",
+          "isCorrect": false,
+          "explanation": "Non : c’est le cas du bras levé."
+        },
+        {
+          "id": "C",
+          "text": "Personne : c’est un signe de passage libre pour tous",
+          "isCorrect": false,
+          "explanation": "Non : ceux qui viennent d’une direction qui coupe celle des bras s’arrêtent."
+        }
+      ],
+      "explanation": "Bras tendus horizontalement : s’arrêtent les usagers qui viennent d’une direction qui coupe celle indiquée par les bras.",
+      "tip": "Je fais face à sa poitrine ou à son dos : stop.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 4, § 2, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "2° le ou les bras tendus horizontalement. Cela signifie que les usagers qui viennent d'une direction coupant celles indiquées par le ou les bras tendus doivent s'arrêter"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-996203",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "cvp-agent-identite",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, après un accident, un agent qualifié vous demande votre carte d’identité. Devez-vous la montrer ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui, si j’ai plus de 15 ans",
+          "isCorrect": true,
+          "explanation": "C’est l’article 4, § 5."
+        },
+        {
+          "id": "B",
+          "text": "Non, seulement mon permis",
+          "isCorrect": false,
+          "explanation": "Non : la carte d’identité doit être montrée."
+        },
+        {
+          "id": "C",
+          "text": "Seulement si j’ai causé l’accident",
+          "isCorrect": false,
+          "explanation": "Non : l’obligation vaut pour tout usager de plus de 15 ans."
+        }
+      ],
+      "explanation": "Tout usager de plus de 15 ans montre sa carte d’identité à un agent qualifié qui la demande lors d’une infraction ou d’un accident.",
+      "tip": "Agent + accident : carte d’identité.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 4, § 5",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout usager âgé de plus de 15 ans est tenu de soumettre sa carte d'identité ou le titre qui en tient lieu à toute réquisition d'un agent qualifié faite à l'occasion d'une infraction […] ou à l'occasion d'un accident de la circulation."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-996204",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "cvp-agent-deplacer",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, un agent qualifié exige que vous déplaciez votre voiture régulièrement stationnée. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je la déplace",
+          "isCorrect": true,
+          "explanation": "C’est l’article 4, § 4."
+        },
+        {
+          "id": "B",
+          "text": "Je refuse, puisqu’elle est bien garée",
+          "isCorrect": false,
+          "explanation": "Non : on doit la déplacer quand l’agent l’exige."
+        },
+        {
+          "id": "C",
+          "text": "Je demande d’abord une autorisation écrite",
+          "isCorrect": false,
+          "explanation": "Non : on doit la déplacer quand l’agent l’exige."
+        }
+      ],
+      "explanation": "Le conducteur doit déplacer son véhicule à l’arrêt ou en stationnement dès qu’un agent qualifié l’exige ; sinon l’agent peut le faire déplacer d’office.",
+      "tip": "L’agent exige : je déplace.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 4, § 4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur d'un véhicule à l'arrêt ou en stationnement est tenu de le déplacer dès qu'un agent qualifié l'exige."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-996205",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "cvp-signaleur-obeir",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, à la sortie d’une école, une personne en veste réfléchissante marquée « signaleur » vous présente un disque représentant le signal C3. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je m’arrête : il faut obéir immédiatement aux indications des signaleurs",
+          "isCorrect": true,
+          "explanation": "C’est l’article 5."
+        },
+        {
+          "id": "B",
+          "text": "Je passe : seuls les policiers peuvent arrêter la circulation",
+          "isCorrect": false,
+          "explanation": "Non : les usagers obéissent immédiatement aux signaleurs."
+        },
+        {
+          "id": "C",
+          "text": "Je ralentis seulement",
+          "isCorrect": false,
+          "explanation": "Non : il faut obéir à l’indication d’arrêt."
+        }
+      ],
+      "explanation": "Les usagers obéissent immédiatement aux signaleurs (veste réfléchissante « signaleur », disque C3 ou feu rouge), par exemple pour faire traverser des enfants.",
+      "tip": "Signaleur avec disque C3 : stop.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 5, § 1er et § 3, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les usagers doivent immédiatement obtempérer aux indications des signaleurs. […] Les signaleurs doivent : 1° porter une veste de sécurité rétro-réfléchissante avec l'inscription \" signaleur \" à l'avant et au dos de la veste et être équipés d'un disque représentant le signal C3"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-996206",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "cvp-signaleur-limites",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, où un signaleur ne peut-il PAS donner d’indications ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sur une autoroute ou là où la circulation est réglée par des feux",
+          "isCorrect": true,
+          "explanation": "C’est l’article 5, § 4."
+        },
+        {
+          "id": "B",
+          "text": "Devant une école",
+          "isCorrect": false,
+          "explanation": "Non : c’est justement un cas prévu (traversée d’enfants)."
+        },
+        {
+          "id": "C",
+          "text": "Lors d’une course cycliste",
+          "isCorrect": false,
+          "explanation": "Non : c’est un cas prévu."
+        }
+      ],
+      "explanation": "Les signaleurs ne peuvent pas donner d’indications aux endroits réglés par des feux, sur les autoroutes, les routes pour automobiles et leurs accès et sorties.",
+      "tip": "Signaleur : jamais sur autoroute ni aux feux.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 5, § 4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Aux endroits où la circulation est réglée par des signaux lumineux, sur les routes pour automobiles et sur les autoroutes et aux accès et sorties de celles-ci, ils ne peuvent pas donner d'indications."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-996207",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "cvp-hierarchie",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, dans quel ordre de priorité devez-vous suivre les indications ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Agent qualifié, feux, signaleur, panneaux et marques au sol, règles de circulation",
+          "isCorrect": true,
+          "explanation": "C’est l’ordre de l’article 6."
+        },
+        {
+          "id": "B",
+          "text": "Panneaux, feux, agent qualifié, règles de circulation",
+          "isCorrect": false,
+          "explanation": "Non : l’agent qualifié vient en premier."
+        },
+        {
+          "id": "C",
+          "text": "Règles de circulation, panneaux, feux, agent",
+          "isCorrect": false,
+          "explanation": "Non : les règles de circulation viennent en dernier."
+        }
+      ],
+      "explanation": "Ordre de priorité : 1) agents qualifiés, 2) feux, 3) signaleurs, 4) panneaux et marques routières, 5) règles de circulation.",
+      "tip": "Agent > feux > signaleur > panneaux > règles.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 6",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les usagers doivent se conformer, par ordre de priorité : 1° aux injonctions des agents qualifiés […] 2° aux signaux lumineux de circulation […] 3° aux indications des signaleurs […] 4° aux signaux et aux marques routières […] 5° aux règles de circulation"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-996208",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "cvp-orange-clignotant-panneaux",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, le feu est jaune-orange clignotant et un signal B1 se trouve sur votre route. Que devez-vous suivre ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le signal B1 : je cède la priorité",
+          "isCorrect": true,
+          "explanation": "Avec un feu jaune-orange clignotant, les signaux de priorité restent d’application."
+        },
+        {
+          "id": "B",
+          "text": "Rien : le feu clignotant me donne la priorité",
+          "isCorrect": false,
+          "explanation": "Non : le signal de priorité reste d’application."
+        },
+        {
+          "id": "C",
+          "text": "Je dois m’arrêter comme au feu rouge",
+          "isCorrect": false,
+          "explanation": "Non : le B1 impose de céder la priorité, pas l’arrêt systématique."
+        }
+      ],
+      "explanation": "Les feux l’emportent sur les panneaux, mais les signaux de priorité restent d’application quand le feu est jaune-orange clignotant (article 6, 2°, a).",
+      "tip": "Orange clignotant : je suis le panneau.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 6, 2°, a)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "a) les signaux de priorité restent d'application en présence d'un feu jaune-orange clignotant"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COMPORT-996209",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "comportement",
+      "subchapter": null,
+      "topic": "cvp-age-trottinette",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, quel est l’âge minimal pour utiliser une trottinette électrique (engin de déplacement motorisé) sur la chaussée ordinaire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16 ans",
+          "isCorrect": true,
+          "explanation": "C’est l’article 8, § 2, 3° (pas de limite d’âge dans certaines zones)."
+        },
+        {
+          "id": "B",
+          "text": "12 ans",
+          "isCorrect": false,
+          "explanation": "Non : c’est 16 ans, sauf dans certaines zones."
+        },
+        {
+          "id": "C",
+          "text": "18 ans",
+          "isCorrect": false,
+          "explanation": "Non : c’est 16 ans."
+        }
+      ],
+      "explanation": "L’âge minimal pour un engin de déplacement motorisé est de 16 ans, sauf dans les zones de rencontre, chemins réservés, zones piétonnes, rues réservées au jeu et pour les personnes à mobilité réduite.",
+      "tip": "Trottinette électrique : 16 ans (sauf zones calmes).",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 8, § 2, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "3° 16 ans pour les conducteurs d'engins de déplacement motorisés. Toutefois, dans les cas suivants il n'y a pas de limitation d'âge : a) dans une zone de rencontre ; b) sur un chemin réservé ; c) dans une zone piétonne ; d) dans une rue réservée au jeu ; e) pour les personnes à mobilité réduite"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-996210",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "cvp-acces-carrossable",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, pouvez-vous stationner devant l’entrée de garage d’une maison ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, sauf si votre plaque est reproduite lisiblement à cet accès",
+          "isCorrect": true,
+          "explanation": "C’est l’article 22, 1°, c)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, pour moins d’une heure",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit, sauf plaque reproduite."
+        },
+        {
+          "id": "C",
+          "text": "Oui, la nuit",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit, sauf plaque reproduite."
+        }
+      ],
+      "explanation": "Il est interdit de stationner devant l’accès carrossable d’une propriété, sauf pour le véhicule dont la plaque est reproduite lisiblement à cet accès.",
+      "tip": "Garage : seulement si c’est ma plaque.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 22, 1°, c)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "c) devant l'accès carrossable des propriétés, à l'exception des véhicules dont la plaque d'immatriculation est reproduite lisiblement à cet accès"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-996211",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "cvp-bandes-circulation",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, pouvez-vous stationner sur une chaussée divisée en bandes de circulation ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est l’article 22, 2°, b)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, sur la bande de droite",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit sur une chaussée divisée en bandes."
+        },
+        {
+          "id": "C",
+          "text": "Oui, avec les feux de détresse",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        }
+      ],
+      "explanation": "Il est interdit de stationner sur une chaussée divisée en bandes de circulation.",
+      "tip": "Chaussée à bandes : pas de stationnement.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 22, 2°, b)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit de mettre un véhicule en stationnement dans les cas suivants : […] 2° sur la chaussée : […] b) lorsque la chaussée est divisée en bandes de circulation"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-996212",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "cvp-cote-oppose",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, dans une rue étroite à deux sens, pouvez-vous vous garer en face d’une voiture déjà stationnée si deux véhicules auraient alors du mal à se croiser ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est l’article 22, 2°, c)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si je laisse 1 mètre",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit si le croisement devient malaisé."
+        },
+        {
+          "id": "C",
+          "text": "Oui, pour 10 minutes",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit si le croisement devient malaisé."
+        }
+      ],
+      "explanation": "Il est interdit de stationner en face d’un véhicule à l’arrêt ou en stationnement si le croisement de deux véhicules en devient malaisé.",
+      "tip": "Je ne bloque pas le croisement.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 22, 2°, c)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "c) sur les chaussées à deux sens de circulation, du côté opposé à celui où un autre véhicule est déjà à l'arrêt ou en stationnement, lorsque le croisement de deux autres véhicules en serait rendu malaisé"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-996213",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "cvp-b9-hors-agglo",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, hors agglomération, sur une voie prioritaire (signal B9), pouvez-vous stationner sur la chaussée ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est l’article 22, 2°, e)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, s’il n’y a pas de ligne jaune",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, la nuit",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        }
+      ],
+      "explanation": "Hors agglomération, il est interdit de stationner sur la chaussée d’une voie publique pourvue du signal B9.",
+      "tip": "Voie prioritaire hors agglo : pas sur la chaussée.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 22, 2°, e)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "e) en dehors des agglomérations, sur la chaussée d'une voie publique pourvue du signal B9"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-996214",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "cvp-bandes-laterales",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, pouvez-vous stationner sur les bandes latérales d’une chaussée à voie centrale ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est l’article 22, 1°, e)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, toujours",
+          "isCorrect": false,
+          "explanation": "Non : le stationnement y est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, hors agglomération",
+          "isCorrect": false,
+          "explanation": "Non : le stationnement y est interdit."
+        }
+      ],
+      "explanation": "Il est interdit de stationner sur les bandes latérales.",
+      "tip": "Bande latérale : pas de stationnement.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 22, 1°, e)",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit de mettre un véhicule en stationnement dans les cas suivants : 1° sur la chaussée et en dehors : […] e) sur les bandes latérales"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-996215",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "cvp-vente",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon le Code de la voie publique, vous pouvez garer votre voiture dans la rue avec une affiche « à vendre » pour la proposer aux passants.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": false,
+          "explanation": "Non. Faux : il est interdit d’exposer des véhicules sur la voie publique pour les vendre ou les louer."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": true,
+          "explanation": "Exact. Faux : il est interdit d’exposer des véhicules sur la voie publique pour les vendre ou les louer."
+        }
+      ],
+      "explanation": "Faux : il est interdit d’exposer des véhicules sur la voie publique pour les vendre ou les louer.",
+      "tip": "Pas de vitrine de vente dans la rue.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 22, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "3° il est interdit d'exposer sur la voie publique des véhicules en vue de les vendre ou de les louer."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-996216",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "cvp-velo-remorque",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, combien de remorques un vélo ou une voiture peut-il tirer ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Une seule",
+          "isCorrect": true,
+          "explanation": "C’est l’article 40, § 1er."
+        },
+        {
+          "id": "B",
+          "text": "Deux",
+          "isCorrect": false,
+          "explanation": "Non : un seul véhicule."
+        },
+        {
+          "id": "C",
+          "text": "Autant que nécessaire, si la longueur reste sous 25 m",
+          "isCorrect": false,
+          "explanation": "Non : les 25 m concernent des trains de véhicules particuliers (forains, agricoles…)."
+        }
+      ],
+      "explanation": "Un cycle, un véhicule à moteur ou un véhicule à traction animale ne peut tirer qu’un seul véhicule, sauf exceptions (forains, travaux, agricoles…).",
+      "tip": "Une seule remorque.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 40, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Un cycle, un véhicule à moteur et un véhicule à traction animale ne peuvent tirer qu'un seul véhicule."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-996217",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "cvp-remorquer-raison",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, pouvez-vous remorquer la voiture d’un ami simplement parce qu’elle n’a plus de carburant pour aller loin, alors qu’elle peut encore rouler ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : on ne remorque que si elle ne peut plus se déplacer par ses propres moyens ou n’est plus sûre",
+          "isCorrect": true,
+          "explanation": "C’est l’article 40, § 3."
+        },
+        {
+          "id": "B",
+          "text": "Oui, toujours",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit si elle peut encore se déplacer en sécurité."
+        },
+        {
+          "id": "C",
+          "text": "Oui, de jour",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit si elle peut encore se déplacer en sécurité."
+        }
+      ],
+      "explanation": "Il est interdit de remorquer un véhicule à moteur, sauf s’il ne peut plus se déplacer par ses propres moyens ou ne présente plus toutes les garanties de sécurité.",
+      "tip": "Remorquer : seulement en cas de panne ou de danger.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 40, § 3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit de remorquer un véhicule à moteur sauf si celui-ci ne peut plus se déplacer par ses propres moyens ou ne présente plus toutes les garanties de sécurité."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-996218",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "cvp-attache-3m",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, la nuit, l’attache entre la voiture qui remorque et la voiture remorquée mesure 4 m. Comment la signaler ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Par un feu jaune-orange visible de côté (sauf si l’attache est éclairée)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 40, § 5, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Par un tissu rouge",
+          "isCorrect": false,
+          "explanation": "Non : le tissu rouge, c’est quand l’éclairage n’est pas requis (de jour)."
+        },
+        {
+          "id": "C",
+          "text": "Ce n’est pas nécessaire",
+          "isCorrect": false,
+          "explanation": "Non : au-delà de 3 m, l’attache doit être signalée."
+        }
+      ],
+      "explanation": "Au-delà de 3 m, l’attache se signale : de jour par un tissu rouge, quand l’éclairage est requis par un feu jaune-orange visible latéralement (sauf attache éclairée).",
+      "tip": "Attache de plus de 3 m : tissu rouge le jour, feu orange la nuit.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 40, § 5",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Dès que la distance entre l'avant d'un véhicule tracté et l'arrière du véhicule qui le tracte dépasse 3 m, l'attache doit être signalée : 1° lorsque l'éclairage du véhicule n'est pas requis : par un tissu rouge ; 2° lorsque l'éclairage du véhicule est requis : par un feu de couleur jaune-orange visible latéralement"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-996219",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "cvp-attache-fortune",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, une attache de fortune (corde, sangle) peut servir à remorquer une voiture en panne…",
+      "options": [
+        {
+          "id": "A",
+          "text": "…seulement en cas de force majeure, jusqu’au lieu de réparation",
+          "isCorrect": true,
+          "explanation": "C’est l’article 40, § 4."
+        },
+        {
+          "id": "B",
+          "text": "…pour n’importe quel trajet",
+          "isCorrect": false,
+          "explanation": "Non : seulement jusqu’au lieu de réparation."
+        },
+        {
+          "id": "C",
+          "text": "…jamais",
+          "isCorrect": false,
+          "explanation": "Non : c’est permis en cas de force majeure, jusqu’au lieu de réparation."
+        }
+      ],
+      "explanation": "Une attache de fortune ne s’utilise qu’en cas de force majeure, pour amener le véhicule jusqu’au lieu de réparation.",
+      "tip": "Corde : jusqu’au garage seulement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 40, § 4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Ne peuvent être utilisées par les conducteurs de véhicules automobiles que dans les cas de force majeure et exclusivement pour amener le véhicule jusqu'au lieu de réparation : […] 2° une attache de fortune pour un véhicule automobile […] dont le déplacement par ses propres moyens n'est plus possible"
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-POSIT-996220",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "position",
+      "subchapter": null,
+      "topic": "cvp-voie-ferree",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon le Code de la voie publique, pouvez-vous rouler sur une voie ferrée établie en dehors de la chaussée pour contourner un bouchon ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est l’article 23, § 1er."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si aucun train n’arrive",
+          "isCorrect": false,
+          "explanation": "Non : toute circulation y est interdite."
+        },
+        {
+          "id": "C",
+          "text": "Oui, à vélo",
+          "isCorrect": false,
+          "explanation": "Non : toute circulation y est interdite."
+        }
+      ],
+      "explanation": "Toute circulation est interdite sur les voies ferrées établies en dehors de la chaussée.",
+      "tip": "Voie ferrée hors chaussée : jamais.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 3 juin 2024 relatif au Code de la voie publique (Justel, mise à jour au 31-08-2026), art. 23, § 1er",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/06/03/2024005817/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Toute circulation est interdite sur les voies ferrées établies en dehors de la chaussée."
+        }
+      ],
+      "effectiveFrom": "2027-06-01",
+      "effectiveUntil": null,
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}

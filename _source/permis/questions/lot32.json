@@ -1,0 +1,1994 @@
+{
+  "_commentaire": "Lot 32 — agents qualifiés et hiérarchie de la signalisation, comportement, stationnement, piétons, remorquage ; code de la route de 1975 (art. 4-7bis, 25, 27, 27bis, 42, 49 ; sans version régionale), 3 régions, jusqu'au 31-05-2027. Publiées le 02-12-2026 sur décision de la fondatrice ; validation par une personne agréée à venir.",
+  "questions": [
+    {
+      "id": "BEL-B-BASES-996001",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "agent-obeir-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, un agent qualifié vous fait signe. Quand devez-vous obéir ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Immédiatement",
+          "isCorrect": true,
+          "explanation": "C’est l’article 4.1."
+        },
+        {
+          "id": "B",
+          "text": "Après avoir vérifié que c’est conforme aux panneaux",
+          "isCorrect": false,
+          "explanation": "Non : on obéit immédiatement."
+        },
+        {
+          "id": "C",
+          "text": "Seulement s’il est en uniforme de police",
+          "isCorrect": false,
+          "explanation": "Non : le texte vise les agents qualifiés, dont plusieurs catégories."
+        }
+      ],
+      "explanation": "Les usagers doivent obéir immédiatement aux injonctions des agents qualifiés.",
+      "tip": "Agent = j’obéis tout de suite.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 4.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les usagers doivent obtempérer immédiatement aux injonctions des agents qualifiés."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-996002",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "agent-bras-leve-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, un agent lève le bras verticalement. Vous êtes déjà à l’intérieur du carrefour. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je dégage le carrefour",
+          "isCorrect": true,
+          "explanation": "Le bras levé signifie arrêt pour tous, sauf pour ceux qui sont dans le carrefour : ils l’évacuent."
+        },
+        {
+          "id": "B",
+          "text": "Je m’arrête au milieu du carrefour",
+          "isCorrect": false,
+          "explanation": "Non : ceux qui sont dans le carrefour doivent l’évacuer."
+        },
+        {
+          "id": "C",
+          "text": "Je fais marche arrière",
+          "isCorrect": false,
+          "explanation": "Non : on évacue le carrefour."
+        }
+      ],
+      "explanation": "Le bras levé verticalement signifie « arrêt » pour tous les usagers, sauf pour ceux qui sont déjà dans le carrefour : ils doivent l’évacuer (article 4.2, 1°).",
+      "tip": "Bras levé : stop, sauf si je suis déjà dedans.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 4.2, 1°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "1° le bras levé verticalement, qui signifie arrêt pour tous les usagers, sauf pour ceux qui se trouvent à l'intérieur d'un carrefour, lesquels doivent évacuer celui-ci"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-996003",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "agent-bras-tendus-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, un agent a les bras tendus horizontalement. Vous arrivez face à sa poitrine (direction qui coupe celle de ses bras). Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "M’arrêter",
+          "isCorrect": true,
+          "explanation": "Les bras tendus signifient arrêt pour ceux qui viennent de directions coupant celle des bras."
+        },
+        {
+          "id": "B",
+          "text": "Passer",
+          "isCorrect": false,
+          "explanation": "Non : vous venez d’une direction qui coupe celle des bras : c’est l’arrêt."
+        },
+        {
+          "id": "C",
+          "text": "Tourner à droite sans m’arrêter",
+          "isCorrect": false,
+          "explanation": "Non : c’est l’arrêt."
+        }
+      ],
+      "explanation": "Le ou les bras tendus horizontalement signifient « arrêt » pour les usagers qui viennent de directions coupant celle indiquée par les bras (article 4.2, 2°).",
+      "tip": "Face ou dos à l’agent aux bras tendus : stop.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 4.2, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "2° le ou les bras tendus horizontalement, qui signifie arrêt pour les usagers qui viennent de directions coupant celles indiquées par le ou les bras tendus"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-996004",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "agent-feu-rouge-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, la nuit, un agent balance un feu rouge de gauche à droite en direction de votre voiture. Que signifie ce geste ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arrêt",
+          "isCorrect": true,
+          "explanation": "C’est l’article 4.2, 3°."
+        },
+        {
+          "id": "B",
+          "text": "Ralentir et passer",
+          "isCorrect": false,
+          "explanation": "Non : c’est un ordre d’arrêt."
+        },
+        {
+          "id": "C",
+          "text": "Allumer les feux de route",
+          "isCorrect": false,
+          "explanation": "Non : c’est un ordre d’arrêt."
+        }
+      ],
+      "explanation": "Le balancement transversal d’un feu rouge signifie « arrêt » pour les conducteurs vers lesquels il est dirigé (article 4.2, 3°).",
+      "tip": "Feu rouge balancé : stop.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 4.2, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "3° le balancement transversal d'un feu rouge, qui signifie arrêt pour les conducteurs vers lesquels le feu est dirigé."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-996005",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "agent-deplacer-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, un agent qualifié vous demande de déplacer votre voiture pourtant bien stationnée. Que devez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La déplacer",
+          "isCorrect": true,
+          "explanation": "C’est l’article 4.4."
+        },
+        {
+          "id": "B",
+          "text": "Refuser, puisqu’elle est bien garée",
+          "isCorrect": false,
+          "explanation": "Non : le conducteur doit la déplacer quand un agent le demande."
+        },
+        {
+          "id": "C",
+          "text": "Attendre une amende écrite",
+          "isCorrect": false,
+          "explanation": "Non : il faut la déplacer."
+        }
+      ],
+      "explanation": "Tout conducteur doit déplacer son véhicule à l’arrêt ou en stationnement dès qu’un agent qualifié le demande (article 4.4).",
+      "tip": "L’agent demande : je déplace.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 4.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Tout conducteur d'un véhicule à l'arrêt ou en stationnement est tenu de le déplacer dès qu'il en est requis par un agent qualifié."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-996006",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "hierarchie-agent-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, le feu est vert pour vous, mais un agent vous ordonne de vous arrêter. Que faites-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Je m’arrête : l’agent l’emporte sur les feux",
+          "isCorrect": true,
+          "explanation": "C’est l’article 6.1."
+        },
+        {
+          "id": "B",
+          "text": "Je passe : le feu est vert",
+          "isCorrect": false,
+          "explanation": "Non : les injonctions des agents prévalent sur la signalisation."
+        },
+        {
+          "id": "C",
+          "text": "Je ralentis seulement",
+          "isCorrect": false,
+          "explanation": "Non : il faut obéir à l’agent."
+        }
+      ],
+      "explanation": "Ordre de priorité : agents qualifiés, puis signalisation routière, puis règles de circulation (articles 6.1 et 6.2).",
+      "tip": "Agent > feux et panneaux > règles.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 6.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les injonctions des agents qualifiés prévalent sur la signalisation routière ainsi que sur les règles de circulation."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-996007",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "hierarchie-signal-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, un signal B1 se trouve sur votre route ; un conducteur arrive de votre gauche. La règle de la priorité de droite s’applique-t-elle ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : la signalisation l’emporte sur les règles de circulation",
+          "isCorrect": true,
+          "explanation": "C’est l’article 6.2."
+        },
+        {
+          "id": "B",
+          "text": "Oui : la priorité de droite s’applique toujours",
+          "isCorrect": false,
+          "explanation": "Non : la signalisation prévaut sur les règles de circulation."
+        },
+        {
+          "id": "C",
+          "text": "Seulement la nuit",
+          "isCorrect": false,
+          "explanation": "Non : la signalisation prévaut, de jour comme de nuit."
+        }
+      ],
+      "explanation": "La signalisation routière prévaut sur les règles de circulation : avec un B1, on cède le passage même à celui qui vient de gauche (article 6.2).",
+      "tip": "Panneau > règle générale.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 6.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "La signalisation routière prévaut sur les règles de circulation."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-996008",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "feux-annulent-panneaux-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, à un carrefour, il y a des feux qui fonctionnent normalement et, sous les feux, un signal B1. Lequel suivez-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les feux",
+          "isCorrect": true,
+          "explanation": "Les feux qui fonctionnent rendent sans effet les signaux de priorité de la même voie (article 6.3)."
+        },
+        {
+          "id": "B",
+          "text": "Le B1",
+          "isCorrect": false,
+          "explanation": "Non : les feux en fonctionnement l’emportent."
+        },
+        {
+          "id": "C",
+          "text": "Les deux à la fois : je cède toujours le passage",
+          "isCorrect": false,
+          "explanation": "Non : les feux en fonctionnement rendent le B1 sans effet."
+        }
+      ],
+      "explanation": "Quand les feux fonctionnent, les signaux de priorité de la même voie sont sans effet ; ils redeviennent valables si les feux sont éteints ou en orange clignotant (article 6.3).",
+      "tip": "Feux en marche : je suis les feux. Orange clignotant : je suis le panneau.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 6.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Le fonctionnement des signaux lumineux de circulation à un endroit déterminé y rend sans effet les signaux routiers relatifs à la priorité qui sont placés sur la même voie. Cette disposition ne s'applique ni au feu jaune-orange clignotant"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-BASES-996009",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "bases",
+      "subchapter": null,
+      "topic": "signalisation-obligatoire-1975",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon les règles actuelles, les usagers doivent respecter les feux, les panneaux et les marques au sol réguliers, suffisamment visibles et correctement placés.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": true,
+          "explanation": "Exact. Vrai : la signalisation régulière, visible et correctement placée est obligatoire (article 5)."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": false,
+          "explanation": "Non. Vrai : la signalisation régulière, visible et correctement placée est obligatoire (article 5)."
+        }
+      ],
+      "explanation": "Vrai : la signalisation régulière, visible et correctement placée est obligatoire (article 5).",
+      "tip": "Signalisation régulière = obligatoire.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 5",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les usagers doivent se conformer aux signaux lumineux de circulation, aux signaux routiers et aux marques routières, lorsque ceux-ci sont réguliers en la forme, suffisamment visibles et placés conformément aux prescriptions du présent règlement."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COMPORT-996010",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "comportement",
+      "subchapter": null,
+      "topic": "trottinette-assimilee-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, à quel usager est assimilé l’utilisateur d’une trottinette électrique (engin de déplacement motorisé) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À un cycliste",
+          "isCorrect": true,
+          "explanation": "C’est l’article 7bis."
+        },
+        {
+          "id": "B",
+          "text": "À un piéton",
+          "isCorrect": false,
+          "explanation": "Non : c’est le cas d’un engin non motorisé qui roule au pas (ou des personnes à mobilité réduite dans certains cas)."
+        },
+        {
+          "id": "C",
+          "text": "À un cyclomotoriste",
+          "isCorrect": false,
+          "explanation": "Non : il est assimilé à un cycliste."
+        }
+      ],
+      "explanation": "Les utilisateurs d’engins de déplacement motorisés sont assimilés aux cyclistes ; ceux d’engins non motorisés au pas, aux piétons (article 7bis).",
+      "tip": "Trottinette électrique = cycliste.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 7bis",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les utilisateurs d'engins de déplacement motorisés sont assimilés aux cyclistes."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COMPORT-996011",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "comportement",
+      "subchapter": null,
+      "topic": "jeter-objets-1975",
+      "language": "fr-BE",
+      "type": "true_false",
+      "question": "Selon les règles actuelles, jeter un objet par la fenêtre de sa voiture sur la route est interdit.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vrai",
+          "isCorrect": true,
+          "explanation": "Exact. Vrai : il est défendu de jeter, déposer ou laisser tomber des objets sur la voie publique (article 7.3)."
+        },
+        {
+          "id": "B",
+          "text": "Faux",
+          "isCorrect": false,
+          "explanation": "Non. Vrai : il est défendu de jeter, déposer ou laisser tomber des objets sur la voie publique (article 7.3)."
+        }
+      ],
+      "explanation": "Vrai : il est défendu de jeter, déposer ou laisser tomber des objets sur la voie publique (article 7.3).",
+      "tip": "Rien ne sort par la fenêtre.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 7.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est défendu de gêner la circulation ou de la rendre dangereuse, soit en jetant, déposant, abandonnant ou laissant tomber sur la voie publique des objets, débris ou matières quelconques"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-COMPORT-996012",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "comportement",
+      "subchapter": null,
+      "topic": "degats-voirie-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, votre véhicule lourdement chargé risque d’abîmer une route en mauvais état. Que pouvez-vous faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Modérer mon allure, alléger le chargement ou prendre une autre route",
+          "isCorrect": true,
+          "explanation": "C’est l’article 7.4."
+        },
+        {
+          "id": "B",
+          "text": "Accélérer pour passer plus vite",
+          "isCorrect": false,
+          "explanation": "Non : il faut au contraire modérer l’allure."
+        },
+        {
+          "id": "C",
+          "text": "Rien : l’entretien est l’affaire de la commune",
+          "isCorrect": false,
+          "explanation": "Non : l’usager doit éviter de causer des dégâts."
+        }
+      ],
+      "explanation": "L’usager doit éviter de causer des dégâts à la voirie : modérer l’allure, alléger le chargement ou emprunter une autre voie (article 7.4).",
+      "tip": "Route fragile : doucement ou autrement.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 7.4",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "L'usager est tenu de prendre toute mesure de nature à éviter de causer des dégâts à la voirie. Pour ce faire, les conducteurs doivent, soit modérer leur allure ou alléger le chargement de leur véhicule, soit emprunter une autre voie."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-996013",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "acces-carrossable-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, pouvez-vous stationner devant l’entrée de garage d’une maison ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, sauf si votre plaque d’immatriculation est reproduite lisiblement à cet accès",
+          "isCorrect": true,
+          "explanation": "C’est l’article 25.1, 3°."
+        },
+        {
+          "id": "B",
+          "text": "Oui, pour moins d’une heure",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit, sauf plaque reproduite à l’accès."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si personne n’est dans la maison",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit, sauf plaque reproduite à l’accès."
+        }
+      ],
+      "explanation": "Il est interdit de stationner devant les accès carrossables des propriétés, sauf pour le véhicule dont la plaque est reproduite lisiblement à cet accès (article 25.1, 3°).",
+      "tip": "Garage : seulement si c’est ma plaque.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 25.1, 3°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "3° devant les accès carrossables des propriétés, à l'exception des véhicules dont le signe d'immatriculation est reproduit lisiblement à ces accès"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-996014",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "hors-agglo-b9-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, hors agglomération, sur une route prioritaire (signal B9), pouvez-vous stationner sur la chaussée ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est interdit (article 25.1, 8°)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, avec les feux de détresse",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        },
+        {
+          "id": "C",
+          "text": "Oui, si la chaussée est large",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit."
+        }
+      ],
+      "explanation": "Hors agglomération, il est interdit de stationner sur la chaussée d’une route pourvue du signal B9 (voie prioritaire) (article 25.1, 8°).",
+      "tip": "Route prioritaire hors agglo : pas sur la chaussée.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 25.1, 8°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "8° en dehors des agglomérations sur la chaussée d'un voie publique pourvue du signal B 9"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-996015",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "bandes-circulation-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, pouvez-vous stationner sur une chaussée divisée en bandes de circulation ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, sauf aux endroits signalés par E9a ou E9b",
+          "isCorrect": true,
+          "explanation": "C’est l’article 25.1, 9°."
+        },
+        {
+          "id": "B",
+          "text": "Oui, sur la bande de droite",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit, sauf signal E9a ou E9b."
+        },
+        {
+          "id": "C",
+          "text": "Oui, la nuit",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit, sauf signal E9a ou E9b."
+        }
+      ],
+      "explanation": "Il est interdit de stationner sur une chaussée divisée en bandes de circulation, sauf aux endroits signalés par E9a ou E9b (article 25.1, 9°).",
+      "tip": "Chaussée à bandes : pas de stationnement sans panneau P.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 25.1, 9°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "9° sur la chaussée lorsque celle-ci est divisée en bandes de circulation, sauf aux endroits pourvus du signal E 9a ou E 9b"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-996016",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "cote-oppose-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, dans une rue étroite à deux sens, une voiture est stationnée d’un côté. Pouvez-vous vous garer juste en face si deux voitures auraient alors du mal à se croiser ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est l’article 25.1, 11°."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si je laisse 1 mètre",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit si le croisement devient malaisé."
+        },
+        {
+          "id": "C",
+          "text": "Oui, pour peu de temps",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit si le croisement devient malaisé."
+        }
+      ],
+      "explanation": "Sur une chaussée à deux sens, il est interdit de stationner en face d’un véhicule déjà arrêté ou stationné si le croisement de deux véhicules en devient malaisé (article 25.1, 11°).",
+      "tip": "Je ne me gare pas en face si ça bloque le croisement.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 25.1, 11°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "11° sur les chaussées à deux sens de circulation, du côté opposé à celui où un autre véhicule est déjà à l'arrêt ou en stationnement, lorsque le croisement de deux autres véhicules en serait rendu malaisé"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-996017",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "emplacement-handicap-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, qui peut stationner sur un emplacement réservé aux personnes handicapées ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un véhicule utilisé par une personne handicapée titulaire de la carte spéciale, placée derrière le pare-brise",
+          "isCorrect": true,
+          "explanation": "C’est l’article 27bis."
+        },
+        {
+          "id": "B",
+          "text": "Tout le monde, pour moins de 5 minutes",
+          "isCorrect": false,
+          "explanation": "Non : l’emplacement est réservé aux titulaires de la carte spéciale."
+        },
+        {
+          "id": "C",
+          "text": "Tout le monde, la nuit",
+          "isCorrect": false,
+          "explanation": "Non : l’emplacement est réservé aux titulaires de la carte spéciale."
+        }
+      ],
+      "explanation": "Ces emplacements sont réservés aux véhicules utilisés par des personnes handicapées titulaires de la carte spéciale, apposée derrière le pare-brise (article 27bis).",
+      "tip": "Emplacement handicapé : carte spéciale obligatoire.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 27bis",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les emplacements de stationnement signalés comme prévu à l'article 70.2.1.3° c) sont réservés aux véhicules utilises par les personnes handicapées qui sont titulaires de la carte spéciale […] Cette carte ou ce document doit être apposé sur la face interne du pare-brise"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-996018",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "carte-handicap-duree-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, en zone bleue, un véhicule utilisé par une personne handicapée, avec la carte spéciale derrière le pare-brise, doit-il respecter la durée maximale de stationnement ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : les limitations de durée ne s’appliquent pas",
+          "isCorrect": true,
+          "explanation": "C’est l’article 27.4.1 ; la carte remplace aussi le disque (27.4.2)."
+        },
+        {
+          "id": "B",
+          "text": "Oui, comme tout le monde",
+          "isCorrect": false,
+          "explanation": "Non : les limitations de durée ne s’appliquent pas."
+        },
+        {
+          "id": "C",
+          "text": "Oui, mais seulement le week-end",
+          "isCorrect": false,
+          "explanation": "Non : les limitations de durée ne s’appliquent pas."
+        }
+      ],
+      "explanation": "Les limitations de durée de stationnement ne s’appliquent pas aux véhicules utilisés par des personnes handicapées avec la carte spéciale apposée ; la carte remplace le disque (articles 27.4.1 et 27.4.2).",
+      "tip": "Carte spéciale : pas de limite de durée.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 27.4.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les limitations de la durée du stationnement ne sont pas applicables aux véhicules utilisés par des personnes handicapées lorsque la carte spéciale visée au 27.4.3. est apposée sur la face interne du pare-brise"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-996019",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "horodateur-panne-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, l’horodateur de la rue est en panne. Que devez-vous faire pour stationner ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Utiliser le disque de stationnement",
+          "isCorrect": true,
+          "explanation": "C’est l’article 27.3.1, 2°."
+        },
+        {
+          "id": "B",
+          "text": "Rien : le stationnement devient gratuit et illimité",
+          "isCorrect": false,
+          "explanation": "Non : il faut utiliser le disque."
+        },
+        {
+          "id": "C",
+          "text": "Partir : il est interdit de stationner",
+          "isCorrect": false,
+          "explanation": "Non : il faut utiliser le disque."
+        }
+      ],
+      "explanation": "Quand le parcomètre ou l’horodateur est hors d’usage, on utilise le disque de stationnement selon les règles de la zone bleue (article 27.3.1, 2°).",
+      "tip": "Horodateur en panne : disque.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 27.3.1, 2°",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "2°. Lorsque le parcomètre ou l'horodateur est hors d'usage, le disque de stationnement doit être employé suivant les modalités du 27.1."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-996020",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "vehicule-hors-etat-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, combien de temps une remorque peut-elle rester stationnée au même endroit sur la voie publique ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 heures consécutives au maximum",
+          "isCorrect": true,
+          "explanation": "C’est l’article 27.5.1."
+        },
+        {
+          "id": "B",
+          "text": "8 jours",
+          "isCorrect": false,
+          "explanation": "Non : c’est 24 heures consécutives au maximum."
+        },
+        {
+          "id": "C",
+          "text": "Sans limite",
+          "isCorrect": false,
+          "explanation": "Non : c’est 24 heures consécutives au maximum."
+        }
+      ],
+      "explanation": "Les remorques et les véhicules à moteur hors d’état de circuler ne peuvent pas rester stationnés plus de 24 heures consécutives sur la voie publique (article 27.5.1).",
+      "tip": "Remorque : 24 h max.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 27.5.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit de mettre en stationnement plus de vingt-quatre heures consécutives sur la voie publique des véhicules à moteur hors d'état de circuler et des remorques."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-STAT-996021",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "arret-stationnement",
+      "subchapter": null,
+      "topic": "vente-voie-publique-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, pouvez-vous garer votre voiture dans la rue avec un panneau « à vendre » pour la proposer aux passants ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : il est interdit d’exposer un véhicule sur la voie publique pour le vendre ou le louer",
+          "isCorrect": true,
+          "explanation": "C’est l’article 25.2."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si le stationnement est autorisé à cet endroit",
+          "isCorrect": false,
+          "explanation": "Non : l’exposition en vue de la vente est interdite."
+        },
+        {
+          "id": "C",
+          "text": "Oui, le week-end",
+          "isCorrect": false,
+          "explanation": "Non : l’exposition en vue de la vente est interdite."
+        }
+      ],
+      "explanation": "Il est interdit d’exposer des véhicules sur la voie publique en vue de la vente ou de la location (article 25.2).",
+      "tip": "Pas de vitrine de vente dans la rue.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 25.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit d'exposer sur la voie publique des véhicules en vue de la vente ou de la location."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-996022",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "pieton-ordre-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, un piéton marche sur une route sans trottoir ni accotement. De quel côté doit-il en principe marcher ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "À gauche par rapport à son sens de marche (sauf si la sécurité justifie la droite)",
+          "isCorrect": true,
+          "explanation": "C’est l’article 42.1."
+        },
+        {
+          "id": "B",
+          "text": "À droite, comme les voitures",
+          "isCorrect": false,
+          "explanation": "Non : en principe à gauche, face à la circulation."
+        },
+        {
+          "id": "C",
+          "text": "Au milieu de la chaussée",
+          "isCorrect": false,
+          "explanation": "Non : il se tient le plus près possible du bord, à gauche."
+        }
+      ],
+      "explanation": "Sans trottoir ni accotement, le piéton marche sur la chaussée, le plus près possible du bord, à gauche par rapport à son sens de marche (à droite si la sécurité le justifie) (article 42.1).",
+      "tip": "Piéton sur la route : à gauche, face aux voitures.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 42.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Les piétons empruntent dans l'ordre, et dans la mesure où elles existent les parties accessibles et praticables de la voie publique suivantes : 1° le trottoir […] 8° la chaussée. […] Ils circulent à gauche par rapport au sens de leur marche lorsqu'ils empruntent la chaussée ou les bandes latérales, ou à droite si les circonstances de sécurité le justifient."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-996023",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "pieton-piste-cyclable-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, quand un piéton doit emprunter une piste cyclable (faute de trottoir ou d’accotement praticable), qui a la priorité ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les usagers de la piste : le piéton leur cède le passage",
+          "isCorrect": true,
+          "explanation": "C’est l’article 42.1."
+        },
+        {
+          "id": "B",
+          "text": "Le piéton",
+          "isCorrect": false,
+          "explanation": "Non : sur la piste cyclable, le piéton cède le passage."
+        },
+        {
+          "id": "C",
+          "text": "Personne",
+          "isCorrect": false,
+          "explanation": "Non : le piéton cède le passage aux usagers de la piste."
+        }
+      ],
+      "explanation": "Le piéton qui emprunte une piste cyclable cède le passage aux autres usagers qui s’y trouvent (article 42.1).",
+      "tip": "Piéton sur la piste vélo : il cède.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 42.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Lorsque les piétons empruntent la piste cyclable, ils cèdent le passage aux autres usagers qui s'y trouvent"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-996024",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "pieton-20m-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, un piéton veut traverser ; un passage pour piétons se trouve à environ 10 mètres. Que doit-il faire ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Utiliser le passage pour piétons",
+          "isCorrect": true,
+          "explanation": "C’est l’article 42.4.1 (moins de 20 m environ)."
+        },
+        {
+          "id": "B",
+          "text": "Traverser où il veut",
+          "isCorrect": false,
+          "explanation": "Non : il doit emprunter le passage s’il est à moins de 20 m environ."
+        },
+        {
+          "id": "C",
+          "text": "Traverser en diagonale pour aller plus vite",
+          "isCorrect": false,
+          "explanation": "Non : on traverse perpendiculairement et, ici, sur le passage."
+        }
+      ],
+      "explanation": "Le piéton traverse perpendiculairement à l’axe de la chaussée, sans s’attarder ; s’il y a un passage pour piétons à moins de 20 m environ, il doit l’emprunter (article 42.4.1).",
+      "tip": "Passage à moins de 20 m : le piéton le prend.",
+      "difficulty": 1,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 42.4.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Quand il existe un passage pour piétons a une distance de moins de 20 mètres environ, les piétons sont tenus de l'emprunter."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VULN-996025",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "usagers-vulnerables",
+      "subchapter": null,
+      "topic": "pieton-tram-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, un tram approche. Un piéton peut-il s’engager sur le passage pour piétons qui traverse les rails (sans feux) ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non",
+          "isCorrect": true,
+          "explanation": "C’est l’article 42.4.6."
+        },
+        {
+          "id": "B",
+          "text": "Oui, puisqu’il est sur un passage pour piétons",
+          "isCorrect": false,
+          "explanation": "Non : le passage ne donne pas la priorité sur le tram."
+        },
+        {
+          "id": "C",
+          "text": "Oui, s’il court",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit quand un tram approche."
+        }
+      ],
+      "explanation": "Sauf feux qui l’y autorisent, le piéton ne s’engage pas sur un passage qui traverse des rails de tram lorsqu’un tram approche (article 42.4.6).",
+      "tip": "Tram qui arrive : le piéton attend.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 42.4.6",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Sauf s'ils y sont autorisés par des feux de signalisation, les piétons ne peuvent s'engager sur un passage pour piétons traversant des rails de tram ou un site propre de tram lorsqu'un tram approche."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-996026",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "remorque-une-seule-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, votre voiture peut-elle tirer deux remorques à la suite ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non : un véhicule à moteur ne peut tirer qu’un seul véhicule",
+          "isCorrect": true,
+          "explanation": "C’est l’article 49.1."
+        },
+        {
+          "id": "B",
+          "text": "Oui, si elles sont légères",
+          "isCorrect": false,
+          "explanation": "Non : une seule remorque."
+        },
+        {
+          "id": "C",
+          "text": "Oui, à moins de 25 km/h",
+          "isCorrect": false,
+          "explanation": "Non : cette exception vise des trains particuliers (forains, travaux, agricoles…), pas une voiture."
+        }
+      ],
+      "explanation": "Un véhicule à moteur ne peut tirer qu’un seul véhicule, sauf exceptions particulières prévues par le texte (article 49.1).",
+      "tip": "Voiture : une seule remorque.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 49.1",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Un véhicule à moteur et un véhicule à traction animale ne peuvent tirer qu'un seul véhicule."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-996027",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "remorquer-raison-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, dans quel cas peut-on remorquer une voiture ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seulement si elle ne peut plus rouler par ses propres moyens ou n’est plus sûre",
+          "isCorrect": true,
+          "explanation": "C’est l’article 49.3."
+        },
+        {
+          "id": "B",
+          "text": "Pour économiser du carburant",
+          "isCorrect": false,
+          "explanation": "Non : c’est interdit dans ce cas."
+        },
+        {
+          "id": "C",
+          "text": "Quand le conducteur est fatigué",
+          "isCorrect": false,
+          "explanation": "Non : ce n’est pas un cas prévu."
+        }
+      ],
+      "explanation": "Il est interdit de remorquer un véhicule à moteur, sauf s’il ne peut plus se déplacer par ses propres moyens ou ne présente plus toute garantie de sécurité (article 49.3).",
+      "tip": "Remorquer : seulement une voiture en panne.",
+      "difficulty": 2,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 49.3",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Il est interdit de remorquer un véhicule à moteur sauf si celui-ci ne peut plus se déplacer par ses propres moyens ou ne présente plus toute garantie de sécurité."
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-996028",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "attache-3m-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, en journée, vous remorquez une voiture en panne avec une corde de 4 mètres. Comment signalez-vous l’attache ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Avec un morceau d’étoffe rouge",
+          "isCorrect": true,
+          "explanation": "C’est l’article 49.4.2 (attache de plus de 3 m, de jour)."
+        },
+        {
+          "id": "B",
+          "text": "Avec un feu bleu",
+          "isCorrect": false,
+          "explanation": "Non : de jour : étoffe rouge ; de nuit : feu orange visible latéralement."
+        },
+        {
+          "id": "C",
+          "text": "Ce n’est pas nécessaire",
+          "isCorrect": false,
+          "explanation": "Non : au-delà de 3 m, l’attache doit être signalée."
+        }
+      ],
+      "explanation": "Quand l’attache dépasse 3 m, on la signale : de jour par une étoffe rouge, quand l’éclairage est requis par un feu orange visible de côté (sauf attache éclairée) (article 49.4.2).",
+      "tip": "Attache de plus de 3 m : chiffon rouge (jour).",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 49.4.2",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Dès que la distance entre la face avant d'une remorque et la face arrière du véhicule qui la tire dépasse 3 mètres, l'attache doit être signalée : - lorsque l'éclairage du véhicule n'est pas requis : par un morceau d'étoffe de couleur rouge; - lorsque l'éclairage du véhicule est requis : par un feu de couleur orange visible latéralement"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    },
+    {
+      "id": "BEL-B-VEHIC-996029",
+      "version": 1,
+      "country": "BE",
+      "regions": [
+        "BRU",
+        "WAL",
+        "VLG"
+      ],
+      "licenseCategory": "B",
+      "chapter": "vehicule",
+      "subchapter": null,
+      "topic": "attache-fortune-1975",
+      "language": "fr-BE",
+      "type": "single_choice",
+      "question": "Selon les règles actuelles, avec une attache de fortune (une corde), jusqu’où et à quelle vitesse pouvez-vous remorquer une voiture en panne ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jusqu’au lieu de réparation, à 25 km/h au maximum",
+          "isCorrect": true,
+          "explanation": "C’est l’article 49.5."
+        },
+        {
+          "id": "B",
+          "text": "Jusqu’à la maison, à 50 km/h au maximum",
+          "isCorrect": false,
+          "explanation": "Non : seulement jusqu’au lieu de réparation, à 25 km/h maximum."
+        },
+        {
+          "id": "C",
+          "text": "Sans limite de distance ni de vitesse",
+          "isCorrect": false,
+          "explanation": "Non : seulement jusqu’au lieu de réparation, à 25 km/h maximum."
+        }
+      ],
+      "explanation": "Une attache de fortune ne s’utilise qu’en cas de force majeure, pour amener le véhicule jusqu’au lieu de réparation, à 25 km/h au maximum ; elle est interdite sur autoroute (articles 49.5 et 21.4).",
+      "tip": "Corde : garage le plus proche, 25 km/h.",
+      "difficulty": 3,
+      "severity": "ordinary",
+      "scoring": null,
+      "illustration": null,
+      "video": null,
+      "sources": [
+        {
+          "reference": "AR du 1er décembre 1975 (code de la route), version consolidée Justel mise à jour au 16-10-2026, art. 49.5",
+          "url": "https://www.ejustice.just.fgov.be/eli/arrete/1975/12/01/1975120109/justel",
+          "consulteLe": "2026-12-02",
+          "extrait": "Des attaches de fortune ou les attaches secondaires seules […] ne peuvent être utilisées que par les conducteurs de véhicules automobiles, seulement dans le cas de force majeure et exclusivement pour amener jusqu'au lieu de réparation, à une vitesse n'excédant pas 25 km/h"
+        }
+      ],
+      "effectiveFrom": "2026-12-02",
+      "effectiveUntil": "2027-06-01",
+      "verifiedOn": "2026-12-02",
+      "validator": "Fondatrice de Stell’ A-cademy (délégation à Claude)",
+      "validation": {
+        "pedagogical": true,
+        "regulatory": true,
+        "linguistic": true
+      },
+      "status": "published",
+      "stats": null,
+      "variantGroup": null,
+      "review": {
+        "relueParFondatrice": null,
+        "validationAgreee": null,
+        "note": "Rédigée et vérifiée par Claude contre le texte officiel cité ; publiée en préproduction sur décision de la fondatrice du 02-12-2026, sous sa responsabilité ; validation par une personne agréée à venir (gravité à confirmer)."
+      }
+    }
+  ]
+}
