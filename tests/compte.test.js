@@ -1,0 +1,100 @@
+// Tests des règles de l’espace membre (dates, prix, places, profil, messages).
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import {
+  libelleDate, prixPour, libellePrix, libellePlaces, peutAnnuler, estPassee,
+  emailValide, erreursProfil, messageErreur, trierInscriptions,
+} from "../assets/js/compte/logique.js";
+
+const { sessions } = JSON.parse(readFileSync(new URL("../_source/sessions.json", import.meta.url), "utf-8"));
+const parId = Object.fromEntries(sessions.map((s) => [s.id, s]));
+const NB = " ";
+
+test("les sessions de février 2027 sont cohérentes", () => {
+  assert.equal(sessions.length, 9);
+  const ids = new Set();
+  for (const s of sessions) {
+    assert.ok(!ids.has(s.id), `identifiant en double : ${s.id}`);
+    ids.add(s.id);
+    assert.match(s.date, /^2027-02-\d\d$/);
+    assert.ok([1, 2, 6].includes(s.pole));
+    assert.ok(s.places > 0);
+    assert.ok(s.prix >= 0);
+    if (s.prix_membre != null) assert.ok(s.prix_membre <= s.prix, `${s.id} : prix membre plus cher`);
+    if (s.prix_etudiant != null) assert.ok(s.prix_etudiant <= s.prix);
+    const jour = new Date(s.date + "T12:00:00Z").getUTCDay();
+    assert.ok(jour === 0 || jour === 6, `${s.id} n’est pas un week-end`);
+  }
+});
+
+test("libellé de date et d’horaire", () => {
+  assert.equal(libelleDate(parId["2027-02-06-p1-etudes"]), `Sam. 6${NB}février 2027 · 10${NB}h – 13${NB}h`);
+  assert.equal(libelleDate(parId["2027-02-07-p2-brunch"]), `Dim. 7${NB}février 2027 · 10${NB}h${NB}30 – 13${NB}h`);
+  assert.equal(libelleDate(parId["2027-02-20-p6-individuel"]), `Sam. 20${NB}février 2027 · sur rendez-vous`);
+  assert.equal(libelleDate({ date: "2027-03-01", debut: null }), `Lun. 1er${NB}mars 2027 · sur rendez-vous`);
+});
+
+test("prix selon le profil et l’adhésion : le plus avantageux", () => {
+  const atelier = parId["2027-02-06-p1-etudes"];
+  assert.equal(prixPour(atelier), 45);
+  assert.equal(prixPour(atelier, { profil: "etudiant" }), 25);
+  assert.equal(prixPour(atelier, { membre: true }), 36);
+  assert.equal(prixPour(atelier, { profil: "etudiant", membre: true }), 25);
+  const ia = parId["2027-02-06-p6-premiers-pas"];
+  assert.equal(prixPour(ia, { profil: "etudiant" }), 49);
+  assert.equal(prixPour(ia, { membre: true }), 39);
+  assert.equal(prixPour(parId["2027-02-07-p2-brunch"], { membre: true }), 0);
+  assert.equal(prixPour({ prix: "x" }), 0);
+});
+
+test("libellés de prix et de places", () => {
+  assert.equal(libellePrix(0), "Gratuit");
+  assert.equal(libellePrix(45), `45${NB}€`);
+  assert.equal(libellePrix(39.5), `39,50${NB}€`);
+  assert.equal(libellePrix(NaN), "—");
+  assert.equal(libellePlaces(0), "Complet");
+  assert.equal(libellePlaces(-2), "Complet");
+  assert.equal(libellePlaces(1), "Dernière place");
+  assert.equal(libellePlaces(3), `Plus que 3${NB}places`);
+  assert.equal(libellePlaces(12), `12${NB}places disponibles`);
+  assert.equal(libellePlaces(null), "");
+});
+
+test("annulation jusqu’à la veille ; session passée", () => {
+  const s = { date: "2027-02-06" };
+  assert.equal(peutAnnuler(s, new Date("2027-02-05T22:00:00Z")), true);
+  assert.equal(peutAnnuler(s, new Date("2027-02-06T08:00:00Z")), false);
+  assert.equal(estPassee(s, new Date("2027-02-07T08:00:00Z")), true);
+  assert.equal(estPassee(s, new Date("2027-02-06T08:00:00Z")), false);
+});
+
+test("validation de l’e-mail et du profil", () => {
+  assert.ok(emailValide("contact@stellacademy.com"));
+  assert.ok(emailValide("  a.b@exemple.be "));
+  assert.ok(!emailValide("contact@"));
+  assert.ok(!emailValide("pas un e-mail"));
+  assert.ok(!emailValide(undefined));
+  assert.deepEqual(erreursProfil({ prenom: "Awa", nom: "K.", profil: "etudiant", accord: true }), {});
+  const e = erreursProfil({ prenom: " ", nom: "", profil: "pirate", telephone: "abc", accord: false });
+  assert.deepEqual(Object.keys(e).sort(), ["accord", "nom", "prenom", "profil", "telephone"]);
+  assert.deepEqual(erreursProfil({ prenom: "A", nom: "B", profil: "independant", telephone: "+32 470 12 34 56", accord: true }), {});
+  assert.ok(erreursProfil({ prenom: "x".repeat(81), nom: "B", profil: "particulier", accord: true }).prenom);
+});
+
+test("messages d’erreur compréhensibles", () => {
+  assert.match(messageErreur({ message: "complet" }), /complète/);
+  assert.match(messageErreur(new Error("ERROR: trop_tard")), /veille/);
+  assert.match(messageErreur("n’importe quoi"), /Réessayez/);
+  assert.match(messageErreur(undefined), /Réessayez/);
+});
+
+test("tri des inscriptions : à venir, passées, annulées", () => {
+  const liste = [
+    { id: "a", session_id: "2027-02-13-p1-budget", statut: "annulee" },
+    { id: "b", session_id: "2027-02-20-p6-individuel", statut: "inscrite" },
+    { id: "c", session_id: "2027-02-06-p1-etudes", statut: "inscrite" },
+  ];
+  const ordre = trierInscriptions(liste, parId, new Date("2027-02-10T10:00:00Z")).map((i) => i.id);
+  assert.deepEqual(ordre, ["b", "c", "a"]);
+});

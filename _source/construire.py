@@ -575,6 +575,74 @@ def lire_page(fichier):
     return infos
 
 
+
+# --- Sessions (ateliers, rencontres) : source unique _source/sessions.json ---------------------------
+JOURS_COURTS = ["Lun.", "Mar.", "Mer.", "Jeu.", "Ven.", "Sam.", "Dim."]
+NBSP = " "
+
+
+def registre_sessions():
+    return json.loads((SOURCE / "sessions.json").read_text(encoding="utf-8"))["sessions"]
+
+
+def heure_fr(h):
+    hh, mm = h.split(":")
+    return f"{int(hh)}{NBSP}h" + (f"{NBSP}{mm}" if mm != "00" else "")
+
+
+def prix_fr(n):
+    return "Gratuit" if n == 0 else f"{n:g}{NBSP}€".replace(".", ",")
+
+
+def prix_session(s):
+    extras = []
+    if s.get("prix_etudiant") is not None:
+        extras.append(f"étudiants&nbsp;: {prix_fr(s['prix_etudiant'])}")
+    if s.get("prix_membre") is not None:
+        extras.append("gratuit pour les membres" if s["prix_membre"] == 0 else f"membres&nbsp;: {prix_fr(s['prix_membre'])}")
+    note = f'<br><span class="note">{" · ".join(extras)}</span>' if extras else ""
+    return prix_fr(s["prix"]) + note
+
+
+def sessions_tableau(m):
+    """{{sessions:N}} : tableau des prochaines sessions d'un pôle, avec inscription par l'espace membre."""
+    import datetime
+    pole = int(m.group(1))
+    etiquette = "titre-rencontres" if pole == 2 else "titre-sessions"
+    lignes = []
+    for s in sorted((x for x in registre_sessions() if x["pole"] == pole), key=lambda x: x["date"]):
+        j = datetime.date.fromisoformat(s["date"])
+        horaire = f"{heure_fr(s['debut'])} – {heure_fr(s['fin'])}" if s.get("debut") else "sur rendez-vous"
+        jour = "1er" if j.day == 1 else str(j.day)
+        lieu = e(s["lieu"]) if s.get("lieu") else "[[lieu de la rencontre]]"
+        date = f"{JOURS_COURTS[j.weekday()]}{NBSP}{jour}{NBSP}{MOIS[j.month - 1]}"
+        lignes.append(
+            "          <tr>\n"
+            f'            <td class="tableau__date">{date}<br><span class="note">{j.year} · {horaire}</span></td>\n'
+            f'            <td><strong>{e(s["titre"])}</strong></td>\n'
+            f'            <td>{e(s["format"])}</td>\n'
+            f"            <td>{lieu}</td>\n"
+            f"            <td>{prix_session(s)}</td>\n"
+            f'            <td class="tableau__action"><a href="{{{{racine}}}}mon-espace/?inscription={s["id"]}" data-session="{s["id"]}">S’inscrire<span class="visuellement-cache"> à « {e(s["titre"])} »</span> →</a><span class="tableau__places" data-places="{s["id"]}"></span></td>\n'
+            "          </tr>"
+        )
+    if not lignes:
+        return '<p class="note">Les prochaines dates seront annoncées ici.</p>'
+    theme = "Rencontre" if pole == 2 else "Thème"
+    return (
+        f'<div class="tableau-defile" tabindex="0" role="region" aria-labelledby="{etiquette}">\n'
+        '      <table class="tableau tableau--sessions">\n'
+        "        <thead>\n"
+        f'          <tr><th scope="col">Date</th><th scope="col">{theme}</th><th scope="col">Format</th><th scope="col">Lieu</th><th scope="col">Prix</th><th scope="col"><span class="visuellement-cache">Inscription</span></th></tr>\n'
+        "        </thead>\n        <tbody>\n" + "\n".join(lignes) + "\n        </tbody>\n      </table>\n    </div>\n"
+        '    <p class="note sessions__note">Prix TVA comprise. L’inscription se fait avec un compte gratuit, créé en une minute avec votre e-mail.</p>\n'
+        '    <script type="module" src="{{racine}}assets/js/compte/places.js"></script>'
+    )
+
+
+def sessions_donnees():
+    return f'<script type="application/json" id="sessions-donnees">{json.dumps(registre_sessions(), ensure_ascii=False)}</script>'
+
 def emplacements(html):
     return re.sub(
         r"\[\[(.+?)\]\]",
@@ -594,6 +662,10 @@ def construire_page(gabarit, page):
     if "{{permis-chapitres}}" in html:
         html = html.replace("{{permis-chapitres}}", permis_chapitres(None))
     html = re.sub(r"\{\{formulaire:([a-z]+)\}\}", formulaire, html)
+    html = re.sub(r"\{\{sessions:(\d)\}\}", sessions_tableau, html)
+    if "{{sessions-donnees}}" in html:
+        html = html.replace("{{sessions-donnees}}", sessions_donnees())
+    html = html.replace("{{mode-apercu}}", "1" if MODE_APERCU else "")
     html = re.sub(r"\{\{actualites\}\}", actualites, html)
     html = re.sub(r"\{\{partenaires\}\}", partenaires, html)
     html = re.sub(r"\{\{catalogue-outils\}\}", catalogue_outils, html)

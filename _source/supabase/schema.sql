@@ -1,0 +1,231 @@
+-- Stell’ A-cademy — base de données des comptes (Supabase, région UE)
+-- À coller une seule fois dans Supabase : SQL Editor > New query > Run.
+-- Ne contient aucun secret. Les sessions se chargent ensuite avec sessions.sql
+-- (généré par python3 _source/supabase/generer_sessions.py).
+--
+-- Principes :
+--   - chaque personne ne voit et ne modifie que ses propres données (Row Level Security) ;
+--   - les inscriptions passent par des fonctions qui vérifient les places restantes ;
+--   - les administratrices (table admins) voient tout ;
+--   - la suppression du compte efface toutes les données de la personne (RGPD).
+
+-- 1. Profils -------------------------------------------------------------------
+create table if not exists public.profils (
+  id uuid primary key references auth.users (id) on delete cascade,
+  prenom text not null check (char_length(prenom) between 1 and 80),
+  nom text not null check (char_length(nom) between 1 and 80),
+  profil text not null check (profil in ('etudiant', 'particulier', 'independant', 'entreprise')),
+  telephone text check (telephone is null or char_length(telephone) <= 30),
+  newsletter boolean not null default false,
+  cree_le timestamptz not null default now(),
+  modifie_le timestamptz not null default now()
+);
+
+-- 2. Administratrices ----------------------------------------------------------
+create table if not exists public.admins (
+  utilisateur uuid primary key references auth.users (id) on delete cascade
+);
+
+create or replace function public.est_admin()
+returns boolean language sql stable security definer set search_path = public as $$
+  select exists (select 1 from public.admins where utilisateur = auth.uid());
+$$;
+
+-- 3. Sessions (ateliers, rencontres, séances individuelles) --------------------
+create table if not exists public.sessions (
+  id text primary key,
+  pole smallint not null check (pole between 1 and 6),
+  titre text not null,
+  format text not null,
+  lieu text,
+  jour date not null,
+  debut time,
+  fin time,
+  places integer not null check (places >= 0),
+  prix numeric(8, 2) not null default 0,
+  prix_membre numeric(8, 2),
+  prix_etudiant numeric(8, 2),
+  publiee boolean not null default true
+);
+
+-- 4. Inscriptions --------------------------------------------------------------
+create table if not exists public.inscriptions (
+  id uuid primary key default gen_random_uuid(),
+  session_id text not null references public.sessions (id) on delete restrict,
+  utilisateur uuid not null references auth.users (id) on delete cascade,
+  statut text not null default 'inscrite' check (statut in ('inscrite', 'annulee')),
+  paiement text not null default 'a_payer' check (paiement in ('a_payer', 'paye', 'offert')),
+  montant numeric(8, 2) not null default 0,
+  cree_le timestamptz not null default now(),
+  unique (session_id, utilisateur)
+);
+
+-- 5. Adhésions (Cercle Stell’ A-cademy) ----------------------------------------
+create table if not exists public.adhesions (
+  id uuid primary key default gen_random_uuid(),
+  utilisateur uuid not null references auth.users (id) on delete cascade,
+  formule text not null check (formule in ('etudiant', 'professionnel', 'entreprise')),
+  rythme text not null default 'annuel' check (rythme in ('mensuel', 'annuel')),
+  statut text not null default 'demandee' check (statut in ('demandee', 'active', 'expiree', 'annulee')),
+  debut date,
+  fin date,
+  paiement text not null default 'a_payer' check (paiement in ('a_payer', 'paye', 'offert')),
+  cree_le timestamptz not null default now()
+);
+
+create or replace function public.est_membre()
+returns boolean language sql stable security definer set search_path = public as $$
+  select exists (
+    select 1 from public.adhesions
+    where utilisateur = auth.uid() and statut = 'active' and (fin is null or fin >= current_date)
+  );
+$$;
+
+-- 6. Sécurité ligne par ligne --------------------------------------------------
+alter table public.profils enable row level security;
+alter table public.admins enable row level security;
+alter table public.sessions enable row level security;
+alter table public.inscriptions enable row level security;
+alter table public.adhesions enable row level security;
+
+drop policy if exists "profil : lire le sien" on public.profils;
+create policy "profil : lire le sien" on public.profils
+  for select using (id = auth.uid() or public.est_admin());
+drop policy if exists "profil : créer le sien" on public.profils;
+create policy "profil : créer le sien" on public.profils
+  for insert with check (id = auth.uid());
+drop policy if exists "profil : modifier le sien" on public.profils;
+create policy "profil : modifier le sien" on public.profils
+  for update using (id = auth.uid()) with check (id = auth.uid());
+
+drop policy if exists "admins : se voir" on public.admins;
+create policy "admins : se voir" on public.admins
+  for select using (utilisateur = auth.uid());
+
+drop policy if exists "sessions : lire les publiées" on public.sessions;
+create policy "sessions : lire les publiées" on public.sessions
+  for select using (publiee or public.est_admin());
+drop policy if exists "sessions : gérer (admin)" on public.sessions;
+create policy "sessions : gérer (admin)" on public.sessions
+  for all using (public.est_admin()) with check (public.est_admin());
+
+drop policy if exists "inscriptions : lire les siennes" on public.inscriptions;
+create policy "inscriptions : lire les siennes" on public.inscriptions
+  for select using (utilisateur = auth.uid() or public.est_admin());
+drop policy if exists "inscriptions : gérer (admin)" on public.inscriptions;
+create policy "inscriptions : gérer (admin)" on public.inscriptions
+  for update using (public.est_admin()) with check (public.est_admin());
+
+drop policy if exists "adhésions : lire les siennes" on public.adhesions;
+create policy "adhésions : lire les siennes" on public.adhesions
+  for select using (utilisateur = auth.uid() or public.est_admin());
+drop policy if exists "adhésions : gérer (admin)" on public.adhesions;
+create policy "adhésions : gérer (admin)" on public.adhesions
+  for update using (public.est_admin()) with check (public.est_admin());
+
+-- Pas de politique d’insertion pour inscriptions et adhésions :
+-- on passe obligatoirement par les fonctions ci-dessous.
+
+-- 7. Fonctions appelées par le site --------------------------------------------
+
+-- Places restantes de chaque session publiée (sans révéler qui est inscrit).
+create or replace function public.places_restantes()
+returns table (session_id text, restantes integer)
+language sql stable security definer set search_path = public as $$
+  select s.id, greatest(s.places - count(i.id) filter (where i.statut = 'inscrite'), 0)::integer
+  from public.sessions s
+  left join public.inscriptions i on i.session_id = s.id
+  where s.publiee
+  group by s.id, s.places;
+$$;
+
+-- S’inscrire à une session : profil obligatoire, places vérifiées, prix selon le profil.
+create or replace function public.s_inscrire(session text)
+returns public.inscriptions
+language plpgsql security definer set search_path = public as $$
+declare
+  s public.sessions;
+  p public.profils;
+  deja public.inscriptions;
+  occupees integer;
+  tarif numeric(8, 2);
+  resultat public.inscriptions;
+begin
+  if auth.uid() is null then raise exception 'connexion_requise'; end if;
+  select * into p from public.profils where id = auth.uid();
+  if not found then raise exception 'profil_incomplet'; end if;
+  select * into s from public.sessions where id = session and publiee for update;
+  if not found then raise exception 'session_inconnue'; end if;
+  if s.jour < current_date then raise exception 'session_passee'; end if;
+
+  select * into deja from public.inscriptions where session_id = s.id and utilisateur = auth.uid();
+  if found and deja.statut = 'inscrite' then return deja; end if;
+
+  select count(*) into occupees from public.inscriptions where session_id = s.id and statut = 'inscrite';
+  if occupees >= s.places then raise exception 'complet'; end if;
+
+  tarif := s.prix;
+  if public.est_membre() and s.prix_membre is not null then tarif := least(tarif, s.prix_membre); end if;
+  if p.profil = 'etudiant' and s.prix_etudiant is not null then tarif := least(tarif, s.prix_etudiant); end if;
+
+  insert into public.inscriptions (session_id, utilisateur, statut, paiement, montant)
+  values (s.id, auth.uid(), 'inscrite', case when tarif = 0 then 'offert' else 'a_payer' end, tarif)
+  on conflict (session_id, utilisateur)
+  do update set statut = 'inscrite', paiement = excluded.paiement, montant = excluded.montant, cree_le = now()
+  returning * into resultat;
+  return resultat;
+end;
+$$;
+
+-- Annuler sa propre inscription (jusqu’à la veille de la session).
+create or replace function public.annuler_inscription(inscription uuid)
+returns void language plpgsql security definer set search_path = public as $$
+declare
+  jour_session date;
+begin
+  select s.jour into jour_session
+  from public.inscriptions i join public.sessions s on s.id = i.session_id
+  where i.id = inscription and i.utilisateur = auth.uid();
+  if not found then raise exception 'inscription_inconnue'; end if;
+  if jour_session <= current_date then raise exception 'trop_tard'; end if;
+  update public.inscriptions set statut = 'annulee' where id = inscription;
+end;
+$$;
+
+-- Demander une adhésion (validée ensuite par l’administratrice après paiement).
+create or replace function public.demander_adhesion(choix text, rythme_choisi text default 'annuel')
+returns public.adhesions
+language plpgsql security definer set search_path = public as $$
+declare
+  resultat public.adhesions;
+begin
+  if auth.uid() is null then raise exception 'connexion_requise'; end if;
+  if not exists (select 1 from public.profils where id = auth.uid()) then raise exception 'profil_incomplet'; end if;
+  if choix = 'entreprise' and rythme_choisi <> 'annuel' then raise exception 'rythme_invalide'; end if;
+  if exists (select 1 from public.adhesions where utilisateur = auth.uid() and statut in ('demandee', 'active')) then
+    raise exception 'adhesion_existante';
+  end if;
+  insert into public.adhesions (utilisateur, formule, rythme) values (auth.uid(), choix, rythme_choisi)
+  returning * into resultat;
+  return resultat;
+end;
+$$;
+
+-- Supprimer son compte et toutes ses données (droit à l’effacement).
+create or replace function public.supprimer_mon_compte()
+returns void language plpgsql security definer set search_path = public, auth as $$
+begin
+  if auth.uid() is null then raise exception 'connexion_requise'; end if;
+  delete from auth.users where id = auth.uid();
+end;
+$$;
+
+revoke all on function public.s_inscrire(text) from public, anon;
+revoke all on function public.annuler_inscription(uuid) from public, anon;
+revoke all on function public.demander_adhesion(text, text) from public, anon;
+revoke all on function public.supprimer_mon_compte() from public, anon;
+grant execute on function public.s_inscrire(text) to authenticated;
+grant execute on function public.annuler_inscription(uuid) to authenticated;
+grant execute on function public.demander_adhesion(text, text) to authenticated;
+grant execute on function public.supprimer_mon_compte() to authenticated;
+grant execute on function public.places_restantes() to anon, authenticated;

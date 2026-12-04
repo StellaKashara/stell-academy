@@ -54,6 +54,11 @@ document.addEventListener("DOMContentLoaded", function () {
     if (besoin && zoneMessage && !zoneMessage.value) {
       zoneMessage.value = "Demande de mise en relation : je cherche " + besoin.slice(0, 80) + ".\nMa situation (activité, études, entreprise) : \nCe que je recherche précisément : \nMes disponibilités : ";
     }
+    // Inscription à une session depuis l'espace membre pas encore ouvert : « …/contact/?session=… »
+    var sessionDemandee = new URLSearchParams(window.location.search).get("session");
+    if (sessionDemandee && zoneMessage && !zoneMessage.value) {
+      zoneMessage.value = "Je souhaite m’inscrire à la session « " + sessionDemandee.slice(0, 100) + " ».\nMon profil (étudiant, indépendant, entreprise…) : \nMon téléphone (facultatif) : ";
+    }
     if (outil && zoneMessage && !zoneMessage.value) {
       zoneMessage.value = "Demande de rendez-vous avec un expert pour relire et expliquer mes résultats du simulateur « " + outil.slice(0, 80) + " ».\nMes questions : \nMes disponibilités : ";
     }

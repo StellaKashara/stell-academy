@@ -45,6 +45,7 @@
         <li><a href="../../a-propos/">À propos</a></li>
       </ul>
       <a class="bouton bouton--nude menu__contact" href="../../contact/">Contact</a>
+      <a class="menu__compte" href="../../mon-espace/"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Mon espace</span></a>
     </nav>
   </div>
 </header>
@@ -122,35 +123,40 @@
     </div>
     <div class="actions"><a class="bouton bouton--plein" href="../../contact/?pole=2&amp;besoin=%C3%AAtre+pr%C3%A9venu+des+prochaines+rencontres#rendez-vous">Être prévenu des prochaines rencontres</a></div>
     <div class="tableau-defile" tabindex="0" role="region" aria-labelledby="titre-rencontres">
-      <table class="tableau">
+      <table class="tableau tableau--sessions">
         <thead>
-          <tr><th scope="col">Date</th><th scope="col">Rencontre</th><th scope="col">Format</th><th scope="col">Lieu</th><th scope="col"><span class="visuellement-cache">Inscription</span></th></tr>
+          <tr><th scope="col">Date</th><th scope="col">Rencontre</th><th scope="col">Format</th><th scope="col">Lieu</th><th scope="col">Prix</th><th scope="col"><span class="visuellement-cache">Inscription</span></th></tr>
         </thead>
         <tbody>
           <tr>
-            <td class="tableau__date">Dim. 7 février<br><span class="note">2027 · 10 h 30 – 13 h</span></td>
+            <td class="tableau__date">Dim. 7 février<br><span class="note">2027 · 10 h 30 – 13 h</span></td>
             <td><strong>Brunch réseau des indépendants</strong></td>
             <td>Rencontre réseau</td>
             <td><span class="a-completer">[À COMPLÉTER : lieu de la rencontre]</span></td>
-            <td class="tableau__action"><a href="../../contact/?pole=2">S’inscrire<span class="visuellement-cache"> à cette session</span> →</a></td>
+            <td>15 €<br><span class="note">gratuit pour les membres</span></td>
+            <td class="tableau__action"><a href="../../mon-espace/?inscription=2027-02-07-p2-brunch" data-session="2027-02-07-p2-brunch">S’inscrire<span class="visuellement-cache"> à « Brunch réseau des indépendants »</span> →</a><span class="tableau__places" data-places="2027-02-07-p2-brunch"></span></td>
           </tr>
           <tr>
-            <td class="tableau__date">Dim. 14 février<br><span class="note">2027 · 10 h 30 – 13 h</span></td>
+            <td class="tableau__date">Dim. 14 février<br><span class="note">2027 · 10 h 30 – 13 h</span></td>
             <td><strong>Atelier pitch &amp; speed networking</strong></td>
             <td>Rencontre réseau</td>
             <td><span class="a-completer">[À COMPLÉTER : lieu de la rencontre]</span></td>
-            <td class="tableau__action"><a href="../../contact/?pole=2">S’inscrire<span class="visuellement-cache"> à cette session</span> →</a></td>
+            <td>15 €<br><span class="note">gratuit pour les membres</span></td>
+            <td class="tableau__action"><a href="../../mon-espace/?inscription=2027-02-14-p2-pitch" data-session="2027-02-14-p2-pitch">S’inscrire<span class="visuellement-cache"> à « Atelier pitch &amp; speed networking »</span> →</a><span class="tableau__places" data-places="2027-02-14-p2-pitch"></span></td>
           </tr>
           <tr>
-            <td class="tableau__date">Dim. 21 février<br><span class="note">2027 · 14 h – 17 h</span></td>
+            <td class="tableau__date">Dim. 21 février<br><span class="note">2027 · 14 h – 17 h</span></td>
             <td><strong>Rencontre étudiants &amp; entreprises</strong></td>
             <td>Événement partenaire</td>
             <td><span class="a-completer">[À COMPLÉTER : lieu de la rencontre]</span></td>
-            <td class="tableau__action"><a href="../../contact/?pole=2">S’inscrire<span class="visuellement-cache"> à cette session</span> →</a></td>
+            <td>15 €<br><span class="note">gratuit pour les membres</span></td>
+            <td class="tableau__action"><a href="../../mon-espace/?inscription=2027-02-21-p2-etudiants-entreprises" data-session="2027-02-21-p2-etudiants-entreprises">S’inscrire<span class="visuellement-cache"> à « Rencontre étudiants &amp; entreprises »</span> →</a><span class="tableau__places" data-places="2027-02-21-p2-etudiants-entreprises"></span></td>
           </tr>
         </tbody>
       </table>
     </div>
+    <p class="note sessions__note">Prix TVA comprise. L’inscription se fait avec un compte gratuit, créé en une minute avec votre e-mail.</p>
+    <script type="module" src="../../assets/js/compte/places.js"></script>
   </div>
 </section>
 

@@ -1,0 +1,128 @@
+chemin: mon-espace/
+titre: Mon espace — Stell’ A-cademy
+description: Votre espace Stell’ A-cademy : inscriptions aux ateliers et rencontres, adhésion au réseau et profil. Compte gratuit, créé en une minute avec votre e-mail.
+menu: mon-espace
+---
+<section class="bloc espace" aria-labelledby="titre-espace">
+  <div class="conteneur espace__grille">
+    <div class="espace__intro">
+      <p class="surtitre">Mon espace</p>
+      <h1 id="titre-espace" data-titre>Votre espace <em>Stell’&nbsp;A-cademy.</em></h1>
+      <p class="texte-2" data-intro>Inscrivez-vous aux ateliers et aux rencontres, suivez vos inscriptions et votre adhésion au réseau. Le compte est gratuit et se crée en une minute avec votre e-mail.</p>
+      <p class="espace__demo" data-demo hidden><strong>Aperçu privé · mode démonstration.</strong> Aucun e-mail n’est envoyé et rien n’est enregistré&nbsp;: tout s’efface en fermant l’onglet. Tapez n’importe quelle adresse pour essayer.</p>
+    </div>
+
+    <div class="espace__contenu" aria-live="polite">
+      <div class="espace__carte" data-etat="chargement">
+        <p class="note">Chargement de votre espace…</p>
+      </div>
+
+      <div class="espace__carte" data-etat="bientot" hidden>
+        <p class="surtitre">Bientôt disponible</p>
+        <h2>L’espace membre ouvre <em>très bientôt.</em></h2>
+        <p class="texte-2">En attendant, réservez votre place par le formulaire de contact&nbsp;: nous vous confirmons votre inscription par e-mail.</p>
+        <div class="actions"><a class="bouton bouton--plein" href="{{racine}}contact/" data-lien-contact>Réserver ma place par e-mail</a></div>
+      </div>
+
+      <div class="espace__carte" data-etat="connexion" hidden>
+        <div data-rappel-session hidden></div>
+        <h2>Se connecter ou <em>créer son compte.</em></h2>
+        <p class="texte-2">Pas de mot de passe à retenir&nbsp;: indiquez votre e-mail et nous vous envoyons un lien de connexion. Si vous n’avez pas encore de compte, il est créé automatiquement.</p>
+        <form class="formulaire" data-form-connexion novalidate>
+          <label class="champ">Votre e-mail
+            <input type="email" name="email" autocomplete="email" inputmode="email" required>
+            <span class="champ__erreur" data-erreur="email" hidden></span>
+          </label>
+          <div class="formulaire__pied">
+            <p class="formulaire__note">Votre e-mail sert uniquement à vous connecter et à vous écrire au sujet de vos inscriptions. <a href="{{racine}}confidentialite/">Confidentialité</a></p>
+            <button class="bouton bouton--plein" type="submit">Recevoir mon lien de connexion</button>
+          </div>
+          <p class="formulaire__erreur" role="alert" data-erreur-generale hidden></p>
+        </form>
+      </div>
+
+      <div class="espace__carte" data-etat="lien-envoye" hidden tabindex="-1">
+        <span class="formulaire__merci-mot">Vérifiez vos e-mails.</span>
+        <h2>Votre lien de connexion <em>est parti.</em></h2>
+        <p class="texte-2">Nous venons d’écrire à <strong data-email-envoye></strong>. Ouvrez l’e-mail sur cet appareil et touchez le lien&nbsp;: vous arriverez directement dans votre espace. Pensez à regarder dans les courriers indésirables.</p>
+        <button class="bouton bouton--trait" type="button" data-autre-email>Utiliser une autre adresse</button>
+      </div>
+
+      <div class="espace__carte" data-etat="profil" hidden>
+        <h2 data-titre-profil>Faisons <em>connaissance.</em></h2>
+        <p class="texte-2" data-intro-profil>Quelques informations pour préparer vos inscriptions et vous proposer le bon tarif.</p>
+        <form class="formulaire" data-form-profil novalidate>
+          <div class="champs-duo">
+            <label class="champ">Prénom
+              <input type="text" name="prenom" autocomplete="given-name" maxlength="80" required>
+              <span class="champ__erreur" data-erreur="prenom" hidden></span>
+            </label>
+            <label class="champ">Nom
+              <input type="text" name="nom" autocomplete="family-name" maxlength="80" required>
+              <span class="champ__erreur" data-erreur="nom" hidden></span>
+            </label>
+          </div>
+          <fieldset>
+            <legend>Vous êtes…</legend>
+            <div class="choix-grille">
+              <label class="choix"><input type="radio" name="profil" value="etudiant"><span>Étudiant·e</span></label>
+              <label class="choix"><input type="radio" name="profil" value="particulier"><span>Particulier</span></label>
+              <label class="choix"><input type="radio" name="profil" value="independant"><span>Indépendant·e</span></label>
+              <label class="choix"><input type="radio" name="profil" value="entreprise"><span>Entreprise ou organisation</span></label>
+            </div>
+            <span class="champ__erreur" data-erreur="profil" hidden></span>
+          </fieldset>
+          <label class="champ">Téléphone <span class="champ__aide">(facultatif, pour vous joindre le jour J)</span>
+            <input type="tel" name="telephone" autocomplete="tel" maxlength="30">
+            <span class="champ__erreur" data-erreur="telephone" hidden></span>
+          </label>
+          <label class="case"><input type="checkbox" name="newsletter"><span>Je souhaite recevoir les actualités et les prochaines dates de Stell’&nbsp;A-cademy (désinscription en un clic).</span></label>
+          <label class="case"><input type="checkbox" name="accord" required><span>J’accepte les <a href="{{racine}}conditions-generales/">conditions générales</a> et la <a href="{{racine}}confidentialite/">politique de confidentialité</a>.</span></label>
+          <span class="champ__erreur" data-erreur="accord" hidden></span>
+          <div class="formulaire__pied">
+            <button class="bouton bouton--trait" type="button" data-annuler-profil hidden>Annuler</button>
+            <button class="bouton bouton--plein" type="submit">Enregistrer</button>
+          </div>
+          <p class="formulaire__erreur" role="alert" data-erreur-generale hidden></p>
+        </form>
+      </div>
+
+      <div data-etat="tableau" hidden>
+        <div data-confirmation></div>
+        <section class="espace__section" aria-labelledby="titre-inscriptions">
+          <h2 id="titre-inscriptions">Mes <em>inscriptions.</em></h2>
+          <div data-inscriptions></div>
+        </section>
+        <section class="espace__section" aria-labelledby="titre-a-venir">
+          <h2 id="titre-a-venir">Prochaines <em>sessions.</em></h2>
+          <div data-a-venir></div>
+        </section>
+        <section class="espace__section" aria-labelledby="titre-adhesion" id="adhesion">
+          <h2 id="titre-adhesion">Mon <em>adhésion.</em></h2>
+          <div data-adhesion></div>
+        </section>
+        <section class="espace__section" aria-labelledby="titre-profil">
+          <h2 id="titre-profil">Mon <em>profil.</em></h2>
+          <div data-resume-profil></div>
+          <div class="espace__actions">
+            <button class="bouton bouton--trait" type="button" data-modifier-profil>Modifier mon profil</button>
+            <button class="bouton bouton--trait" type="button" data-deconnexion>Me déconnecter</button>
+          </div>
+          <div class="espace__suppression">
+            <button class="bouton-lien" type="button" data-supprimer>Supprimer mon compte</button>
+            <div data-confirmer-suppression hidden>
+              <p class="texte-2"><strong>Supprimer définitivement votre compte&nbsp;?</strong> Votre profil, vos inscriptions et votre adhésion seront effacés. Cette action ne peut pas être annulée.</p>
+              <div class="espace__actions">
+                <button class="bouton bouton--plein bouton--danger" type="button" data-supprimer-oui>Oui, supprimer mon compte</button>
+                <button class="bouton bouton--trait" type="button" data-supprimer-non>Non, garder mon compte</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</section>
+{{sessions-donnees}}
+<div hidden data-espace-config data-apercu="{{mode-apercu}}"></div>
+<script type="module" src="{{racine}}assets/js/compte/espace.js"></script>

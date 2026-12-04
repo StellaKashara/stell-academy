@@ -1,0 +1,157 @@
+// Accès aux données de l’espace membre : la vraie base (Supabase) ou un mode démonstration
+// (aperçu privé, rien n’est envoyé ni enregistré ailleurs que dans l’onglet).
+import { SUPABASE_URL, SUPABASE_CLE_PUBLIQUE, SUPABASE_JS, estConfigure } from "./config.js";
+import { prixPour } from "./logique.js";
+
+let promesseClient = null;
+
+/** Client Supabase (chargé une seule fois). */
+export function client() {
+  if (!estConfigure()) return Promise.reject(new Error("non_configure"));
+  if (!promesseClient) {
+    promesseClient = import(SUPABASE_JS).then(({ createClient }) =>
+      createClient(SUPABASE_URL, SUPABASE_CLE_PUBLIQUE, {
+        auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true },
+      }));
+  }
+  return promesseClient;
+}
+
+const court = (h) => (h ? String(h).slice(0, 5) : null);
+const normaliser = (s) => ({
+  id: s.id, pole: s.pole, date: s.jour, debut: court(s.debut), fin: court(s.fin),
+  titre: s.titre, format: s.format, lieu: s.lieu, places: s.places,
+  prix: Number(s.prix), prix_membre: s.prix_membre == null ? null : Number(s.prix_membre),
+  prix_etudiant: s.prix_etudiant == null ? null : Number(s.prix_etudiant),
+});
+
+function verifier({ data, error }) {
+  if (error) throw error;
+  return data;
+}
+
+/** Service branché sur Supabase. */
+export async function serviceSupabase() {
+  const sb = await client();
+  return {
+    demo: false,
+    async utilisateur() {
+      const { data } = await sb.auth.getSession();
+      return data.session ? { id: data.session.user.id, email: data.session.user.email } : null;
+    },
+    surChangement(rappel) {
+      sb.auth.onAuthStateChange((evenement) => {
+        if (evenement === "SIGNED_IN" || evenement === "SIGNED_OUT") rappel();
+      });
+    },
+    async envoyerLien(email, retour) {
+      verifier(await sb.auth.signInWithOtp({ email: email.trim(), options: { emailRedirectTo: retour } }));
+    },
+    async deconnexion() { await sb.auth.signOut(); },
+    async profil() {
+      const u = await this.utilisateur();
+      return verifier(await sb.from("profils").select("*").eq("id", u.id).maybeSingle());
+    },
+    async enregistrerProfil(donnees) {
+      const u = await this.utilisateur();
+      const ligne = { id: u.id, ...donnees, modifie_le: new Date().toISOString() };
+      verifier(await sb.from("profils").upsert(ligne));
+    },
+    async sessions() {
+      return verifier(await sb.from("sessions").select("*").order("jour")).map(normaliser);
+    },
+    async placesRestantes() {
+      const lignes = verifier(await sb.rpc("places_restantes"));
+      return Object.fromEntries(lignes.map((l) => [l.session_id, l.restantes]));
+    },
+    async mesInscriptions() {
+      return verifier(await sb.from("inscriptions").select("*").order("cree_le", { ascending: false }));
+    },
+    async sInscrire(sessionId) { return verifier(await sb.rpc("s_inscrire", { session: sessionId })); },
+    async annuler(inscriptionId) { verifier(await sb.rpc("annuler_inscription", { inscription: inscriptionId })); },
+    async monAdhesion() {
+      const lignes = verifier(await sb.from("adhesions").select("*").order("cree_le", { ascending: false }).limit(1));
+      return lignes[0] || null;
+    },
+    async demanderAdhesion(formule, rythme) {
+      return verifier(await sb.rpc("demander_adhesion", { choix: formule, rythme_choisi: rythme }));
+    },
+    async supprimerCompte() {
+      verifier(await sb.rpc("supprimer_mon_compte"));
+      await sb.auth.signOut();
+    },
+  };
+}
+
+/** Mode démonstration : mêmes écrans, données gardées seulement dans cet onglet. */
+export function serviceDemo(sessionsPage) {
+  const CLE = "stell-academy-demo-espace";
+  const lire = () => {
+    try { return JSON.parse(sessionStorage.getItem(CLE)) || {}; } catch { return etatMemoire; }
+  };
+  let etatMemoire = {};
+  const ecrire = (etat) => {
+    etatMemoire = etat;
+    try { sessionStorage.setItem(CLE, JSON.stringify(etat)); } catch { /* onglet sans stockage */ }
+  };
+  const etat = () => ({ utilisateur: null, profil: null, inscriptions: [], adhesion: null, ...lire() });
+  const maj = (f) => { const e = etat(); f(e); ecrire(e); };
+  const pause = () => new Promise((r) => setTimeout(r, 250));
+  const erreur = (code) => Object.assign(new Error(code), { message: code });
+  const rappels = [];
+  const occupees = { "2027-02-06-p6-premiers-pas": 9, "2027-02-07-p2-brunch": 18, "2027-02-06-p1-etudes": 7 };
+
+  return {
+    demo: true,
+    async utilisateur() { return etat().utilisateur; },
+    surChangement(rappel) { rappels.push(rappel); },
+    async envoyerLien(email) {
+      await pause();
+      maj((e) => { e.utilisateur = { id: "demo", email: email.trim() }; });
+    },
+    async deconnexion() { maj((e) => { e.utilisateur = null; }); },
+    async profil() { return etat().profil; },
+    async enregistrerProfil(donnees) { await pause(); maj((e) => { e.profil = { ...donnees }; }); },
+    async sessions() { return sessionsPage; },
+    async placesRestantes() {
+      const e = etat();
+      return Object.fromEntries(sessionsPage.map((s) => {
+        const miennes = e.inscriptions.filter((i) => i.session_id === s.id && i.statut === "inscrite").length;
+        return [s.id, Math.max(s.places - (occupees[s.id] || 0) - miennes, 0)];
+      }));
+    },
+    async mesInscriptions() { return etat().inscriptions; },
+    async sInscrire(sessionId) {
+      await pause();
+      const e = etat();
+      if (!e.profil) throw erreur("profil_incomplet");
+      const s = sessionsPage.find((x) => x.id === sessionId);
+      if (!s) throw erreur("session_inconnue");
+      const restantes = (await this.placesRestantes())[s.id];
+      const deja = e.inscriptions.find((i) => i.session_id === s.id);
+      if (deja && deja.statut === "inscrite") return deja;
+      if (restantes <= 0) throw erreur("complet");
+      const membre = e.adhesion?.statut === "active";
+      const montant = prixPour(s, { profil: e.profil.profil, membre });
+      const ligne = {
+        id: deja?.id || `demo-${Date.now()}`, session_id: s.id, statut: "inscrite",
+        paiement: montant === 0 ? "offert" : "a_payer", montant, cree_le: new Date().toISOString(),
+      };
+      maj((x) => { x.inscriptions = [ligne, ...x.inscriptions.filter((i) => i.session_id !== s.id)]; });
+      return ligne;
+    },
+    async annuler(inscriptionId) {
+      await pause();
+      maj((e) => { e.inscriptions = e.inscriptions.map((i) => (i.id === inscriptionId ? { ...i, statut: "annulee" } : i)); });
+    },
+    async monAdhesion() { return etat().adhesion; },
+    async demanderAdhesion(formule, rythme) {
+      await pause();
+      if (etat().adhesion && ["demandee", "active"].includes(etat().adhesion.statut)) throw erreur("adhesion_existante");
+      const ligne = { formule, rythme, statut: "demandee", paiement: "a_payer", cree_le: new Date().toISOString() };
+      maj((e) => { e.adhesion = ligne; });
+      return ligne;
+    },
+    async supprimerCompte() { await pause(); ecrire({}); },
+  };
+}
