@@ -61,3 +61,27 @@ set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-000
 select count(*) as simulations_vues_par_d from public.simulations;  -- 0
 select count(*) as permis_vu_par_d from public.permis_progression;  -- 0
 reset role;
+-- Point de situation et batterie
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
+insert into public.points_situation (reponse) values ('clients');
+insert into public.batteries (niveau) values (3);  -- refusé : pas d'accord
+update public.profils set accord_batterie = now() where id = '00000000-0000-0000-0000-00000000000b';
+insert into public.batteries (niveau) values (2);
+insert into public.batteries (niveau) values (9);  -- refusé : niveau invalide
+select count(*) as batteries_de_b from public.batteries;  -- 1
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';
+select count(*) as points_vus_admin_sans_accord from public.points_situation;  -- 0
+select count(*) as batteries_vues_admin_sans_partage from public.batteries;  -- 0
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
+update public.profils set recontact = true, partage_batterie = true where id = '00000000-0000-0000-0000-00000000000b';
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';
+select count(*) as points_vus_admin_avec_accord from public.points_situation;  -- 1
+select count(*) as batteries_vues_admin_avec_partage from public.batteries;  -- 1
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
+delete from public.batteries;
+select count(*) as batteries_apres_effacement from public.batteries;  -- 0
+reset role;

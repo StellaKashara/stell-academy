@@ -112,6 +112,24 @@ export async function serviceSupabase() {
     async ressources() {
       return verifier(await sb.from("ressources").select("id, titre, description, lien, pole, session_id").order("cree_le", { ascending: false }));
     },
+    async monPoint() {
+      const l = verifier(await sb.from("points_situation").select("reponse, cree_le").order("cree_le", { ascending: false }).limit(1));
+      return l[0] || null;
+    },
+    async enregistrerPoint(reponse) { verifier(await sb.from("points_situation").insert({ reponse })); },
+    async mesBatteries() {
+      return verifier(await sb.from("batteries").select("niveau, cree_le").order("cree_le", { ascending: false }).limit(30));
+    },
+    async enregistrerBatterie(niveau) { verifier(await sb.from("batteries").insert({ niveau })); },
+    async effacerBatteries() {
+      const u = await this.utilisateur();
+      verifier(await sb.from("batteries").delete().eq("utilisateur", u.id));
+    },
+    /** Met à jour les accords (recontact, accord_batterie, partage_batterie) du profil. */
+    async majAccords(accords) {
+      const u = await this.utilisateur();
+      verifier(await sb.from("profils").update({ ...accords, modifie_le: new Date().toISOString() }).eq("id", u.id));
+    },
     async supprimerCompte() {
       verifier(await sb.rpc("supprimer_mon_compte"));
       await sb.auth.signOut();
@@ -164,7 +182,7 @@ export function serviceDemo(sessionsPage = [], { racine = "../" } = {}) {
       maj((x) => { x.compte = { email: x.utilisateur?.email, mdp }; });
     },
     async profil() { return etat().profil; },
-    async enregistrerProfil(donnees) { await pause(); maj((e) => { e.profil = { ...donnees }; }); },
+    async enregistrerProfil(donnees) { await pause(); maj((e) => { e.profil = { ...e.profil, ...donnees }; }); },
     async sessions() { return sessionsPage; },
     async placesRestantes() {
       const e = etat();
@@ -223,6 +241,19 @@ export function serviceDemo(sessionsPage = [], { racine = "../" } = {}) {
       // Démonstration : une vraie page du site, ouverte à tous les comptes.
       return [{ id: "demo-res-1", titre: "Modèles prêts à remplir", description: "Budget, planning, check-lists : des modèles Word et Excel avec une notice.", lien: `${racine}outils/templates/`, pole: null, session_id: null }];
     },
+    async monPoint() { return (etat().points || [])[0] || null; },
+    async enregistrerPoint(reponse) {
+      await pause();
+      maj((e) => { e.points = [{ reponse, cree_le: new Date().toISOString() }, ...(e.points || [])]; });
+    },
+    async mesBatteries() { return (etat().batteries || []).slice(0, 30); },
+    async enregistrerBatterie(niveau) {
+      await pause();
+      if (!etat().profil?.accord_batterie) throw erreur("accord_requis");
+      maj((e) => { e.batteries = [{ niveau, cree_le: new Date().toISOString() }, ...(e.batteries || [])]; });
+    },
+    async effacerBatteries() { maj((e) => { e.batteries = []; }); },
+    async majAccords(accords) { maj((e) => { e.profil = { ...e.profil, ...accords }; }); },
     async supprimerCompte() { await pause(); ecrire({}); },
   };
 }

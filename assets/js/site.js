@@ -54,6 +54,11 @@ document.addEventListener("DOMContentLoaded", function () {
     if (besoin && zoneMessage && !zoneMessage.value) {
       zoneMessage.value = "Demande de mise en relation : je cherche " + besoin.slice(0, 80) + ".\nMa situation (activité, études, entreprise) : \nCe que je recherche précisément : \nMes disponibilités : ";
     }
+    // Rendez-vous demandé depuis l'espace membre : « …/contact/?sujet=Faire le point sur mon orientation »
+    var sujet = new URLSearchParams(window.location.search).get("sujet");
+    if (sujet && zoneMessage && !zoneMessage.value) {
+      zoneMessage.value = "Je souhaite un rendez-vous : " + sujet.slice(0, 100) + ".\nMa situation en quelques mots : \nMes disponibilités : ";
+    }
     // Inscription à une session depuis l'espace membre pas encore ouvert : « …/contact/?session=… »
     var sessionDemandee = new URLSearchParams(window.location.search).get("session");
     if (sessionDemandee && zoneMessage && !zoneMessage.value) {

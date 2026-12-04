@@ -306,3 +306,49 @@ create policy "ressources : lire" on public.ressources
 drop policy if exists "ressources : gérer (admin)" on public.ressources;
 create policy "ressources : gérer (admin)" on public.ressources
   for all using (public.est_admin()) with check (public.est_admin());
+
+-- 11. Point de situation et batterie (bien-être) -------------------------------
+-- Données personnelles et potentiellement sensibles : privées par défaut.
+--   recontact        : la personne accepte que Stell’ A-cademy voie son point de situation pour la recontacter ;
+--   accord_batterie  : date de l’accord pour enregistrer sa batterie (obligatoire pour en enregistrer) ;
+--   partage_batterie : la personne accepte que Stell’ A-cademy voie son niveau pour lui proposer de l’aide.
+alter table public.profils add column if not exists recontact boolean not null default false;
+alter table public.profils add column if not exists accord_batterie timestamptz;
+alter table public.profils add column if not exists partage_batterie boolean not null default false;
+
+create table if not exists public.points_situation (
+  id uuid primary key default gen_random_uuid(),
+  utilisateur uuid not null default auth.uid() references auth.users (id) on delete cascade,
+  reponse text not null check (reponse ~ '^[a-z]{1,30}$'),
+  cree_le timestamptz not null default now()
+);
+alter table public.points_situation enable row level security;
+drop policy if exists "points : les siens" on public.points_situation;
+create policy "points : les siens" on public.points_situation
+  for all using (utilisateur = auth.uid()) with check (utilisateur = auth.uid());
+drop policy if exists "points : admin si recontact accepté" on public.points_situation;
+create policy "points : admin si recontact accepté" on public.points_situation
+  for select using (public.est_admin() and exists (
+    select 1 from public.profils p where p.id = points_situation.utilisateur and p.recontact));
+
+create table if not exists public.batteries (
+  id uuid primary key default gen_random_uuid(),
+  utilisateur uuid not null default auth.uid() references auth.users (id) on delete cascade,
+  niveau smallint not null check (niveau between 1 and 5),
+  cree_le timestamptz not null default now()
+);
+alter table public.batteries enable row level security;
+drop policy if exists "batteries : lire et effacer les siennes" on public.batteries;
+create policy "batteries : lire et effacer les siennes" on public.batteries
+  for select using (utilisateur = auth.uid());
+drop policy if exists "batteries : effacer les siennes" on public.batteries;
+create policy "batteries : effacer les siennes" on public.batteries
+  for delete using (utilisateur = auth.uid());
+drop policy if exists "batteries : enregistrer avec accord" on public.batteries;
+create policy "batteries : enregistrer avec accord" on public.batteries
+  for insert with check (utilisateur = auth.uid() and exists (
+    select 1 from public.profils p where p.id = auth.uid() and p.accord_batterie is not null));
+drop policy if exists "batteries : admin si partage accepté" on public.batteries;
+create policy "batteries : admin si partage accepté" on public.batteries
+  for select using (public.est_admin() and exists (
+    select 1 from public.profils p where p.id = batteries.utilisateur and p.partage_batterie));

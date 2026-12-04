@@ -108,6 +108,7 @@ const MESSAGES = {
   inscription_inconnue: "Inscription introuvable.",
   adhesion_existante: "Vous avez déjà une adhésion en cours ou en attente.",
   rythme_invalide: "La formule Entreprise se règle à l’année.",
+  accord_requis: "Activez d’abord votre batterie en donnant votre accord.",
   limite_simulations: "Vous avez atteint 50 simulations enregistrées : supprimez-en une pour en ajouter une nouvelle.",
 };
 

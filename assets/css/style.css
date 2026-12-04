@@ -1492,3 +1492,35 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 .espace__plus { margin-top: 14px; }
 .sauvegarde__note { margin-top: 12px; }
 .catalogue__intro { color: var(--texte-2); margin: -8px 0 20px; max-width: 640px; }
+/* Comment allez-vous ? (point de situation + batterie) */
+.point__reponse { font-family: var(--police-titre); font-size: clamp(22px, 2.4vw, 28px); margin: 0; }
+.point__confirmer { padding: 16px; background: var(--fond-alt); display: flex; flex-direction: column; gap: 10px; }
+.choix-colonne { display: flex; flex-direction: column; gap: 8px; }
+.raccourcis--petits { grid-template-columns: repeat(auto-fill, minmax(min(100%, 170px), 1fr)); }
+.raccourcis--petits a { min-height: 44px; padding: 8px 12px; font-size: 14px; }
+.batterie { margin-top: 16px; }
+.batterie h3 { font-size: 20px; margin: 0; }
+.batterie__choix { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+@media (max-width: 520px) { .batterie__choix { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.batterie__bouton { display: flex; flex-direction: column; align-items: center; gap: 8px; min-height: 76px; padding: 12px 6px; border: 1px solid var(--filet-clair); background: var(--surface); color: var(--texte); font: 600 13px var(--police-texte); cursor: pointer; }
+.batterie__bouton:hover, .batterie__bouton[aria-pressed="true"] { border-color: var(--texte); background: var(--fond-alt); }
+.batterie__bouton:focus-visible { outline: 3px solid var(--lien); outline-offset: 2px; }
+.batterie__icone { position: relative; display: block; width: 40px; height: 18px; border: 2px solid currentColor; border-radius: 3px; }
+.batterie__icone::after { content: ""; position: absolute; right: -6px; top: 4px; width: 3px; height: 6px; background: currentColor; border-radius: 0 2px 2px 0; }
+.batterie__icone span { display: block; height: 100%; background: var(--lien); }
+.batterie__bouton--1 .batterie__icone span, .batterie__barre--1 { background: var(--erreur); }
+.batterie__bouton--2 .batterie__icone span, .batterie__barre--2 { background: var(--taupe); }
+.batterie__courbe { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.batterie__barres { display: flex; align-items: flex-end; gap: 4px; height: 64px; padding-bottom: 2px; border-bottom: 1px solid var(--filet-clair); }
+.batterie__barre { flex: 1; max-width: 22px; background: var(--lien); border-radius: 2px 2px 0 0; }
+.batterie__modifier summary { cursor: pointer; font-weight: 700; font-size: 14px; color: var(--lien); }
+.batterie__modifier[open] .batterie__choix { margin-top: 10px; }
+.batterie__reglages { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; justify-content: space-between; }
+.case--petite { font-size: 13px; min-height: 36px; }
+.aide { padding: 16px 18px; border-left: 3px solid var(--erreur); background: var(--fond-alt); display: flex; flex-direction: column; gap: 10px; }
+.aide--douce { border-left-color: var(--lien); }
+.aide p { margin: 0; }
+.aide__liste { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; }
+.aide__liste a { font-weight: 700; color: var(--texte); }
+.batterie__barres .batterie__barre--1 { background: var(--erreur); }
+.batterie__barres .batterie__barre--2 { background: var(--taupe); }

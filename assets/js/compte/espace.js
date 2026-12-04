@@ -6,6 +6,7 @@ import {
   outilsPour, resumePermis, choisirProgression, domainesPour, libelleDomaine,
 } from "./logique.js";
 import { serviceSupabase, serviceDemo } from "./service.js";
+import { pointPour, confirmationDue, batterieDuJour, niveauAide, NIVEAUX, CONSEIL_BAS, AIDE } from "./bien-etre.js";
 
 const $ = (sel, racine = document) => racine.querySelector(sel);
 const $$ = (sel, racine = document) => [...racine.querySelectorAll(sel)];
@@ -478,10 +479,167 @@ function blocRessources(liste, inscriptions, parId) {
     })) : null);
 }
 
+// --- Comment allez-vous ? (point de situation + batterie) ---------------------------------------
+const plusTard = {
+  lire: (cle) => { try { return sessionStorage.getItem(`stell-plus-tard-${cle}`) === "1"; } catch { return false; } },
+  noter: (cle) => { try { sessionStorage.setItem(`stell-plus-tard-${cle}`, "1"); } catch { /* sans stockage */ } },
+};
+const dateCourte = (d) => new Date(d).toLocaleDateString("fr-BE", { day: "numeric", month: "long" });
+const lienRdv = (pole, sujet) => `${lienSite("contact/")}?pole=${pole}&sujet=${encodeURIComponent(sujet)}#rendez-vous`;
+
+function liensOutils(slugs) {
+  const visibles = slugs.filter((slug) => slug in outilsVisibles);
+  return visibles.length ? h("ul", { class: "raccourcis raccourcis--petits" }, visibles.map((slug) =>
+    h("li", {}, h("a", { href: lienSite(`outils/${slug}/`) }, outilsVisibles[slug])))) : null;
+}
+
+function formulairePoint(cfg, point, rafraichir) {
+  const erreur = h("p", { class: "formulaire__erreur", role: "alert", hidden: true });
+  const form = h("form", { class: "formulaire point-form" },
+    h("fieldset", {},
+      h("legend", {}, cfg.titre),
+      h("div", { class: "choix-colonne" }, Object.entries(cfg.reponses).map(([cle, r]) =>
+        h("label", { class: "choix" }, h("input", { type: "radio", name: "reponse", value: cle, checked: point?.reponse === cle }), h("span", {}, r.libelle))))),
+    h("label", { class: "case" }, h("input", { type: "checkbox", name: "recontact", checked: Boolean(profilCourant.recontact) }),
+      h("span", {}, "J’accepte que Stell’ A-cademy voie ma réponse pour me recontacter si besoin (facultatif).")),
+    h("div", { class: "espace__actions" },
+      h("button", { class: "bouton bouton--plein", type: "submit" }, "Enregistrer"),
+      point ? h("button", { class: "bouton-lien", type: "button", onclick: () => rafraichir() }, "Annuler")
+        : h("button", { class: "bouton-lien", type: "button", onclick: () => { plusTard.noter("point"); rafraichir(); } }, "Plus tard")),
+    erreur);
+  form.addEventListener("submit", async (evenement) => {
+    evenement.preventDefault();
+    const reponse = form.querySelector("input[name=reponse]:checked")?.value;
+    if (!reponse) { erreur.textContent = "Choisissez la réponse qui vous correspond le mieux."; erreur.hidden = false; return; }
+    try {
+      const recontact = form.recontact.checked;
+      if (recontact !== Boolean(profilCourant.recontact)) {
+        await service.majAccords({ recontact });
+        profilCourant = { ...profilCourant, recontact };
+      }
+      await service.enregistrerPoint(reponse);
+      await rafraichir();
+    } catch (e) { erreur.textContent = messageErreur(e); erreur.hidden = false; }
+  });
+  return h("div", { class: "espace__carte point" }, form);
+}
+
+function blocPoint(point, rafraichir) {
+  const cfg = pointPour(profilCourant.profil);
+  const r = point && cfg.reponses[point.reponse];
+  if (!r) {
+    if (plusTard.lire("point")) {
+      return h("p", { class: "note" }, h("button", { class: "bouton-lien", type: "button", onclick: () => { try { sessionStorage.removeItem("stell-plus-tard-point"); } catch { /* */ } rafraichir(); } }, cfg.titre.replace(" ?", "") + " : répondre maintenant"));
+    }
+    return formulairePoint(cfg, null, rafraichir);
+  }
+  const zone = h("div", {});
+  const changer = () => zone.replaceChildren(formulairePoint(cfg, point, rafraichir));
+  const confirmation = confirmationDue(point) ? h("div", { class: "point__confirmer" },
+    h("p", {}, h("strong", {}, "Est-ce toujours le cas ?")),
+    h("div", { class: "espace__actions" },
+      h("button", { class: "bouton bouton--trait", type: "button", onclick: async () => { await service.enregistrerPoint(point.reponse); await rafraichir(); } }, "Oui, toujours"),
+      h("button", { class: "bouton bouton--trait", type: "button", onclick: changer }, "Ça a changé"))) : null;
+  zone.append(h("div", { class: "espace__carte point" },
+    h("p", { class: "statut statut--ok" }, `Votre situation · ${dateCourte(point.cree_le)}`),
+    h("p", { class: "point__reponse" }, r.libelle),
+    h("p", { class: "texte-2" }, r.message),
+    liensOutils(r.outils),
+    r.pole ? h("a", { class: "bouton bouton--plein", href: lienRdv(r.pole, cfg.rdv) }, `Prendre rendez-vous : ${cfg.rdv.charAt(0).toLowerCase()}${cfg.rdv.slice(1)}`) : null,
+    confirmation || h("button", { class: "bouton-lien", type: "button", onclick: changer }, "Ma situation a changé")));
+  return zone;
+}
+
+function blocAide(niveau) {
+  const conseil = CONSEIL_BAS[profilCourant.profil] || CONSEIL_BAS.particulier;
+  if (niveau === "douce") {
+    return h("div", { class: "aide aide--douce" }, h("p", {}, conseil), h("a", { class: "bouton-lien", href: lienRdv(1, "Faire le point avec quelqu’un") }, "Prendre un moment pour en parler avec nous"));
+  }
+  return h("div", { class: "aide", role: "note" },
+    h("p", {}, h("strong", {}, "Vous traversez peut-être une période difficile. Vous n’avez pas à la porter seul·e.")),
+    h("p", {}, conseil),
+    h("ul", { class: "aide__liste" }, AIDE.map((a) => h("li", {}, h("a", { href: `tel:${a.tel.replace(/\s/g, "")}` }, `${a.nom} : ${a.tel}`), ` · ${a.detail}`))),
+    h("a", { class: "bouton bouton--trait", href: lienRdv(1, "Faire le point avec quelqu’un") }, "Demander un rendez-vous avec nous"));
+}
+
+function courbeBatterie(historique) {
+  const points = [...historique].slice(0, 14).reverse();
+  if (points.length < 2) return null;
+  return h("figure", { class: "batterie__courbe" },
+    h("div", { class: "batterie__barres", role: "img", "aria-label": `Vos ${points.length} derniers niveaux : ${points.map((b) => NIVEAUX[b.niveau].libelle.toLowerCase()).join(", ")}` },
+      points.map((b) => h("span", { class: `batterie__barre batterie__barre--${b.niveau}`, style: `height:${b.niveau * 20}%`, title: `${dateCourte(b.cree_le)} : ${NIVEAUX[b.niveau].libelle}` }))),
+    h("figcaption", { class: "note" }, "Vos derniers niveaux, du plus ancien au plus récent."));
+}
+
+function blocBatterie(historique, rafraichir) {
+  const p = profilCourant;
+  if (!p.accord_batterie) {
+    if (plusTard.lire("batterie")) return null;
+    const erreur = h("p", { class: "formulaire__erreur", role: "alert", hidden: true });
+    const form = h("form", { class: "formulaire" },
+      h("p", { class: "texte-2" }, "Chaque jour, si vous le souhaitez, indiquez votre niveau d’énergie en un geste. Vous suivez votre courbe, et nous vous proposons de l’aide quand ça ne va pas."),
+      h("label", { class: "case" }, h("input", { type: "checkbox", name: "accord" }),
+        h("span", {}, "J’accepte que mon niveau d’énergie soit enregistré dans mon compte. Je peux l’effacer à tout moment.")),
+      h("label", { class: "case" }, h("input", { type: "checkbox", name: "partage" }),
+        h("span", {}, "J’accepte que Stell’ A-cademy voie mon niveau pour me proposer de l’aide (facultatif).")),
+      h("div", { class: "espace__actions" },
+        h("button", { class: "bouton bouton--trait", type: "submit" }, "Activer ma batterie"),
+        h("button", { class: "bouton-lien", type: "button", onclick: () => { plusTard.noter("batterie"); rafraichir(); } }, "Non merci")),
+      erreur);
+    form.addEventListener("submit", async (evenement) => {
+      evenement.preventDefault();
+      if (!form.accord.checked) { erreur.textContent = "Cochez la première case pour activer votre batterie."; erreur.hidden = false; return; }
+      const accords = { accord_batterie: new Date().toISOString(), partage_batterie: form.partage.checked };
+      await service.majAccords(accords);
+      profilCourant = { ...profilCourant, ...accords };
+      await rafraichir();
+    });
+    return h("div", { class: "espace__carte batterie" }, h("h3", {}, "Ma batterie"), form);
+  }
+  const aujourdhui = batterieDuJour(historique);
+  const choisir = h("div", { class: "batterie__choix", role: "group", "aria-label": "Votre niveau d’énergie aujourd’hui" },
+    Object.entries(NIVEAUX).map(([n, info]) => h("button", {
+      class: `batterie__bouton batterie__bouton--${n}`, type: "button", "aria-pressed": String(aujourdhui?.niveau === Number(n)),
+      onclick: async (evenement) => {
+        evenement.currentTarget.disabled = true;
+        try { await service.enregistrerBatterie(Number(n)); await rafraichir(); } catch (e) { evenement.currentTarget.disabled = false; }
+      },
+    }, h("span", { class: "batterie__icone", "aria-hidden": "true" }, h("span", { style: `width:${n * 20}%` })), info.libelle)));
+  const enfants = [h("h3", {}, "Ma batterie")];
+  if (!aujourdhui) {
+    if (plusTard.lire("batterie-jour")) {
+      enfants.push(h("p", { class: "note" }, "Pas de niveau aujourd’hui. ", h("button", { class: "bouton-lien", type: "button", onclick: () => { try { sessionStorage.removeItem("stell-plus-tard-batterie-jour"); } catch { /* */ } rafraichir(); } }, "L’indiquer maintenant")));
+    } else {
+      enfants.push(h("p", { class: "texte-2" }, "Comment est votre batterie aujourd’hui ?"), choisir,
+        h("button", { class: "bouton-lien", type: "button", onclick: () => { plusTard.noter("batterie-jour"); rafraichir(); } }, "Pas aujourd’hui"));
+    }
+  } else {
+    const aide = niveauAide(historique);
+    enfants.push(
+      h("p", { class: "statut statut--ok" }, `Aujourd’hui · ${NIVEAUX[aujourdhui.niveau].libelle}`),
+      h("p", { class: "texte-2" }, NIVEAUX[aujourdhui.niveau].message),
+      aide !== "aucune" ? blocAide(aide) : null,
+      h("details", { class: "batterie__modifier" }, h("summary", {}, "Modifier mon niveau du jour"), choisir));
+  }
+  enfants.push(courbeBatterie(historique));
+  const partage = h("label", { class: "case case--petite" }, h("input", {
+    type: "checkbox", checked: Boolean(p.partage_batterie),
+    onchange: async (evenement) => {
+      const partage_batterie = evenement.currentTarget.checked;
+      await service.majAccords({ partage_batterie });
+      profilCourant = { ...profilCourant, partage_batterie };
+    },
+  }), h("span", {}, "Stell’ A-cademy peut voir mon niveau pour me proposer de l’aide"));
+  enfants.push(h("div", { class: "batterie__reglages" }, partage,
+    h("button", { class: "bouton-lien", type: "button", onclick: async () => { await service.effacerBatteries(); await rafraichir(); } }, "Effacer mon historique")));
+  return h("div", { class: "espace__carte batterie" }, enfants);
+}
+
 async function afficherTableau() {
-  const [sessions, places, inscriptions, adhesion, simulations, ressources] = await Promise.all([
+  const [sessions, places, inscriptions, adhesion, simulations, ressources, point, batteries] = await Promise.all([
     service.sessions(), service.placesRestantes(), service.mesInscriptions(), service.monAdhesion(),
     service.mesSimulations().catch(() => []), service.ressources().catch(() => []),
+    service.monPoint().catch(() => null), service.mesBatteries().catch(() => []),
   ]);
   const parId = Object.fromEntries(sessions.map((s) => [s.id, s]));
   const membre = adhesion?.statut === "active";
@@ -539,6 +697,10 @@ async function afficherTableau() {
         h("button", { class: "bouton bouton--trait", type: "button", onclick: () => { oublierAttente(); afficherTableau(); } }, "Pas maintenant")),
       erreur));
   }
+
+  // Comment allez-vous ?
+  $("[data-point]").replaceChildren(blocPoint(point, rafraichir));
+  $("[data-batterie]").replaceChildren(...[blocBatterie(batteries, rafraichir)].filter(Boolean));
 
   // Outils, simulations, Permis, ressources (gratuits, pour tout le monde)
   $("[data-mes-outils]").replaceChildren(blocOutils());

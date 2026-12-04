@@ -167,3 +167,47 @@ test("progression Permis : on garde la plus fournie", () => {
   assert.equal(choisirProgression(petite, grande).source, "compte");
   assert.equal(choisirProgression(grande, petite).source, "appareil");
 });
+
+import { POINTS, pointPour, confirmationDue, batterieDuJour, niveauAide, NIVEAUX, CONSEIL_BAS, AIDE } from "../assets/js/compte/bien-etre.js";
+
+test("point de situation : une question par profil, des suggestions qui existent", () => {
+  const registre = JSON.parse(readFileSync(new URL("../_source/outils.json", import.meta.url), "utf-8"));
+  const slugs = new Set(registre.outils.map((o) => o.slug));
+  for (const profil of ["etudiant", "particulier", "independant", "entreprise"]) {
+    const p = POINTS[profil];
+    assert.ok(p.titre.endsWith("?"));
+    assert.equal(Object.keys(p.reponses).length, 5, profil);
+    assert.ok("bien" in p.reponses);
+    for (const [cle, r] of Object.entries(p.reponses)) {
+      assert.match(cle, /^[a-z]+$/);
+      assert.ok(r.libelle && r.message, `${profil}/${cle}`);
+      for (const slug of r.outils) assert.ok(slugs.has(slug), `${profil}/${cle} : ${slug}`);
+      if (r.pole) assert.ok(r.pole >= 1 && r.pole <= 6);
+    }
+    assert.ok(CONSEIL_BAS[profil]);
+  }
+  assert.equal(pointPour("inconnu"), POINTS.particulier);
+});
+
+test("rappel au plus une fois par semaine ; batterie une fois par jour", () => {
+  const maintenant = new Date("2027-02-10T12:00:00");
+  assert.equal(confirmationDue(null, maintenant), false);
+  assert.equal(confirmationDue({ cree_le: "2027-02-05T12:00:00" }, maintenant), false);
+  assert.equal(confirmationDue({ cree_le: "2027-02-03T11:00:00" }, maintenant), true);
+  const h = [{ niveau: 4, cree_le: "2027-02-10T08:00:00" }, { niveau: 2, cree_le: "2027-02-09T20:00:00" }];
+  assert.equal(batterieDuJour(h, maintenant).niveau, 4);
+  assert.equal(batterieDuJour(h, new Date("2027-02-11T09:00:00")), null);
+  assert.equal(batterieDuJour([], maintenant), null);
+});
+
+test("aide proposée selon la batterie", () => {
+  const b = (niveau, jour) => ({ niveau, cree_le: `2027-02-${jour}T09:00:00` });
+  assert.equal(niveauAide([]), "aucune");
+  assert.equal(niveauAide([b(1, 10)]), "soutien");
+  assert.equal(niveauAide([b(2, 10), b(4, 9)]), "douce");
+  assert.equal(niveauAide([b(2, 10), b(2, 9), b(1, 8)]), "soutien");
+  assert.equal(niveauAide([b(2, 8), b(2, 9), b(2, 10)]), "soutien");
+  assert.equal(niveauAide([b(5, 10), b(1, 9), b(1, 8)]), "aucune");
+  assert.equal(Object.keys(NIVEAUX).length, 5);
+  assert.deepEqual(AIDE.map((a) => a.tel), ["107", "0800 32 123", "112"]);
+});
