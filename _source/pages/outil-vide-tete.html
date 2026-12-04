@@ -1,0 +1,60 @@
+chemin: outils/vide-tete/
+titre: Stell’ Vide-tête — vider sa tête et choisir une priorité — Stell’ A-cademy
+description: Outil gratuit pour alléger la charge mentale : écrire ce qui vous occupe l’esprit, le trier en trois cases et choisir une seule priorité avec un premier pas de 10 minutes.
+menu: outils
+outil: vide-tete
+---
+{{outil-hero:vide-tete}}
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    {{avertissement-bien-etre}}
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vider ma tête</h2>
+        <fieldset class="groupe">
+          <legend>1 · Ce qui m’occupe l’esprit</legend>
+          <p class="champ__aide">Une pensée par ligne : une tâche, un souci, une inquiétude. Puis rangez-la dans une case.</p>
+          <div class="produits" id="elements"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter une pensée</button>
+          <p class="zone-erreurs" id="erreurs" hidden></p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>2 · Une seule priorité pour aujourd’hui</legend>
+          <label class="champ">Parmi ce sur quoi je peux agir
+            <select name="priorite"></select></label>
+          <label class="champ">Mon premier pas, en 10 minutes <span class="champ__aide">(facultatif)</span>
+            <input type="text" name="pas" maxlength="160" autocomplete="off"></label>
+        </fieldset>
+        <p class="note">Vos réponses restent sur votre appareil. Connecté·e, vous pouvez les enregistrer dans votre espace.</p>
+        <div class="actions outil__actions"><button type="button" class="bouton bouton--trait" id="exemple">Voir un exemple</button><button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button></div>
+      </form>
+      {{outil-resultats:vide-tete}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Une tête rangée, <em>un pas à la fois.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Écrire, puis trier</h3><p>Mettre ses pensées par écrit les rend plus petites. Le tri en trois cases aide à voir ce qui dépend de vous, et ce qui n’en dépend pas.</p></article><article class="guide__bloc"><h3>Une seule priorité</h3><p>Quand tout semble urgent, choisir une seule chose et un premier pas de 10 minutes permet de se remettre en mouvement.</p></article><article class="guide__bloc"><h3>Demander de l’aide</h3><p>Certaines choses ne se règlent pas seul·e. Un proche, le service social de votre école ou de votre commune, ou nous : demander, c’est déjà agir.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Trop de choses<br><em>en même temps&nbsp;?</em></h2>
+      <p>On peut en parler et organiser tout ça ensemble.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="{{racine}}contact/?pole=1&amp;sujet=Faire%20le%20point%20avec%20quelqu%E2%80%99un#rendez-vous">Parler avec nous</a>
+      <a class="bouton bouton--trait" href="{{racine}}outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/vide-tete.js"></script>

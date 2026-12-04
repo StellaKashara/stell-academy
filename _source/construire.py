@@ -403,6 +403,8 @@ def carte_expert(o):
         </aside>'''
 
 
+AVERTISSEMENT_BIEN_ETRE = '''<p class="avertissement avertissement--doux" role="note"><strong>Outil de bien-être, pas un soin.</strong> Il ne remplace pas un professionnel de santé. Si vous n’allez pas bien, parlez-en à quelqu’un&nbsp;: Télé-Accueil au <a href="tel:107">107</a> (gratuit, anonyme, 24&nbsp;h/24), ou le <a href="tel:112">112</a> en cas de danger. Vos réponses restent sur votre appareil.</p>'''
+
 AVERTISSEMENT_OUTIL = '''<p class="avertissement" role="note"><strong>Outil pédagogique et informatif.</strong> Résultats indicatifs fondés sur les hypothèses saisies ; ils ne constituent ni certification, ni avis professionnel personnalisé. Stell’\u00a0A-cademy n’exécute pas de missions réservées. Consultez un professionnel habilité pour votre situation.</p>'''
 
 
@@ -451,11 +453,11 @@ def outil_resultats(m):
           <p class="impression-entete__nom">Stell’\u00a0A-cademy · {nom}</p>
           <p data-impression-date></p>
         </div>
-        {carte_expert(o)}
+        {"" if o.get("type") == "bien-etre" else carte_expert(o)}
         <h2 id="titre-resultats" class="outil__titre">{e(o.get("titre_resultats", "Résultats"))}</h2>
         <p class="visuellement-cache" role="status" aria-live="polite" id="annonce"></p>
         <div id="res"><p class="note">Les résultats s’affichent ici dès que vos {e(o.get("saisie", "hypothèses"))} sont complètes.</p></div>
-        {AVERTISSEMENT_OUTIL}
+        {AVERTISSEMENT_BIEN_ETRE if o.get("type") == "bien-etre" else AVERTISSEMENT_OUTIL}
         <div class="actions outil__actions sans-impression">
           <button type="button" class="bouton bouton--plein" id="pdf">Télécharger le PDF</button>
           <button type="button" class="bouton bouton--trait" id="imprimer">Imprimer</button>
@@ -707,6 +709,7 @@ def construire_page(gabarit, page):
         visibles = {o["slug"]: o["nom"] for o in registre_outils()[1]}
         html = html.replace("{{outils-visibles}}", f'<script type="application/json" id="outils-visibles">{json.dumps(visibles, ensure_ascii=False)}</script>')
     html = html.replace("{{avertissement-outil}}", AVERTISSEMENT_OUTIL)
+    html = html.replace("{{avertissement-bien-etre}}", AVERTISSEMENT_BIEN_ETRE)
     html = re.sub(r"\{\{photo:(\d\d)([^}]*)\}\}", photo, html)
     html = re.sub(r"\{\{autres-poles:(\d)\}\}", autres_poles, html)
     html = html.replace("{{titre}}", page["titre"])

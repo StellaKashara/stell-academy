@@ -6,7 +6,7 @@ import {
   outilsPour, resumePermis, choisirProgression, domainesPour, libelleDomaine,
 } from "./logique.js";
 import { serviceSupabase, serviceDemo } from "./service.js";
-import { pointPour, confirmationDue, batterieDuJour, niveauAide, NIVEAUX, CONSEIL_BAS, AIDE } from "./bien-etre.js";
+import { pointPour, confirmationDue, batterieDuJour, niveauAide, NIVEAUX, CONSEIL_BAS, AIDE, OUTILS_BATTERIE } from "./bien-etre.js";
 
 const $ = (sel, racine = document) => racine.querySelector(sel);
 const $$ = (sel, racine = document) => [...racine.querySelectorAll(sel)];
@@ -622,6 +622,7 @@ function blocBatterie(historique, rafraichir) {
       h("p", { class: "statut statut--ok" }, `Aujourd’hui · ${NIVEAUX[aujourdhui.niveau].libelle}`),
       h("p", { class: "texte-2" }, NIVEAUX[aujourdhui.niveau].message),
       aide !== "aucune" ? blocAide(aide) : null,
+      liensOutils(OUTILS_BATTERIE[aujourdhui.niveau] || []),
       h("details", { class: "batterie__modifier" }, h("summary", {}, "Modifier mon niveau du jour"), choisir));
   }
   enfants.push(courbeBatterie(historique));

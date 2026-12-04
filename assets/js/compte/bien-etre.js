@@ -8,9 +8,9 @@ export const POINTS = {
     rdv: "Faire le point sur mon orientation",
     reponses: {
       bien: { libelle: "Tout va bien, je suis à ma place", message: "Super ! Gardez ce cap : de bonnes méthodes et une préparation régulière font la différence aux examens.", outils: ["learning", "exam", "methods"] },
-      hesite: { libelle: "J’hésite entre plusieurs options", message: "Hésiter, c’est normal et même sain. Comparez vos options pas à pas, puis parlons-en ensemble si vous le souhaitez.", outils: ["decision"], pole: 1 },
-      difficulte: { libelle: "J’ai du mal avec mon orientation actuelle", message: "Vous n’êtes pas seul·e : beaucoup d’étudiants passent par là, et ça se travaille. Un échange peut vous aider à y voir plus clair.", outils: ["decision"], pole: 1 },
-      reorientation: { libelle: "Je pense à me réorienter", message: "Se réorienter est une vraie décision, pas un échec. Elle se prépare : vos envies, vos forces, les formations possibles.", outils: ["decision"], pole: 1 },
+      hesite: { libelle: "J’hésite entre plusieurs options", message: "Hésiter, c’est normal et même sain. Comparez vos options pas à pas, puis parlons-en ensemble si vous le souhaitez.", outils: ["boussole", "decision"], pole: 1 },
+      difficulte: { libelle: "J’ai du mal avec mon orientation actuelle", message: "Vous n’êtes pas seul·e : beaucoup d’étudiants passent par là, et ça se travaille. Un échange peut vous aider à y voir plus clair.", outils: ["boussole", "vide-tete"], pole: 1 },
+      reorientation: { libelle: "Je pense à me réorienter", message: "Se réorienter est une vraie décision, pas un échec. Elle se prépare : vos envies, vos forces, les formations possibles.", outils: ["boussole", "decision"], pole: 1 },
       suite: { libelle: "Je prépare la suite (master, stage, premier emploi)", message: "Belle étape ! Apprenez à vous présenter en quelques phrases et activez votre réseau, dès maintenant.", outils: ["pitch", "mon-reseau"], pole: 2 },
     },
   },
@@ -19,9 +19,9 @@ export const POINTS = {
     rdv: "Faire le point sur mon projet professionnel",
     reponses: {
       bien: { libelle: "Tout va bien, je suis à ma place", message: "Tant mieux ! Profitez-en pour prendre soin de votre budget et de vos projets.", outils: ["budget", "saving"] },
-      questions: { libelle: "Je me pose des questions sur mon métier", message: "Se poser des questions, c’est déjà avancer. Faisons le point sur ce qui vous plaît, ce qui vous pèse, et vos pistes.", outils: ["decision", "mon-reseau"], pole: 1 },
+      questions: { libelle: "Je me pose des questions sur mon métier", message: "Se poser des questions, c’est déjà avancer. Faisons le point sur ce qui vous plaît, ce qui vous pèse, et vos pistes.", outils: ["boussole", "mon-reseau"], pole: 1 },
       recherche: { libelle: "Je cherche un emploi", message: "Courage : une bonne présentation et un réseau actif ouvrent beaucoup de portes. Et gardez un œil sur votre budget pendant cette période.", outils: ["pitch", "mon-reseau", "budget"], pole: 2 },
-      reconversion: { libelle: "Je pense à une reconversion ou à une formation", message: "Une reconversion se prépare : vos envies, le coût, le temps de formation. Avançons pas à pas.", outils: ["decision", "budget"], pole: 1 },
+      reconversion: { libelle: "Je pense à une reconversion ou à une formation", message: "Une reconversion se prépare : vos envies, le coût, le temps de formation. Avançons pas à pas.", outils: ["boussole", "budget"], pole: 1 },
       projet: { libelle: "J’ai envie de me lancer à mon compte", message: "Bonne nouvelle ! Commencez par vérifier votre idée et vos chiffres, avant de vous lancer.", outils: ["start", "business-check"], pole: 3 },
     },
   },
@@ -31,7 +31,7 @@ export const POINTS = {
     reponses: {
       bien: { libelle: "Tout roule", message: "Bravo ! C’est le bon moment pour gagner du temps et entretenir votre réseau.", outils: ["temps-gagne", "mon-reseau"] },
       clients: { libelle: "Je manque de clients", message: "Ça arrive à tous les indépendants. Travaillons votre présentation, votre marché et votre réseau.", outils: ["pitch", "market", "mon-reseau"], pole: 2 },
-      deborde: { libelle: "Je suis débordé·e, je manque de temps", message: "Débordé·e, c’est le signe qu’il faut alléger : repérez ce qui peut être simplifié ou automatisé.", outils: ["temps-gagne", "action"], pole: 6 },
+      deborde: { libelle: "Je suis débordé·e, je manque de temps", message: "Débordé·e, c’est le signe qu’il faut alléger : repérez ce qui peut être simplifié ou automatisé.", outils: ["vide-tete", "temps-gagne"], pole: 6 },
       tresorerie: { libelle: "J’ai des soucis de trésorerie ou d’organisation", message: "Mieux vaut le regarder tôt : vos entrées et sorties, votre seuil de rentabilité, vos prix.", outils: ["cash-flow", "break-even", "pricing"], pole: 3 },
       developper: { libelle: "Je veux développer ou changer d’activité", message: "Belle ambition ! Posez votre projet à plat avant de vous lancer.", outils: ["business-plan", "swot", "hiring"], pole: 3 },
     },
@@ -44,7 +44,7 @@ export const POINTS = {
       temps: { libelle: "Nous manquons de temps ou de méthode", message: "Des processus simples et quelques automatisations libèrent souvent plusieurs heures par semaine.", outils: ["temps-gagne", "methods", "project"], pole: 4 },
       equipe: { libelle: "Nous voulons recruter ou mieux organiser l’équipe", message: "Bonne idée de s’y prendre à l’avance : le coût réel d’une embauche et une décision bien posée.", outils: ["hiring", "decision"], pole: 4 },
       projet: { libelle: "Nous avons un projet (locaux, digitalisation, nouveau service)", message: "Un projet bien cadré dès le départ, c’est la moitié du chemin.", outils: ["locaux", "maturite-numerique", "project"], pole: 4 },
-      difficile: { libelle: "Nous traversons une période difficile", message: "Prenez le temps de regarder vos chiffres à froid : trésorerie, seuil de rentabilité. Et n’hésitez pas à demander de l’aide.", outils: ["cash-flow", "break-even"], pole: 3 },
+      difficile: { libelle: "Nous traversons une période difficile", message: "Prenez le temps de regarder vos chiffres à froid : trésorerie, seuil de rentabilité. Et n’hésitez pas à demander de l’aide.", outils: ["cash-flow", "vide-tete"], pole: 3 },
     },
   },
 };
@@ -73,6 +73,15 @@ export const NIVEAUX = {
   3: { libelle: "Moyenne", message: "Une journée en demi-teinte. Une seule priorité aujourd’hui, et le reste peut attendre." },
   4: { libelle: "Bonne", message: "Belle énergie ! C’est le bon moment pour avancer sur ce qui compte pour vous." },
   5: { libelle: "Pleine", message: "Batterie pleine ! Profitez-en, et notez ce qui vous fait du bien pour les jours plus difficiles." },
+};
+
+/** Petits outils proposés selon le niveau de la batterie (rubrique Bien-être). */
+export const OUTILS_BATTERIE = {
+  1: ["respiration", "vide-tete", "trousse"],
+  2: ["respiration", "vide-tete"],
+  3: ["vide-tete", "respiration"],
+  4: ["trousse", "action"],
+  5: ["trousse", "action"],
 };
 
 /** Un conseil en plus, propre au profil, quand l’énergie est basse. */

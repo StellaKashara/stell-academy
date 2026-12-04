@@ -171,7 +171,7 @@ test("progression Permis : on garde la plus fournie", () => {
   assert.equal(choisirProgression(grande, petite).source, "appareil");
 });
 
-import { POINTS, pointPour, confirmationDue, batterieDuJour, niveauAide, NIVEAUX, CONSEIL_BAS, AIDE } from "../assets/js/compte/bien-etre.js";
+import { POINTS, pointPour, confirmationDue, batterieDuJour, niveauAide, NIVEAUX, CONSEIL_BAS, AIDE, OUTILS_BATTERIE } from "../assets/js/compte/bien-etre.js";
 
 test("point de situation : une question par profil, des suggestions qui existent", () => {
   const registre = JSON.parse(readFileSync(new URL("../_source/outils.json", import.meta.url), "utf-8"));
@@ -191,6 +191,12 @@ test("point de situation : une question par profil, des suggestions qui existent
     assert.ok(CONSEIL_BAS[profil]);
   }
   assert.equal(pointPour("inconnu"), POINTS.particulier);
+  for (const [niveau, liste] of Object.entries(OUTILS_BATTERIE)) {
+    assert.ok(niveau in NIVEAUX && liste.length >= 2);
+    for (const slug of liste) assert.ok(slugs.has(slug), `batterie ${niveau} : ${slug}`);
+  }
+  // l’orientation renvoie vers la Boussole
+  for (const cle of ["hesite", "difficulte", "reorientation"]) assert.ok(POINTS.etudiant.reponses[cle].outils.includes("boussole"), cle);
 });
 
 test("rappel au plus une fois par semaine ; batterie une fois par jour", () => {
