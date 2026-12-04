@@ -188,7 +188,7 @@ export function libelleDomaine(profil, domaine) {
 
 /** Outils de base selon le profil (tous les outils restent accessibles à tous). */
 export const OUTILS_PAR_PROFIL = {
-  etudiant: ["budget", "formation", "learning", "exam", "diagnostic", "pitch"],
+  etudiant: ["budget", "learning", "exam", "methods", "decision", "pitch"],
   particulier: ["budget", "dettes", "partage", "saving", "credit", "immo"],
   independant: ["start", "pricing", "break-even", "quote", "temps-gagne", "mon-reseau"],
   entreprise: ["hiring", "project", "locaux", "maintenance", "maturite-numerique", "decision"],
@@ -197,16 +197,16 @@ export const OUTILS_PAR_PROFIL = {
 /** Outils mis en avant selon le domaine d’études ou le secteur. */
 export const OUTILS_PAR_DOMAINE = {
   // études
-  "eco-gestion": ["business-check", "market", "swot", "canvas"],
-  "compta-finance": ["accounting-lab", "finance-lab", "amortissement", "cash-flow"],
+  "eco-gestion": ["diagnostic", "business-check", "market", "swot"],
+  "compta-finance": ["accounting-lab", "finance-lab", "diagnostic", "amortissement"],
   droit: ["decision", "methods", "pitch"],
   sciences: ["project", "methods", "prompt"],
   humaines: ["methods", "decision", "mon-reseau"],
   arts: ["pitch", "pricing", "quote", "canvas"],
   langues: ["prompt", "pitch", "methods"],
   technique: ["start", "pricing", "quote"],
-  secondaire: ["diagnostic", "learning", "methods"],
-  decouvrir: ["diagnostic", "niveau-ia", "swot", "methods"],
+  secondaire: ["learning", "methods", "exam"],
+  decouvrir: ["decision", "methods", "learning", "pitch"],
   // secteurs (et études du même nom)
   commerce: ["pricing", "market", "break-even", "cash-flow"],
   beaute: ["pricing", "quote", "temps-gagne", "mon-reseau"],
@@ -221,7 +221,7 @@ export const OUTILS_PAR_DOMAINE = {
   social: ["project", "decision", "temps-gagne", "mon-reseau"],
   immobilier: ["immo", "credit", "invest", "locaux"],
   nettoyage: ["quote", "pricing", "maintenance", "contrats"],
-  "sans-emploi": ["budget", "dettes", "formation", "pitch"],
+  "sans-emploi": ["budget", "dettes", "pitch", "mon-reseau"],
   retraite: ["budget", "saving", "dettes", "immo"],
 };
 

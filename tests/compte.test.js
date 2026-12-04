@@ -141,7 +141,10 @@ test("raccourcis d’outils : seulement des outils publiés, pour chaque profil"
       assert.equal(new Set(liste).size, liste.length);
     }
   }
-  assert.deepEqual(outilsPour("etudiant", publies, "compta-finance").slice(0, 2), ["accounting-lab", "finance-lab"]);
+  assert.deepEqual(outilsPour("etudiant", publies, "compta-finance").slice(0, 3), ["accounting-lab", "finance-lab", "diagnostic"]);
+  // le Diagnostic (test de comptabilité) n’est proposé qu’aux domaines où il a du sens
+  for (const [domaine, slugs] of Object.entries(OUTILS_PAR_DOMAINE)) if (slugs.includes("diagnostic")) assert.ok(["compta-finance", "eco-gestion"].includes(domaine), domaine);
+  assert.ok(!OUTILS_PAR_PROFIL.etudiant.includes("diagnostic"));
   assert.deepEqual(outilsPour("etudiant", { budget: "B" }), ["budget"]);
   assert.deepEqual(outilsPour("inconnu", { budget: "B" }), ["budget"]);
 });
@@ -182,6 +185,7 @@ test("point de situation : une question par profil, des suggestions qui existent
       assert.match(cle, /^[a-z]+$/);
       assert.ok(r.libelle && r.message, `${profil}/${cle}`);
       for (const slug of r.outils) assert.ok(slugs.has(slug), `${profil}/${cle} : ${slug}`);
+      assert.ok(!r.outils.includes("diagnostic") && !r.outils.includes("formation"), `${profil}/${cle} : outil hors sujet`);
       if (r.pole) assert.ok(r.pole >= 1 && r.pole <= 6);
     }
     assert.ok(CONSEIL_BAS[profil]);
