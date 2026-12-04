@@ -80,7 +80,7 @@ menu: mon-espace
 
       <div class="espace__carte" data-etat="profil" hidden>
         <h2 data-titre-profil>Faisons <em>connaissance.</em></h2>
-        <p class="texte-2" data-intro-profil>Quelques informations pour préparer vos inscriptions et vous proposer le bon tarif.</p>
+        <p class="texte-2" data-intro-profil>Quelques informations pour vous proposer les outils de votre domaine, préparer vos inscriptions et appliquer le bon tarif.</p>
         <form class="formulaire" data-form-profil novalidate>
           <div class="champs-duo">
             <label class="champ">Prénom
@@ -102,6 +102,14 @@ menu: mon-espace
             </div>
             <span class="champ__erreur" data-erreur="profil" hidden></span>
           </fieldset>
+          <label class="champ" data-champ-domaine hidden><span data-libelle-domaine>Votre domaine</span>
+            <select name="domaine"><option value="">Choisissez…</option></select>
+            <span class="champ__erreur" data-erreur="domaine" hidden></span>
+          </label>
+          <label class="champ">Votre métier ou vos études en quelques mots <span class="champ__aide">(facultatif, par exemple « coiffeuse » ou « bachelier en droit »)</span>
+            <input type="text" name="metier" maxlength="120" autocomplete="organization-title">
+            <span class="champ__erreur" data-erreur="metier" hidden></span>
+          </label>
           <label class="champ">Téléphone <span class="champ__aide">(facultatif, pour vous joindre le jour J)</span>
             <input type="tel" name="telephone" autocomplete="tel" maxlength="30">
             <span class="champ__erreur" data-erreur="telephone" hidden></span>

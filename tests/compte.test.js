@@ -5,7 +5,7 @@ import { readFileSync } from "node:fs";
 import {
   libelleDate, prixPour, libellePrix, libellePlaces, peutAnnuler, estPassee,
   emailValide, erreurMotDePasse, erreursProfil, messageErreur, trierInscriptions,
-  outilsPour, OUTILS_PAR_PROFIL, resumePermis, choisirProgression,
+  outilsPour, OUTILS_PAR_PROFIL, OUTILS_PAR_DOMAINE, domainesPour, resumePermis, choisirProgression,
 } from "../assets/js/compte/logique.js";
 
 const { sessions } = JSON.parse(readFileSync(new URL("../_source/sessions.json", import.meta.url), "utf-8"));
@@ -76,11 +76,17 @@ test("validation de l’e-mail et du profil", () => {
   assert.ok(!emailValide("contact@"));
   assert.ok(!emailValide("pas un e-mail"));
   assert.ok(!emailValide(undefined));
-  assert.deepEqual(erreursProfil({ prenom: "Awa", nom: "K.", profil: "etudiant", accord: true }), {});
+  assert.deepEqual(erreursProfil({ prenom: "Awa", nom: "K.", profil: "etudiant", domaine: "droit", accord: true }), {});
   const e = erreursProfil({ prenom: " ", nom: "", profil: "pirate", telephone: "abc", accord: false });
   assert.deepEqual(Object.keys(e).sort(), ["accord", "nom", "prenom", "profil", "telephone"]);
-  assert.deepEqual(erreursProfil({ prenom: "A", nom: "B", profil: "independant", telephone: "+32 470 12 34 56", accord: true }), {});
-  assert.ok(erreursProfil({ prenom: "x".repeat(81), nom: "B", profil: "particulier", accord: true }).prenom);
+  assert.deepEqual(erreursProfil({ prenom: "A", nom: "B", profil: "independant", domaine: "beaute", metier: "Coiffeuse", telephone: "+32 470 12 34 56", accord: true }), {});
+  assert.ok(erreursProfil({ prenom: "x".repeat(81), nom: "B", profil: "particulier", domaine: "retraite", accord: true }).prenom);
+  // domaine obligatoire et cohérent avec le profil
+  assert.match(erreursProfil({ prenom: "A", nom: "B", profil: "etudiant", accord: true }).domaine, /études/);
+  assert.ok(erreursProfil({ prenom: "A", nom: "B", profil: "etudiant", domaine: "beaute", accord: true }).domaine);
+  assert.ok(erreursProfil({ prenom: "A", nom: "B", profil: "independant", domaine: "retraite", accord: true }).domaine);
+  assert.deepEqual(erreursProfil({ prenom: "A", nom: "B", profil: "particulier", domaine: "retraite", accord: true }), {});
+  assert.ok(erreursProfil({ prenom: "A", nom: "B", profil: "particulier", domaine: "autre", metier: "x".repeat(121), accord: true }).metier);
 });
 
 test("messages d’erreur compréhensibles", () => {
@@ -125,6 +131,17 @@ test("raccourcis d’outils : seulement des outils publiés, pour chaque profil"
     for (const slug of slugs) assert.ok(registre.outils.some((o) => o.slug === slug), `${profil} : outil inconnu ${slug}`);
     assert.ok(outilsPour(profil, publies).length >= 4, `${profil} : trop peu d’outils publiés`);
   }
+  for (const [domaine, slugs] of Object.entries(OUTILS_PAR_DOMAINE)) {
+    for (const slug of slugs) assert.ok(registre.outils.some((o) => o.slug === slug), `${domaine} : outil inconnu ${slug}`);
+  }
+  for (const profil of ["etudiant", "particulier", "independant", "entreprise"]) {
+    for (const domaine of Object.keys(domainesPour(profil).choix)) {
+      const liste = outilsPour(profil, publies, domaine);
+      assert.ok(liste.length >= 4 && liste.length <= 6, `${profil}/${domaine} : ${liste.length} outils`);
+      assert.equal(new Set(liste).size, liste.length);
+    }
+  }
+  assert.deepEqual(outilsPour("etudiant", publies, "compta-finance").slice(0, 2), ["accounting-lab", "finance-lab"]);
   assert.deepEqual(outilsPour("etudiant", { budget: "B" }), ["budget"]);
   assert.deepEqual(outilsPour("inconnu", { budget: "B" }), ["budget"]);
 });

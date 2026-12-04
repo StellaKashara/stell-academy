@@ -3,7 +3,7 @@ import { estConfigure } from "./config.js";
 import {
   PROFILS, FORMULES, libelleDate, prixPour, libellePrix, libellePlaces, peutAnnuler, estPassee,
   emailValide, erreurMotDePasse, erreursProfil, messageErreur, trierInscriptions,
-  outilsPour, resumePermis, choisirProgression,
+  outilsPour, resumePermis, choisirProgression, domainesPour, libelleDomaine,
 } from "./logique.js";
 import { serviceSupabase, serviceDemo } from "./service.js";
 
@@ -243,7 +243,22 @@ formNouveauMdp.addEventListener("submit", async (evenement) => {
   }
 });
 
-// --- Profil ----------------------------------------------------------------------------------------
+// --- Profil ----
+const formProfil = $("[data-form-profil]");
+function majDomaines(valeur = null) {
+  const profil = formProfil.querySelector("input[name=profil]:checked")?.value;
+  const champ = $("[data-champ-domaine]");
+  const select = formProfil.domaine;
+  const garde = valeur ?? select.value;
+  champ.hidden = !profil;
+  if (!profil) return;
+  const { libelle, choix } = domainesPour(profil);
+  $("[data-libelle-domaine]").textContent = libelle;
+  select.replaceChildren(h("option", { value: "" }, "Choisissez…"),
+    ...Object.entries(choix).map(([cle, nom]) => h("option", { value: cle, selected: cle === garde }, nom)));
+}
+$$("input[name=profil]", formProfil).forEach((r) => r.addEventListener("change", () => majDomaines()));
+// ---
 function afficherProfil(modification = false) {
   const form = $("[data-form-profil]");
   erreurs(form, {});
@@ -258,6 +273,8 @@ function afficherProfil(modification = false) {
   form.newsletter.checked = Boolean(p.newsletter);
   form.accord.checked = modification;
   $$("input[name=profil]", form).forEach((r) => { r.checked = r.value === p.profil; });
+  form.metier.value = p.metier || "";
+  majDomaines(p.domaine || "");
   montrer("profil");
   form.prenom.focus();
 }
@@ -269,6 +286,8 @@ $("[data-form-profil]").addEventListener("submit", async (evenement) => {
     prenom: form.prenom.value.trim(),
     nom: form.nom.value.trim(),
     profil: form.querySelector("input[name=profil]:checked")?.value || "",
+    domaine: form.domaine.value,
+    metier: form.metier.value.trim(),
     telephone: form.telephone.value.trim(),
     accord: form.accord.checked,
   };
@@ -280,6 +299,7 @@ $("[data-form-profil]").addEventListener("submit", async (evenement) => {
   try {
     await service.enregistrerProfil({
       prenom: donnees.prenom, nom: donnees.nom, profil: donnees.profil,
+      domaine: donnees.domaine || null, metier: donnees.metier || null,
       telephone: donnees.telephone || null, newsletter: form.newsletter.checked,
     });
     await afficher();
@@ -379,7 +399,7 @@ function libellePaiement(i) {
 }
 
 function blocOutils() {
-  const slugs = outilsPour(profilCourant.profil, outilsVisibles);
+  const slugs = outilsPour(profilCourant.profil, outilsVisibles, profilCourant.domaine);
   return h("div", {},
     h("ul", { class: "raccourcis" }, slugs.map((slug) =>
       h("li", {}, h("a", { href: lienSite(`outils/${slug}/`) }, outilsVisibles[slug])))),
@@ -593,6 +613,8 @@ async function afficherTableau() {
   $("[data-resume-profil]").replaceChildren(h("dl", { class: "espace__profil" },
     h("dt", {}, "Nom"), h("dd", {}, `${p.prenom} ${p.nom}`),
     h("dt", {}, "Profil"), h("dd", {}, PROFILS[p.profil] || "—"),
+    h("dt", {}, p.profil === "etudiant" ? "Études" : "Domaine"), h("dd", {}, libelleDomaine(p.profil, p.domaine) || "—"),
+    h("dt", {}, "Métier / études"), h("dd", {}, p.metier || "—"),
     h("dt", {}, "E-mail"), h("dd", {}, (await service.utilisateur())?.email || "—"),
     h("dt", {}, "Téléphone"), h("dd", {}, p.telephone || "—"),
     h("dt", {}, "Actualités"), h("dd", {}, p.newsletter ? "Oui" : "Non")));

@@ -288,11 +288,11 @@ def outil_visible(slug):
     return any(o["slug"] == slug for o in registre_outils()[1])
 
 
-def carte_outil(o, categories):
+def carte_outil(o, categories, categorie_filtre=None):
     badge = {"test": '<span class="badge-test">Version de test</span>',
              "revue": '<span class="badge-test badge-test--revue">En relecture · aperçu privé</span>'}.get(o["statut"], "")
     poles = " ".join(f"pole-{n}" for n in o["poles"])
-    return f'''<li class="carte-outil" data-categorie="{o["categorie"]}" data-publics="{e(" ".join(o["publics"]))}" data-poles="{poles}" data-texte="{e((o["nom"] + " " + o["accroche"] + " " + o["description"] + " " + o["mots_cles"]).lower())}">
+    return f'''<li class="carte-outil" data-slug="{o["slug"]}" data-categorie="{categorie_filtre or o["categorie"]}" data-publics="{e(" ".join(o["publics"]))}" data-poles="{poles}" data-texte="{e((o["nom"] + " " + o["accroche"] + " " + o["description"] + " " + o["mots_cles"]).lower())}">
         <p class="carte-outil__cat">{e(categories[o["categorie"]])} {badge}</p>
         <div class="carte-outil__tete">{illustration(o["slug"])}<h3><a href="{{{{racine}}}}outils/{o["slug"]}/">{e(o["nom"])}</a></h3></div>
         <p class="carte-outil__accroche">{e(o["accroche"])}</p>
@@ -304,10 +304,24 @@ def carte_outil(o, categories):
 def catalogue_outils(_m):
     donnees, visibles = registre_outils()
     categories = donnees["categories"]
-    options = "".join(f'<option value="{k}">{e(v)}</option>' for k, v in categories.items())
+    rubriques = donnees.get("rubriques", {})
+    options = "".join(f'<option value="{k}">{e(r["nom"])}</option>' for k, r in rubriques.items())
+    options += "".join(f'<option value="{k}">{e(v)}</option>' for k, v in categories.items())
     publics = sorted({p for o in visibles for p in o["publics"]})
     options_publics = "".join(f'<option value="{e(p)}">{e(p)}</option>' for p in publics)
     sections = []
+    for cle, r in rubriques.items():
+        outils = [o for o in visibles if cle in o.get("rubriques", [])]
+        if not outils:
+            continue
+        cartes = "\n      ".join(carte_outil(o, categories, cle) for o in outils)
+        sections.append(f'''<section class="catalogue__categorie catalogue__categorie--rubrique" data-categorie-section="{cle}" aria-labelledby="cat-{cle}">
+    <h2 id="cat-{cle}" class="catalogue__titre">{e(r["nom"])}</h2>
+    <p class="catalogue__intro">{e(r["intro"])}</p>
+    <ul class="cartes-outils">
+      {cartes}
+    </ul>
+  </section>''')
     for cle, libelle in categories.items():
         outils = [o for o in visibles if o["categorie"] == cle]
         if not outils:

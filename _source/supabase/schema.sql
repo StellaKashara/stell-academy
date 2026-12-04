@@ -21,6 +21,12 @@ create table if not exists public.profils (
   modifie_le timestamptz not null default now()
 );
 
+-- Domaine (études, secteur ou situation) et métier : servent à proposer les bons outils.
+alter table public.profils add column if not exists domaine text
+  check (domaine is null or domaine ~ '^[a-z-]{1,40}$');
+alter table public.profils add column if not exists metier text
+  check (metier is null or char_length(metier) <= 120);
+
 -- 2. Administratrices ----------------------------------------------------------
 create table if not exists public.admins (
   utilisateur uuid primary key references auth.users (id) on delete cascade

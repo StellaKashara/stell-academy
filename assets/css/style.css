@@ -1491,3 +1491,4 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 .espace__liste--attente h3 { color: var(--texte-2); }
 .espace__plus { margin-top: 14px; }
 .sauvegarde__note { margin-top: 12px; }
+.catalogue__intro { color: var(--texte-2); margin: -8px 0 20px; max-width: 640px; }
