@@ -229,3 +229,74 @@ grant execute on function public.annuler_inscription(uuid) to authenticated;
 grant execute on function public.demander_adhesion(text, text) to authenticated;
 grant execute on function public.supprimer_mon_compte() to authenticated;
 grant execute on function public.places_restantes() to anon, authenticated;
+
+-- 8. Simulations enregistrées (outils) ------------------------------------------
+create table if not exists public.simulations (
+  id uuid primary key default gen_random_uuid(),
+  utilisateur uuid not null default auth.uid() references auth.users (id) on delete cascade,
+  outil text not null check (outil ~ '^[a-z0-9-]{1,60}$'),
+  titre text not null check (char_length(titre) between 1 and 120),
+  resume jsonb not null default '[]'::jsonb,
+  donnees jsonb not null,
+  cree_le timestamptz not null default now(),
+  check (pg_column_size(donnees) < 200000 and pg_column_size(resume) < 5000)
+);
+alter table public.simulations enable row level security;
+drop policy if exists "simulations : les siennes" on public.simulations;
+create policy "simulations : les siennes" on public.simulations
+  for all using (utilisateur = auth.uid()) with check (utilisateur = auth.uid());
+
+-- 50 simulations au maximum par personne
+create or replace function public.limiter_simulations()
+returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  if (select count(*) from public.simulations where utilisateur = new.utilisateur) >= 50 then
+    raise exception 'limite_simulations';
+  end if;
+  return new;
+end;
+$$;
+drop trigger if exists simulations_limite on public.simulations;
+create trigger simulations_limite before insert on public.simulations
+  for each row execute function public.limiter_simulations();
+
+-- 9. Progression Permis (copie de la progression gardée sur l'appareil) -------
+create table if not exists public.permis_progression (
+  utilisateur uuid primary key default auth.uid() references auth.users (id) on delete cascade,
+  donnees jsonb not null,
+  modifie_le timestamptz not null default now(),
+  check (pg_column_size(donnees) < 1000000)
+);
+alter table public.permis_progression enable row level security;
+drop policy if exists "permis : la sienne" on public.permis_progression;
+create policy "permis : la sienne" on public.permis_progression
+  for all using (utilisateur = auth.uid()) with check (utilisateur = auth.uid());
+
+-- 10. Ressources et supports d'ateliers ----------------------------------------
+-- session_id vide = ressource ouverte à tous les comptes ; sinon réservée aux
+-- participants de la session et aux membres. Les fichiers sont des liens (stockage à définir).
+create table if not exists public.ressources (
+  id uuid primary key default gen_random_uuid(),
+  titre text not null,
+  description text,
+  lien text not null,
+  pole smallint check (pole between 1 and 6),
+  session_id text references public.sessions (id) on delete set null,
+  publiee boolean not null default true,
+  cree_le timestamptz not null default now()
+);
+alter table public.ressources enable row level security;
+drop policy if exists "ressources : lire" on public.ressources;
+create policy "ressources : lire" on public.ressources
+  for select using (
+    public.est_admin()
+    or (publiee and auth.uid() is not null and (
+      session_id is null
+      or public.est_membre()
+      or exists (select 1 from public.inscriptions i
+                 where i.session_id = ressources.session_id and i.utilisateur = auth.uid() and i.statut = 'inscrite')
+    ))
+  );
+drop policy if exists "ressources : gérer (admin)" on public.ressources;
+create policy "ressources : gérer (admin)" on public.ressources
+  for all using (public.est_admin()) with check (public.est_admin());

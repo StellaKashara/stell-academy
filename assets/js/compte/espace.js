@@ -3,6 +3,7 @@ import { estConfigure } from "./config.js";
 import {
   PROFILS, FORMULES, libelleDate, prixPour, libellePrix, libellePlaces, peutAnnuler, estPassee,
   emailValide, erreurMotDePasse, erreursProfil, messageErreur, trierInscriptions,
+  outilsPour, resumePermis, choisirProgression,
 } from "./logique.js";
 import { serviceSupabase, serviceDemo } from "./service.js";
 
@@ -32,6 +33,17 @@ function h(balise, attributs = {}, ...enfants) {
   }
   return el;
 }
+
+const outilsVisibles = (() => {
+  try { return JSON.parse($("#outils-visibles")?.textContent || "{}"); } catch { return {}; }
+})();
+const CLE_PERMIS = "stell-permis-v1";
+const lirePermisLocal = () => {
+  try { return JSON.parse(localStorage.getItem(CLE_PERMIS) || "null"); } catch { return null; }
+};
+const ecrirePermisLocal = (d) => {
+  try { localStorage.setItem(CLE_PERMIS, JSON.stringify(d)); return true; } catch { return false; }
+};
 
 const sessionsPage = (() => {
   try { return JSON.parse($("#sessions-donnees")?.textContent || "[]"); } catch { return []; }
@@ -366,9 +378,90 @@ function libellePaiement(i) {
   return `À régler · ${libellePrix(Number(i.montant))}`;
 }
 
+function blocOutils() {
+  const slugs = outilsPour(profilCourant.profil, outilsVisibles);
+  return h("div", {},
+    h("ul", { class: "raccourcis" }, slugs.map((slug) =>
+      h("li", {}, h("a", { href: lienSite(`outils/${slug}/`) }, outilsVisibles[slug])))),
+    h("p", {}, h("a", { class: "lien-fleche", href: lienSite("outils/") }, "Voir tous les simulateurs et outils")));
+}
+
+function blocSimulations(liste, rafraichir) {
+  if (!liste.length) {
+    return h("p", { class: "texte-2" }, "Aucune simulation enregistrée pour le moment. Dans chaque outil, touchez « Enregistrer dans mon espace » pour retrouver vos calculs ici, sur tous vos appareils.");
+  }
+  return h("ul", { class: "espace__liste" }, liste.map((sim) => {
+    const supprimer = h("button", {
+      class: "bouton-lien", type: "button",
+      onclick: async (evenement) => {
+        evenement.currentTarget.disabled = true;
+        await service.supprimerSimulation(sim.id);
+        await rafraichir();
+      },
+    }, "Supprimer", h("span", { class: "visuellement-cache" }, ` ${sim.titre}`));
+    const resume = Array.isArray(sim.resume) && sim.resume.length
+      ? h("p", { class: "note" }, sim.resume.slice(0, 3).map(([t, v]) => `${t} : ${v}`).join(" · "))
+      : null;
+    return h("li", { class: "espace__ligne" },
+      h("div", {}, h("h3", {}, sim.titre), resume),
+      h("div", { class: "espace__ligne-droite" },
+        h("a", { class: "bouton bouton--trait", href: `${lienSite(`outils/${sim.outil}/`)}?reprendre=${encodeURIComponent(sim.id)}` }, "Reprendre"),
+        supprimer));
+  }));
+}
+
+async function blocPermis() {
+  const locale = lirePermisLocal();
+  let compte = null;
+  try { compte = (await service.permis())?.donnees || null; } catch { compte = null; }
+  const choix = choisirProgression(locale, compte);
+  let message = "";
+  if (choix.donnees && choix.source === "compte" && ecrirePermisLocal(choix.donnees)) {
+    message = "Votre progression enregistrée dans votre compte a été récupérée sur cet appareil.";
+  } else if (choix.donnees && choix.source === "appareil" && resumePermis(choix.donnees).questions + resumePermis(choix.donnees).examens > 0) {
+    try { await service.enregistrerPermis(choix.donnees); message = "Votre progression est sauvegardée dans votre compte : vous la retrouverez sur vos autres appareils."; } catch { message = ""; }
+  }
+  const r = resumePermis(choix.donnees);
+  if (!r.questions && !r.examens) {
+    return h("div", {},
+      h("p", { class: "texte-2" }, "Vous n’avez pas encore commencé la théorie du permis. Leçons, exercices et examens blancs sont gratuits ; connecté·e, votre progression vous suit sur tous vos appareils."),
+      h("a", { class: "bouton bouton--trait", href: lienSite("permis/") }, "Commencer la théorie du permis"));
+  }
+  return h("div", {},
+    h("dl", { class: "chiffres chiffres--espace" },
+      h("div", { class: "chiffre" }, h("dt", {}, "Questions répondues"), h("dd", {}, h("span", { class: "chiffre__valeur" }, String(r.questions)))),
+      h("div", { class: "chiffre" }, h("dt", {}, "Bonnes réponses"), h("dd", {}, h("span", { class: "chiffre__valeur" }, r.reussite == null ? "—" : `${r.reussite}${NB}%`))),
+      h("div", { class: "chiffre" }, h("dt", {}, "Chapitres travaillés"), h("dd", {}, h("span", { class: "chiffre__valeur" }, `${r.chapitres}/20`))),
+      h("div", { class: "chiffre" }, h("dt", {}, "Examens blancs"), h("dd", {}, h("span", { class: "chiffre__valeur" }, String(r.examens)),
+        r.dernierScore ? h("span", { class: "chiffre__detail" }, `dernier : ${r.dernierScore}`) : null))),
+    message ? h("p", { class: "note" }, message) : null,
+    h("div", { class: "espace__actions" },
+      h("a", { class: "bouton bouton--trait", href: lienSite("permis/progression/") }, "Voir ma progression détaillée"),
+      h("a", { class: "bouton-lien", href: lienSite("permis/entrainement/") }, "Continuer l’entraînement")));
+}
+
+function blocRessources(liste, inscriptions, parId) {
+  const ouvertes = liste.filter((r) => !r.session_id);
+  const ateliers = liste.filter((r) => r.session_id);
+  const enAttenteSupports = inscriptions.filter((i) => i.statut === "inscrite" && !ateliers.some((r) => r.session_id === i.session_id));
+  const ligne = (r) => h("li", { class: "espace__ligne" },
+    h("div", {}, h("h3", {}, r.titre), r.description ? h("p", { class: "note" }, r.description) : null,
+      r.session_id && parId[r.session_id] ? h("p", { class: "statut" }, `Support · ${parId[r.session_id].titre}`) : null),
+    h("div", { class: "espace__ligne-droite" }, h("a", { class: "bouton bouton--trait", href: r.lien }, "Ouvrir")));
+  return h("div", {},
+    h("p", { class: "texte-2" }, "Fiches, modèles et supports des ateliers. Les supports d’un atelier sont ajoutés ici après la séance, pour les participants et les membres."),
+    ouvertes.length || ateliers.length ? h("ul", { class: "espace__liste" }, [...ateliers, ...ouvertes].map(ligne)) : null,
+    enAttenteSupports.length ? h("ul", { class: "espace__liste espace__liste--attente" }, enAttenteSupports.map((i) => {
+      const s = parId[i.session_id];
+      return s ? h("li", { class: "espace__ligne" }, h("div", {}, h("h3", {}, s.titre),
+        h("p", { class: "note" }, `Le support sera disponible ici après l’atelier (${libelleDate(s)}).`))) : null;
+    })) : null);
+}
+
 async function afficherTableau() {
-  const [sessions, places, inscriptions, adhesion] = await Promise.all([
+  const [sessions, places, inscriptions, adhesion, simulations, ressources] = await Promise.all([
     service.sessions(), service.placesRestantes(), service.mesInscriptions(), service.monAdhesion(),
+    service.mesSimulations().catch(() => []), service.ressources().catch(() => []),
   ]);
   const parId = Object.fromEntries(sessions.map((s) => [s.id, s]));
   const membre = adhesion?.statut === "active";
@@ -377,7 +470,7 @@ async function afficherTableau() {
 
   $("[data-titre]").innerHTML = "";
   $("[data-titre]").append("Bonjour ", h("em", {}, `${profilCourant.prenom}.`));
-  $("[data-intro]").textContent = "Retrouvez ici vos inscriptions, les prochaines sessions et votre adhésion au réseau.";
+  $("[data-intro]").textContent = "Vos outils, vos simulations, votre progression au permis et vos inscriptions, au même endroit.";
 
   // Confirmation d’une inscription demandée depuis un tableau de sessions
   const zone = $("[data-confirmation]");
@@ -427,11 +520,17 @@ async function afficherTableau() {
       erreur));
   }
 
+  // Outils, simulations, Permis, ressources (gratuits, pour tout le monde)
+  $("[data-mes-outils]").replaceChildren(blocOutils());
+  $("[data-simulations]").replaceChildren(blocSimulations(simulations, rafraichir));
+  blocPermis().then((bloc) => $("[data-permis]").replaceChildren(bloc));
+  $("[data-ressources]").replaceChildren(blocRessources(ressources, inscriptions, parId));
+
   // Mes inscriptions
   const liste = $("[data-inscriptions]");
   liste.replaceChildren();
   if (!inscriptions.length) {
-    liste.append(h("p", { class: "texte-2" }, "Vous n’êtes inscrit·e à aucune session pour le moment."));
+    liste.append(h("p", { class: "texte-2" }, "Aucune inscription pour le moment. Les ateliers et rencontres à venir sont un peu plus bas."));
   } else {
     liste.append(h("ul", { class: "espace__liste" }, trierInscriptions(inscriptions, parId).map((i) => {
       const s = parId[i.session_id];
@@ -467,8 +566,10 @@ async function afficherTableau() {
   const inscrites = new Set(inscriptions.filter((i) => i.statut === "inscrite").map((i) => i.session_id));
   const aVenir = sessions.filter((s) => !inscrites.has(s.id) && !estPassee(s) && s.id !== enAttente);
   const zoneAVenir = $("[data-a-venir]");
+  const montrerTout = zoneAVenir.dataset.tout === "1";
+  const visibles = montrerTout ? aVenir : aVenir.slice(0, 4);
   zoneAVenir.replaceChildren(aVenir.length
-    ? h("div", { class: "sessions-grille" }, aVenir.map((s) => carteSession(s, {
+    ? h("div", { class: "sessions-grille" }, visibles.map((s) => carteSession(s, {
       places: places[s.id], prix: tarif(s),
       enfants: h("button", {
         class: "bouton bouton--trait", type: "button", disabled: places[s.id] <= 0,
@@ -479,6 +580,12 @@ async function afficherTableau() {
       }, places[s.id] <= 0 ? "Complet" : "M’inscrire"),
     })))
     : h("p", { class: "texte-2" }, "Vous êtes inscrit·e à toutes les sessions annoncées. Les prochaines dates arrivent bientôt."));
+  if (aVenir.length > visibles.length) {
+    zoneAVenir.append(h("button", {
+      class: "bouton-lien espace__plus", type: "button",
+      onclick: () => { zoneAVenir.dataset.tout = "1"; afficherTableau(); },
+    }, `Voir les ${aVenir.length - visibles.length} autres sessions`));
+  }
 
   // Adhésion et profil
   $("[data-adhesion]").replaceChildren(blocAdhesion(adhesion, rafraichir));

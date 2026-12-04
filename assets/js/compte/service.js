@@ -92,6 +92,26 @@ export async function serviceSupabase() {
     async demanderAdhesion(formule, rythme) {
       return verifier(await sb.rpc("demander_adhesion", { choix: formule, rythme_choisi: rythme }));
     },
+    async mesSimulations() {
+      return verifier(await sb.from("simulations").select("id, outil, titre, resume, cree_le").order("cree_le", { ascending: false }));
+    },
+    async simulation(id) {
+      return verifier(await sb.from("simulations").select("*").eq("id", id).maybeSingle());
+    },
+    async enregistrerSimulation(ligne) {
+      return verifier(await sb.from("simulations").insert(ligne).select("id").single());
+    },
+    async supprimerSimulation(id) { verifier(await sb.from("simulations").delete().eq("id", id)); },
+    async permis() {
+      return verifier(await sb.from("permis_progression").select("donnees, modifie_le").maybeSingle());
+    },
+    async enregistrerPermis(donnees) {
+      const u = await this.utilisateur();
+      verifier(await sb.from("permis_progression").upsert({ utilisateur: u.id, donnees, modifie_le: new Date().toISOString() }));
+    },
+    async ressources() {
+      return verifier(await sb.from("ressources").select("id, titre, description, lien, pole, session_id").order("cree_le", { ascending: false }));
+    },
     async supprimerCompte() {
       verifier(await sb.rpc("supprimer_mon_compte"));
       await sb.auth.signOut();
@@ -100,7 +120,7 @@ export async function serviceSupabase() {
 }
 
 /** Mode démonstration : mêmes écrans, données gardées seulement dans cet onglet. */
-export function serviceDemo(sessionsPage) {
+export function serviceDemo(sessionsPage = [], { racine = "../" } = {}) {
   const CLE = "stell-academy-demo-espace";
   const lire = () => {
     try { return JSON.parse(sessionStorage.getItem(CLE)) || {}; } catch { return etatMemoire; }
@@ -184,6 +204,24 @@ export function serviceDemo(sessionsPage) {
       const ligne = { formule, rythme, statut: "demandee", paiement: "a_payer", cree_le: new Date().toISOString() };
       maj((e) => { e.adhesion = ligne; });
       return ligne;
+    },
+    async mesSimulations() {
+      return (etat().simulations || []).map(({ donnees, ...reste }) => reste);
+    },
+    async simulation(id) { return (etat().simulations || []).find((x) => x.id === id) || null; },
+    async enregistrerSimulation(ligne) {
+      await pause();
+      if ((etat().simulations || []).length >= 50) throw erreur("limite_simulations");
+      const nouvelle = { id: `demo-sim-${Date.now()}`, cree_le: new Date().toISOString(), ...ligne };
+      maj((e) => { e.simulations = [nouvelle, ...(e.simulations || [])]; });
+      return { id: nouvelle.id };
+    },
+    async supprimerSimulation(id) { maj((e) => { e.simulations = (e.simulations || []).filter((x) => x.id !== id); }); },
+    async permis() { return etat().permis || null; },
+    async enregistrerPermis(donnees) { maj((e) => { e.permis = { donnees, modifie_le: new Date().toISOString() }; }); },
+    async ressources() {
+      // Démonstration : une vraie page du site, ouverte à tous les comptes.
+      return [{ id: "demo-res-1", titre: "Modèles prêts à remplir", description: "Budget, planning, check-lists : des modèles Word et Excel avec une notice.", lien: `${racine}outils/templates/`, pole: null, session_id: null }];
     },
     async supprimerCompte() { await pause(); ecrire({}); },
   };

@@ -104,6 +104,7 @@ const MESSAGES = {
   inscription_inconnue: "Inscription introuvable.",
   adhesion_existante: "Vous avez déjà une adhésion en cours ou en attente.",
   rythme_invalide: "La formule Entreprise se règle à l’année.",
+  limite_simulations: "Vous avez atteint 50 simulations enregistrées : supprimez-en une pour en ajouter une nouvelle.",
 };
 
 // Messages renvoyés par le service de connexion (en anglais), traduits simplement.
@@ -134,4 +135,41 @@ export function trierInscriptions(liste, sessions, aujourdhui = new Date()) {
   };
   return [...liste].sort((a, b) => rang(a) - rang(b)
     || String(sessions[a.session_id]?.date).localeCompare(String(sessions[b.session_id]?.date)));
+}
+
+/** Raccourcis d’outils proposés selon le profil (tous les outils restent accessibles à tous). */
+export const OUTILS_PAR_PROFIL = {
+  etudiant: ["budget", "formation", "learning", "exam", "diagnostic", "pitch"],
+  particulier: ["budget", "saving", "credit", "immo", "prompt", "niveau-ia"],
+  independant: ["start", "pricing", "break-even", "quote", "temps-gagne", "mon-reseau"],
+  entreprise: ["hiring", "project", "locaux", "maintenance", "maturite-numerique", "decision"],
+};
+
+export function outilsPour(profil, visibles) {
+  return (OUTILS_PAR_PROFIL[profil] || OUTILS_PAR_PROFIL.particulier).filter((slug) => slug in visibles);
+}
+
+/** Résumé de la progression Permis gardée sur l’appareil (format stell-permis-v1). */
+export function resumePermis(d) {
+  const reponses = Array.isArray(d?.reponses) ? d.reponses.filter((r) => !r.demo) : [];
+  const justes = reponses.filter((r) => r.correct).length;
+  const examens = Array.isArray(d?.examens) ? d.examens.filter((x) => !x.demo && x.complet !== false) : [];
+  const chapitres = new Set(reponses.map((r) => r.chapter).filter(Boolean));
+  const dernier = examens[examens.length - 1] || null;
+  return {
+    questions: reponses.length,
+    reussite: reponses.length ? Math.round((justes / reponses.length) * 100) : null,
+    chapitres: chapitres.size,
+    examens: examens.length,
+    examensReussis: examens.filter((x) => x.reussi).length,
+    dernierScore: dernier && Number.isFinite(dernier.score) ? `${dernier.score}/${dernier.sur}` : null,
+  };
+}
+
+/** Garde la progression la plus fournie (appareil ou compte). */
+export function choisirProgression(locale, compte) {
+  const n = (d) => (Array.isArray(d?.reponses) ? d.reponses.length : 0) + (Array.isArray(d?.examens) ? d.examens.length : 0);
+  if (!compte) return { source: "appareil", donnees: locale };
+  if (!locale || n(locale) === 0) return { source: "compte", donnees: compte };
+  return n(compte) > n(locale) ? { source: "compte", donnees: compte } : { source: "appareil", donnees: locale };
 }

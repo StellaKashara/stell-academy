@@ -119,16 +119,33 @@ menu: mon-espace
 
       <div data-etat="tableau" hidden>
         <div data-confirmation></div>
+        <section class="espace__section espace__section--premiere" aria-labelledby="titre-mes-outils">
+          <h2 id="titre-mes-outils">Mes <em>outils.</em></h2>
+          <p class="texte-2">Tous les simulateurs et outils sont gratuits et ouverts à tous. Voici ceux qui vous correspondent le plus.</p>
+          <div data-mes-outils></div>
+        </section>
+        <section class="espace__section" aria-labelledby="titre-simulations" id="simulations">
+          <h2 id="titre-simulations">Mes <em>simulations.</em></h2>
+          <div data-simulations></div>
+        </section>
+        <section class="espace__section" aria-labelledby="titre-permis" id="permis">
+          <h2 id="titre-permis">Ma progression <em>Permis.</em></h2>
+          <div data-permis></div>
+        </section>
         <section class="espace__section" aria-labelledby="titre-inscriptions">
           <h2 id="titre-inscriptions">Mes <em>inscriptions.</em></h2>
           <div data-inscriptions></div>
+        </section>
+        <section class="espace__section" aria-labelledby="titre-ressources" id="ressources">
+          <h2 id="titre-ressources">Mes <em>ressources.</em></h2>
+          <div data-ressources></div>
         </section>
         <section class="espace__section" aria-labelledby="titre-a-venir">
           <h2 id="titre-a-venir">Prochaines <em>sessions.</em></h2>
           <div data-a-venir></div>
         </section>
         <section class="espace__section" aria-labelledby="titre-adhesion" id="adhesion">
-          <h2 id="titre-adhesion">Mon <em>adhésion.</em></h2>
+          <h2 id="titre-adhesion">Aller plus loin&nbsp;: <em>l’adhésion.</em></h2>
           <div data-adhesion></div>
         </section>
         <section class="espace__section" aria-labelledby="titre-profil">
@@ -155,5 +172,6 @@ menu: mon-espace
   </div>
 </section>
 {{sessions-donnees}}
+{{outils-visibles}}
 <div hidden data-espace-config data-apercu="{{mode-apercu}}"></div>
 <script type="module" src="{{racine}}assets/js/compte/espace.js"></script>

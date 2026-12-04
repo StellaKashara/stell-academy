@@ -656,7 +656,16 @@ def construire_page(gabarit, page):
     profondeur = 0 if not chemin else chemin.count("/") + 1
     racine = "../" * profondeur or "./"
     html = gabarit.replace("{{menu-permis}}", menu_permis())
-    html = html.replace("{{contenu}}", page["contenu"].strip())
+    contenu = page["contenu"].strip()
+    trouve = re.search(r"\{\{outil-hero:([a-z0-9-]+)\}\}", contenu)
+    slug_outil = page.get("outil") or (trouve.group(1) if trouve else None)
+    if slug_outil:
+        # « Enregistrer dans mon espace » (actif seulement quand l'espace membre est branché, ou en aperçu)
+        nom_outil = e(outil_par_slug(slug_outil)[0]["nom"])
+        contenu += (f'\n<div hidden data-sauvegarde data-outil="{slug_outil}" data-nom="{nom_outil}" '
+                    'data-racine="{{racine}}" data-apercu="{{mode-apercu}}"></div>\n'
+                    '<script type="module" src="{{racine}}assets/js/compte/sauvegarde.js"></script>')
+    html = html.replace("{{contenu}}", contenu)
     if "{{permis-donnees}}" in html:
         html = html.replace("{{permis-donnees}}", permis_donnees(None))
     if "{{permis-chapitres}}" in html:

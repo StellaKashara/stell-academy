@@ -5,6 +5,7 @@ import { readFileSync } from "node:fs";
 import {
   libelleDate, prixPour, libellePrix, libellePlaces, peutAnnuler, estPassee,
   emailValide, erreurMotDePasse, erreursProfil, messageErreur, trierInscriptions,
+  outilsPour, OUTILS_PAR_PROFIL, resumePermis, choisirProgression,
 } from "../assets/js/compte/logique.js";
 
 const { sessions } = JSON.parse(readFileSync(new URL("../_source/sessions.json", import.meta.url), "utf-8"));
@@ -115,4 +116,37 @@ test("erreurs de connexion traduites", () => {
   assert.match(messageErreur({ message: "Password should be at least 8 characters." }), /8/);
   assert.match(messageErreur({ message: "email rate limit exceeded" }), /Patientez/);
   assert.match(messageErreur({ message: "For security purposes, you can only request this after 42 seconds." }), /Patientez/);
+});
+
+test("raccourcis d’outils : seulement des outils publiés, pour chaque profil", () => {
+  const registre = JSON.parse(readFileSync(new URL("../_source/outils.json", import.meta.url), "utf-8"));
+  const publies = Object.fromEntries(registre.outils.filter((o) => registre.statuts_publies.includes(o.statut)).map((o) => [o.slug, o.nom]));
+  for (const [profil, slugs] of Object.entries(OUTILS_PAR_PROFIL)) {
+    for (const slug of slugs) assert.ok(registre.outils.some((o) => o.slug === slug), `${profil} : outil inconnu ${slug}`);
+    assert.ok(outilsPour(profil, publies).length >= 4, `${profil} : trop peu d’outils publiés`);
+  }
+  assert.deepEqual(outilsPour("etudiant", { budget: "B" }), ["budget"]);
+  assert.deepEqual(outilsPour("inconnu", { budget: "B" }), ["budget"]);
+});
+
+test("résumé de la progression Permis (démo exclue)", () => {
+  const d = {
+    reponses: [
+      { chapter: "bases", correct: true }, { chapter: "bases", correct: false },
+      { chapter: "feux", correct: true }, { chapter: "feux", correct: true, demo: true },
+    ],
+    examens: [{ score: 38, sur: 50, reussi: false, complet: true }, { score: 44, sur: 50, reussi: true, complet: true }, { score: 10, sur: 50, complet: false }],
+  };
+  assert.deepEqual(resumePermis(d), { questions: 3, reussite: 67, chapitres: 2, examens: 2, examensReussis: 1, dernierScore: "44/50" });
+  assert.deepEqual(resumePermis(null), { questions: 0, reussite: null, chapitres: 0, examens: 0, examensReussis: 0, dernierScore: null });
+});
+
+test("progression Permis : on garde la plus fournie", () => {
+  const petite = { reponses: [{}], examens: [] };
+  const grande = { reponses: [{}, {}, {}], examens: [{}] };
+  assert.equal(choisirProgression(petite, null).source, "appareil");
+  assert.equal(choisirProgression(null, grande).source, "compte");
+  assert.equal(choisirProgression({ reponses: [] }, grande).source, "compte");
+  assert.equal(choisirProgression(petite, grande).source, "compte");
+  assert.equal(choisirProgression(grande, petite).source, "appareil");
 });

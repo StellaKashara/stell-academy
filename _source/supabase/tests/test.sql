@@ -43,3 +43,21 @@ select public.supprimer_mon_compte();
 reset role;
 select count(*) as reste_inscriptions_a from public.inscriptions where utilisateur='00000000-0000-0000-0000-00000000000a';
 select count(*) as reste_profil_a from public.profils where id='00000000-0000-0000-0000-00000000000a';
+-- Simulations, progression Permis, ressources
+insert into auth.users (id,email) values ('00000000-0000-0000-0000-00000000000d','d@x');
+insert into public.ressources (titre, lien) values ('Fiche ouverte', 'https://exemple.be/a');
+insert into public.ressources (titre, lien, session_id) values ('Support atelier IA', 'https://exemple.be/b', '2027-02-13-p6-demandes');
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
+insert into public.simulations (outil, titre, donnees) values ('budget', 'Mon budget', '{"champs":[]}');
+select count(*) as simulations_de_b from public.simulations;  -- 1
+insert into public.simulations (utilisateur, outil, titre, donnees) values ('00000000-0000-0000-0000-00000000000d', 'budget', 'Pirate', '{}'); -- interdit
+insert into public.permis_progression (donnees) values ('{"version":1}');
+select titre as ressources_vues_par_b from public.ressources order by titre;  -- seulement la fiche ouverte
+reset role;
+set role anon; set request.jwt.claim.sub = '';
+select count(*) as ressources_vues_anon from public.ressources;  -- 0
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000d';
+select count(*) as simulations_vues_par_d from public.simulations;  -- 0
+select count(*) as permis_vu_par_d from public.permis_progression;  -- 0
+reset role;
