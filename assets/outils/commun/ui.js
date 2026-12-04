@@ -167,22 +167,90 @@ export function blocCalcul(r, FORMULES, limites, version) {
  * Bouton « Télécharger le PDF » : crée un vrai fichier PDF sur l'appareil (aucun envoi).
  * Un éventuel bouton #imprimer garde l'impression classique, avec les détails ouverts.
  */
+/** Vrai quand la page est affichée dans un cadre (aperçu Claude) : téléchargement direct et impression y sont bloqués. */
+const dansApercu = () => { try { return window.self !== window.top; } catch { return true; } };
+// Aperçu Claude : téléchargements autorisés par la plateforme (capacité « downloads »), chargés en avance.
+let telechargements = null;
+try { if (dansApercu() && window.claude && typeof window.claude.use === "function") window.claude.use("downloads").then((d) => { telechargements = d; }).catch(() => {}); } catch { /* hors aperçu */ }
+/** Affiche, sous les boutons, un message (remplace le précédent). */
+function avisApercu(bouton, texte) {
+  const zone = bouton.closest(".actions") || bouton.parentElement;
+  if (!zone) return;
+  let p = zone.nextElementSibling;
+  if (!p || !p.classList.contains("avis-apercu")) {
+    p = document.createElement("p");
+    p.className = "message avis-apercu sans-impression";
+    p.setAttribute("role", "status");
+    zone.insertAdjacentElement("afterend", p);
+  }
+  p.textContent = texte;
+}
+const AVIS_BLOQUE = "Le téléchargement du PDF et l’impression ne sont pas disponibles dans cet aperçu. Ils fonctionneront normalement une fois le site en ligne à son adresse.";
+
+/**
+ * Enregistre un fichier généré (agenda .ics, tableur .csv…). Dans l'aperçu Claude, passe par la plateforme ;
+ * ailleurs, téléchargement classique. message(texte) affiche le résultat près du bouton.
+ */
+export function enregistrerFichier(nom, contenu, type, message = () => {}) {
+  if (dansApercu()) {
+    // Formats acceptés par la plateforme dans l'aperçu (l'agenda .ics n'en fait pas partie).
+    const ext = (nom.split(".").pop() || "").toLowerCase();
+    if (!["pdf", "csv", "txt", "json", "md", "xlsx", "docx", "html", "zip", "png", "jpg", "svg"].includes(ext)) {
+      message(ext === "ics" ? "L’export vers l’agenda n’est pas disponible dans l’aperçu Claude : utilisez l’export Excel (CSV) ou le PDF. Il fonctionnera normalement une fois le site en ligne à son adresse." : "Ce format n’est pas disponible dans l’aperçu Claude.");
+      return;
+    }
+    if (!telechargements) { message(AVIS_BLOQUE.replace("du PDF et l’impression ne sont pas disponibles", "de fichiers n’est pas disponible").replace("Ils fonctionneront", "Il fonctionnera")); return; }
+    telechargements.save({ filename: nom, data: new Blob([contenu], { type }) })
+      .then(() => message("Fichier enregistré."))
+      .catch((e) => { if (e && e.code === "declined") return; message(e && e.code === "host_unavailable" ? "Cette application ne permet pas d’enregistrer de fichier : ouvrez le site dans un navigateur." : "L’enregistrement n’a pas pu se faire ici."); });
+    return;
+  }
+  const url = URL.createObjectURL(new Blob([contenu], { type }));
+  const a = Object.assign(document.createElement("a"), { href: url, download: nom });
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+  message("Fichier téléchargé.");
+}
+
 export function brancherPDF(bouton, nomOutil, version, { zones = ["res"], imprimer: idImprimer = "imprimer", entete = null } = {}) {
   const dateFR = () => new Date().toLocaleDateString("fr-BE");
   // Tout se fait sans attente dans le clic : Safari (iPad, iPhone) n'autorise un téléchargement
   // ou un nouvel onglet que pendant le geste de l'utilisateur.
-  bouton.addEventListener("click", () => {
+  const produire = () => {
     const elements = zones.map((id) => document.getElementById(id)).filter((el) => el && !el.hidden);
     const avert = document.querySelector(".outil__resultats > .avertissement, #resultats > .avertissement");
     const octets = creerPDF({
       titre: nomOutil,
-      entete: entete ? [`Stell’ A-cademy · ${dateFR()}`, ...entete] : [`Stell’ A-cademy · simulation du ${dateFR()} · moteur ${version}`, "Document pédagogique, non certifié : résultats indicatifs fondés sur les hypothèses saisies."],
+      date: dateFR(),
+      // La mention « outil pédagogique et informatif » figure uniquement en pied de page.
+      entete: entete ? [...entete] : [],
       blocs: elements.flatMap((el) => extraireBlocs(el)),
       pied: avert ? avert.textContent.replace(/\s+/g, " ").trim() : "Outil pédagogique et informatif.",
     });
     const slug = nomOutil.replace(/^Stell’\s*/, "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
     const nomFichier = `stell-${slug}-${new Date().toISOString().slice(0, 10)}.pdf`;
-    const fichier = new Blob([octets], { type: "application/pdf" });
+    return { nomFichier, fichier: new Blob([octets], { type: "application/pdf" }) };
+  };
+  /** Dans l'aperçu Claude : passe par la plateforme (confirmation, puis enregistrement ou menu Partager). */
+  const enregistrerApercu = (source, apres = "") => {
+    const { nomFichier, fichier } = produire();
+    const annonce = document.getElementById("annonce");
+    telechargements.save({ filename: nomFichier, data: fichier })
+      .then(() => { avisApercu(source, "PDF enregistré." + apres); if (annonce) annonce.textContent = "PDF enregistré."; })
+      .catch((e) => {
+        const code = e && e.code;
+        if (code === "declined") return;
+        if (code === "rate_limited") return avisApercu(source, "Une demande d’enregistrement est déjà ouverte : répondez-y, puis réessayez.");
+        if (code === "host_unavailable") return avisApercu(source, "Cette application ne permet pas d’enregistrer de fichier : ouvrez le site dans un navigateur ou sur un ordinateur.");
+        avisApercu(source, AVIS_BLOQUE);
+      });
+  };
+  bouton.addEventListener("click", () => {
+    if (dansApercu()) {
+      if (telechargements) return enregistrerApercu(bouton);
+      avisApercu(bouton, AVIS_BLOQUE);
+    }
+    const { nomFichier, fichier } = produire();
     const url = URL.createObjectURL(fichier);
     const annonce = document.getElementById("annonce");
     const telechargerLien = () => {
@@ -205,8 +273,13 @@ export function brancherPDF(bouton, nomOutil, version, { zones = ["res"], imprim
   });
   const imprimer = document.getElementById(idImprimer);
   if (imprimer) imprimer.addEventListener("click", () => {
+    if (dansApercu()) {
+      // L'impression directe est bloquée dans l'aperçu : on propose le PDF, à imprimer ensuite.
+      if (telechargements) return enregistrerApercu(imprimer, " L’impression directe n’est pas disponible dans cet aperçu : ouvrez ce PDF pour l’imprimer.");
+      avisApercu(imprimer, AVIS_BLOQUE);
+    }
     const d = document.querySelector("[data-impression-date]");
-    if (d) d.textContent = `${nomOutil} · simulation du ${dateFR()} · moteur ${version} · document pédagogique, non certifié`;
+    if (d) d.textContent = dateFR();
     window.print();
   });
   window.addEventListener("beforeprint", () => {
@@ -230,5 +303,7 @@ export function remplirChamps(form, valeurs) {
 
 /** Efface toutes les saisies texte après confirmation. */
 export function confirmerEffacement() {
+  // Dans l'aperçu Claude, les fenêtres de confirmation sont bloquées : on efface directement.
+  if (dansApercu()) return true;
   return window.confirm("Effacer toutes vos saisies ?");
 }

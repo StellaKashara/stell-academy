@@ -1,0 +1,48 @@
+chemin: outils/mon-reseau/
+titre: Stell’ Mon réseau — faire le point sur son réseau — Stell’ A-cademy
+description: Auto-évaluation gratuite de votre réseau professionnel : clients, pairs, mentors, prescripteurs, visibilité et entretien des contacts, avec radar et actions concrètes.
+menu: outils
+outil: mon-reseau
+---
+{{outil-hero:mon-reseau}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos réponses</h2>
+        <div id="questions" data-questionnaire="mon-reseau"></div>
+        <p class="note">Vos réponses restent sur votre appareil.</p>
+        <div class="actions outil__actions"><button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button><button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button></div>
+      </form>
+      {{outil-resultats:mon-reseau}}
+    </div>
+  </div>
+</section>
+
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Votre réseau, <em>thème par thème.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Comment ça marche</h3><p>Pour chaque affirmation, indiquez si elle vous correspond, de 1 (pas du tout) à 5 (tout à fait). L’indicateur d’un thème est la moyenne de vos réponses divisée par 5.</p></article><article class="guide__bloc"><h3>Un réseau équilibré</h3><p>Un bon réseau mélange clients, pairs, mentors et prescripteurs. Le radar montre où il est solide et où il manque des liens.</p></article><article class="guide__bloc"><h3>Et ensuite ?</h3><p>Pour chaque thème à renforcer, l’outil propose une ressource. Nos mises en relation ciblées vous aident à combler les manques.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Envie d’élargir<br><em>votre réseau&nbsp;?</em></h2>
+      <p>Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="{{racine}}consultation-decouverte/?pole=2">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="{{racine}}outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/mon-reseau.js"></script>

@@ -1,0 +1,53 @@
+chemin: outils/contacts/
+titre: Stell’ Contacts — suivre ses contacts et ses relances — Stell’ A-cademy
+description: Outil gratuit de suivi de contacts professionnels : dernier échange, rythme de relance et prochaine action, avec la liste des personnes à relancer et un export vers votre agenda.
+menu: outils
+outil: contacts
+---
+{{outil-hero:contacts}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos contacts</h2>
+        <fieldset class="groupe">
+          <legend>Vos contacts</legend>
+          <p class="champ__aide">Notez le dernier échange et le rythme de relance souhaité. Des initiales suffisent : rien n’est envoyé.</p>
+          <div class="produits" id="contacts"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter un contact</button>
+        </fieldset>
+        <p class="note">Vos réponses restent sur votre appareil.</p>
+        <div class="actions outil__actions"><button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button><button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button></div>
+      </form>
+      {{outil-resultats:contacts}}
+    </div>
+  </div>
+</section>
+
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Entretenir son réseau, <em>sans y penser.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Comment ça marche</h3><p>Pour chaque contact, indiquez la date du dernier échange et à quel rythme vous voulez le relancer. L’outil calcule la prochaine relance et classe vos contacts par urgence.</p></article><article class="guide__bloc"><h3>Le bon rythme</h3><p>Clients et prospects chauds : toutes les 2 à 4 semaines. Partenaires et mentors : tous les 3 mois. Anciens collègues et prescripteurs : 2 fois par an.</p></article><article class="guide__bloc"><h3>Gardez votre suivi</h3><p>Rien n’est enregistré en ligne : exportez vos relances vers votre agenda, ou le tableau vers Excel, pour les retrouver.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Envie d’élargir<br><em>votre réseau&nbsp;?</em></h2>
+      <p>Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="{{racine}}consultation-decouverte/?pole=2">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="{{racine}}outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/contacts.js"></script>

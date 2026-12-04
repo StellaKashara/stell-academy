@@ -67,6 +67,15 @@ PHOTOS = {
     "10": ("10-portrait-fondatrice", "Portrait de la fondatrice", "Portrait de la fondatrice de Stell’ A-cademy, assise, sur fond crème.", "#6B4A36"),
     "11": ("11-texture-lin", "Texture lin", "Gros plan d’une texture de lin beige.", "#F3ECE1"),
     "12": ("12-details-bureau", "Détails de bureau", "Tasse en céramique, fleurs séchées et livres empilés sur un bureau.", "#CFB59E"),
+    # Photos des pôles (décembre 2026). Champs facultatifs : format, largeur, hauteur.
+    "13": ("pole-1-formation-coaching", "Pôle 1 · Formation", "Une formatrice accompagne deux étudiants qui prennent des notes autour d’une table de travail.", "#E8DCCB", "webp", 1619, 971),
+    "15": ("pole-3-comptabilite", "Pôle 3 · Comptabilité", "Calculatrice, tableaux chiffrés, graphiques et carnet posés sur un bureau, à côté d’un ordinateur portable.", "#DCC6B2", "webp", 1619, 971),
+    "16": ("pole-4-project-facility", "Pôle 4 · Facility", "Une gestionnaire en tailleur, tablette en main, parcourt des bureaux aménagés.", "#C9AE97", "webp", 1619, 971),
+    "17": ("pole-5-image-creativite", "Pôle 5 · Créativité", "Nuancier rose et brun, tablette affichant une palette de couleurs, planches d’inspiration et appareil photo sur un bureau.", "#F1E7DA", "webp", 1619, 971),
+    "19": ("pole-2-reseautage-conference", "Pôle 2 · Réseautage", "Des professionnels échangent autour d’une table haute lors d’une conférence de networking.", "#A88B74", "webp", 1672, 941),
+    "20": ("pole-6-digitalisation-ia", "Pôle 6 · Digitalisation & IA", "Un intervenant présente des outils d’intelligence artificielle et de réseaux sociaux sur un grand écran, devant une équipe en réunion.", "#E5D3C1", "webp", 1672, 941),
+    # Illustration provisoire du portrait (à remplacer par la vraie photo de la fondatrice).
+    "21": ("portrait-illustration", "Illustration provisoire", "Illustration provisoire : deux sœurs noires aux cheveux bouclés en chignon, en blazer, côte à côte devant une arche.", "#6B4A36", "svg", 800, 1000),
 }
 
 # Les 6 pôles : numéro -> (adresse, nom)
@@ -76,7 +85,7 @@ POLES = {
     3: ("poles/comptabilite-fiscalite-entrepreneuriat/", "Comptabilité, Fiscalité &amp; Entrepreneuriat"),
     4: ("poles/project-facility-management/", "Project &amp; Facility Management"),
     5: ("poles/image-creativite/", "Image &amp; Créativité"),
-    6: ("poles/innovation-intelligence-artificielle/", "Innovation &amp; Intelligence Artificielle"),
+    6: ("poles/innovation-intelligence-artificielle/", "Digitalisation &amp; Intelligence Artificielle"),
 }
 
 # Adresse d'envoi du formulaire.
@@ -94,13 +103,14 @@ FORMULAIRES = {
 
 def photo(m):
     numero, reste = m.group(1), m.group(2).split()
-    fichier, titre, alt, ton = PHOTOS[numero]
+    fichier, titre, alt, ton, *taille = PHOTOS[numero]
+    ext, largeur, hauteur = (taille + ["webp", 1672, 941][len(taille):])[:3]
     classes = " ".join(c for c in reste if c != "hero")
     chargement = "eager" if "hero" in reste else "lazy"
-    chemin = RACINE_DEPOT / "images" / f"{fichier}.webp"
+    chemin = RACINE_DEPOT / "images" / f"{fichier}.{ext}"
     if chemin.exists():
-        dedans = (f'<img src="{{{{racine}}}}images/{fichier}.webp" alt="{alt}" '
-                  f'width="1672" height="941" loading="{chargement}" decoding="async">')
+        dedans = (f'<img src="{{{{racine}}}}images/{fichier}.{ext}" alt="{alt}" '
+                  f'width="{largeur}" height="{hauteur}" loading="{chargement}" decoding="async">')
         return f'<div class="photo {classes}">{dedans}</div>'
     return (f'<div class="photo photo--attente {classes}" style="--ton:{ton}" role="img" aria-label="{alt}" '
             f'data-fichier="images/{fichier}.webp"><span class="photo__etiquette" aria-hidden="true">'
@@ -128,7 +138,7 @@ def formulaire(m):
         f'{" checked" if valeur == "autre" else ""}><span>{nom}</span></label>'
         for valeur, nom in choix
     )
-    return f'''<div class="formulaire-carte" data-formulaire>
+    return f'''<div class="formulaire-carte" id="rendez-vous" data-formulaire>
   <form class="formulaire" action="{FORMULAIRE_ACTION}" method="post">
     <input type="hidden" name="_subject" value="{sujet}">
     <fieldset class="formulaire__poles">
@@ -345,6 +355,40 @@ def outils_lies(m):
 </section>'''
 
 
+def outils_choisis(m):
+    """{{outils-choisis:slug1,slug2 beige|phrase d’intro facultative}} : sélection d'outils (dans cet ordre) pour une page de pôle."""
+    slugs, beige = m.group(1).split(","), bool(m.group(2))
+    intro = (m.group(3) or "").strip() or "Des outils gratuits et pédagogiques pour avancer par vous-même, à votre rythme."
+    donnees, visibles = registre_outils()
+    par_slug = {o["slug"]: o for o in visibles}
+    cartes = "\n      ".join(carte_outil(par_slug[s], donnees["categories"]) for s in slugs if s in par_slug)
+    if not cartes:
+        return ""
+    return f'''<section class="bloc{" beige" if beige else ""}" aria-labelledby="titre-outils-lies">
+  <div class="conteneur">
+    <div class="tete">
+      <h2 id="titre-outils-lies">Outils <em>liés.</em></h2>
+      <p>{intro}</p>
+    </div>
+    <ul class="cartes-outils">
+      {cartes}
+    </ul>
+  </div>
+</section>'''
+
+
+def carte_expert(o):
+    """Proposition de rendez-vous avec un expert, au-dessus des résultats d'un outil."""
+    from urllib.parse import urlencode
+    requete = e(urlencode({"pole": o["poles"][0], "outil": o["nom"]}))
+    return f'''<aside class="expert-carte sans-impression" aria-labelledby="titre-expert">
+          <p class="surtitre">Rendez-vous avec un expert</p>
+          <h3 id="titre-expert">Besoin d’aide pour lire vos résultats&nbsp;? Prenez rendez-vous avec un expert.</h3>
+          <p>Un expert de Stell’\u00a0A-cademy relit avec vous votre simulation, vous explique vos résultats et répond à vos questions.</p>
+          <a class="bouton bouton--plein" href="{{{{racine}}}}contact/?{requete}#rendez-vous">Prendre rendez-vous avec un expert</a>
+        </aside>'''
+
+
 AVERTISSEMENT_OUTIL = '''<p class="avertissement" role="note"><strong>Outil pédagogique et informatif.</strong> Résultats indicatifs fondés sur les hypothèses saisies ; ils ne constituent ni certification, ni avis professionnel personnalisé. Stell’\u00a0A-cademy n’exécute pas de missions réservées. Consultez un professionnel habilité pour votre situation.</p>'''
 
 
@@ -376,7 +420,7 @@ def outil_hero(m):
         <h1 id="titre-outil" class="titre-outil">{nom}</h1>
       </div>
       <div class="empile">
-        <p class="chapeau">{e(o["description"])}</p>
+        <p class="chapeau">{e(o.get("chapeau", o["description"]))}</p>
         <p class="note">Gratuit · sans compte · calcul sur votre appareil, rien n’est envoyé ni enregistré.</p>
       </div>
     </div>
@@ -393,9 +437,10 @@ def outil_resultats(m):
           <p class="impression-entete__nom">Stell’\u00a0A-cademy · {nom}</p>
           <p data-impression-date></p>
         </div>
-        <h2 id="titre-resultats" class="outil__titre">Résultats</h2>
+        {carte_expert(o)}
+        <h2 id="titre-resultats" class="outil__titre">{e(o.get("titre_resultats", "Résultats"))}</h2>
         <p class="visuellement-cache" role="status" aria-live="polite" id="annonce"></p>
-        <div id="res"><p class="note">Les résultats s’affichent ici dès que vos hypothèses sont complètes.</p></div>
+        <div id="res"><p class="note">Les résultats s’affichent ici dès que vos {e(o.get("saisie", "hypothèses"))} sont complètes.</p></div>
         {AVERTISSEMENT_OUTIL}
         <div class="actions outil__actions sans-impression">
           <button type="button" class="bouton bouton--plein" id="pdf">Télécharger le PDF</button>
@@ -553,6 +598,8 @@ def construire_page(gabarit, page):
     html = re.sub(r"\{\{partenaires\}\}", partenaires, html)
     html = re.sub(r"\{\{catalogue-outils\}\}", catalogue_outils, html)
     html = re.sub(r"\{\{outils-lies:(\d)\}\}", outils_lies, html)
+    html = re.sub(r"\{\{outils-choisis:([a-z,-]+)( beige)?(?:\|([^}]*))?\}\}", outils_choisis, html)
+    html = re.sub(r"\{\{carte-expert:([a-z-]+)\}\}", lambda m: carte_expert(outil_par_slug(m.group(1))[0]), html)
     html = re.sub(r"\{\{outil-hero:([a-z-]+)\}\}", outil_hero, html)
     html = re.sub(r"\{\{illustration:([a-z-]+)\}\}", lambda m: illustration(m.group(1)), html)
     html = re.sub(r"\{\{outil-resultats:([a-z-]+)\}\}", outil_resultats, html)
@@ -594,6 +641,72 @@ def vers_apercu(html, est_accueil):
     return html
 
 
+# ---------- Index de la recherche du site (assets/recherche.json) ----------
+RUBRIQUES = [("poles/", "Nos 6 pôles"), ("outils/", "Simulateurs & outils"), ("permis/", "Permis de conduire"),
+             ("actualites/", "Actualités"), ("services-phares/", "Services phares"), ("a-propos/", "À propos"),
+             ("contact/", "Contact"), ("consultation-decouverte/", "Consultation découverte"),
+             ("demander-un-devis/", "Devis"), ("nos-partenaires/", "Partenaires")]
+
+
+def construire_index_recherche(sortie, pages, apercu):
+    """Une entrée par page : titre, rubrique, description, intertitres et début du texte (lu par assets/js/site.js)."""
+    from html.parser import HTMLParser
+
+    class Lecteur(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.ignore, self.dans_main, self.texte, self.titres, self.courant = 0, False, [], [], None
+
+        def handle_starttag(self, tag, attrs):
+            if tag == "main":
+                self.dans_main = True
+            if tag in ("script", "style", "noscript", "svg", "nav"):
+                self.ignore += 1
+            if tag in ("h2", "h3", "h4"):
+                self.courant = []
+
+        def handle_endtag(self, tag):
+            if tag == "main":
+                self.dans_main = False
+            if tag in ("script", "style", "noscript", "svg", "nav"):
+                self.ignore = max(0, self.ignore - 1)
+            if tag in ("h2", "h3", "h4") and self.courant is not None:
+                self.titres.append(" ".join(self.courant).strip())
+                self.courant = None
+
+        def handle_data(self, data):
+            if self.ignore or not self.dans_main:
+                return
+            d = " ".join(data.split())
+            if d:
+                if self.courant is not None:
+                    self.courant.append(d)
+                self.texte.append(d)
+
+    entrees = []
+    for chemin in sorted(pages):
+        html = (sortie / chemin / "index.html").read_text(encoding="utf-8") if chemin else (sortie / "index.html").read_text(encoding="utf-8")
+        lecteur = Lecteur()
+        lecteur.feed(html)
+        titre_onglet = html_mod.unescape(re.search(r"<title>([^<]*)", html).group(1)).replace("\u00a0", " ").strip()
+        titre_onglet = re.sub(r"\s+—\s+Stell’ A-cademy$", "", titre_onglet)
+        morceaux = ["Accueil"] if not chemin else titre_onglet.split(" — ")
+        sous = " — ".join(morceaux[1:])
+        desc = re.search(r'<meta name="description" content="([^"]*)"', html)
+        prefixe = chemin + "/" if chemin else ""
+        rubrique = next((r for debut, r in RUBRIQUES if prefixe.startswith(debut)), "Accueil" if not chemin else "Informations")
+        long_texte = 8000 if prefixe.startswith(("actualites/", "outils/panorama-ia/", "poles/")) else 2500
+        entrees.append({
+            "u": prefixe + ("index.html" if apercu else ""),
+            "t": morceaux[0], "s": "" if sous.startswith("Stell’ A-cademy") else sous, "r": rubrique,
+            "d": html_mod.unescape(desc.group(1)) if desc else "",
+            "h": [t for t in lecteur.titres if t][:40],
+            "x": " ".join(lecteur.texte)[:long_texte],
+        })
+    (sortie / "assets" / "recherche.json").write_text(json.dumps(entrees, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print("écrit assets/recherche.json :", len(entrees), "pages")
+
+
 def main():
     apercu = None
     if len(sys.argv) == 3 and sys.argv[1] == "--apercu":
@@ -607,6 +720,7 @@ def main():
             shutil.copytree(RACINE_DEPOT / "images", apercu / "images")
     global MODE_APERCU
     MODE_APERCU = apercu is not None
+    construites = []
     for fichier in sorted((SOURCE / "pages").glob("*.html")):
         page = lire_page(fichier)
         if page.get("outil") and not outil_visible(page["outil"]):
@@ -619,6 +733,7 @@ def main():
         cible = sortie / chemin / "index.html" if chemin else sortie / "index.html"
         cible.parent.mkdir(parents=True, exist_ok=True)
         cible.write_text(html, encoding="utf-8")
+        construites.append(chemin)
         print("écrit", cible.relative_to(sortie))
     # Pages générées de la rubrique Permis (leçons, panneaux) à partir des questions publiées
     if permis_visible():
@@ -634,7 +749,9 @@ def main():
             cible = sortie / chemin / "index.html"
             cible.parent.mkdir(parents=True, exist_ok=True)
             cible.write_text(html, encoding="utf-8")
+            construites.append(chemin)
             print("écrit", cible.relative_to(sortie))
+    construire_index_recherche(sortie, construites, apercu is not None)
 
 
 if __name__ == "__main__":

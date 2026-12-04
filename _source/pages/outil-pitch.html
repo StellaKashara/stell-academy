@@ -1,0 +1,61 @@
+chemin: outils/pitch/
+titre: Stell’ Pitch — se présenter en 30 secondes — Stell’ A-cademy
+description: Outil gratuit pour construire votre présentation en 30 secondes (elevator pitch) pour une rencontre réseau, un entretien, LinkedIn ou un rendez-vous client, en version courte et longue.
+menu: outils
+outil: pitch
+---
+{{outil-hero:pitch}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre pitch</h2>
+        <fieldset class="groupe">
+          <legend>Pour quelle occasion&nbsp;?</legend>
+          <label class="champ">Contexte<select name="contexte"><option value="rencontre">Rencontre réseau</option><option value="entretien">Entretien (stage, emploi)</option><option value="linkedin">Profil LinkedIn</option><option value="client">Rendez-vous client</option></select></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Votre présentation</legend>
+          <label class="champ">Prénom <span class="champ__aide">(facultatif)</span><input type="text" name="prenom" autocomplete="off"></label>
+          <label class="champ">Qui vous êtes <span class="champ__aide">(métier ou études, ex. graphiste indépendante)</span><input type="text" name="qui" autocomplete="off"></label>
+          <label class="champ">Ce que vous faites concrètement <span class="champ__aide">(ex. je crée des identités visuelles)</span><textarea name="apport" rows="2"></textarea></label>
+          <label class="champ">Pour qui <span class="champ__aide">(votre clientèle ou le type d’entreprise visé)</span><input type="text" name="cible" autocomplete="off"></label>
+          <label class="champ">Une preuve ou un exemple <span class="champ__aide">(un résultat, un chiffre, une réalisation)</span><textarea name="preuve" rows="2"></textarea></label>
+          <label class="champ">Ce qui vous distingue <span class="champ__aide">(une qualité, une méthode)</span><input type="text" name="difference" autocomplete="off"></label>
+          <label class="champ">Ce que vous cherchez <span class="champ__aide">(ex. je cherche un stage de 15 semaines)</span><textarea name="demande" rows="2"></textarea></label>
+        </fieldset>
+        <p class="note">Vos réponses restent sur votre appareil.</p>
+        <div class="actions outil__actions"><button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button><button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button></div>
+      </form>
+      {{outil-resultats:pitch}}
+    </div>
+  </div>
+</section>
+
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Un bon pitch, <em>en six éléments.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>La structure gagnante</h3><p>Qui vous êtes, ce que vous faites, pour qui, une preuve, ce qui vous distingue et ce que vous cherchez. L’outil assemble ces éléments en un texte fluide.</p></article><article class="guide__bloc"><h3>30 secondes, pas plus</h3><p>À l’oral, on parle environ 140 mots par minute : une version courte de 60 à 80 mots tient en 30 secondes. Gardez la version longue pour quand on vous pose des questions.</p></article><article class="guide__bloc"><h3>Terminez par une demande</h3><p>C’est la partie la plus oubliée, et la plus utile : les gens aident volontiers quand ils savent ce que vous cherchez.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Envie d’élargir<br><em>votre réseau&nbsp;?</em></h2>
+      <p>Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="{{racine}}consultation-decouverte/?pole=2">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="{{racine}}outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/pitch.js"></script>

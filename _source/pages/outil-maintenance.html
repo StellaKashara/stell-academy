@@ -1,0 +1,53 @@
+chemin: outils/maintenance/
+titre: Stell’ Maintenance — planifier l’entretien de ses équipements — Stell’ A-cademy
+description: Outil gratuit pour planifier l’entretien de vos équipements et contrôles (chaudière, extincteurs, climatisation…) : calendrier sur 12 mois, budget prévu et export vers l’agenda.
+menu: outils
+outil: maintenance
+---
+{{outil-hero:maintenance}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos équipements</h2>
+        <fieldset class="groupe">
+          <legend>Vos équipements et contrôles</legend>
+          <p class="champ__aide">Indiquez la date du dernier entretien et sa fréquence. Le coût et le prestataire sont facultatifs.</p>
+          <div class="produits" id="equipements"></div>
+          <div class="actions"><button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter un équipement</button><button type="button" class="bouton bouton--trait bouton--petit" id="courants">Ajouter les équipements courants</button></div>
+        </fieldset>
+        <p class="note">Vos réponses restent sur votre appareil.</p>
+        <div class="actions outil__actions"><button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button><button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button></div>
+      </form>
+      {{outil-resultats:maintenance}}
+    </div>
+  </div>
+</section>
+
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Prévenir plutôt <em>que réparer.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Comment ça marche</h3><p>Pour chaque équipement, indiquez le dernier entretien et la fréquence. L’outil calcule les prochaines dates sur 12 mois, signale les retards et additionne le budget.</p></article><article class="guide__bloc"><h3>Des fréquences indicatives</h3><p>Les obligations (incendie, électricité, chauffage, ascenseurs) dépendent de votre région, de votre bâtiment et de votre activité. Vérifiez-les auprès d’un organisme agréé ou de votre assureur.</p></article><article class="guide__bloc"><h3>Dans votre agenda</h3><p>Exportez le calendrier avec un rappel 7, 14 ou 30 jours avant chaque intervention, le temps de prendre rendez-vous avec le prestataire.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Un projet<br><em>à organiser&nbsp;?</em></h2>
+      <p>Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="{{racine}}consultation-decouverte/?pole=4">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="{{racine}}outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/maintenance.js"></script>

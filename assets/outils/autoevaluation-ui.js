@@ -36,6 +36,10 @@ export function demarrer(cle) {
       chiffre("Thèmes évalués", `${o.themes.length - o.nonEvalues.length} / ${o.themes.length}`, o.nonEvalues.length ? `non évalués : ${o.nonEvalues.map(esc).join(", ")}` : ""),
       ...(stade ? [chiffre("Votre étape", esc(stade), "")] : []),
     ]));
+    if (Q.niveaux) {
+      const niv = Q.niveaux.find((n) => o.global < n.max) || Q.niveaux[Q.niveaux.length - 1];
+      h.push(`<p class="message message--ok"><strong>Votre niveau : ${esc(niv.nom)}.</strong> ${esc(niv.conseil)} <a href="${RACINE}${niv.lien}">${esc(niv.libelleLien)}</a></p>`);
+    }
     h.push(`<figure class="figure"><figcaption>Votre radar</figcaption>${radar(o.themes.map((t) => ({ libelle: t.libelle, valeur: t.indicateur })), `Radar : ${o.themes.map((t) => `${t.libelle} ${t.indicateur == null ? "non évalué" : pourcent(t.indicateur)}`).join(", ")}.`)}</figure>`);
     h.push(tableau(["Thème", "Indicateur", "Couverture"], o.themes.map((t) => [esc(t.libelle), t.indicateur == null ? "Non évalué" : pourcent(t.indicateur), `${t.reponses} / ${t.questions}`])));
     if (o.pointsForts.length) h.push(`<p class="message message--ok"><strong>Points forts :</strong> ${o.pointsForts.map(lib).map(esc).join(", ")}.</p>`);

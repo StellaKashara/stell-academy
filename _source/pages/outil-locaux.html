@@ -1,0 +1,48 @@
+chemin: outils/locaux/
+titre: Stell’ Locaux — faire le point sur ses locaux — Stell’ A-cademy
+description: Diagnostic gratuit de votre lieu de travail : sécurité et conformité, entretien, contrats et fournisseurs, énergie, confort et espaces, avec radar et priorités.
+menu: outils
+outil: locaux
+---
+{{outil-hero:locaux}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos réponses</h2>
+        <div id="questions" data-questionnaire="locaux"></div>
+        <p class="note">Vos réponses restent sur votre appareil.</p>
+        <div class="actions outil__actions"><button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button><button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button></div>
+      </form>
+      {{outil-resultats:locaux}}
+    </div>
+  </div>
+</section>
+
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Vos locaux, <em>thème par thème.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Comment ça marche</h3><p>Pour chaque affirmation, indiquez si elle vous correspond, de 1 (pas du tout) à 5 (tout à fait). Les thèmes les plus faibles apparaissent comme priorités.</p></article><article class="guide__bloc"><h3>Un repère, pas un contrôle</h3><p>Cet outil n’est pas une inspection officielle. Pour les obligations légales (sécurité incendie, électricité, chauffage), référez-vous aux organismes agréés et à votre assureur.</p></article><article class="guide__bloc"><h3>Et ensuite ?</h3><p>Planifiez vos entretiens avec Stell’ Maintenance, comparez vos fournisseurs avec Stell’ Contrats, ou faites-vous accompagner avec la formule « Lieu de travail serein ».</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Des locaux qui<br><em>tournent tout seuls&nbsp;?</em></h2>
+      <p>Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="{{racine}}consultation-decouverte/?pole=4">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="{{racine}}outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/locaux.js"></script>

@@ -1,0 +1,60 @@
+chemin: outils/contrats/
+titre: Stell’ Contrats — comparer des offres de fournisseurs — Stell’ A-cademy
+description: Comparateur gratuit d’offres de fournisseurs (nettoyage, énergie, maintenance, informatique…) : coût total sur la période, engagement, préavis et score selon vos critères.
+menu: outils
+outil: contrats
+---
+{{outil-hero:contrats}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos offres</h2>
+        <fieldset class="groupe">
+          <legend>Vos critères</legend>
+          <div class="champs-duo">
+            <label class="champ">Période comparée <span class="champ__unite"><input type="text" inputmode="numeric" name="horizon" value="36" autocomplete="off"><span aria-hidden="true">mois</span></span></label>
+            <label class="champ">Importance du prix <input type="range" name="poids" min="0" max="100" step="10" value="60"><span class="champ__aide" id="poids-valeur"></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Les offres reçues</legend>
+          <p class="champ__aide">Comparez des offres équivalentes (mêmes prestations, montants tous hors TVA ou tous TVA comprise).</p>
+          <div class="produits" id="offres"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter une offre</button>
+        </fieldset>
+        <p class="note">Vos réponses restent sur votre appareil.</p>
+        <div class="actions outil__actions"><button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button><button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button></div>
+      </form>
+      {{outil-resultats:contrats}}
+    </div>
+  </div>
+</section>
+
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Choisir un fournisseur, <em>sereinement.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Le coût total, pas le prix mensuel</h3><p>Un prix bas peut cacher des frais de mise en place, une hausse annuelle ou un long engagement. L’outil compare le coût réel sur toute la période.</p></article><article class="guide__bloc"><h3>Vos critères comptent</h3><p>Réglez l’importance du prix par rapport à la qualité et au service. Le classement s’adapte à ce qui compte pour vous.</p></article><article class="guide__bloc"><h3>Avant de signer</h3><p>Vérifiez la reconduction tacite, le préavis, les pénalités et la révision des prix. Notez la date limite de résiliation dans votre agenda.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Un projet<br><em>à organiser&nbsp;?</em></h2>
+      <p>Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="{{racine}}consultation-decouverte/?pole=4">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="{{racine}}outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/contrats.js"></script>

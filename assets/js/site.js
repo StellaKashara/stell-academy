@@ -46,6 +46,17 @@ document.addEventListener("DOMContentLoaded", function () {
       var radio = form.querySelector('input[name="pole"][value="' + pole.replace(/[^a-z0-9]/gi, "") + '"]');
       if (radio) radio.checked = true;
     }
+    // Simulateur d'origine depuis un lien « …/consultation-decouverte/?outil=Stell’ Budget »
+    var outil = new URLSearchParams(window.location.search).get("outil");
+    var zoneMessage = form.querySelector('textarea[name="message"]');
+    // Besoin de mise en relation depuis un lien « …/contact/?besoin=un mentor »
+    var besoin = new URLSearchParams(window.location.search).get("besoin");
+    if (besoin && zoneMessage && !zoneMessage.value) {
+      zoneMessage.value = "Demande de mise en relation : je cherche " + besoin.slice(0, 80) + ".\nMa situation (activité, études, entreprise) : \nCe que je recherche précisément : \nMes disponibilités : ";
+    }
+    if (outil && zoneMessage && !zoneMessage.value) {
+      zoneMessage.value = "Demande de rendez-vous avec un expert pour relire et expliquer mes résultats du simulateur « " + outil.slice(0, 80) + " ».\nMes questions : \nMes disponibilités : ";
+    }
 
     var afficherMerci = function (estApercu) {
       form.hidden = true;
@@ -86,3 +97,128 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 });
+
+// Recherche dans tout le site : un bouton dans l'en-tête ouvre une fenêtre de recherche.
+// L'index (assets/recherche.json) liste chaque page : titre, rubrique, description, intertitres et texte.
+(function () {
+  var script = document.currentScript;
+  var base = script ? new URL("../../", script.src) : new URL("./", location.href);
+  var entete = document.querySelector(".entete__inner");
+  if (!entete) return;
+
+  var sansAccent = function (t) { return String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’']/g, " ").toLowerCase(); };
+  var index = null, chargement = null;
+  var charger = function () {
+    if (index) return Promise.resolve(index);
+    if (!chargement) chargement = fetch(new URL("assets/recherche.json", base)).then(function (r) { return r.json(); }).then(function (d) {
+      index = d.map(function (p) {
+        return { p: p, t: sansAccent(p.t + " " + p.s), d: sansAccent(p.d), h: sansAccent(p.h.join(" ")), x: sansAccent(p.x) };
+      });
+      return index;
+    });
+    return chargement;
+  };
+
+  var lancer = function () {
+    // Bouton dans l'en-tête (toujours visible, à côté du menu sur téléphone)
+    var actions = document.createElement("div");
+    actions.className = "entete__actions";
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "recherche-bouton";
+    btn.setAttribute("aria-haspopup", "dialog");
+    btn.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Rechercher</span>';
+    actions.appendChild(btn);
+    var menuBouton = entete.querySelector(".menu-bouton");
+    if (menuBouton) actions.appendChild(menuBouton);
+    entete.appendChild(actions);
+    // Sur grand écran, une loupe dans le menu, juste après « Contact »
+    var btn2 = btn.cloneNode(true);
+    btn2.classList.add("recherche-bouton--menu");
+    var nav = entete.querySelector(".menu");
+    if (nav) nav.appendChild(btn2);
+
+    // Fenêtre de recherche
+    var fond = document.createElement("div");
+    fond.className = "recherche";
+    fond.hidden = true;
+    fond.innerHTML =
+      '<div class="recherche__panneau" role="dialog" aria-modal="true" aria-labelledby="recherche-titre">' +
+        '<div class="recherche__tete">' +
+          '<label id="recherche-titre" class="recherche__titre" for="recherche-champ">Rechercher sur le site</label>' +
+          '<button type="button" class="recherche__fermer" aria-label="Fermer la recherche">✕</button>' +
+        '</div>' +
+        '<input id="recherche-champ" class="recherche__champ" type="search" autocomplete="off" placeholder="Ex. budget, TVA, coaching, priorités…">' +
+        '<p class="recherche__etat" role="status" aria-live="polite"></p>' +
+        '<ul class="recherche__resultats"></ul>' +
+      '</div>';
+    document.body.appendChild(fond);
+    var champ = fond.querySelector(".recherche__champ");
+    var etat = fond.querySelector(".recherche__etat");
+    var liste = fond.querySelector(".recherche__resultats");
+    var fermer = fond.querySelector(".recherche__fermer");
+
+    var extrait = function (texte, mots) {
+      var bas = sansAccent(texte), pos = -1;
+      for (var i = 0; i < mots.length && pos < 0; i++) pos = bas.indexOf(mots[i]);
+      if (pos < 0) return texte.slice(0, 140) + (texte.length > 140 ? "…" : "");
+      var debut = Math.max(0, pos - 60);
+      return (debut ? "…" : "") + texte.slice(debut, debut + 170).trim() + "…";
+    };
+
+    var afficher = function () {
+      var q = sansAccent(champ.value).trim();
+      liste.textContent = "";
+      if (q.length < 2) { etat.textContent = "Tapez au moins 2 lettres."; return; }
+      var mots = q.split(/\s+/).filter(function (m) { return m.length > 1; });
+      charger().then(function (pages) {
+        var res = [];
+        pages.forEach(function (e) {
+          var score = 0;
+          for (var i = 0; i < mots.length; i++) {
+            var m = mots[i], s = 0;
+            if (e.t.indexOf(m) >= 0) s += 12;
+            if (e.h.indexOf(m) >= 0) s += 5;
+            if (e.d.indexOf(m) >= 0) s += 4;
+            if (e.x.indexOf(m) >= 0) s += 1;
+            if (!s) return;
+            score += s;
+          }
+          res.push({ e: e, s: score });
+        });
+        res.sort(function (a, b) { return b.s - a.s; });
+        etat.textContent = res.length ? res.length + (res.length > 1 ? " pages trouvées" : " page trouvée") : "Aucun résultat. Essayez un autre mot.";
+        res.slice(0, 15).forEach(function (r) {
+          var p = r.e.p;
+          var li = document.createElement("li");
+          var a = document.createElement("a");
+          a.className = "recherche__lien";
+          a.href = new URL(p.u, base).href;
+          var rub = document.createElement("span"); rub.className = "recherche__rubrique"; rub.textContent = p.r;
+          var tit = document.createElement("span"); tit.className = "recherche__nom"; tit.textContent = p.t + (p.s ? " — " + p.s : "");
+          var ext = document.createElement("span"); ext.className = "recherche__extrait"; ext.textContent = extrait(p.d && sansAccent(p.d).indexOf(mots[0]) >= 0 ? p.d : (p.x || p.d), mots);
+          a.appendChild(rub); a.appendChild(tit); a.appendChild(ext);
+          li.appendChild(a); liste.appendChild(li);
+        });
+      }).catch(function () { etat.textContent = "La recherche n’a pas pu se charger. Réessayez dans un instant."; });
+    };
+
+    var minuterie;
+    champ.addEventListener("input", function () { clearTimeout(minuterie); minuterie = setTimeout(afficher, 150); });
+    var ouvrir = function () {
+      fond.hidden = false; document.documentElement.classList.add("recherche-ouverte");
+      charger().catch(function () {});
+      setTimeout(function () { champ.focus(); champ.select(); }, 30);
+    };
+    var refermer = function () { fond.hidden = true; document.documentElement.classList.remove("recherche-ouverte"); dernier.focus(); };
+    var dernier = btn;
+    [btn, btn2].forEach(function (b) { b.addEventListener("click", function () { dernier = b; ouvrir(); }); });
+    fermer.addEventListener("click", refermer);
+    fond.addEventListener("click", function (e) { if (e.target === fond) refermer(); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !fond.hidden) refermer();
+      if (e.key === "/" && fond.hidden && !/input|textarea|select/i.test((e.target.tagName || ""))) { e.preventDefault(); ouvrir(); }
+    });
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", lancer); else lancer();
+})();

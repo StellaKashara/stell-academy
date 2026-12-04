@@ -1,0 +1,48 @@
+chemin: outils/niveau-ia/
+titre: Stell’ Niveau IA — évaluer son aisance avec l’intelligence artificielle — Stell’ A-cademy
+description: Test gratuit de votre niveau avec l’intelligence artificielle : découverte, formulation des demandes, esprit critique, données, usages et automatisation, avec des conseils adaptés.
+menu: outils
+outil: niveau-ia
+---
+{{outil-hero:niveau-ia}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos réponses</h2>
+        <div id="questions" data-questionnaire="niveau-ia"></div>
+        <p class="note">Vos réponses restent sur votre appareil.</p>
+        <div class="actions outil__actions"><button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button><button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button></div>
+      </form>
+      {{outil-resultats:niveau-ia}}
+    </div>
+  </div>
+</section>
+
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Votre niveau, <em>vos prochains pas.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Comment ça marche</h3><p>Répondez de 1 (pas du tout) à 5 (tout à fait). Vous obtenez un indicateur par thème, un niveau global (débutant, occasionnel ou avancé) et des conseils.</p></article><article class="guide__bloc"><h3>Trois niveaux</h3><p>Moins de 45 % : débutant. De 45 à 75 % : utilisateur occasionnel. Plus de 75 % : utilisateur avancé. C’est un repère pour progresser, pas une note.</p></article><article class="guide__bloc"><h3>Pour progresser</h3><p>Entraînez-vous avec Stell’ Prompt, découvrez les outils dans le Panorama IA, ou rejoignez un atelier « Premiers pas avec l’IA ».</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Et si l’IA travaillait<br><em>pour vous&nbsp;?</em></h2>
+      <p>Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="{{racine}}consultation-decouverte/?pole=6">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="{{racine}}outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/niveau-ia.js"></script>
