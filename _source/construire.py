@@ -686,6 +686,10 @@ def construire_page(gabarit, page):
         html = html.replace("{{permis-chapitres}}", permis_chapitres(None))
     html = re.sub(r"\{\{formulaire:([a-z]+)\}\}", formulaire, html)
     html = re.sub(r"\{\{sessions:(\d)\}\}", sessions_tableau, html)
+    if "{{droits-etudiants}}" in html:
+        droits = json.loads((SOURCE / "droits-etudiants.json").read_text(encoding="utf-8"))
+        droits.pop("_lisezmoi", None)
+        html = html.replace("{{droits-etudiants}}", f'<script type="application/json" id="droits-etudiants">{json.dumps(droits, ensure_ascii=False)}</script>')
     if "{{sessions-donnees}}" in html:
         html = html.replace("{{sessions-donnees}}", sessions_donnees())
     html = html.replace("{{mode-apercu}}", "1" if MODE_APERCU else "")

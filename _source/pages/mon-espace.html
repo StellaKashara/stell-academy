@@ -132,6 +132,10 @@ menu: mon-espace
           <div data-point></div>
           <div data-batterie></div>
         </section>
+        <section class="espace__section" aria-labelledby="titre-droits" id="droits" data-section-droits hidden>
+          <h2 id="titre-droits">Mes droits <em>d’étudiant·e.</em></h2>
+          <div data-droits></div>
+        </section>
         <section class="espace__section" aria-labelledby="titre-mes-outils">
           <h2 id="titre-mes-outils">Mes <em>outils.</em></h2>
           <p class="texte-2">Tous les simulateurs et outils sont gratuits et ouverts à tous. Voici ceux qui vous correspondent le plus.</p>
@@ -185,6 +189,7 @@ menu: mon-espace
   </div>
 </section>
 {{sessions-donnees}}
+{{droits-etudiants}}
 {{outils-visibles}}
 <div hidden data-espace-config data-apercu="{{mode-apercu}}"></div>
 <script type="module" src="{{racine}}assets/js/compte/espace.js"></script>

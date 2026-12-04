@@ -211,3 +211,21 @@ test("aide proposée selon la batterie", () => {
   assert.equal(Object.keys(NIVEAUX).length, 5);
   assert.deepEqual(AIDE.map((a) => a.tel), ["107", "0800 32 123", "112"]);
 });
+
+test("droits des étudiants : chaque règle a une source officielle et une date", () => {
+  const d = JSON.parse(readFileSync(new URL("../_source/droits-etudiants.json", import.meta.url), "utf-8"));
+  assert.deepEqual(Object.keys(d.onglets), ["ue", "hors-ue"]);
+  assert.match(d.verifie_le, /^\d{4}-\d{2}-\d{2}$/);
+  const ids = new Set();
+  for (const x of d.droits) {
+    assert.ok(!ids.has(x.id), `doublon ${x.id}`); ids.add(x.id);
+    assert.ok(x.pour.length && x.pour.every((p) => p in d.onglets), x.id);
+    assert.ok(x.titre && x.texte && x.theme, x.id);
+    assert.ok(x.texte.length <= 600, `${x.id} : texte trop long pour un téléphone`);
+    assert.match(x.verifie_le, /^\d{4}-\d{2}-\d{2}$/);
+    assert.ok(x.verifie_le <= d.verifie_le, `${x.id} : date postérieure à la vérification générale`);
+    assert.ok(x.sources.length >= 1, x.id);
+    for (const s of x.sources) assert.match(s.url, /^https:\/\//, `${x.id} : ${s.url}`);
+  }
+  for (const cle of Object.keys(d.onglets)) assert.ok(d.droits.filter((x) => x.pour.includes(cle)).length >= 6, cle);
+});

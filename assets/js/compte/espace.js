@@ -38,6 +38,9 @@ function h(balise, attributs = {}, ...enfants) {
 const outilsVisibles = (() => {
   try { return JSON.parse($("#outils-visibles")?.textContent || "{}"); } catch { return {}; }
 })();
+const droitsEtudiants = (() => {
+  try { return JSON.parse($("#droits-etudiants")?.textContent || "null"); } catch { return null; }
+})();
 const CLE_PERMIS = "stell-permis-v1";
 const lirePermisLocal = () => {
   try { return JSON.parse(localStorage.getItem(CLE_PERMIS) || "null"); } catch { return null; }
@@ -635,6 +638,51 @@ function blocBatterie(historique, rafraichir) {
   return h("div", { class: "espace__carte batterie" }, enfants);
 }
 
+// --- Mes droits d’étudiant·e (profil étudiant uniquement) -------------------------------------
+function blocDroits() {
+  const d = droitsEtudiants;
+  if (!d || !Array.isArray(d.droits)) return null;
+  const memo = (() => { try { return localStorage.getItem("stell-droits-onglet"); } catch { return null; } })();
+  let actif = d.onglets[memo] ? memo : "ue";
+  const date = (iso) => new Date(`${iso}T12:00:00`).toLocaleDateString("fr-BE", { day: "numeric", month: "long", year: "numeric" });
+  const panneau = h("div", { class: "droits__panneau", role: "tabpanel", id: "droits-panneau", tabindex: "0" });
+  const onglets = Object.entries(d.onglets).map(([cle, nom]) => h("button", {
+    class: "droits__onglet", type: "button", role: "tab", id: `droits-onglet-${cle}`, "aria-controls": "droits-panneau",
+    onclick: () => choisir(cle),
+    onkeydown: (evenement) => {
+      if (evenement.key !== "ArrowRight" && evenement.key !== "ArrowLeft") return;
+      const cles = Object.keys(d.onglets);
+      const suivant = cles[(cles.indexOf(cle) + (evenement.key === "ArrowRight" ? 1 : cles.length - 1)) % cles.length];
+      choisir(suivant);
+      $(`#droits-onglet-${suivant}`).focus();
+    },
+  }, nom));
+  function choisir(cle) {
+    actif = cle;
+    try { localStorage.setItem("stell-droits-onglet", cle); } catch { /* sans stockage */ }
+    onglets.forEach((b) => {
+      const oui = b.id === `droits-onglet-${cle}`;
+      b.setAttribute("aria-selected", String(oui));
+      b.tabIndex = oui ? 0 : -1;
+    });
+    panneau.setAttribute("aria-labelledby", `droits-onglet-${cle}`);
+    panneau.replaceChildren(h("ul", { class: "droits__liste" }, d.droits.filter((x) => x.pour.includes(cle)).map((x) =>
+      h("li", {}, h("details", { class: "droits__item" },
+        h("summary", {}, h("span", { class: "statut" }, x.theme), h("span", { class: "droits__titre" }, x.titre)),
+        h("p", {}, x.texte),
+        h("p", { class: "note" }, "Source : ", ...x.sources.flatMap((s, i) => [i ? " · " : "", h("a", { href: s.url, rel: "noopener", target: "_blank" }, s.nom)]),
+          ` · vérifié le ${date(x.verifie_le)}`))))));
+  }
+  choisir(actif);
+  return h("div", { class: "droits" },
+    h("p", { class: "texte-2" }, "Vos principaux droits, selon votre nationalité. Touchez un thème pour lire le détail."),
+    h("div", { class: "droits__onglets", role: "tablist", "aria-label": "Votre situation" }, onglets),
+    panneau,
+    h("p", { class: "note droits__avertissement" },
+      `${d.perimetre} Informations générales, vérifiées chaque semaine (dernière vérification : ${date(d.verifie_le)}). `,
+      "Ce ne sont pas des conseils juridiques : votre établissement, votre commune ou l’organisme cité confirment votre situation."));
+}
+
 async function afficherTableau() {
   const [sessions, places, inscriptions, adhesion, simulations, ressources, point, batteries] = await Promise.all([
     service.sessions(), service.placesRestantes(), service.mesInscriptions(), service.monAdhesion(),
@@ -701,6 +749,11 @@ async function afficherTableau() {
   // Comment allez-vous ?
   $("[data-point]").replaceChildren(blocPoint(point, rafraichir));
   $("[data-batterie]").replaceChildren(...[blocBatterie(batteries, rafraichir)].filter(Boolean));
+
+  // Droits des étudiants : seulement dans l’espace étudiant
+  const estEtudiant = profilCourant.profil === "etudiant";
+  $("[data-section-droits]").hidden = !estEtudiant;
+  $("[data-droits]").replaceChildren(...(estEtudiant ? [blocDroits()].filter(Boolean) : []));
 
   // Outils, simulations, Permis, ressources (gratuits, pour tout le monde)
   $("[data-mes-outils]").replaceChildren(blocOutils());
