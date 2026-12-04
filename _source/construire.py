@@ -372,16 +372,21 @@ def outils_lies(m):
 def outils_choisis(m):
     """{{outils-choisis:slug1,slug2 beige|phrase d’intro facultative}} : sélection d'outils (dans cet ordre) pour une page de pôle."""
     slugs, beige = m.group(1).split(","), bool(m.group(2))
-    intro = (m.group(3) or "").strip() or "Des outils gratuits et pédagogiques pour avancer par vous-même, à votre rythme."
+    morceaux = (m.group(3) or "").split("|")
+    intro = morceaux[0].strip() or "Des outils gratuits et pédagogiques pour avancer par vous-même, à votre rythme."
+    titre = (morceaux[1].strip() if len(morceaux) > 1 else "") or "Outils <em>liés.</em>"
+    ident = "titre-outils-" + re.sub(r"[^a-z]+", "-", html_mod.unescape(re.sub(r"<[^>]+>", "", titre)).lower()
+        .translate(str.maketrans("éèêàâîôûç", "eeeaaiouc"))).strip("-")
     donnees, visibles = registre_outils()
     par_slug = {o["slug"]: o for o in visibles}
     cartes = "\n      ".join(carte_outil(par_slug[s], donnees["categories"]) for s in slugs if s in par_slug)
     if not cartes:
         return ""
-    return f'''<section class="bloc{" beige" if beige else ""}" aria-labelledby="titre-outils-lies">
+    ident = "titre-outils-lies" if titre == "Outils <em>liés.</em>" else ident
+    return f'''<section class="bloc{" beige" if beige else ""}" aria-labelledby="{ident}">
   <div class="conteneur">
     <div class="tete">
-      <h2 id="titre-outils-lies">Outils <em>liés.</em></h2>
+      <h2 id="{ident}">{titre}</h2>
       <p>{intro}</p>
     </div>
     <ul class="cartes-outils">
