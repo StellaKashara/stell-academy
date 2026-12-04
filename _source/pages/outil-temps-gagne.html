@@ -1,0 +1,68 @@
+chemin: outils/temps-gagne/
+titre: Stell’ Temps gagné — mesurer le temps que l’automatisation peut libérer — Stell’ A-cademy
+description: Calculateur gratuit du temps et de l’argent récupérables en simplifiant ou en automatisant vos tâches répétitives, avec un classement des priorités.
+menu: outils
+outil: temps-gagne
+---
+{{outil-hero:temps-gagne}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos tâches</h2>
+        <fieldset class="groupe">
+          <legend>Vos repères</legend>
+          <div class="champs-trio">
+            <label class="champ">Valeur d’une heure <span class="champ__aide">(tarif ou coût)</span>
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="coutHoraire" value="45" aria-describedby="err-coutHoraire" autocomplete="off"><span aria-hidden="true">€/h</span></span>
+              <span class="champ__erreur" id="err-coutHoraire" hidden></span></label>
+            <label class="champ">Semaines travaillées par an
+              <input type="text" inputmode="decimal" name="semaines" value="46" aria-describedby="err-semaines" autocomplete="off">
+              <span class="champ__erreur" id="err-semaines" hidden></span></label>
+            <label class="champ">Coût des outils <span class="champ__aide">(facultatif)</span>
+              <span class="champ__unite"><input type="text" inputmode="decimal" name="coutOutils" value="" aria-describedby="err-coutOutils" autocomplete="off"><span aria-hidden="true">€/mois</span></span>
+              <span class="champ__erreur" id="err-coutOutils" hidden></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Vos tâches répétitives</legend>
+          <p class="champ__aide">Exemples : devis, relances, prise de rendez-vous, classement des mails, publications, comptes rendus.</p>
+          <div class="produits" id="taches"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter une tâche</button>
+          <p class="zone-erreurs" id="erreurs" hidden></p>
+        </fieldset>
+        <p class="note">Vos réponses restent sur votre appareil.</p>
+        <div class="actions outil__actions"><button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button><button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button></div>
+      </form>
+      {{outil-resultats:temps-gagne}}
+    </div>
+  </div>
+</section>
+
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Gagner du temps, <em>par étapes.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Comment ça marche</h3><p>Pour chaque tâche, indiquez sa durée, sa fréquence et ce qu’on peut faire : simplifier (modèle, raccourci), semi-automatiser ou automatiser. L’outil calcule le temps actuel et le temps récupérable.</p></article><article class="guide__bloc"><h3>Quelle valeur pour une heure ?</h3><p>Indépendant : votre tarif horaire ou ce que vous facturez. Entreprise : le coût salarial chargé. Particulier : la valeur que vous donnez à votre temps libre.</p></article><article class="guide__bloc"><h3>Par où commencer ?</h3><p>La tâche en tête du classement est celle qui rapporte le plus. Notre formule « Gagner du temps » vous aide à mettre en place 2 à 3 automatisations, avec vous.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Et si l’IA travaillait<br><em>pour vous&nbsp;?</em></h2>
+      <p>Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="{{racine}}consultation-decouverte/?pole=6">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="{{racine}}outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/temps-gagne.js"></script>

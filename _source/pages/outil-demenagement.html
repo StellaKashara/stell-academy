@@ -1,0 +1,57 @@
+chemin: outils/demenagement/
+titre: Stell’ Déménagement — préparer un déménagement sans oubli — Stell’ A-cademy
+description: Outil gratuit de rétroplanning de déménagement (logement ou bureaux) : toutes les tâches de J-90 à J+30, avec cases à cocher et export vers l’agenda. Adapté à la Belgique.
+menu: outils
+outil: demenagement
+---
+{{outil-hero:demenagement}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre déménagement</h2>
+        <fieldset class="groupe">
+          <legend>Votre déménagement</legend>
+          <div class="champs-duo">
+            <label class="champ">Date du déménagement<input type="date" name="date"></label>
+            <label class="champ">Il s’agit de<select name="type"><option value="logement">Mon logement</option><option value="bureaux">Nos bureaux ou locaux</option></select></label>
+          </div>
+          <label class="case"><input type="checkbox" name="informatique"> Matériel informatique à déménager</label>
+          <label class="case"><input type="checkbox" name="enfants"> Enfants (école, garde)</label>
+          <label class="case"><input type="checkbox" name="animaux"> Animaux</label>
+        </fieldset>
+        <p class="note">Vos réponses restent sur votre appareil.</p>
+        <div class="actions outil__actions"><button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button><button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button></div>
+      </form>
+      {{outil-resultats:demenagement}}
+    </div>
+  </div>
+</section>
+
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Un déménagement <em>sans stress.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Comment ça marche</h3><p>Indiquez la date et le type de déménagement : l’outil place chaque tâche à la bonne date, du préavis jusqu’au bilan un mois après.</p></article><article class="guide__bloc"><h3>Les démarches en Belgique</h3><p>Après un déménagement, la nouvelle adresse se déclare à la commune dans les 8 jours ouvrables ; une entreprise la signale à la Banque-Carrefour des Entreprises dans le même délai.</p></article><article class="guide__bloc"><h3>Besoin d’un coup de main ?</h3><p>Pour des bureaux, notre formule « Lieu de travail serein » coordonne le déménagement : devis, prestataires, transfert des contrats et jour J.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Un projet<br><em>à organiser&nbsp;?</em></h2>
+      <p>Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="{{racine}}consultation-decouverte/?pole=4">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="{{racine}}outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/demenagement.js"></script>

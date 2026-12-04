@@ -70,8 +70,15 @@ export const texte = (x, max = 2000) => (typeof x === "string" ? x.slice(0, max)
 export const nombreSur = (x, defaut = 0) => (typeof x === "number" && Number.isFinite(x) ? x : defaut);
 export const liste = (x, max) => (Array.isArray(x) ? x.slice(0, max) : []);
 
+// Aperçu Claude (page affichée dans un cadre) : le téléchargement direct y est bloqué,
+// on passe alors par la capacité « downloads » de la plateforme, chargée en avance.
+const dansCadre = (() => { try { return window.self !== window.top; } catch { return true; } })();
+let plateforme = null;
+try { if (dansCadre && window.claude && typeof window.claude.use === "function") window.claude.use("downloads").then((d) => { plateforme = d; }).catch(() => {}); } catch { /* hors aperçu */ }
+
 /** Téléchargement côté navigateur. */
 export function telecharger(nom, contenu, type) {
+  if (dansCadre && plateforme) { plateforme.save({ filename: nom, data: new Blob([contenu], { type }) }).catch(() => {}); return; }
   const url = URL.createObjectURL(new Blob([contenu], { type }));
   const a = Object.assign(document.createElement("a"), { href: url, download: nom });
   document.body.appendChild(a); a.click(); a.remove();

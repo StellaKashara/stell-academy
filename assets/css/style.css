@@ -355,6 +355,7 @@ legend.visuellement-cache { top: 0; left: 0; }
 }
 .mosaique > :first-child { grid-row: span 2; }
 .mosaique .photo { min-height: 0; }
+.mosaique--quatre > :first-child { grid-row: auto; }
 @media (max-width: 480px) {
   .mosaique { grid-template-rows: repeat(2, 150px); gap: 10px; }
 }
@@ -1013,7 +1014,9 @@ legend.visuellement-cache { top: 0; left: 0; }
   .outil-bloc { padding: 0; }
   .outil { display: block; }
   .outil__resultats { border: 0; padding: 0; }
-  .impression-entete { display: block; border-bottom: 2px solid #2E211A; padding-bottom: 8px; margin-bottom: 8px; }
+  .impression-entete { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; border-bottom: 2px solid #2E211A; padding-bottom: 8px; margin-bottom: 8px; }
+  .impression-entete [data-impression-date] { text-align: right; white-space: nowrap; }
+  .outil-bloc > .conteneur > .avertissement { display: none !important; }
   .impression-entete__nom { font-family: var(--police-titre); font-size: 20pt; }
   .chiffre, .figure, .tableau tr { break-inside: avoid; }
   .details summary { list-style: none; }
@@ -1290,3 +1293,134 @@ svg.permis-panneau-img { max-width: 120px; }
 .nouveaute p { margin: 0 0 6px; }
 @media (max-width: 640px) { .nouveaute { grid-template-columns: 1fr; } .nouveaute__apres { border-left: 0; border-top: 3px solid var(--lien); } }
 @media print { .nouveaute { break-inside: avoid; } }
+
+/* ---------- Pôles de l'accueil : texte en blanc sur fond brun ---------- */
+.panneau[id^="panneau-"] { background: #4A3328; color: #FFFFFF; }
+.panneau[id^="panneau-"] .panneau__texte,
+.panneau[id^="panneau-"] .panneau__texte h3,
+.panneau[id^="panneau-"] .panneau__texte p,
+.panneau[id^="panneau-"] .panneau__texte .surtitre,
+.panneau[id^="panneau-"] .liste-filets li { color: #FFFFFF; }
+.panneau[id^="panneau-"] .liste-filets,
+.panneau[id^="panneau-"] .liste-filets li { border-color: rgba(255, 255, 255, 0.45); }
+.panneau[id^="panneau-"] .bouton--plein { background: #FFFFFF; color: #2E211A; }
+.panneau[id^="panneau-"] .bouton--plein:hover { background: #F6F0E6; color: #2E211A; }
+@media (prefers-color-scheme: dark) {
+  .panneau[id^="panneau-"] .bouton--plein { background: #FFFFFF; color: #2E211A; }
+  .panneau[id^="panneau-"] .bouton--plein:hover { background: #F6F0E6; color: #2E211A; }
+}
+
+/* Actualités : étiquettes des pôles toujours lisibles (texte brun foncé sur fond clair, y compris en mode sombre) */
+.actu .etiquette-pole, .etiquette-pole { color: #2E211A !important; }
+
+/* Simulateurs : carte « consulter un expert » juste sous les résultats */
+.expert-carte { margin: 0 0 28px; padding: 24px 26px; background: var(--fond-alt); border-left: 4px solid var(--lien); display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.expert-carte .surtitre { margin: 0; }
+.expert-carte h3 { font-family: var(--police-titre); font-weight: 400; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.15; margin: 0; }
+.expert-carte p { margin: 0; color: var(--texte-2); }
+.expert-carte .bouton { margin-top: 6px; }
+
+/* Simulateurs : message quand PDF et impression sont bloqués (aperçu Claude) */
+.avis-apercu { margin-top: 12px; padding: 12px 14px; background: var(--fond-alt); border-left: 3px solid var(--lien); font-size: 14px; color: var(--texte); }
+
+/* Recherche dans le site */
+.entete__actions { display: flex; align-items: center; gap: 10px; order: 2; }
+.menu { order: 1; }
+.marque { order: 0; }
+.recherche-bouton { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 10px 14px; background: transparent; border: 1px solid var(--taupe); color: var(--creme); font: 500 14px var(--police-texte); cursor: pointer; }
+.recherche-bouton:hover { border-color: var(--creme); }
+@media (min-width: 1181px) {
+  .entete__actions { display: none; }
+  .recherche-bouton--menu span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .recherche-bouton--menu { padding: 10px 13px; }
+}
+@media (max-width: 1180px) { .recherche-bouton--menu { display: none; } }
+@media (max-width: 1180px) { .menu { order: 3; } }
+@media (max-width: 420px) { .recherche-bouton span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } }
+.recherche-ouverte { overflow: hidden; }
+.recherche { position: fixed; inset: 0; z-index: 1000; background: rgba(20, 14, 10, 0.72); display: flex; justify-content: center; align-items: flex-start; padding: clamp(12px, 6vh, 72px) 12px 12px; }
+.recherche[hidden] { display: none; }
+.recherche__panneau { width: min(720px, 100%); max-height: calc(100vh - 24px); overflow: auto; background: #FBF7F1; color: #2E211A; padding: 22px clamp(16px, 3vw, 28px) 26px; box-shadow: 0 18px 60px rgba(0,0,0,.35); }
+.recherche__tete { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+.recherche__titre { font-family: var(--police-titre); font-size: 26px; }
+.recherche__fermer { min-width: 44px; min-height: 44px; background: transparent; border: 1px solid #A88B74; color: #2E211A; font-size: 18px; cursor: pointer; }
+.recherche__champ { width: 100%; min-height: 52px; padding: 12px 14px; font: 400 17px var(--police-texte); color: #2E211A; background: #fff; border: 2px solid #2E211A; }
+.recherche__etat { margin: 12px 0 6px; font-size: 14px; color: #5E4636; }
+.recherche__resultats { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; }
+.recherche__lien { display: flex; flex-direction: column; gap: 4px; padding: 14px 4px; border-bottom: 1px solid #E3D5C6; color: #2E211A; text-decoration: none; }
+.recherche__lien:hover, .recherche__lien:focus-visible { background: #F1E7DA; }
+.recherche__rubrique { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #6B4A36; }
+.recherche__nom { font-weight: 700; font-size: 17px; }
+.recherche__extrait { font-size: 14px; color: #4A362A; line-height: 1.5; }
+@media print { .recherche, .entete__actions { display: none !important; } }
+@media (max-width: 420px) { .entete__inner { column-gap: 12px; } .marque__nom { font-size: 22px; } .entete__actions { gap: 8px; } }
+
+/* Pôle 6 : packs, méthode, bons réflexes, besoins, avant/après, lexique */
+.pack__liste { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; color: var(--texte-2); }
+.pack__liste li { padding-left: 14px; position: relative; }
+.pack__liste li::before { content: ""; position: absolute; left: 0; top: .6em; width: 6px; height: 6px; background: var(--nude); }
+.etapes3 { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 24px; counter-reset: none; }
+.etapes3 li { background: var(--surface); border: 1px solid var(--filet-clair); padding: 28px; display: flex; flex-direction: column; gap: 10px; }
+.etapes3__num { font-family: var(--police-titre); font-style: italic; font-size: 40px; line-height: 1; color: var(--lien); }
+.etapes3 h3 { font-size: 21px; }
+.etapes3 p { font-size: 16px; color: var(--texte-2); }
+.reflexes { padding-left: 1.3em; display: flex; flex-direction: column; gap: 10px; font-size: 16px; }
+.reflexes li { color: var(--texte-2); }
+.reflexes strong { color: var(--texte); }
+.besoins { list-style: none; padding: 0; margin: 0 0 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px; }
+.besoins a { display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 14px 18px; background: var(--surface); border: 1px solid var(--filet-clair); color: var(--texte); font-weight: 600; text-decoration: none; }
+.besoins a:hover { border-color: var(--texte); }
+.besoins__icone { display: inline-grid; place-items: center; width: 36px; height: 36px; flex: none; background: var(--fond-alt); color: var(--lien); font-size: 18px; }
+.cas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; }
+.cas__carte { border-top: 3px solid var(--lien); background: var(--surface); padding: 26px; display: flex; flex-direction: column; gap: 10px; }
+.cas__carte h3 { font-family: var(--police-titre); font-weight: 400; font-size: 26px; line-height: 1.15; }
+.cas__carte p { font-size: 15px; color: var(--texte-2); }
+.cas__gain { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--filet-clair); font-weight: 700; color: var(--texte) !important; }
+.duo--faq { align-items: start; }
+.duo--faq .details { border-bottom: 1px solid var(--filet-clair); }
+.lexique { display: flex; flex-direction: column; }
+.lexique > div { padding: 10px 0; border-bottom: 1px solid var(--filet-clair); }
+.lexique dt { font-weight: 700; }
+.lexique dd { font-size: 15px; color: var(--texte-2); }
+
+.duo__case--sombre .bouton--trait { color: var(--creme); border-color: var(--taupe); }
+.duo__case--sombre .bouton--trait:hover { border-color: var(--creme); color: var(--creme); }
+.duo__case--sombre h3 { color: var(--creme); }
+.prompt-resultat { background: var(--surface); border: 1px solid var(--filet-clair); border-left: 4px solid var(--lien); padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.6; margin-bottom: 14px; }
+.prompt-resultat p { margin: 0; }
+
+/* Panorama IA */
+.panorama { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 36px; align-items: start; }
+@media (max-width: 900px) { .panorama { grid-template-columns: 1fr; } }
+.panorama__outils { position: sticky; top: 16px; display: flex; flex-direction: column; gap: 14px; }
+@media (max-width: 900px) { .panorama__outils { position: static; } }
+.panorama__filtres { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+@media (min-width: 901px) { .panorama__filtres { flex-direction: column; } }
+.panorama__filtre { min-height: 44px; padding: 10px 14px; width: 100%; text-align: left; background: var(--surface); border: 1px solid var(--filet-clair); color: var(--texte); font: 600 14px var(--police-texte); cursor: pointer; }
+.panorama__filtre[aria-pressed="true"] { background: var(--texte); color: var(--fond); border-color: var(--texte); }
+.panorama__cases { display: flex; flex-direction: column; gap: 8px; }
+.panorama__liste { display: flex; flex-direction: column; gap: 44px; }
+.panorama__besoin h3 { font-family: var(--police-titre); font-weight: 400; font-size: clamp(28px, 3vw, 38px); }
+.panorama__sous { color: var(--texte-2); margin: 6px 0 18px; }
+.ia-cartes { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+.ia-carte { background: var(--surface); border: 1px solid var(--filet-clair); border-top: 3px solid var(--lien); padding: 20px; display: flex; flex-direction: column; gap: 8px; }
+.ia-carte h4 { font-size: 19px; }
+.ia-carte p { font-size: 15px; color: var(--texte-2); }
+.ia-carte__editeur { font-size: 13px !important; text-transform: uppercase; letter-spacing: .06em; color: var(--lien) !important; font-weight: 700; }
+.ia-carte__badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+.pastille { display: inline-block; padding: 3px 9px; font-size: 12px; font-weight: 700; border: 1px solid var(--filet-clair); background: var(--fond-alt); color: var(--texte); }
+.pastille--oui { background: #DDE8D6; border-color: #A3BC97; color: #2E211A; }
+.pastille--limite { background: #F2E6C9; border-color: #E3B455; color: #2E211A; }
+.pastille--non { background: #F1DCD3; border-color: #D9825F; color: #2E211A; }
+.pastille--eu { background: #DCE6EE; border-color: #94B8CC; color: #2E211A; }
+.outil-bloc .expert-carte { margin-top: 48px; }
+.modele-message { background: var(--fond-alt); padding: 12px 14px; border-left: 3px solid var(--nude); font-style: italic; }
+.formats { margin-bottom: 24px; }
+.formats .cas__carte { border-top-color: var(--nude); }
+.espace-haut { height: 36px; }
+.domaines .filet { gap: 10px; }
+.domaines .besoins__icone { width: 40px; height: 40px; }
+.duo__case--sombre .surtitre { color: var(--nude); }
+.offre__texte .reflexes { margin: 6px 0 10px; }
+.champ--court { max-width: 220px; }
+input[type="range"] { width: 100%; accent-color: var(--lien); }

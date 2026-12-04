@@ -81,7 +81,7 @@ const decouper = (texte, taille, max, f = "F1") => couper(versWinAnsi(texte), ta
 
 /**
  * Crée un PDF aux couleurs de la charte.
- * doc : { titre, entete: [lignes], blocs: [...], pied }
+ * doc : { titre, date (en haut à droite), entete: [lignes], blocs: [...], pied }
  * Blocs : { type: 'intertitre'|'texte'|'fort'|'puce'|'note'|'ligne'|'encadre', texte } · { type: 'filet' }
  *         { type: 'chiffres', items: [{ titre, valeur, detail, principal }] } · { type: 'table', entetes, lignes, pied }
  * Renvoie un Uint8Array (fichier PDF complet).
@@ -100,6 +100,7 @@ export function creerPDF(doc) {
     if (premiere) {
       rect(0, H - 118, W, 118, C.espresso);
       texte(M, H - 40, "F3", 10.5, versWinAnsi("STELL’ A-CADEMY"), C.nude);
+      if (doc.date) { const d = versWinAnsi(doc.date); texte(W - M - larg(d, 9.5, "F1"), H - 40, "F1", 9.5, d, C.nude); }
       const lignes = decouper(doc.titre || "Stell’ A-cademy", 26, U, "F4");
       lignes.slice(0, 2).forEach((l, i) => texte(M, H - 72 - i * 28, "F4", 26, l, C.creme));
       trait(M, H - 118 + 14, M + 60, H - 118 + 14, C.nude, 1.2);
@@ -110,7 +111,11 @@ export function creerPDF(doc) {
       rect(0, H - 34, W, 34, C.espresso);
       texte(M, H - 22, "F3", 9, versWinAnsi("STELL’ A-CADEMY"), C.nude);
       const t = versWinAnsi(doc.titre || "");
-      texte(W - M - larg(t, 10, "F4"), H - 22, "F4", 10, t, C.creme);
+      if (doc.date) {
+        const d = versWinAnsi(doc.date);
+        texte(M + larg(versWinAnsi("STELL’ A-CADEMY"), 9, "F3") + 14, H - 22, "F4", 10, t, C.creme);
+        texte(W - M - larg(d, 8.5, "F1"), H - 22, "F1", 8.5, d, C.nude);
+      } else texte(W - M - larg(t, 10, "F4"), H - 22, "F4", 10, t, C.creme);
       y = H - 34 - 26;
     }
   };

@@ -1,10 +1,13 @@
 {
   "categories": {
     "compta-fiscalite": "Comptabilité & fiscalité",
+    "digital": "Digital & intelligence artificielle",
     "entrepreneuriat": "Entrepreneuriat",
     "finance": "Finance & gestion financière",
     "formation": "Formation & pédagogie",
-    "methodes": "Générateurs, méthodes & processus"
+    "methodes": "Générateurs, méthodes & processus",
+    "organisation": "Organisation & lieux de travail",
+    "reseau": "Réseau & relations"
   },
   "statuts_publies": [
     "test",
@@ -630,7 +633,8 @@
       "categorie": "methodes",
       "poles": [
         4,
-        5
+        5,
+        6
       ],
       "publics": [
         "Étudiants",
@@ -653,7 +657,8 @@
       "accroche": "Organiser un projet",
       "categorie": "methodes",
       "poles": [
-        4
+        4,
+        6
       ],
       "publics": [
         "Étudiants",
@@ -751,7 +756,9 @@
       "accroche": "Les échéances administratives",
       "categorie": "methodes",
       "poles": [
-        3
+        3,
+        6,
+        4
       ],
       "publics": [
         "Indépendants",
@@ -832,7 +839,8 @@
       "categorie": "entrepreneuriat",
       "poles": [
         3,
-        4
+        4,
+        2
       ],
       "publics": [
         "Indépendants",
@@ -939,7 +947,8 @@
       "accroche": "Comprendre ses cotisations d’indépendant",
       "categorie": "compta-fiscalite",
       "poles": [
-        3
+        3,
+        6
       ],
       "publics": [
         "Étudiants",
@@ -1038,6 +1047,294 @@
         "date": "2026-12-01",
         "objet": "Dossier de relecture du lot 06, groupe C : validé"
       }
+    },
+    {
+      "id": "I1",
+      "slug": "maturite-numerique",
+      "nom": "Stell’ Maturité numérique",
+      "accroche": "Faire le point sur ses outils numériques",
+      "categorie": "digital",
+      "poles": [
+        6
+      ],
+      "publics": [
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Un questionnaire de quelques minutes sur votre organisation numérique, votre présence en ligne, vos outils et votre usage de l’IA, avec un radar et des actions prioritaires.",
+      "mots_cles": "numérique digital digitalisation auto-évaluation outils en ligne ia radar maturité",
+      "saisie": "réponses"
+    },
+    {
+      "id": "I2",
+      "slug": "niveau-ia",
+      "nom": "Stell’ Niveau IA",
+      "accroche": "Évaluer son aisance avec l’intelligence artificielle",
+      "categorie": "digital",
+      "poles": [
+        6
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Six thèmes pour savoir où vous en êtes avec l’IA : découverte, formulation des demandes, vérification, sécurité des données, usages et automatisation. Avec des conseils adaptés.",
+      "mots_cles": "ia intelligence artificielle niveau test chatgpt claude gemini prompt débutant formation",
+      "chapeau": "Six thèmes pour savoir où vous en êtes avec l’IA : découverte, formulation des demandes, esprit critique, données, usages et automatisation. Avec votre niveau et des conseils adaptés.",
+      "saisie": "réponses"
+    },
+    {
+      "id": "I3",
+      "slug": "temps-gagne",
+      "nom": "Stell’ Temps gagné",
+      "accroche": "Mesurer le temps que l’automatisation peut libérer",
+      "categorie": "digital",
+      "poles": [
+        6
+      ],
+      "publics": [
+        "Indépendants",
+        "Entreprises",
+        "Particuliers"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Listez vos tâches répétitives et voyez les heures et les euros récupérables chaque année en les automatisant ou en les simplifiant, avec un classement des priorités.",
+      "mots_cles": "automatisation temps gagné tâches répétitives productivité heures coût horaire ia",
+      "chapeau": "Listez vos tâches répétitives et voyez les heures et les euros récupérables chaque année en les simplifiant ou en les automatisant, avec les priorités par où commencer.",
+      "saisie": "réponses"
+    },
+    {
+      "id": "I4",
+      "slug": "prompt",
+      "nom": "Stell’ Prompt",
+      "accroche": "Bien formuler sa demande à une IA",
+      "categorie": "digital",
+      "poles": [
+        6
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Construisez pas à pas une demande claire pour une IA (rôle, tâche, contexte, format, ton), avec des modèles prêts à l’emploi pour les études, l’activité indépendante et l’entreprise.",
+      "mots_cles": "prompt ia chatgpt claude gemini copilot demande rédiger modèle formulation",
+      "chapeau": "Construisez pas à pas une demande claire pour une IA (rôle, tâche, contexte, format, ton), avec des modèles prêts à l’emploi. Copiez-la ensuite dans l’IA de votre choix.",
+      "titre_resultats": "Votre demande prête",
+      "saisie": "réponses"
+    },
+    {
+      "id": "I5",
+      "slug": "panorama-ia",
+      "nom": "Stell’ Panorama IA",
+      "accroche": "Quelle IA pour quel besoin ?",
+      "categorie": "digital",
+      "poles": [
+        6
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Un guide des principaux outils d’IA du marché, classés par besoin : écrire, chercher, créer des images, traduire, présenter, résumer une réunion, automatiser. Avec versions gratuites et repères.",
+      "mots_cles": "panorama outils ia marché chatgpt claude gemini copilot mistral perplexity canva deepl comparatif guide",
+      "chapeau": "Un guide indépendant des principaux outils d’IA du marché, classés par besoin, avec leurs versions gratuites et des repères pour bien choisir. Mis à jour en décembre 2026."
+    },
+    {
+      "id": "R1",
+      "slug": "pitch",
+      "nom": "Stell’ Pitch",
+      "accroche": "Se présenter en 30 secondes",
+      "categorie": "reseau",
+      "poles": [
+        2
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Construisez votre présentation pour une rencontre, un entretien ou LinkedIn : qui vous êtes, ce que vous apportez, à qui, et ce que vous cherchez. En version courte et longue, prête à copier.",
+      "mots_cles": "pitch présentation elevator networking rencontre entretien linkedin se présenter",
+      "titre_resultats": "Votre pitch prêt",
+      "saisie": "réponses"
+    },
+    {
+      "id": "R2",
+      "slug": "mon-reseau",
+      "nom": "Stell’ Mon réseau",
+      "accroche": "Faire le point sur son réseau",
+      "categorie": "reseau",
+      "poles": [
+        2
+      ],
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Une auto-évaluation de votre réseau : clients, pairs, mentors, prescripteurs, visibilité et entretien des contacts, avec un radar et des actions concrètes.",
+      "mots_cles": "réseau networking auto-évaluation contacts mentor prescripteurs visibilité radar",
+      "saisie": "réponses"
+    },
+    {
+      "id": "R3",
+      "slug": "contacts",
+      "nom": "Stell’ Contacts",
+      "accroche": "Suivre ses contacts et ses relances",
+      "categorie": "reseau",
+      "poles": [
+        2
+      ],
+      "publics": [
+        "Étudiants",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Un petit carnet de suivi : notez vos contacts, la dernière prise de contact et la prochaine action. L’outil vous dit qui relancer et quand, avec un export vers votre agenda.",
+      "mots_cles": "contacts relance suivi crm carnet networking agenda rappel prospection",
+      "titre_resultats": "Vos relances",
+      "saisie": "réponses"
+    },
+    {
+      "id": "P1",
+      "slug": "locaux",
+      "nom": "Stell’ Locaux",
+      "accroche": "Faire le point sur ses locaux",
+      "categorie": "organisation",
+      "poles": [
+        4
+      ],
+      "publics": [
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Un diagnostic de votre lieu de travail : sécurité, entretien, contrats et fournisseurs, énergie, confort et organisation des espaces, avec un radar et des priorités.",
+      "mots_cles": "locaux bureaux facility management diagnostic sécurité entretien énergie confort fournisseurs",
+      "saisie": "réponses"
+    },
+    {
+      "id": "P2",
+      "slug": "maintenance",
+      "nom": "Stell’ Maintenance",
+      "accroche": "Planifier l’entretien de ses équipements",
+      "categorie": "organisation",
+      "poles": [
+        4
+      ],
+      "publics": [
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Listez vos équipements et leurs fréquences d’entretien : l’outil crée le calendrier de l’année, les coûts prévus et un fichier à ajouter à votre agenda.",
+      "mots_cles": "maintenance entretien équipements chaudière extincteurs climatisation calendrier facility",
+      "titre_resultats": "Votre calendrier",
+      "saisie": "réponses"
+    },
+    {
+      "id": "P3",
+      "slug": "demenagement",
+      "nom": "Stell’ Déménagement",
+      "accroche": "Préparer un déménagement sans oubli",
+      "categorie": "organisation",
+      "poles": [
+        4
+      ],
+      "publics": [
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "À partir de votre date de déménagement, un rétroplanning complet (J-90, J-30, J-7…) pour un logement ou des bureaux, avec cases à cocher et export vers l’agenda.",
+      "mots_cles": "déménagement rétroplanning checklist bureaux logement transfert adresse planning",
+      "titre_resultats": "Votre rétroplanning",
+      "saisie": "réponses"
+    },
+    {
+      "id": "P4",
+      "slug": "contrats",
+      "nom": "Stell’ Contrats",
+      "accroche": "Comparer des offres de fournisseurs",
+      "categorie": "organisation",
+      "poles": [
+        4
+      ],
+      "publics": [
+        "Indépendants",
+        "Entreprises"
+      ],
+      "niveau": "Débutant à intermédiaire",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Comparez 2 à 4 offres (nettoyage, énergie, maintenance, informatique…) sur le coût total, la durée, le préavis et vos propres critères, avec un classement clair.",
+      "mots_cles": "contrats fournisseurs comparatif devis offres coût total préavis prestataire facility",
+      "titre_resultats": "Comparaison",
+      "saisie": "réponses"
     }
   ],
   "statuts_apercu": [

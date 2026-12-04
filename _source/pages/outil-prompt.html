@@ -1,0 +1,71 @@
+chemin: outils/prompt/
+titre: Stell’ Prompt — bien formuler sa demande à une IA — Stell’ A-cademy
+description: Outil gratuit pour construire pas à pas une demande claire à une intelligence artificielle (rôle, tâche, contexte, format, ton), avec des modèles pour les études, les indépendants et les entreprises.
+menu: outils
+outil: prompt
+---
+{{outil-hero:prompt}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Votre demande</h2>
+        <fieldset class="groupe">
+          <legend>Point de départ</legend>
+          <div class="champs-duo">
+            <label class="champ">Pour quoi&nbsp;?<select name="profil"><option value="etudes">Études</option><option value="independant" selected>Activité indépendante</option><option value="entreprise">Entreprise</option><option value="perso">Vie quotidienne</option></select></label>
+            <label class="champ">Modèle<select name="modele"></select></label>
+          </div>
+          <p class="champ__aide">Remplacez les [crochets] par vos informations, sans données personnelles.</p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Votre demande</legend>
+          <label class="champ">Rôle de l’IA <span class="champ__aide">(ex. un professeur patient)</span><input type="text" name="role" autocomplete="off"></label>
+          <label class="champ">Tâche <span class="champ__aide">(ce que l’IA doit faire)</span><textarea name="tache" rows="3"></textarea></label>
+          <label class="champ">Contexte <span class="champ__aide">(votre situation, le sujet, les informations utiles)</span><textarea name="contexte" rows="4"></textarea></label>
+          <label class="champ">Pour qui est le résultat&nbsp;?<input type="text" name="public" autocomplete="off"></label>
+          <div class="champs-trio">
+            <label class="champ">Format<select name="format"><option value="libre" selected>Texte rédigé</option><option value="puces">Liste à puces</option><option value="tableau">Tableau</option><option value="email">E-mail</option><option value="etapes">Étapes numérotées</option><option value="resume">Résumé en 5 points</option><option value="quiz">Quiz</option></select></label>
+            <label class="champ">Ton<select name="ton"><option value="neutre" selected>Neutre</option><option value="professionnel">Professionnel</option><option value="chaleureux">Chaleureux</option><option value="pedagogique">Simple et pédagogique</option><option value="convaincant">Convaincant</option></select></label>
+            <label class="champ">Longueur<select name="longueur"><option value="court">Court</option><option value="moyen" selected>Moyen</option><option value="long">Détaillé</option></select></label>
+          </div>
+          <label class="champ">Contraintes <span class="champ__aide">(à éviter, à inclure, à respecter)</span><textarea name="contraintes" rows="3"></textarea></label>
+          <label class="champ">Exemple du style attendu <span class="champ__aide">(facultatif)</span><textarea name="exemple" rows="2"></textarea></label>
+          <label class="case"><input type="checkbox" name="questions"> Demander à l’IA de poser des questions s’il manque des informations</label>
+          <label class="case"><input type="checkbox" name="incertitudes" checked> Demander à l’IA de signaler ce dont elle n’est pas sûre</label>
+        </fieldset>
+        <p class="note">Vos réponses restent sur votre appareil.</p>
+        <div class="actions outil__actions"><button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button><button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button></div>
+      </form>
+      {{outil-resultats:prompt}}
+    </div>
+  </div>
+</section>
+
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Une bonne demande, <em>un bon résultat.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Pourquoi c’est important</h3><p>Une IA répond à ce qu’on lui demande. Avec un rôle, du contexte et un format précis, la réponse est plus juste et demande moins de corrections.</p></article><article class="guide__bloc"><h3>La règle des 5 éléments</h3><p>Rôle, tâche, contexte, destinataire, format. Ajoutez des contraintes et demandez à l’IA de signaler ses incertitudes : vous avez une demande complète.</p></article><article class="guide__bloc"><h3>Rien n’est envoyé</h3><p>L’outil ne contacte aucune IA : il assemble votre demande sur votre appareil. Vous la copiez ensuite dans ChatGPT, Claude, Gemini, Copilot, Le Chat ou un autre outil.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Et si l’IA travaillait<br><em>pour vous&nbsp;?</em></h2>
+      <p>Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="{{racine}}consultation-decouverte/?pole=6">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="{{racine}}outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/prompt.js"></script>
