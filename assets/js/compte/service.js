@@ -41,9 +41,25 @@ export async function serviceSupabase() {
     },
     surChangement(rappel) {
       sb.auth.onAuthStateChange((evenement) => {
-        if (evenement === "SIGNED_IN" || evenement === "SIGNED_OUT") rappel();
+        if (evenement === "PASSWORD_RECOVERY") rappel("recuperation");
+        else if (evenement === "SIGNED_IN" || evenement === "SIGNED_OUT") rappel(evenement);
       });
     },
+    async connexionMotDePasse(email, mdp) {
+      verifier(await sb.auth.signInWithPassword({ email: email.trim(), password: mdp }));
+    },
+    /** Crée le compte ; renvoie true si l’adresse doit d’abord être confirmée par e-mail. */
+    async creerCompte(email, mdp, retour) {
+      const data = verifier(await sb.auth.signUp({ email: email.trim(), password: mdp, options: { emailRedirectTo: retour } }));
+      if (data.user && Array.isArray(data.user.identities) && data.user.identities.length === 0) {
+        throw new Error("User already registered");
+      }
+      return !data.session;
+    },
+    async motDePasseOublie(email, retour) {
+      verifier(await sb.auth.resetPasswordForEmail(email.trim(), { redirectTo: retour }));
+    },
+    async changerMotDePasse(mdp) { verifier(await sb.auth.updateUser({ password: mdp })); },
     async envoyerLien(email, retour) {
       verifier(await sb.auth.signInWithOtp({ email: email.trim(), options: { emailRedirectTo: retour } }));
     },
@@ -110,6 +126,23 @@ export function serviceDemo(sessionsPage) {
       maj((e) => { e.utilisateur = { id: "demo", email: email.trim() }; });
     },
     async deconnexion() { maj((e) => { e.utilisateur = null; }); },
+    async connexionMotDePasse(email, mdp) {
+      await pause();
+      const e = etat();
+      if (!e.compte || e.compte.email !== email.trim() || e.compte.mdp !== mdp) throw erreur("Invalid login credentials");
+      maj((x) => { x.utilisateur = { id: "demo", email: email.trim() }; });
+    },
+    async creerCompte(email, mdp) {
+      await pause();
+      if (etat().compte?.email === email.trim()) throw erreur("User already registered");
+      maj((x) => { x.compte = { email: email.trim(), mdp }; x.utilisateur = { id: "demo", email: email.trim() }; });
+      return false;
+    },
+    async motDePasseOublie() { await pause(); },
+    async changerMotDePasse(mdp) {
+      await pause();
+      maj((x) => { x.compte = { email: x.utilisateur?.email, mdp }; });
+    },
     async profil() { return etat().profil; },
     async enregistrerProfil(donnees) { await pause(); maj((e) => { e.profil = { ...donnees }; }); },
     async sessions() { return sessionsPage; },

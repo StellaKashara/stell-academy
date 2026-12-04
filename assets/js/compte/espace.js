@@ -2,7 +2,7 @@
 import { estConfigure } from "./config.js";
 import {
   PROFILS, FORMULES, libelleDate, prixPour, libellePrix, libellePlaces, peutAnnuler, estPassee,
-  emailValide, erreursProfil, messageErreur, trierInscriptions,
+  emailValide, erreurMotDePasse, erreursProfil, messageErreur, trierInscriptions,
 } from "./logique.js";
 import { serviceSupabase, serviceDemo } from "./service.js";
 
@@ -39,6 +39,8 @@ const sessionsPage = (() => {
 
 const parametres = new URLSearchParams(window.location.search);
 let enAttente = parametres.get("inscription");
+// Retour depuis l’e-mail « mot de passe oublié » (lu avant que la bibliothèque ne nettoie l’adresse)
+const retourRecuperation = /type=recovery/.test(window.location.hash);
 let service = null;
 let profilCourant = null;
 
@@ -82,8 +84,18 @@ function carteSession(s, { places, prix, enfants = [] } = {}) {
     enfants);
 }
 
+const titreInitial = $("[data-titre]").innerHTML;
+const introInitiale = $("[data-intro]").textContent;
+
 // --- Connexion -------------------------------------------------------------------------------------
-function afficherConnexion() {
+function afficherConnexion({ garderTitre = false } = {}) {
+  if (!garderTitre) {
+    $("[data-titre]").innerHTML = titreInitial;
+    $("[data-intro]").textContent = introInitiale;
+  }
+  const modeParDefaut = $("input[name=mode-connexion][value=connexion]");
+  if (modeParDefaut && !modeParDefaut.checked) { modeParDefaut.checked = true; }
+  if (typeof appliquerMode === "function") appliquerMode();
   const rappel = $("[data-rappel-session]");
   const s = sessionsPage.find((x) => x.id === enAttente);
   rappel.replaceChildren();
@@ -97,38 +109,127 @@ function afficherConnexion() {
   montrer("connexion");
 }
 
-$("[data-form-connexion]").addEventListener("submit", async (evenement) => {
-  evenement.preventDefault();
-  const form = evenement.currentTarget;
-  const email = form.email.value;
-  erreurGenerale(form, "");
+const formConnexion = $("[data-form-connexion]");
+const urlRetour = () => window.location.origin + window.location.pathname
+  + (enAttente ? `?inscription=${encodeURIComponent(enAttente)}` : "");
+const modeConnexion = () => $("input[name=mode-connexion]:checked")?.value || "connexion";
+
+function appliquerMode() {
+  const creation = modeConnexion() === "creation";
+  formConnexion.mdp.autocomplete = creation ? "new-password" : "current-password";
+  $("[data-libelle-mdp]").textContent = creation ? "Choisissez un mot de passe" : "Mot de passe";
+  $("[data-aide-mdp]").hidden = !creation;
+  $("[data-mdp-oublie]").hidden = creation;
+  $("[data-bouton-connexion]").textContent = creation ? "Créer mon compte" : "Se connecter";
+  erreurs(formConnexion, {});
+  erreurGenerale(formConnexion, "");
+}
+$$("input[name=mode-connexion]").forEach((r) => r.addEventListener("change", appliquerMode));
+
+function lienEnvoye(email, titreHtml, texte) {
+  $("[data-titre-envoye]").innerHTML = titreHtml;
+  $("[data-texte-envoye]").textContent = texte;
+  $("[data-email-envoye]").textContent = email.trim();
+  montrer("lien-envoye");
+  $("[data-etat=lien-envoye]").focus();
+}
+
+/** Vérifie l’e-mail du formulaire ; renvoie l’adresse ou null. */
+function emailSaisi() {
+  const email = formConnexion.email.value;
   if (!emailValide(email)) {
-    erreurs(form, { email: "Indiquez une adresse e-mail complète, par exemple prenom@exemple.be." });
+    erreurs(formConnexion, { email: "Indiquez une adresse e-mail complète, par exemple prenom@exemple.be." });
+    return null;
+  }
+  return email;
+}
+
+async function occupe(bouton, action) {
+  erreurGenerale(formConnexion, "");
+  bouton.disabled = true;
+  try { await action(); } catch (e) { erreurGenerale(formConnexion, messageErreur(e)); } finally { bouton.disabled = false; }
+}
+
+// Connexion ou création de compte avec mot de passe
+formConnexion.addEventListener("submit", (evenement) => {
+  evenement.preventDefault();
+  const email = emailSaisi();
+  const mdp = formConnexion.mdp.value;
+  const erreurMdp = erreurMotDePasse(mdp);
+  if (!email || erreurMdp) {
+    erreurs(formConnexion, { ...(email ? {} : { email: "Indiquez une adresse e-mail complète, par exemple prenom@exemple.be." }), ...(erreurMdp ? { mdp: erreurMdp } : {}) });
     return;
   }
-  erreurs(form, {});
-  const bouton = form.querySelector("button[type=submit]");
+  erreurs(formConnexion, {});
+  occupe(formConnexion.querySelector("[data-bouton-connexion]"), async () => {
+    if (modeConnexion() === "creation") {
+      const aConfirmer = await service.creerCompte(email, mdp, urlRetour());
+      if (aConfirmer) {
+        lienEnvoye(email, "Confirmez <em>votre adresse.</em>", "Pour activer votre compte, touchez le lien que nous venons d’envoyer à");
+        return;
+      }
+    } else {
+      await service.connexionMotDePasse(email, mdp);
+    }
+    formConnexion.mdp.value = "";
+    await afficher();
+  });
+});
+
+// Connexion sans mot de passe : lien par e-mail
+$("[data-lien-magique]").addEventListener("click", (evenement) => {
+  const email = emailSaisi();
+  if (!email) return;
+  erreurs(formConnexion, {});
+  occupe(evenement.currentTarget, async () => {
+    await service.envoyerLien(email, urlRetour());
+    if (service.demo) await afficher();
+    else lienEnvoye(email, "Votre lien de connexion <em>est parti.</em>", "Nous venons d’écrire à");
+  });
+});
+
+// Mot de passe oublié : lien pour en choisir un nouveau
+$("[data-mdp-oublie]").addEventListener("click", (evenement) => {
+  const email = emailSaisi();
+  if (!email) return;
+  erreurs(formConnexion, {});
+  occupe(evenement.currentTarget, async () => {
+    await service.motDePasseOublie(email, window.location.origin + window.location.pathname);
+    lienEnvoye(email, "Réinitialisez <em>votre mot de passe.</em>",
+      service.demo ? "Démonstration : aucun e-mail n’est envoyé. En vrai, nous écririons à" : "Si un compte existe, nous venons d’envoyer un lien pour choisir un nouveau mot de passe à");
+  });
+});
+
+$("[data-autre-email]").addEventListener("click", () => afficherConnexion());
+
+// Nouveau mot de passe (après « mot de passe oublié », ou depuis le profil)
+const formNouveauMdp = $("[data-form-nouveau-mdp]");
+function afficherNouveauMdp() {
+  formNouveauMdp.reset();
+  erreurs(formNouveauMdp, {});
+  erreurGenerale(formNouveauMdp, "");
+  montrer("nouveau-mdp");
+  formNouveauMdp.mdp.focus();
+}
+formNouveauMdp.addEventListener("submit", async (evenement) => {
+  evenement.preventDefault();
+  const mdp = formNouveauMdp.mdp.value;
+  const erreurMdp = erreurMotDePasse(mdp);
+  erreurs(formNouveauMdp, erreurMdp ? { mdp: erreurMdp } : {});
+  if (erreurMdp) return;
+  const bouton = formNouveauMdp.querySelector("button[type=submit]");
   bouton.disabled = true;
   try {
-    const retour = window.location.origin + window.location.pathname + (enAttente ? `?inscription=${encodeURIComponent(enAttente)}` : "");
-    await service.envoyerLien(email, retour);
-    if (service.demo) {
-      await afficher();
-    } else {
-      $("[data-email-envoye]").textContent = email.trim();
-      montrer("lien-envoye");
-      $("[data-etat=lien-envoye]").focus();
-    }
+    await service.changerMotDePasse(mdp);
+    await afficher();
+    $("[data-confirmation]").prepend(h("div", { class: "espace__carte espace__carte--succes" },
+      h("p", {}, h("strong", {}, "Votre mot de passe est enregistré."), " Vous pourrez l’utiliser à votre prochaine connexion.")));
   } catch (e) {
-    erreurGenerale(form, /rate|limit|429/i.test(String(e?.message))
-      ? "Trop de demandes en peu de temps. Patientez une minute, puis réessayez."
-      : messageErreur(e));
+    erreurGenerale(formNouveauMdp, messageErreur(e));
   } finally {
     bouton.disabled = false;
   }
 });
-
-$("[data-autre-email]").addEventListener("click", () => afficherConnexion());
 
 // --- Profil ----------------------------------------------------------------------------------------
 function afficherProfil(modification = false) {
@@ -179,6 +280,7 @@ $("[data-form-profil]").addEventListener("submit", async (evenement) => {
 
 $("[data-annuler-profil]").addEventListener("click", () => afficher());
 $("[data-modifier-profil]").addEventListener("click", () => afficherProfil(true));
+$("[data-changer-mdp]").addEventListener("click", () => afficherNouveauMdp());
 $("[data-deconnexion]").addEventListener("click", async () => {
   await service.deconnexion();
   profilCourant = null;
@@ -199,7 +301,7 @@ $("[data-supprimer-oui]").addEventListener("click", async (evenement) => {
     $("[data-confirmer-suppression]").hidden = true;
     $("[data-titre]").innerHTML = "Votre compte <em>est supprimé.</em>";
     $("[data-intro]").textContent = "Toutes vos données ont été effacées. Vous pouvez recréer un compte à tout moment.";
-    afficherConnexion();
+    afficherConnexion({ garderTitre: true });
   } catch (e) {
     evenement.currentTarget.disabled = false;
     $("[data-confirmer-suppression]").append(h("p", { class: "formulaire__erreur", role: "alert" }, messageErreur(e)));
@@ -420,7 +522,8 @@ async function demarrer() {
     montrer("bientot");
     return;
   }
-  service.surChangement(() => afficher());
+  service.surChangement((evenement) => (evenement === "recuperation" ? afficherNouveauMdp() : afficher()));
+  if (retourRecuperation && await service.utilisateur()) { afficherNouveauMdp(); return; }
   await afficher();
 }
 

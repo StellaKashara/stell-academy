@@ -26,26 +26,56 @@ menu: mon-espace
 
       <div class="espace__carte" data-etat="connexion" hidden>
         <div data-rappel-session hidden></div>
-        <h2>Se connecter ou <em>créer son compte.</em></h2>
-        <p class="texte-2">Pas de mot de passe à retenir&nbsp;: indiquez votre e-mail et nous vous envoyons un lien de connexion. Si vous n’avez pas encore de compte, il est créé automatiquement.</p>
+        <h2 data-titre-connexion>Se connecter ou <em>créer son compte.</em></h2>
+        <fieldset class="segment">
+          <legend class="visuellement-cache">Vous avez déjà un compte&nbsp;?</legend>
+          <span>
+            <label><input type="radio" name="mode-connexion" value="connexion" checked><span>J’ai déjà un compte</span></label>
+            <label><input type="radio" name="mode-connexion" value="creation"><span>Je crée mon compte</span></label>
+          </span>
+        </fieldset>
         <form class="formulaire" data-form-connexion novalidate>
           <label class="champ">Votre e-mail
             <input type="email" name="email" autocomplete="email" inputmode="email" required>
             <span class="champ__erreur" data-erreur="email" hidden></span>
           </label>
+          <label class="champ" data-champ-mdp><span data-libelle-mdp>Mot de passe</span>
+            <input type="password" name="mdp" autocomplete="current-password" minlength="8">
+            <span class="champ__aide" data-aide-mdp hidden>8 caractères au minimum.</span>
+            <span class="champ__erreur" data-erreur="mdp" hidden></span>
+          </label>
           <div class="formulaire__pied">
-            <p class="formulaire__note">Votre e-mail sert uniquement à vous connecter et à vous écrire au sujet de vos inscriptions. <a href="{{racine}}confidentialite/">Confidentialité</a></p>
-            <button class="bouton bouton--plein" type="submit">Recevoir mon lien de connexion</button>
+            <button class="bouton-lien" type="button" data-mdp-oublie>Mot de passe oublié&nbsp;?</button>
+            <button class="bouton bouton--plein" type="submit" data-bouton-connexion>Se connecter</button>
           </div>
           <p class="formulaire__erreur" role="alert" data-erreur-generale hidden></p>
+          <div class="connexion__lien">
+            <p class="note">Vous préférez ne pas utiliser de mot de passe&nbsp;?</p>
+            <button class="bouton bouton--trait" type="button" data-lien-magique>Recevoir un lien de connexion par e-mail</button>
+          </div>
+          <p class="formulaire__note">Votre e-mail sert uniquement à vous connecter et à vous écrire au sujet de vos inscriptions. <a href="{{racine}}confidentialite/">Confidentialité</a></p>
         </form>
       </div>
 
       <div class="espace__carte" data-etat="lien-envoye" hidden tabindex="-1">
         <span class="formulaire__merci-mot">Vérifiez vos e-mails.</span>
-        <h2>Votre lien de connexion <em>est parti.</em></h2>
-        <p class="texte-2">Nous venons d’écrire à <strong data-email-envoye></strong>. Ouvrez l’e-mail sur cet appareil et touchez le lien&nbsp;: vous arriverez directement dans votre espace. Pensez à regarder dans les courriers indésirables.</p>
-        <button class="bouton bouton--trait" type="button" data-autre-email>Utiliser une autre adresse</button>
+        <h2 data-titre-envoye>Votre lien <em>est parti.</em></h2>
+        <p class="texte-2"><span data-texte-envoye>Nous venons d’écrire à</span> <strong data-email-envoye></strong>. Ouvrez l’e-mail sur cet appareil et touchez le lien. Pensez à regarder dans les courriers indésirables.</p>
+        <button class="bouton bouton--trait" type="button" data-autre-email>Revenir à la connexion</button>
+      </div>
+
+      <div class="espace__carte" data-etat="nouveau-mdp" hidden>
+        <h2>Choisissez votre <em>nouveau mot de passe.</em></h2>
+        <form class="formulaire" data-form-nouveau-mdp novalidate>
+          <label class="champ">Nouveau mot de passe <span class="champ__aide">(8 caractères au minimum)</span>
+            <input type="password" name="mdp" autocomplete="new-password" minlength="8" required>
+            <span class="champ__erreur" data-erreur="mdp" hidden></span>
+          </label>
+          <div class="formulaire__pied">
+            <button class="bouton bouton--plein" type="submit">Enregistrer mon mot de passe</button>
+          </div>
+          <p class="formulaire__erreur" role="alert" data-erreur-generale hidden></p>
+        </form>
       </div>
 
       <div class="espace__carte" data-etat="profil" hidden>
@@ -106,6 +136,7 @@ menu: mon-espace
           <div data-resume-profil></div>
           <div class="espace__actions">
             <button class="bouton bouton--trait" type="button" data-modifier-profil>Modifier mon profil</button>
+            <button class="bouton bouton--trait" type="button" data-changer-mdp>Choisir un mot de passe</button>
             <button class="bouton bouton--trait" type="button" data-deconnexion>Me déconnecter</button>
           </div>
           <div class="espace__suppression">

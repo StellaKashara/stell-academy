@@ -71,6 +71,16 @@ export function emailValide(email) {
   return typeof email === "string" && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.trim());
 }
 
+export const MDP_MIN = 8;
+
+/** Mot de passe : 8 caractères au minimum, sans espace au début ni à la fin. */
+export function erreurMotDePasse(mdp) {
+  if (typeof mdp !== "string" || mdp.length === 0) return "Indiquez votre mot de passe.";
+  if (mdp.length < MDP_MIN) return `${MDP_MIN}${NB}caractères au minimum.`;
+  if (mdp.trim() !== mdp) return "Pas d’espace au début ni à la fin.";
+  return "";
+}
+
 /** Vérifie le formulaire de profil ; renvoie { champ: message } (vide si tout va bien). */
 export function erreursProfil({ prenom = "", nom = "", profil = "", telephone = "", accord = false } = {}) {
   const erreurs = {};
@@ -96,9 +106,21 @@ const MESSAGES = {
   rythme_invalide: "La formule Entreprise se règle à l’année.",
 };
 
+// Messages renvoyés par le service de connexion (en anglais), traduits simplement.
+const MESSAGES_CONNEXION = [
+  [/invalid login credentials/i, "E-mail ou mot de passe incorrect. Vous pouvez aussi recevoir un lien de connexion par e-mail."],
+  [/user already registered|already been registered/i, "Un compte existe déjà avec cet e-mail : connectez-vous, ou utilisez « Mot de passe oublié »."],
+  [/email not confirmed/i, "Confirmez d’abord votre adresse en touchant le lien reçu par e-mail."],
+  [/password should be at least|weak password/i, "Ce mot de passe est trop court ou trop simple : 8 caractères au minimum."],
+  [/same.*password|different from the old/i, "Choisissez un mot de passe différent de l’ancien."],
+  [/rate limit|too many|429|security purposes/i, "Trop de demandes en peu de temps. Patientez une minute, puis réessayez."],
+];
+
 /** Traduit une erreur de la base (« complet », etc.) en phrase simple. */
 export function messageErreur(erreur) {
   const texte = String(erreur?.message ?? erreur ?? "");
+  const connexion = MESSAGES_CONNEXION.find(([motif]) => motif.test(texte));
+  if (connexion) return connexion[1];
   const code = Object.keys(MESSAGES).find((c) => texte.includes(c));
   return code ? MESSAGES[code] : "Un problème est survenu. Réessayez dans un instant ; si cela continue, écrivez-nous.";
 }

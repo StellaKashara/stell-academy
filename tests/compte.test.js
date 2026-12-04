@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   libelleDate, prixPour, libellePrix, libellePlaces, peutAnnuler, estPassee,
-  emailValide, erreursProfil, messageErreur, trierInscriptions,
+  emailValide, erreurMotDePasse, erreursProfil, messageErreur, trierInscriptions,
 } from "../assets/js/compte/logique.js";
 
 const { sessions } = JSON.parse(readFileSync(new URL("../_source/sessions.json", import.meta.url), "utf-8"));
@@ -97,4 +97,22 @@ test("tri des inscriptions : à venir, passées, annulées", () => {
   ];
   const ordre = trierInscriptions(liste, parId, new Date("2027-02-10T10:00:00Z")).map((i) => i.id);
   assert.deepEqual(ordre, ["b", "c", "a"]);
+});
+
+test("mot de passe : 8 caractères, pas d’espace aux bords", () => {
+  assert.equal(erreurMotDePasse("abcdefgh"), "");
+  assert.equal(erreurMotDePasse("Stell2027!"), "");
+  assert.match(erreurMotDePasse("court"), /8/);
+  assert.match(erreurMotDePasse(""), /Indiquez/);
+  assert.match(erreurMotDePasse(undefined), /Indiquez/);
+  assert.match(erreurMotDePasse(" abcdefgh"), /espace/);
+});
+
+test("erreurs de connexion traduites", () => {
+  assert.match(messageErreur({ message: "Invalid login credentials" }), /incorrect/);
+  assert.match(messageErreur(new Error("User already registered")), /existe déjà/);
+  assert.match(messageErreur({ message: "Email not confirmed" }), /Confirmez/);
+  assert.match(messageErreur({ message: "Password should be at least 8 characters." }), /8/);
+  assert.match(messageErreur({ message: "email rate limit exceeded" }), /Patientez/);
+  assert.match(messageErreur({ message: "For security purposes, you can only request this after 42 seconds." }), /Patientez/);
 });
