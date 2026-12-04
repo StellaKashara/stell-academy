@@ -18,6 +18,10 @@
   (--fond, --fond-alt, --surface, --fond-sombre, --texte, --lien), pas les couleurs de la palette en dur.
 - Simulateurs & Outils : voir `_source/OUTILS.md`. Calculs dans le navigateur, sans compte ni stockage
   (pas de serveur tant que la fondatrice ne l’a pas décidé). `npm test` avant chaque envoi.
+- Comptes (décision de la fondatrice du 04/12/2026) : Supabase (région UE) au nom de la fondatrice, Stripe plus tard
+  (après numéro BCE). Le site reste entièrement ouvert ; le compte est facultatif (sauvegarde, inscriptions, progression
+  Permis multi-appareils) et obligatoire seulement pour s’inscrire à une session. Supports d’ateliers : participants + membres.
+  Seule la clé publique (publishable/anon) peut aller dans le dépôt ; jamais la clé secrète ni le mot de passe de la base.
   Aucune mission réservée (loi du 17 mars 2019) : les outils fiscaux/sociaux restent hors ligne
   jusqu’à validation par son expert ITAA et son juriste. Le cahier des charges des outils reste hors du dépôt.
   Pilote en français ; NL/EN après validation du pilote. Pas de mascotte pour l’instant.
