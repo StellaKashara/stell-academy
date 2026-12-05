@@ -239,3 +239,10 @@ test("droits des étudiants : chaque règle a une source officielle et une date"
   }
   for (const cle of Object.keys(d.onglets)) assert.ok(d.droits.filter((x) => x.pour.includes(cle)).length >= 6, cle);
 });
+
+import { nomCourt } from "../assets/js/compte/logique.js";
+test("nom court d’un outil pour les listes", () => {
+  assert.equal(nomCourt("Stell’ Budget"), "Budget");
+  assert.equal(nomCourt("Stell’ Maturité numérique"), "Maturité numérique");
+  assert.equal(nomCourt("Autre"), "Autre");
+});

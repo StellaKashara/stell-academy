@@ -287,13 +287,26 @@ def outil_visible(slug):
     return any(o["slug"] == slug for o in registre_outils()[1])
 
 
+def nom_court(o):
+    """Nom sans le préfixe « Stell’ » : dans les listes, « Stell’ » s’affiche en petit au-dessus (signature)."""
+    return o["nom"].removeprefix("Stell’ ").removeprefix("Stell' ")
+
+
+def nom_signe(o):
+    """« STELL’ » en petites capitales au-dessus, puis le nom de l’outil (lu « Stell’ Budget » par les lecteurs d’écran)."""
+    court = nom_court(o)
+    if court == o["nom"]:
+        return e(o["nom"])
+    return f'<span class="marque-outil">Stell’</span> {e(court)}'
+
+
 def carte_outil(o, categories, categorie_filtre=None):
     badge = {"test": '<span class="badge-test">Version de test</span>',
              "revue": '<span class="badge-test badge-test--revue">En relecture · aperçu privé</span>'}.get(o["statut"], "")
     poles = " ".join(f"pole-{n}" for n in o["poles"])
     return f'''<li class="carte-outil" data-slug="{o["slug"]}" data-categorie="{categorie_filtre or o["categorie"]}" data-publics="{e(" ".join(o["publics"]))}" data-poles="{poles}" data-texte="{e((o["nom"] + " " + o["accroche"] + " " + o["description"] + " " + o["mots_cles"]).lower())}">
         <p class="carte-outil__cat">{e(categories[o["categorie"]])} {badge}</p>
-        <div class="carte-outil__tete">{illustration(o["slug"])}<h3><a href="{{{{racine}}}}outils/{o["slug"]}/">{e(o["nom"])}</a></h3></div>
+        <div class="carte-outil__tete">{illustration(o["slug"])}<h3><a href="{{{{racine}}}}outils/{o["slug"]}/">{nom_signe(o)}</a></h3></div>
         <p class="carte-outil__accroche">{e(o["accroche"])}</p>
         <p>{e(o["description"])}</p>
         <p class="carte-outil__meta">{e(o["acces"])} · {e(o["niveau"])} · {e(", ".join(o["publics"]))}</p>

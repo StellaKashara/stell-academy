@@ -1658,3 +1658,7 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 .admin__modele:focus-visible { outline: 3px solid var(--lien); outline-offset: 2px; }
 .admin__modele-form textarea, .admin__modele-form input { width: 100%; font: inherit; padding: 8px 10px; background: var(--fond); color: var(--texte); border: 1px solid var(--filet-clair); }
 .admin__modele-form textarea, .admin__modele-form input, .fil__formulaire textarea { font-weight: 400; }
+
+/* Nom des outils dans les listes : « STELL’ » en petite signature au-dessus du nom */
+.marque-outil { display: block; font-family: var(--police-texte); font-style: normal; font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--texte-2); line-height: 1.4; margin-bottom: 2px; }
+.carte-outil__tete h3 { min-width: 0; overflow-wrap: break-word; hyphens: auto; }

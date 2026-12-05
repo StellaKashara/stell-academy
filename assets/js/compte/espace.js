@@ -3,7 +3,7 @@ import { estConfigure } from "./config.js";
 import {
   PROFILS, FORMULES, libelleDate, prixPour, libellePrix, libellePlaces, peutAnnuler, estPassee,
   emailValide, erreurMotDePasse, erreursProfil, messageErreur, trierInscriptions,
-  outilsPour, resumePermis, choisirProgression, domainesPour, libelleDomaine,
+  outilsPour, resumePermis, choisirProgression, domainesPour, libelleDomaine, nomCourt,
 } from "./logique.js";
 import { serviceSupabase, serviceDemo } from "./service.js";
 import { segmenterLiens, erreurMessage, debutQuestion, horodatage } from "./messages-logique.js";
@@ -35,6 +35,9 @@ function h(balise, attributs = {}, ...enfants) {
   }
   return el;
 }
+
+/** « STELL’ » en petit au-dessus du nom de l’outil (comme dans le catalogue). */
+const nomSigne = (nom) => (nomCourt(nom) === nom ? nom : [h("span", { class: "marque-outil" }, "Stell’"), " ", nomCourt(nom)]);
 
 const outilsVisibles = (() => {
   try { return JSON.parse($("#outils-visibles")?.textContent || "{}"); } catch { return {}; }
@@ -418,7 +421,7 @@ function blocOutils() {
   const slugs = outilsPour(profilCourant.profil, outilsVisibles, profilCourant.domaine);
   return h("div", {},
     h("ul", { class: "raccourcis" }, slugs.map((slug) =>
-      h("li", {}, h("a", { href: lienSite(`outils/${slug}/`) }, outilsVisibles[slug])))),
+      h("li", {}, h("a", { href: lienSite(`outils/${slug}/`) }, nomSigne(outilsVisibles[slug]))))),
     h("p", {}, h("a", { class: "lien-fleche", href: lienSite("outils/") }, "Voir tous les simulateurs et outils")));
 }
 
@@ -602,7 +605,7 @@ const lienRdv = (pole, sujet) => `${lienSite("contact/")}?pole=${pole}&sujet=${e
 function liensOutils(slugs) {
   const visibles = slugs.filter((slug) => slug in outilsVisibles);
   return visibles.length ? h("ul", { class: "raccourcis raccourcis--petits" }, visibles.map((slug) =>
-    h("li", {}, h("a", { href: lienSite(`outils/${slug}/`) }, outilsVisibles[slug])))) : null;
+    h("li", {}, h("a", { href: lienSite(`outils/${slug}/`) }, nomSigne(outilsVisibles[slug]))))) : null;
 }
 
 function formulairePoint(cfg, point, rafraichir) {

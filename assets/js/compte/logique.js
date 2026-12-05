@@ -6,6 +6,9 @@ const MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", 
   "septembre", "octobre", "novembre", "décembre"];
 const NB = " ";
 
+/** Nom d’outil sans le préfixe « Stell’ » (dans les listes, « Stell’ » s’affiche en petit au-dessus). */
+export const nomCourt = (nom) => String(nom || "").replace(/^Stell[’'] /, "");
+
 export const PROFILS = {
   etudiant: "Étudiant·e",
   particulier: "Particulier",
