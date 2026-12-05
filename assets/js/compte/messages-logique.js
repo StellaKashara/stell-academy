@@ -64,3 +64,16 @@ export function horodatage(iso, maintenant = new Date()) {
   const memeJour = d.toDateString() === maintenant.toDateString();
   return memeJour ? heure : `${deux(d.getDate())}/${deux(d.getMonth() + 1)} ${heure}`;
 }
+
+/** Réponse type prête à insérer : {prenom} remplacé par le prénom (ou retiré proprement s’il manque). */
+export function appliquerModele(texte, compte) {
+  const prenom = String(compte?.prenom || "").trim();
+  const t = String(texte || "");
+  return (prenom ? t.replace(/\{prenom\}/g, prenom) : t.replace(/ ?\{prenom\}/g, "")).replace(/[ \t]+\n/g, "\n");
+}
+
+/** Ajoute une réponse type au texte déjà écrit (à la suite, séparée par une ligne vide). */
+export function insererModele(actuel, ajout) {
+  const a = String(actuel || "").trimEnd();
+  return a ? `${a}\n\n${ajout}` : ajout;
+}

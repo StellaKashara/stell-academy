@@ -133,3 +133,64 @@ begin
     alter publication supabase_realtime add table public.messages;
   end if;
 end $$;
+
+-- Réponses types : textes prêts à insérer dans une réponse (visibles et modifiables par l’administratrice seule).
+-- {prenom} est remplacé par le prénom de la personne au moment de l’insertion.
+create table if not exists public.reponses_types (
+  id uuid primary key default gen_random_uuid(),
+  cle text unique,
+  titre text not null check (char_length(titre) between 1 and 80),
+  texte text not null check (char_length(texte) between 1 and 4000),
+  ordre integer not null default 100,
+  cree_le timestamptz not null default now()
+);
+alter table public.reponses_types enable row level security;
+drop policy if exists "réponses types : admin" on public.reponses_types;
+create policy "réponses types : admin" on public.reponses_types
+  for all using (public.est_admin()) with check (public.est_admin());
+grant select, insert, update, delete on public.reponses_types to authenticated;
+
+-- Quelques réponses de départ, à adapter librement dans l’espace admin (non recréées si vous les supprimez ou modifiez).
+insert into public.reponses_types (cle, titre, texte, ordre) values
+  ('merci', 'Merci pour votre message', 'Bonjour {prenom},
+
+Merci pour votre message ! Je reviens vers vous très vite avec une réponse complète.
+
+Belle journée,
+Stell’ A-cademy', 10),
+  ('inscription', 'S’inscrire à un atelier', 'Bonjour {prenom},
+
+Pour vous inscrire à un atelier, rien de plus simple :
+1. Ouvrez la page du pôle concerné et choisissez la date dans le tableau « Prochaines sessions ».
+2. Touchez « S’inscrire » : votre inscription apparaît ensuite dans « Mon espace ».
+3. Vous recevez les informations pratiques avant la session.
+
+N’hésitez pas si vous avez la moindre question !
+Stell’ A-cademy', 20),
+  ('adhesion', 'Infos sur l’adhésion', 'Bonjour {prenom},
+
+L’adhésion au réseau Stell’ A-cademy existe en trois formules :
+- Étudiant : 50 € par an ou 5 € par mois ;
+- Professionnel : 150 € par an ou 15 € par mois ;
+- Entreprise : 450 € par an.
+
+Elle donne accès au tarif membre sur les ateliers, aux rencontres réseau et aux supports des ateliers. Vous pouvez la demander depuis « Mon espace » ; elle est activée dès réception de votre paiement.
+
+Au plaisir de vous compter parmi nous !
+Stell’ A-cademy', 30),
+  ('outil', 'Aide sur un outil', 'Bonjour {prenom},
+
+Merci pour votre question sur l’outil. Voici comment procéder :
+
+
+Si vous bloquez à une étape, dites-moi laquelle et je vous guide.
+Stell’ A-cademy', 40),
+  ('rendez-vous-expert', 'Question qui demande un rendez-vous', 'Bonjour {prenom},
+
+Merci pour votre question. Elle dépend de votre situation personnelle : pour vous répondre correctement, il faut la regarder en détail, ce qui n’est pas possible par message.
+
+Je vous propose de commencer par une consultation découverte gratuite de 30 minutes. Si une analyse plus poussée est utile ensuite, elle se fait lors d’un rendez-vous payant, dont le tarif vous est communiqué à l’avance.
+
+À très vite,
+Stell’ A-cademy', 50)
+on conflict (cle) do nothing;

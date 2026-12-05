@@ -49,3 +49,16 @@ test("horodatage", () => {
   assert.equal(horodatage(new Date(2026, 11, 5, 9, 7).toISOString(), maintenant), "09:07");
   assert.equal(horodatage(new Date(2026, 11, 4, 9, 7).toISOString(), maintenant), "04/12 09:07");
 });
+
+import { appliquerModele, insererModele } from "../assets/js/compte/messages-logique.js";
+
+test("réponse type : prénom remplacé, ou retiré proprement", () => {
+  assert.equal(appliquerModele("Bonjour {prenom},\nMerci", { prenom: "Amina" }), "Bonjour Amina,\nMerci");
+  assert.equal(appliquerModele("Bonjour {prenom},\nMerci", null), "Bonjour,\nMerci");
+  assert.equal(appliquerModele("Merci {prenom} !", {}), "Merci !");
+});
+
+test("réponse type ajoutée à la suite du texte déjà écrit", () => {
+  assert.equal(insererModele("", "B"), "B");
+  assert.equal(insererModele("A  \n", "B"), "A\n\nB");
+});

@@ -8,7 +8,7 @@ import {
   STATUT_PAIEMENT, STATUT_ADHESION, STATUT_DEMANDE, SORTE_DEMANDE, libelleRemplissage,
 } from "./admin-logique.js";
 import { adminSupabase, adminDemo } from "./admin-service.js";
-import { segmenterLiens, erreurMessage, regrouperConversations, texteRendezVous, horodatage } from "./messages-logique.js";
+import { segmenterLiens, erreurMessage, regrouperConversations, texteRendezVous, horodatage, appliquerModele, insererModele } from "./messages-logique.js";
 
 const $ = (sel, racine = document) => racine.querySelector(sel);
 const $$ = (sel, racine = document) => [...racine.querySelectorAll(sel)];
@@ -297,8 +297,19 @@ function panneauMessages() {
     const lienRdv = new URL(`../consultation-decouverte/${apercu ? "index.html" : ""}`, window.location.href).href;
     const form = h("form", { class: "formulaire fil__formulaire", novalidate: true }, zone,
       h("div", { class: "formulaire__pied" },
-        h("button", { class: "bouton bouton--trait", type: "button", onclick: () => { zone.value = texteRendezVous(lienRdv); brouillons[active.utilisateur] = zone.value; zone.focus(); } }, "Proposer un rendez-vous"),
+        h("button", { class: "bouton bouton--trait", type: "button", onclick: () => { zone.value = insererModele(zone.value, texteRendezVous(lienRdv)); brouillons[active.utilisateur] = zone.value; zone.focus(); } }, "Proposer un rendez-vous"),
         h("button", { class: "bouton bouton--plein", type: "submit" }, "Envoyer")), erreurZone);
+    const inserer = (r) => {
+      zone.value = insererModele(zone.value, appliquerModele(r.texte, c));
+      brouillons[active.utilisateur] = zone.value;
+      zone.focus();
+      zone.setSelectionRange(zone.value.length, zone.value.length);
+    };
+    const modeles = (donnees.reponsesTypes || []).length
+      ? h("div", { class: "admin__modeles" }, h("span", { class: "note" }, "Réponses types :"),
+        donnees.reponsesTypes.map((r) => h("button", { class: "admin__modele", type: "button", onclick: () => inserer(r) }, r.titre)))
+      : null;
+    form.prepend(modeles || "");
     form.addEventListener("submit", async (ev) => {
       ev.preventDefault();
       const probleme = erreurMessage(zone.value);
@@ -333,7 +344,45 @@ function panneauMessages() {
   return [
     h("p", { class: "note" }, "Les réponses apparaissent dans « Mon espace » de la personne, en direct si elle est connectée. Pour une analyse détaillée, utilisez « Proposer un rendez-vous »."),
     h("div", { class: `admin__messagerie${active ? " admin__messagerie--ouverte" : ""}` }, liste, fil),
+    gestionReponsesTypes(),
   ];
+}
+
+let reponsesTypesOuvert = false;
+function gestionReponsesTypes() {
+  const formulaireModele = (r) => {
+    const f = h("form", { class: "formulaire admin__modele-form", novalidate: true },
+      h("label", { class: "champ" }, "Titre (le nom du bouton)", h("input", { name: "titre", maxlength: "80", value: r?.titre || "" })),
+      h("label", { class: "champ" }, "Texte", h("span", { class: "champ__aide" }, " — écrivez {prenom} pour insérer le prénom de la personne"),
+        h("textarea", { name: "texte", rows: "6", maxlength: "4000" }, r?.texte || "")),
+      h("div", { class: "formulaire__pied" },
+        r ? h("button", { class: "bouton-lien", type: "button", onclick: (ev) => {
+          const b = ev.currentTarget;
+          if (b.dataset.confirmer) agir(b, () => service.supprimerReponseType(r.id));
+          else { b.dataset.confirmer = "1"; b.textContent = "Confirmer la suppression ?"; }
+        } }, "Supprimer") : null,
+        h("button", { class: "bouton bouton--plein", type: "submit" }, r ? "Enregistrer" : "Ajouter cette réponse type")),
+      h("p", { class: "formulaire__erreur", role: "alert", hidden: true }));
+    f.addEventListener("submit", (ev) => {
+      ev.preventDefault();
+      const titre = f.titre.value.trim();
+      const texte = f.texte.value.trim();
+      const err = f.querySelector(".formulaire__erreur");
+      err.textContent = !titre ? "Indiquez un titre." : !texte ? "Écrivez le texte." : "";
+      err.hidden = !err.textContent;
+      if (err.textContent) return;
+      agir(f.querySelector("[type=submit]"), () => service.enregistrerReponseType({ id: r?.id, titre, texte, ordre: r?.ordre ?? 100 }));
+    });
+    return f;
+  };
+  const bloc = h("details", { class: "admin__archives", open: reponsesTypesOuvert || null },
+    h("summary", {}, `Gérer mes réponses types (${(donnees.reponsesTypes || []).length})`),
+    h("div", { class: "admin__session-corps" },
+      h("p", { class: "note" }, "Écrivez une fois les réponses que vous donnez souvent : elles s’insèrent ensuite en un clic sous chaque conversation, et vous les adaptez avant d’envoyer."),
+      (donnees.reponsesTypes || []).map((r) => h("details", { class: "admin__session" }, h("summary", {}, h("strong", {}, r.titre)), h("div", { class: "admin__session-corps" }, formulaireModele(r)))),
+      h("details", { class: "admin__session" }, h("summary", {}, h("strong", {}, "+ Nouvelle réponse type")), h("div", { class: "admin__session-corps" }, formulaireModele(null)))));
+  bloc.addEventListener("toggle", () => { reponsesTypesOuvert = bloc.open; });
+  return bloc;
 }
 
 // --- Demandes (formulaires du site) ---------------------------------------------------------------

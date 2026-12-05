@@ -1652,3 +1652,9 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
   .admin__messagerie--ouverte .admin__conversations { display: none; }
   .admin__retour { display: inline; margin-bottom: 6px; }
 }
+.admin__modeles { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+.admin__modele { font: inherit; font-size: 14px; padding: 6px 12px; border: 1px solid var(--filet-clair); background: var(--surface); color: var(--texte); border-radius: 999px; cursor: pointer; }
+.admin__modele:hover { background: var(--fond-alt); }
+.admin__modele:focus-visible { outline: 3px solid var(--lien); outline-offset: 2px; }
+.admin__modele-form textarea, .admin__modele-form input { width: 100%; font: inherit; padding: 8px 10px; background: var(--fond); color: var(--texte); border: 1px solid var(--filet-clair); }
+.admin__modele-form textarea, .admin__modele-form input, .fil__formulaire textarea { font-weight: 400; }

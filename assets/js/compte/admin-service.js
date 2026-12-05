@@ -29,7 +29,7 @@ export async function adminSupabase() {
       return !error && data === true;
     },
     async tout() {
-      const [comptes, sessions, inscriptions, adhesions, points, batteries, demandes, messages] = await Promise.all([
+      const [comptes, sessions, inscriptions, adhesions, points, batteries, demandes, messages, reponsesTypes] = await Promise.all([
         sb.rpc("admin_comptes").then(verifier),
         sb.from("sessions").select("*").order("jour").then(verifier),
         sb.from("inscriptions").select("*").order("cree_le", { ascending: false }).then(verifier),
@@ -38,14 +38,20 @@ export async function adminSupabase() {
         sb.from("batteries").select("utilisateur, niveau, cree_le").order("cree_le", { ascending: false }).limit(500).then(verifier),
         sb.from("demandes").select("*").order("cree_le", { ascending: false }).limit(500).then(verifier),
         sb.from("messages").select("*").order("cree_le", { ascending: false }).limit(2000).then(verifier),
+        sb.from("reponses_types").select("*").order("ordre").order("titre").then(verifier).catch(() => []),
       ]);
-      return { comptes, sessions: sessions.map(normaliser), inscriptions, adhesions, points, batteries, demandes, messages };
+      return { comptes, sessions: sessions.map(normaliser), inscriptions, adhesions, points, batteries, demandes, messages, reponsesTypes };
     },
     async majInscription(id, champs) { verifier(await sb.from("inscriptions").update(champs).eq("id", id)); },
     async majDemande(id, champs) { verifier(await sb.from("demandes").update(champs).eq("id", id)); },
     async repondre(utilisateur, texte) {
       return verifier(await sb.from("messages").insert({ utilisateur, texte, de_admin: true }).select().single());
     },
+    async enregistrerReponseType({ id, titre, texte, ordre }) {
+      if (id) verifier(await sb.from("reponses_types").update({ titre, texte, ordre }).eq("id", id));
+      else verifier(await sb.from("reponses_types").insert({ titre, texte, ordre }));
+    },
+    async supprimerReponseType(id) { verifier(await sb.from("reponses_types").delete().eq("id", id)); },
     async marquerLus(utilisateur) { verifier(await sb.rpc("marquer_messages_lus", { conversation: utilisateur })); },
     /** Nouveaux messages en direct (toutes les conversations). */
     ecouter(rappel) {
@@ -112,13 +118,20 @@ export function adminDemo(sessionsPage = []) {
     msg("m6", "a4", 79, true, "Merci beaucoup Marc, au plaisir de vous revoir !"),
   ];
   const ecouteurs = [];
+  let reponsesTypes = [
+    { id: "r1", titre: "Merci pour votre message", ordre: 10, texte: "Bonjour {prenom},\n\nMerci pour votre message ! Je reviens vers vous très vite avec une réponse complète.\n\nBelle journée,\nStell’ A-cademy" },
+    { id: "r2", titre: "S’inscrire à un atelier", ordre: 20, texte: "Bonjour {prenom},\n\nPour vous inscrire à un atelier, rien de plus simple :\n1. Ouvrez la page du pôle concerné et choisissez la date dans le tableau « Prochaines sessions ».\n2. Touchez « S’inscrire » : votre inscription apparaît ensuite dans « Mon espace ».\n3. Vous recevez les informations pratiques avant la session.\n\nN’hésitez pas si vous avez la moindre question !\nStell’ A-cademy" },
+    { id: "r3", titre: "Infos sur l’adhésion", ordre: 30, texte: "Bonjour {prenom},\n\nL’adhésion au réseau Stell’ A-cademy existe en trois formules :\n- Étudiant : 50 € par an ou 5 € par mois ;\n- Professionnel : 150 € par an ou 15 € par mois ;\n- Entreprise : 450 € par an.\n\nElle donne accès au tarif membre sur les ateliers, aux rencontres réseau et aux supports des ateliers. Vous pouvez la demander depuis « Mon espace » ; elle est activée dès réception de votre paiement.\n\nAu plaisir de vous compter parmi nous !\nStell’ A-cademy" },
+    { id: "r4", titre: "Aide sur un outil", ordre: 40, texte: "Bonjour {prenom},\n\nMerci pour votre question sur l’outil. Voici comment procéder :\n\n\nSi vous bloquez à une étape, dites-moi laquelle et je vous guide.\nStell’ A-cademy" },
+    { id: "r5", titre: "Question qui demande un rendez-vous", ordre: 50, texte: "Bonjour {prenom},\n\nMerci pour votre question. Elle dépend de votre situation personnelle : pour vous répondre correctement, il faut la regarder en détail, ce qui n’est pas possible par message.\n\nJe vous propose de commencer par une consultation découverte gratuite de 30 minutes. Si une analyse plus poussée est utile ensuite, elle se fait lors d’un rendez-vous payant, dont le tarif vous est communiqué à l’avance.\n\nÀ très vite,\nStell’ A-cademy" },
+  ];
   const pause = () => new Promise((r) => setTimeout(r, 200));
   return {
     demo: true,
     async utilisateur() { return { id: "admin-demo", email: "contact@stellacademy.com" }; },
     async estAdmin() { return true; },
     async tout() {
-      return { comptes, sessions: [...sessions], inscriptions: [...inscriptions], adhesions: [...adhesions], points, batteries, demandes: [...demandes], messages: [...messages] };
+      return { comptes, sessions: [...sessions], inscriptions: [...inscriptions], adhesions: [...adhesions], points, batteries, demandes: [...demandes], messages: [...messages], reponsesTypes: [...reponsesTypes].sort((a, b) => a.ordre - b.ordre) };
     },
     async majInscription(id, champs) { await pause(); inscriptions = inscriptions.map((i) => (i.id === id ? { ...i, ...champs } : i)); },
     async repondre(utilisateur, texte) {
@@ -127,6 +140,12 @@ export function adminDemo(sessionsPage = []) {
       messages = [ligne, ...messages];
       return ligne;
     },
+    async enregistrerReponseType(l) {
+      await pause();
+      if (l.id) reponsesTypes = reponsesTypes.map((r) => (r.id === l.id ? { ...r, ...l } : r));
+      else reponsesTypes = [...reponsesTypes, { ...l, id: `r${Date.now()}` }];
+    },
+    async supprimerReponseType(id) { await pause(); reponsesTypes = reponsesTypes.filter((r) => r.id !== id); },
     async marquerLus(utilisateur) { messages = messages.map((m) => (m.utilisateur === utilisateur && !m.de_admin ? { ...m, lu: true } : m)); },
     ecouter(rappel) { ecouteurs.push(rappel); return () => {}; },
     async majDemande(id, champs) { await pause(); demandes = demandes.map((d) => (d.id === id ? { ...d, ...champs } : d)); },

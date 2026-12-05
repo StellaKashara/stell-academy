@@ -162,3 +162,13 @@ select count(*) filter (where de_admin and lu) as reponses_lues from public.mess
 select 'ERREUR ATTENDUE (non admin lit une autre conversation) :' as test;
 select public.marquer_messages_lus('00000000-0000-0000-0000-00000000000a');
 reset role;
+
+-- Réponses types : réservées à l’administratrice
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+select count(*) as reponses_types_vues_par_non_admin from public.reponses_types;
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';
+select count(*) as reponses_types_de_depart from public.reponses_types;
+insert into public.reponses_types (titre, texte) values ('Test', 'Bonjour {prenom}');
+select count(*) as apres_ajout from public.reponses_types;
+reset role;
