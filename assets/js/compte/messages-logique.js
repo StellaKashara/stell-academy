@@ -53,7 +53,7 @@ export function regrouperConversations(messages, comptesParId = {}) {
 
 /** Réponse toute prête « Proposer un rendez-vous ». */
 export function texteRendezVous(lien) {
-  return `Merci pour votre question ! Elle mérite qu’on prenne le temps d’en parler ensemble, avec votre situation sous les yeux.\nJe vous propose un rendez-vous découverte (gratuit) : ${lien}\nÀ très vite,\nStell’ A-cademy`;
+  return `Merci pour votre question ! Elle mérite qu’on prenne le temps d’en parler ensemble, avec votre situation sous les yeux.\nJe vous propose de commencer par une consultation découverte gratuite de 30 minutes : ${lien}\nSi une analyse détaillée est utile ensuite, elle se fait lors d’un rendez-vous payant, dont le tarif vous est communiqué à l’avance.\nÀ très vite,\nStell’ A-cademy`;
 }
 
 /** Heure ou date courte d’un message : « 14:05 » aujourd’hui, sinon « 04/12 14:05 ». */
