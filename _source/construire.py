@@ -318,7 +318,8 @@ def catalogue_outils(_m):
     categories = donnees["categories"]
     rubriques = donnees.get("rubriques", {})
     options = "".join(f'<option value="{k}">{e(r["nom"])}</option>' for k, r in rubriques.items())
-    options += "".join(f'<option value="{k}">{e(v)}</option>' for k, v in categories.items())
+    # Une catégorie qui porte le même nom qu’une rubrique (bien-être) n’est affichée qu’une fois : dans la rubrique.
+    options += "".join(f'<option value="{k}">{e(v)}</option>' for k, v in categories.items() if k not in rubriques)
     publics = sorted({p for o in visibles for p in o["publics"]})
     options_publics = "".join(f'<option value="{e(p)}">{e(p)}</option>' for p in publics)
     sections = []
@@ -336,7 +337,7 @@ def catalogue_outils(_m):
   </section>''')
     for cle, libelle in categories.items():
         outils = [o for o in visibles if o["categorie"] == cle]
-        if not outils:
+        if not outils or cle in rubriques:
             continue
         cartes = "\n      ".join(carte_outil(o, categories) for o in outils)
         sections.append(f'''<section class="catalogue__categorie" data-categorie-section="{cle}" aria-labelledby="cat-{cle}">
