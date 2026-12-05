@@ -169,7 +169,7 @@ def formulaire(m):
   <div class="formulaire__merci" tabindex="-1" hidden>
     <span class="formulaire__merci-mot">Merci.</span>
     <h2>Votre demande est bien envoyée.</h2>
-    <p>Nous revenons vers vous sous [[délai de réponse]] pour convenir d’un rendez-vous.</p>
+    <p>Nous revenons vers vous sous 48&nbsp;heures ouvrables pour convenir d’un rendez-vous.</p>
     <p class="formulaire__apercu" hidden>Aperçu : le formulaire n’est pas encore relié à une boîte e-mail, rien n’a été envoyé.</p>
     <button class="bouton bouton--trait" type="button" data-nouvelle-demande>Envoyer une autre demande</button>
   </div>
