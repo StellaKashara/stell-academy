@@ -1,0 +1,259 @@
+// Accès aux données de l’espace membre : la vraie base (Supabase) ou un mode démonstration
+// (aperçu privé, rien n’est envoyé ni enregistré ailleurs que dans l’onglet).
+import { SUPABASE_URL, SUPABASE_CLE_PUBLIQUE, SUPABASE_JS, estConfigure } from "./config.js";
+import { prixPour } from "./logique.js";
+
+let promesseClient = null;
+
+/** Client Supabase (chargé une seule fois). */
+export function client() {
+  if (!estConfigure()) return Promise.reject(new Error("non_configure"));
+  if (!promesseClient) {
+    promesseClient = import(SUPABASE_JS).then(({ createClient }) =>
+      createClient(SUPABASE_URL, SUPABASE_CLE_PUBLIQUE, {
+        auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true },
+      }));
+  }
+  return promesseClient;
+}
+
+const court = (h) => (h ? String(h).slice(0, 5) : null);
+const normaliser = (s) => ({
+  id: s.id, pole: s.pole, date: s.jour, debut: court(s.debut), fin: court(s.fin),
+  titre: s.titre, format: s.format, lieu: s.lieu, places: s.places,
+  prix: Number(s.prix), prix_membre: s.prix_membre == null ? null : Number(s.prix_membre),
+  prix_etudiant: s.prix_etudiant == null ? null : Number(s.prix_etudiant),
+});
+
+function verifier({ data, error }) {
+  if (error) throw error;
+  return data;
+}
+
+/** Service branché sur Supabase. */
+export async function serviceSupabase() {
+  const sb = await client();
+  return {
+    demo: false,
+    async utilisateur() {
+      const { data } = await sb.auth.getSession();
+      return data.session ? { id: data.session.user.id, email: data.session.user.email } : null;
+    },
+    surChangement(rappel) {
+      sb.auth.onAuthStateChange((evenement) => {
+        if (evenement === "PASSWORD_RECOVERY") rappel("recuperation");
+        else if (evenement === "SIGNED_IN" || evenement === "SIGNED_OUT") rappel(evenement);
+      });
+    },
+    async connexionMotDePasse(email, mdp) {
+      verifier(await sb.auth.signInWithPassword({ email: email.trim(), password: mdp }));
+    },
+    /** Crée le compte ; renvoie true si l’adresse doit d’abord être confirmée par e-mail. */
+    async creerCompte(email, mdp, retour) {
+      const data = verifier(await sb.auth.signUp({ email: email.trim(), password: mdp, options: { emailRedirectTo: retour } }));
+      if (data.user && Array.isArray(data.user.identities) && data.user.identities.length === 0) {
+        throw new Error("User already registered");
+      }
+      return !data.session;
+    },
+    async motDePasseOublie(email, retour) {
+      verifier(await sb.auth.resetPasswordForEmail(email.trim(), { redirectTo: retour }));
+    },
+    async changerMotDePasse(mdp) { verifier(await sb.auth.updateUser({ password: mdp })); },
+    async envoyerLien(email, retour) {
+      verifier(await sb.auth.signInWithOtp({ email: email.trim(), options: { emailRedirectTo: retour } }));
+    },
+    async deconnexion() { await sb.auth.signOut(); },
+    async profil() {
+      const u = await this.utilisateur();
+      return verifier(await sb.from("profils").select("*").eq("id", u.id).maybeSingle());
+    },
+    async enregistrerProfil(donnees) {
+      const u = await this.utilisateur();
+      const ligne = { id: u.id, ...donnees, modifie_le: new Date().toISOString() };
+      verifier(await sb.from("profils").upsert(ligne));
+    },
+    async sessions() {
+      return verifier(await sb.from("sessions").select("*").order("jour")).map(normaliser);
+    },
+    async placesRestantes() {
+      const lignes = verifier(await sb.rpc("places_restantes"));
+      return Object.fromEntries(lignes.map((l) => [l.session_id, l.restantes]));
+    },
+    async mesInscriptions() {
+      return verifier(await sb.from("inscriptions").select("*").order("cree_le", { ascending: false }));
+    },
+    async sInscrire(sessionId) { return verifier(await sb.rpc("s_inscrire", { session: sessionId })); },
+    async annuler(inscriptionId) { verifier(await sb.rpc("annuler_inscription", { inscription: inscriptionId })); },
+    async monAdhesion() {
+      const lignes = verifier(await sb.from("adhesions").select("*").order("cree_le", { ascending: false }).limit(1));
+      return lignes[0] || null;
+    },
+    async demanderAdhesion(formule, rythme) {
+      return verifier(await sb.rpc("demander_adhesion", { choix: formule, rythme_choisi: rythme }));
+    },
+    async mesSimulations() {
+      return verifier(await sb.from("simulations").select("id, outil, titre, resume, cree_le").order("cree_le", { ascending: false }));
+    },
+    async simulation(id) {
+      return verifier(await sb.from("simulations").select("*").eq("id", id).maybeSingle());
+    },
+    async enregistrerSimulation(ligne) {
+      return verifier(await sb.from("simulations").insert(ligne).select("id").single());
+    },
+    async supprimerSimulation(id) { verifier(await sb.from("simulations").delete().eq("id", id)); },
+    async permis() {
+      return verifier(await sb.from("permis_progression").select("donnees, modifie_le").maybeSingle());
+    },
+    async enregistrerPermis(donnees) {
+      const u = await this.utilisateur();
+      verifier(await sb.from("permis_progression").upsert({ utilisateur: u.id, donnees, modifie_le: new Date().toISOString() }));
+    },
+    async ressources() {
+      return verifier(await sb.from("ressources").select("id, titre, description, lien, pole, session_id").order("cree_le", { ascending: false }));
+    },
+    async monPoint() {
+      const l = verifier(await sb.from("points_situation").select("reponse, cree_le").order("cree_le", { ascending: false }).limit(1));
+      return l[0] || null;
+    },
+    async enregistrerPoint(reponse) { verifier(await sb.from("points_situation").insert({ reponse })); },
+    async mesBatteries() {
+      return verifier(await sb.from("batteries").select("niveau, cree_le").order("cree_le", { ascending: false }).limit(30));
+    },
+    async enregistrerBatterie(niveau) { verifier(await sb.from("batteries").insert({ niveau })); },
+    async effacerBatteries() {
+      const u = await this.utilisateur();
+      verifier(await sb.from("batteries").delete().eq("utilisateur", u.id));
+    },
+    /** Met à jour les accords (recontact, accord_batterie, partage_batterie) du profil. */
+    async majAccords(accords) {
+      const u = await this.utilisateur();
+      verifier(await sb.from("profils").update({ ...accords, modifie_le: new Date().toISOString() }).eq("id", u.id));
+    },
+    async supprimerCompte() {
+      verifier(await sb.rpc("supprimer_mon_compte"));
+      await sb.auth.signOut();
+    },
+  };
+}
+
+/** Mode démonstration : mêmes écrans, données gardées seulement dans cet onglet. */
+export function serviceDemo(sessionsPage = [], { racine = "../" } = {}) {
+  const CLE = "stell-academy-demo-espace";
+  const lire = () => {
+    try { return JSON.parse(sessionStorage.getItem(CLE)) || {}; } catch { return etatMemoire; }
+  };
+  let etatMemoire = {};
+  const ecrire = (etat) => {
+    etatMemoire = etat;
+    try { sessionStorage.setItem(CLE, JSON.stringify(etat)); } catch { /* onglet sans stockage */ }
+  };
+  const etat = () => ({ utilisateur: null, profil: null, inscriptions: [], adhesion: null, ...lire() });
+  const maj = (f) => { const e = etat(); f(e); ecrire(e); };
+  const pause = () => new Promise((r) => setTimeout(r, 250));
+  const erreur = (code) => Object.assign(new Error(code), { message: code });
+  const rappels = [];
+  const occupees = { "2027-02-06-p6-premiers-pas": 9, "2027-02-07-p2-brunch": 18, "2027-02-06-p1-etudes": 7 };
+
+  return {
+    demo: true,
+    async utilisateur() { return etat().utilisateur; },
+    surChangement(rappel) { rappels.push(rappel); },
+    async envoyerLien(email) {
+      await pause();
+      maj((e) => { e.utilisateur = { id: "demo", email: email.trim() }; });
+    },
+    async deconnexion() { maj((e) => { e.utilisateur = null; }); },
+    async connexionMotDePasse(email, mdp) {
+      await pause();
+      const e = etat();
+      if (!e.compte || e.compte.email !== email.trim() || e.compte.mdp !== mdp) throw erreur("Invalid login credentials");
+      maj((x) => { x.utilisateur = { id: "demo", email: email.trim() }; });
+    },
+    async creerCompte(email, mdp) {
+      await pause();
+      if (etat().compte?.email === email.trim()) throw erreur("User already registered");
+      maj((x) => { x.compte = { email: email.trim(), mdp }; x.utilisateur = { id: "demo", email: email.trim() }; });
+      return false;
+    },
+    async motDePasseOublie() { await pause(); },
+    async changerMotDePasse(mdp) {
+      await pause();
+      maj((x) => { x.compte = { email: x.utilisateur?.email, mdp }; });
+    },
+    async profil() { return etat().profil; },
+    async enregistrerProfil(donnees) { await pause(); maj((e) => { e.profil = { ...e.profil, ...donnees }; }); },
+    async sessions() { return sessionsPage; },
+    async placesRestantes() {
+      const e = etat();
+      return Object.fromEntries(sessionsPage.map((s) => {
+        const miennes = e.inscriptions.filter((i) => i.session_id === s.id && i.statut === "inscrite").length;
+        return [s.id, Math.max(s.places - (occupees[s.id] || 0) - miennes, 0)];
+      }));
+    },
+    async mesInscriptions() { return etat().inscriptions; },
+    async sInscrire(sessionId) {
+      await pause();
+      const e = etat();
+      if (!e.profil) throw erreur("profil_incomplet");
+      const s = sessionsPage.find((x) => x.id === sessionId);
+      if (!s) throw erreur("session_inconnue");
+      const restantes = (await this.placesRestantes())[s.id];
+      const deja = e.inscriptions.find((i) => i.session_id === s.id);
+      if (deja && deja.statut === "inscrite") return deja;
+      if (restantes <= 0) throw erreur("complet");
+      const membre = e.adhesion?.statut === "active";
+      const montant = prixPour(s, { profil: e.profil.profil, membre });
+      const ligne = {
+        id: deja?.id || `demo-${Date.now()}`, session_id: s.id, statut: "inscrite",
+        paiement: montant === 0 ? "offert" : "a_payer", montant, cree_le: new Date().toISOString(),
+      };
+      maj((x) => { x.inscriptions = [ligne, ...x.inscriptions.filter((i) => i.session_id !== s.id)]; });
+      return ligne;
+    },
+    async annuler(inscriptionId) {
+      await pause();
+      maj((e) => { e.inscriptions = e.inscriptions.map((i) => (i.id === inscriptionId ? { ...i, statut: "annulee" } : i)); });
+    },
+    async monAdhesion() { return etat().adhesion; },
+    async demanderAdhesion(formule, rythme) {
+      await pause();
+      if (etat().adhesion && ["demandee", "active"].includes(etat().adhesion.statut)) throw erreur("adhesion_existante");
+      const ligne = { formule, rythme, statut: "demandee", paiement: "a_payer", cree_le: new Date().toISOString() };
+      maj((e) => { e.adhesion = ligne; });
+      return ligne;
+    },
+    async mesSimulations() {
+      return (etat().simulations || []).map(({ donnees, ...reste }) => reste);
+    },
+    async simulation(id) { return (etat().simulations || []).find((x) => x.id === id) || null; },
+    async enregistrerSimulation(ligne) {
+      await pause();
+      if ((etat().simulations || []).length >= 50) throw erreur("limite_simulations");
+      const nouvelle = { id: `demo-sim-${Date.now()}`, cree_le: new Date().toISOString(), ...ligne };
+      maj((e) => { e.simulations = [nouvelle, ...(e.simulations || [])]; });
+      return { id: nouvelle.id };
+    },
+    async supprimerSimulation(id) { maj((e) => { e.simulations = (e.simulations || []).filter((x) => x.id !== id); }); },
+    async permis() { return etat().permis || null; },
+    async enregistrerPermis(donnees) { maj((e) => { e.permis = { donnees, modifie_le: new Date().toISOString() }; }); },
+    async ressources() {
+      // Démonstration : une vraie page du site, ouverte à tous les comptes.
+      return [{ id: "demo-res-1", titre: "Modèles prêts à remplir", description: "Budget, planning, check-lists : des modèles Word et Excel avec une notice.", lien: `${racine}outils/templates/`, pole: null, session_id: null }];
+    },
+    async monPoint() { return (etat().points || [])[0] || null; },
+    async enregistrerPoint(reponse) {
+      await pause();
+      maj((e) => { e.points = [{ reponse, cree_le: new Date().toISOString() }, ...(e.points || [])]; });
+    },
+    async mesBatteries() { return (etat().batteries || []).slice(0, 30); },
+    async enregistrerBatterie(niveau) {
+      await pause();
+      if (!etat().profil?.accord_batterie) throw erreur("accord_requis");
+      maj((e) => { e.batteries = [{ niveau, cree_le: new Date().toISOString() }, ...(e.batteries || [])]; });
+    },
+    async effacerBatteries() { maj((e) => { e.batteries = []; }); },
+    async majAccords(accords) { maj((e) => { e.profil = { ...e.profil, ...accords }; }); },
+    async supprimerCompte() { await pause(); ecrire({}); },
+  };
+}

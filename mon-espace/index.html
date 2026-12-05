@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon espace — Stell’ A-cademy</title>
+<meta name="description" content="Votre espace Stell’ A-cademy : inscriptions aux ateliers et rencontres, adhésion au réseau et profil. Compte gratuit, créé en une minute avec votre e-mail.">
+<meta name="theme-color" content="#2E211A" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F0A07" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:site_name" content="Stell’ A-cademy">
+<meta property="og:title" content="Mon espace — Stell’ A-cademy">
+<meta property="og:description" content="Votre espace Stell’ A-cademy : inscriptions aux ateliers et rencontres, adhésion au réseau et profil. Compte gratuit, créé en une minute avec votre e-mail.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/bodoni-moda-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>document.documentElement.classList.add("js");</script>
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <div class="conteneur entete__inner">
+    <!-- [À FOURNIR : fichier du logo officiel]
+         En attendant, le nom est écrit en simple texte. Ne jamais le remplacer par un logo recréé. -->
+    <a class="marque" href="../">
+      <span class="marque__nom">Stell’ A-cademy</span>
+      <span class="marque__devise" lang="en">Exception is you</span>
+    </a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-bouton__trait" aria-hidden="true"></span>Menu
+    </button>
+    <nav class="menu" id="menu" aria-label="Menu principal">
+      <ul class="menu__liens">
+        <li><a href="../poles/">Nos 6 pôles</a></li>
+        <li><a href="../services-phares/">Services phares</a></li>
+        <li><a href="../outils/">Simulateurs &amp; Outils</a></li>
+        <li><a href="../permis/">Permis de conduire</a></li>
+        <li><a href="../consultation-decouverte/">Consultation découverte</a></li>
+        <li><a href="../nos-partenaires/">Nos partenaires</a></li>
+        <li><a href="../actualites/">Actualités</a></li>
+        <li><a href="../a-propos/">À propos</a></li>
+      </ul>
+      <a class="bouton bouton--nude menu__contact" href="../contact/">Contact</a>
+      <a class="menu__compte" href="../mon-espace/" aria-current="page"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Mon espace</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="bloc espace" aria-labelledby="titre-espace">
+  <div class="conteneur espace__grille">
+    <div class="espace__intro">
+      <p class="surtitre">Mon espace</p>
+      <h1 id="titre-espace" data-titre>Votre espace <em>Stell’&nbsp;A-cademy.</em></h1>
+      <p class="texte-2" data-intro>Inscrivez-vous aux ateliers et aux rencontres, suivez vos inscriptions et votre adhésion au réseau. Le compte est gratuit et se crée en une minute avec votre e-mail.</p>
+      <p class="espace__demo" data-demo hidden><strong>Aperçu privé · mode démonstration.</strong> Aucun e-mail n’est envoyé et rien n’est enregistré&nbsp;: tout s’efface en fermant l’onglet. Tapez n’importe quelle adresse pour essayer.</p>
+    </div>
+
+    <div class="espace__contenu" aria-live="polite">
+      <div class="espace__carte" data-etat="chargement">
+        <p class="note">Chargement de votre espace…</p>
+      </div>
+
+      <div class="espace__carte" data-etat="bientot" hidden>
+        <p class="surtitre">Bientôt disponible</p>
+        <h2>L’espace membre ouvre <em>très bientôt.</em></h2>
+        <p class="texte-2">En attendant, réservez votre place par le formulaire de contact&nbsp;: nous vous confirmons votre inscription par e-mail.</p>
+        <div class="actions"><a class="bouton bouton--plein" href="../contact/" data-lien-contact>Réserver ma place par e-mail</a></div>
+      </div>
+
+      <div class="espace__carte" data-etat="connexion" hidden>
+        <div data-rappel-session hidden></div>
+        <h2 data-titre-connexion>Se connecter ou <em>créer son compte.</em></h2>
+        <fieldset class="segment">
+          <legend class="visuellement-cache">Vous avez déjà un compte&nbsp;?</legend>
+          <span>
+            <label><input type="radio" name="mode-connexion" value="connexion" checked><span>J’ai déjà un compte</span></label>
+            <label><input type="radio" name="mode-connexion" value="creation"><span>Je crée mon compte</span></label>
+          </span>
+        </fieldset>
+        <form class="formulaire" data-form-connexion novalidate>
+          <label class="champ">Votre e-mail
+            <input type="email" name="email" autocomplete="email" inputmode="email" required>
+            <span class="champ__erreur" data-erreur="email" hidden></span>
+          </label>
+          <label class="champ" data-champ-mdp><span data-libelle-mdp>Mot de passe</span>
+            <input type="password" name="mdp" autocomplete="current-password" minlength="8">
+            <span class="champ__aide" data-aide-mdp hidden>8 caractères au minimum.</span>
+            <span class="champ__erreur" data-erreur="mdp" hidden></span>
+          </label>
+          <div class="formulaire__pied">
+            <button class="bouton-lien" type="button" data-mdp-oublie>Mot de passe oublié&nbsp;?</button>
+            <button class="bouton bouton--plein" type="submit" data-bouton-connexion>Se connecter</button>
+          </div>
+          <p class="formulaire__erreur" role="alert" data-erreur-generale hidden></p>
+          <div class="connexion__lien">
+            <p class="note">Vous préférez ne pas utiliser de mot de passe&nbsp;?</p>
+            <button class="bouton bouton--trait" type="button" data-lien-magique>Recevoir un lien de connexion par e-mail</button>
+          </div>
+          <p class="formulaire__note">Votre e-mail sert uniquement à vous connecter et à vous écrire au sujet de vos inscriptions. <a href="../confidentialite/">Confidentialité</a></p>
+        </form>
+      </div>
+
+      <div class="espace__carte" data-etat="lien-envoye" hidden tabindex="-1">
+        <span class="formulaire__merci-mot">Vérifiez vos e-mails.</span>
+        <h2 data-titre-envoye>Votre lien <em>est parti.</em></h2>
+        <p class="texte-2"><span data-texte-envoye>Nous venons d’écrire à</span> <strong data-email-envoye></strong>. Ouvrez l’e-mail sur cet appareil et touchez le lien. Pensez à regarder dans les courriers indésirables.</p>
+        <button class="bouton bouton--trait" type="button" data-autre-email>Revenir à la connexion</button>
+      </div>
+
+      <div class="espace__carte" data-etat="nouveau-mdp" hidden>
+        <h2>Choisissez votre <em>nouveau mot de passe.</em></h2>
+        <form class="formulaire" data-form-nouveau-mdp novalidate>
+          <label class="champ">Nouveau mot de passe <span class="champ__aide">(8 caractères au minimum)</span>
+            <input type="password" name="mdp" autocomplete="new-password" minlength="8" required>
+            <span class="champ__erreur" data-erreur="mdp" hidden></span>
+          </label>
+          <div class="formulaire__pied">
+            <button class="bouton bouton--plein" type="submit">Enregistrer mon mot de passe</button>
+          </div>
+          <p class="formulaire__erreur" role="alert" data-erreur-generale hidden></p>
+        </form>
+      </div>
+
+      <div class="espace__carte" data-etat="profil" hidden>
+        <h2 data-titre-profil>Faisons <em>connaissance.</em></h2>
+        <p class="texte-2" data-intro-profil>Quelques informations pour vous proposer les outils de votre domaine, préparer vos inscriptions et appliquer le bon tarif.</p>
+        <form class="formulaire" data-form-profil novalidate>
+          <div class="champs-duo">
+            <label class="champ">Prénom
+              <input type="text" name="prenom" autocomplete="given-name" maxlength="80" required>
+              <span class="champ__erreur" data-erreur="prenom" hidden></span>
+            </label>
+            <label class="champ">Nom
+              <input type="text" name="nom" autocomplete="family-name" maxlength="80" required>
+              <span class="champ__erreur" data-erreur="nom" hidden></span>
+            </label>
+          </div>
+          <fieldset>
+            <legend>Vous êtes…</legend>
+            <div class="choix-grille">
+              <label class="choix"><input type="radio" name="profil" value="etudiant"><span>Étudiant·e</span></label>
+              <label class="choix"><input type="radio" name="profil" value="particulier"><span>Particulier</span></label>
+              <label class="choix"><input type="radio" name="profil" value="independant"><span>Indépendant·e</span></label>
+              <label class="choix"><input type="radio" name="profil" value="entreprise"><span>Entreprise ou organisation</span></label>
+            </div>
+            <span class="champ__erreur" data-erreur="profil" hidden></span>
+          </fieldset>
+          <label class="champ" data-champ-domaine hidden><span data-libelle-domaine>Votre domaine</span>
+            <select name="domaine"><option value="">Choisissez…</option></select>
+            <span class="champ__erreur" data-erreur="domaine" hidden></span>
+          </label>
+          <label class="champ">Votre métier ou vos études en quelques mots <span class="champ__aide">(facultatif, par exemple « coiffeuse » ou « bachelier en droit »)</span>
+            <input type="text" name="metier" maxlength="120" autocomplete="organization-title">
+            <span class="champ__erreur" data-erreur="metier" hidden></span>
+          </label>
+          <label class="champ">Téléphone <span class="champ__aide">(facultatif, pour vous joindre le jour J)</span>
+            <input type="tel" name="telephone" autocomplete="tel" maxlength="30">
+            <span class="champ__erreur" data-erreur="telephone" hidden></span>
+          </label>
+          <label class="case"><input type="checkbox" name="newsletter"><span>Je souhaite recevoir les actualités et les prochaines dates de Stell’&nbsp;A-cademy (désinscription en un clic).</span></label>
+          <label class="case"><input type="checkbox" name="accord" required><span>J’accepte les <a href="../conditions-generales/">conditions générales</a> et la <a href="../confidentialite/">politique de confidentialité</a>.</span></label>
+          <span class="champ__erreur" data-erreur="accord" hidden></span>
+          <div class="formulaire__pied">
+            <button class="bouton bouton--trait" type="button" data-annuler-profil hidden>Annuler</button>
+            <button class="bouton bouton--plein" type="submit">Enregistrer</button>
+          </div>
+          <p class="formulaire__erreur" role="alert" data-erreur-generale hidden></p>
+        </form>
+      </div>
+
+      <div data-etat="tableau" hidden>
+        <div data-confirmation></div>
+        <section class="espace__section espace__section--premiere" aria-labelledby="titre-point" id="point">
+          <h2 id="titre-point">Comment <em>allez-vous&nbsp;?</em></h2>
+          <div data-point></div>
+          <div data-batterie></div>
+        </section>
+        <section class="espace__section" aria-labelledby="titre-droits" id="droits" data-section-droits hidden>
+          <h2 id="titre-droits">Mes droits <em>d’étudiant·e.</em></h2>
+          <div data-droits></div>
+        </section>
+        <section class="espace__section" aria-labelledby="titre-mes-outils">
+          <h2 id="titre-mes-outils">Mes <em>outils.</em></h2>
+          <p class="texte-2">Tous les simulateurs et outils sont gratuits et ouverts à tous. Voici ceux qui vous correspondent le plus.</p>
+          <div data-mes-outils></div>
+        </section>
+        <section class="espace__section" aria-labelledby="titre-simulations" id="simulations">
+          <h2 id="titre-simulations">Mes <em>simulations.</em></h2>
+          <div data-simulations></div>
+        </section>
+        <section class="espace__section" aria-labelledby="titre-permis" id="permis">
+          <h2 id="titre-permis">Ma progression <em>Permis.</em></h2>
+          <div data-permis></div>
+        </section>
+        <section class="espace__section" aria-labelledby="titre-inscriptions">
+          <h2 id="titre-inscriptions">Mes <em>inscriptions.</em></h2>
+          <div data-inscriptions></div>
+        </section>
+        <section class="espace__section" aria-labelledby="titre-ressources" id="ressources">
+          <h2 id="titre-ressources">Mes <em>ressources.</em></h2>
+          <div data-ressources></div>
+        </section>
+        <section class="espace__section" aria-labelledby="titre-a-venir">
+          <h2 id="titre-a-venir">Prochaines <em>sessions.</em></h2>
+          <div data-a-venir></div>
+        </section>
+        <section class="espace__section" aria-labelledby="titre-adhesion" id="adhesion">
+          <h2 id="titre-adhesion">Aller plus loin&nbsp;: <em>l’adhésion.</em></h2>
+          <div data-adhesion></div>
+        </section>
+        <section class="espace__section" aria-labelledby="titre-profil">
+          <h2 id="titre-profil">Mon <em>profil.</em></h2>
+          <div data-resume-profil></div>
+          <div class="espace__actions">
+            <button class="bouton bouton--trait" type="button" data-modifier-profil>Modifier mon profil</button>
+            <button class="bouton bouton--trait" type="button" data-changer-mdp>Choisir un mot de passe</button>
+            <button class="bouton bouton--trait" type="button" data-deconnexion>Me déconnecter</button>
+          </div>
+          <div class="espace__suppression">
+            <button class="bouton-lien" type="button" data-supprimer>Supprimer mon compte</button>
+            <div data-confirmer-suppression hidden>
+              <p class="texte-2"><strong>Supprimer définitivement votre compte&nbsp;?</strong> Votre profil, vos inscriptions et votre adhésion seront effacés. Cette action ne peut pas être annulée.</p>
+              <div class="espace__actions">
+                <button class="bouton bouton--plein bouton--danger" type="button" data-supprimer-oui>Oui, supprimer mon compte</button>
+                <button class="bouton bouton--trait" type="button" data-supprimer-non>Non, garder mon compte</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</section>
+<script type="application/json" id="sessions-donnees">[{"id": "2027-02-06-p1-etudes", "pole": 1, "date": "2027-02-06", "debut": "10:00", "fin": "13:00", "titre": "Organiser ses études et gérer son temps", "format": "Atelier collectif", "lieu": "En ligne", "places": 12, "prix": 45, "prix_membre": 36, "prix_etudiant": 25}, {"id": "2027-02-13-p1-budget", "pole": 1, "date": "2027-02-13", "debut": "10:00", "fin": "13:00", "titre": "Gérer son budget d’étudiant", "format": "Atelier collectif", "lieu": "En ligne", "places": 12, "prix": 45, "prix_membre": 36, "prix_etudiant": 25}, {"id": "2027-02-20-p1-individuel", "pole": 1, "date": "2027-02-20", "debut": null, "fin": null, "titre": "Méthodes de travail et préparation aux examens", "format": "Formation individuelle", "lieu": "En ligne ou sur place", "places": 6, "prix": 60, "prix_membre": 48, "prix_etudiant": null}, {"id": "2027-02-07-p2-brunch", "pole": 2, "date": "2027-02-07", "debut": "10:30", "fin": "13:00", "titre": "Brunch réseau des indépendants", "format": "Rencontre réseau", "lieu": null, "places": 30, "prix": 15, "prix_membre": 0, "prix_etudiant": null}, {"id": "2027-02-14-p2-pitch", "pole": 2, "date": "2027-02-14", "debut": "10:30", "fin": "13:00", "titre": "Atelier pitch & speed networking", "format": "Rencontre réseau", "lieu": null, "places": 30, "prix": 15, "prix_membre": 0, "prix_etudiant": null}, {"id": "2027-02-21-p2-etudiants-entreprises", "pole": 2, "date": "2027-02-21", "debut": "14:00", "fin": "17:00", "titre": "Rencontre étudiants & entreprises", "format": "Événement partenaire", "lieu": null, "places": 40, "prix": 15, "prix_membre": 0, "prix_etudiant": null}, {"id": "2027-02-06-p6-premiers-pas", "pole": 6, "date": "2027-02-06", "debut": "14:00", "fin": "17:00", "titre": "Premiers pas avec l’IA", "format": "Atelier collectif", "lieu": "En ligne", "places": 12, "prix": 49, "prix_membre": 39, "prix_etudiant": null}, {"id": "2027-02-13-p6-demandes", "pole": 6, "date": "2027-02-13", "debut": "14:00", "fin": "17:00", "titre": "Bien formuler ses demandes à une IA", "format": "Atelier collectif", "lieu": "En ligne", "places": 12, "prix": 49, "prix_membre": 39, "prix_etudiant": null}, {"id": "2027-02-20-p6-individuel", "pole": 6, "date": "2027-02-20", "debut": null, "fin": null, "titre": "Gagner du temps avec l’IA dans votre activité", "format": "Accompagnement individuel", "lieu": "En ligne ou sur place", "places": 6, "prix": 95, "prix_membre": 76, "prix_etudiant": null}]</script>
+<script type="application/json" id="droits-etudiants">{"verifie_le": "2026-12-04", "perimetre": "Enseignement supérieur en Fédération Wallonie-Bruxelles (Bruxelles et Wallonie francophones), année académique 2026-2027.", "onglets": {"ue": "Étudiant·e belge ou de l’Union européenne", "hors-ue": "Étudiant·e hors Union européenne"}, "droits": [{"id": "job-etudiant", "pour": ["ue", "hors-ue"], "theme": "Travail", "titre": "Le job étudiant : 650 heures par an à cotisations réduites", "texte": "Chaque année civile, vous pouvez travailler 650 heures sous contrat étudiant en ne payant qu’une cotisation de solidarité de 2,71 % sur votre salaire brut. Au-delà, les cotisations ordinaires s’appliquent. Suivez votre compteur d’heures sur Student@work, surtout si vous avez plusieurs employeurs.", "sources": [{"nom": "Wikifin (FSMA) — vous êtes étudiant", "url": "https://www.wikifin.be/fr/impots-emploi-et-revenus/declaration-dimpots/vos-revenus-professionnels/vous-etes-etudiant"}, {"nom": "Student@work (ONSS)", "url": "https://www.studentatwork.be"}], "verifie_le": "2026-12-04"}, {"id": "minerval", "pour": ["ue", "hors-ue"], "theme": "Études", "titre": "Le minerval 2026-2027 : selon les revenus du ménage", "texte": "Depuis la rentrée 2026, le minerval est progressif : 1 194 € au taux plein, 835 € au taux intermédiaire, 374 € au taux modeste et 0 € pour les étudiants boursiers. Les réductions se demandent à la Direction des allocations d’études de la Fédération Wallonie-Bruxelles, au plus tard le 31 octobre. Un acompte de 50 € est à payer à votre établissement avant le 31 octobre.", "sources": [{"nom": "UCLouvain — réduction des droits d’inscription 2026-2027", "url": "https://www.uclouvain.be/fr/aide/reduction-droits-d-inscription"}, {"nom": "Circulaire minerval 2026-2027 (Fédération Wallonie-Bruxelles)", "url": "https://gallilex.cfwb.be/sites/default/files/circulaires/2026-03/53185_0000.pdf"}], "verifie_le": "2026-12-04"}, {"id": "bourse", "pour": ["ue", "hors-ue"], "theme": "Argent", "titre": "La bourse d’études (allocation d’études)", "texte": "La Fédération Wallonie-Bruxelles accorde des allocations d’études aux étudiants de condition peu aisée. Pour 2026-2027, la demande se fait en ligne entre le 1er juillet et le 31 octobre 2026 (31 janvier 2027 dans certaines situations exceptionnelles). Les étudiants de nationalité étrangère doivent remplir des conditions supplémentaires : vérifiez-les avant de faire la demande.", "sources": [{"nom": "Allocations d’études — Fédération Wallonie-Bruxelles", "url": "https://allocations-etudes.cfwb.be"}, {"nom": "Bruxelles-J — calendrier des aides 2026-2027", "url": "https://www.bruxelles-j.be/actus/calendrier-aides-etudiants-dates-demarches/"}], "verifie_le": "2026-12-04"}, {"id": "allocations-familiales", "pour": ["ue", "hors-ue"], "theme": "Argent", "titre": "Les allocations familiales jusqu’à 25 ans", "texte": "Les allocations familiales continuent jusqu’à 25 ans si vous poursuivez des études de plein exercice. Les règles pour les garder en travaillant dépendent de la région : en Wallonie, jusqu’à 650 heures par an sous contrat étudiant ; à Bruxelles, au maximum 240 heures par trimestre, sauf en juillet, août et septembre. En cas de doute, contactez votre caisse d’allocations familiales.", "sources": [{"nom": "Wikifin (FSMA) — travailler comme étudiant", "url": "https://www.wikifin.be/fr/famille/etudier/job-detudiant/pouvez-vous-travailler-comme-etudiant-autant-que-vous-le-souhaitez"}], "verifie_le": "2026-12-04"}, {"id": "sante-tous", "pour": ["ue", "hors-ue"], "theme": "Santé", "titre": "Être couvert·e pour les soins de santé", "texte": "En Belgique, chaque étudiant doit être couvert par une assurance soins de santé. Une mutualité rembourse une grande partie de vos frais médicaux : sans couverture, vous paieriez tout vous-même. Le service social ou le service santé de votre établissement peut vous aider dans les démarches.", "sources": [{"nom": "UCLouvain — étudiants internationaux", "url": "https://www.uclouvain.be/fr/inscriptions/bienvenue-aux-etudiants-internationaux"}], "verifie_le": "2026-12-04"}, {"id": "sejour-ue", "pour": ["ue"], "theme": "Séjour", "titre": "Séjourner plus de 3 mois : s’enregistrer à la commune", "texte": "Si vous êtes citoyen·ne d’un autre pays de l’Union et que vous restez plus de 3 mois, demandez une attestation d’enregistrement (annexe 19) à la commune où vous habitez. Depuis le 1er septembre 2025, le dossier doit être complet dès la demande, sinon il n’est pas pris en compte : préparez votre attestation d’inscription et vos justificatifs avant le rendez-vous.", "sources": [{"nom": "Office des étrangers — citoyens de l’Union", "url": "https://dofi.ibz.be/fr/themes/citizens-european-union/droit-dentrer-et-de-sejourner"}, {"nom": "Office des étrangers — changement au 1er septembre 2025", "url": "https://dofi.ibz.be/fr/news/changement-pour-les-demandes-de-sejour-de-citoyens-eu"}], "verifie_le": "2026-12-04"}, {"id": "travail-ue", "pour": ["ue"], "theme": "Travail", "titre": "Travailler sans permis, comme un·e étudiant·e belge", "texte": "Les étudiants de l’Espace économique européen et de Suisse n’ont pas besoin de permis de travail. Ils bénéficient du même régime de job étudiant que les Belges, avec les 650 heures à cotisations réduites.", "sources": [{"nom": "Bruxelles-J — étudiants étrangers et contrat étudiant", "url": "https://www.bruxelles-j.be/travailler/travailler-pendant-tes-etudes/les-etudiants-etrangers-peuvent-ils-conclure-un-contrat-doccupation-etudiant/"}], "verifie_le": "2026-12-04"}, {"id": "sante-ue", "pour": ["ue"], "theme": "Santé", "titre": "Votre carte européenne d’assurance maladie (CEAM)", "texte": "Si vous êtes assuré·e dans un autre pays de l’Union, demandez gratuitement votre carte européenne d’assurance maladie à votre organisme : elle prouve votre couverture pendant vos études en Belgique. Vous pouvez aussi vous inscrire dans une mutualité belge pour faciliter les remboursements.", "sources": [{"nom": "L’Europe est à vous — CEAM", "url": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/ehic/index_fr.htm"}, {"nom": "UCLouvain — étudiants internationaux", "url": "https://www.uclouvain.be/fr/inscriptions/arrivee-uclouvain-internationale"}], "verifie_le": "2026-12-04"}, {"id": "sejour-hors-ue", "pour": ["hors-ue"], "theme": "Séjour", "titre": "Le séjour étudiant : visa, titre de séjour et moyens de subsistance", "texte": "Pour étudier à temps plein en Belgique, il faut une autorisation de séjour de plus de 90 jours (visa D), puis un titre de séjour étudiant à renouveler chaque année. Vous devez notamment prouver des moyens de subsistance suffisants : pour 2026-2027, le minimum est de 1 062 € par mois (compte bloqué, bourse ou engagement de prise en charge d’un garant).", "sources": [{"nom": "UMONS — budget annuel 2026-2027 (référence au Moniteur belge du 16 février 2026)", "url": "https://web.umons.ac.be/app/uploads/2026/02/Budget-annuel-2026-27-version-16-02.pdf"}, {"nom": "Office des étrangers — moyens de subsistance suffisants", "url": "https://dofi.ibz.be/fr/themes/ressortissants-dun-pays-tiers/etudes/favoris/moyens-de-subsistance-suffisants"}], "verifie_le": "2026-12-04"}, {"id": "travail-hors-ue", "pour": ["hors-ue"], "theme": "Travail", "titre": "Travailler : 20 heures par semaine pendant les cours", "texte": "Avec un séjour étudiant, vous pouvez travailler au maximum 20 heures par semaine pendant l’année académique, tous emplois confondus, et sans limite pendant les vacances scolaires. Le travail doit rester compatible avec vos études : en faire trop peut compliquer le renouvellement de votre titre de séjour. Le dos de votre carte de séjour indique votre accès au marché du travail.", "sources": [{"nom": "Service public de Wallonie — recrutement d’étudiants hors UE", "url": "https://emploi.wallonie.be/files/DOCS/permis-de-travail/PermisTravail_2024_%c3%a9tudiants%20(1).pdf"}, {"nom": "Bruxelles-J — étudiants étrangers et contrat étudiant", "url": "https://www.bruxelles-j.be/travailler/travailler-pendant-tes-etudes/les-etudiants-etrangers-peuvent-ils-conclure-un-contrat-doccupation-etudiant/"}], "verifie_le": "2026-12-04"}, {"id": "droits-inscription-hors-ue", "pour": ["hors-ue"], "theme": "Études", "titre": "Les droits d’inscription : la contribution supplémentaire", "texte": "Dans les universités, les étudiants hors Union européenne qui ne peuvent pas être assimilés à des étudiants belges paient le minerval plein et une contribution supplémentaire de 4 175 €. Des exemptions existent (par exemple selon le pays d’origine ou la situation de séjour) : vérifiez votre cas auprès du service des inscriptions de votre établissement, qui applique la circulaire de l’ARES.", "sources": [{"nom": "ARES — circulaire n° 2026-001 (contribution supplémentaire)", "url": "https://www.ares-ac.be/sites/default/files/2026-02/circulaire-ndeg2026-001-du-12-02-2026.pdf"}, {"nom": "UMONS — budget annuel 2026-2027", "url": "https://web.umons.ac.be/app/uploads/2026/02/Budget-annuel-2026-27-version-16-02.pdf"}], "verifie_le": "2026-12-04"}, {"id": "sante-hors-ue", "pour": ["hors-ue"], "theme": "Santé", "titre": "S’inscrire à une mutualité dès votre titre de séjour", "texte": "Une assurance santé est exigée pour le visa. Une fois votre titre de séjour obtenu à la commune, inscrivez-vous dans une mutualité belge de votre choix, ou à la CAAMI (caisse publique), pour être remboursé·e de vos soins.", "sources": [{"nom": "UCLouvain — mutuelle pour les étudiants hors UE", "url": "https://www.uclouvain.be/fr/aide/students-hors-ue-mutuelle"}], "verifie_le": "2026-12-04"}, {"id": "apres-etudes-hors-ue", "pour": ["hors-ue"], "theme": "Après les études", "titre": "Une année pour chercher un emploi après le diplôme", "texte": "Après vos études en Belgique, vous pouvez demander à prolonger votre séjour jusqu’à 12 mois pour trouver un emploi ou créer votre entreprise. Si c’est accordé, vous recevez une carte A portant la mention « recherche d’emploi ».", "sources": [{"nom": "Office des étrangers — année de recherche d’un emploi", "url": "https://dofi.ibz.be/fr/themes/third-country-nationals/study/annee-de-recherche-dun-emploi-apres-les-etudes-superieures"}], "verifie_le": "2026-12-04"}]}</script>
+<script type="application/json" id="outils-visibles">{"break-even": "Stell’ Break Even", "pricing": "Stell’ Pricing", "budget": "Stell’ Budget", "saving": "Stell’ Saving", "freelance": "Stell’ Freelance", "exam": "Stell’ Exam", "start": "Stell’ Start", "decision": "Stell’ Decision", "formation": "Stell’ Formation", "amortissement": "Stell’ Amortissement", "finance-lab": "Stell’ Finance Lab", "accounting-lab": "Stell’ Accounting Lab", "diagnostic": "Stell’ Diagnostic", "learning": "Stell’ Learning", "cash-flow": "Stell’ Cash Flow", "credit": "Stell’ Credit", "invest": "Stell’ Invest", "leasing": "Stell’ Leasing", "business-plan": "Stell’ Business Plan", "business-check": "Stell’ Business Check", "entrepreneur": "Stell’ Entrepreneur", "swot": "Stell’ SWOT", "canvas": "Stell’ Canvas", "quote": "Stell’ Quote", "action": "Stell’ Action", "templates": "Stell’ Templates", "project": "Stell’ Project", "market": "Stell’ Market", "methods": "Stell’ Methods", "launch": "Stell’ Launch", "calendar": "Stell’ Calendar", "tva": "Stell’ TVA", "expenses": "Stell’ Expenses", "hiring": "Stell’ Hiring", "immo": "Stell’ Immo", "auto-finance": "Stell’ Auto Finance", "status": "Stell’ Status", "social": "Stell’ Social", "salary": "Stell’ Salary", "tax": "Stell’ Tax", "dividend": "Stell’ Dividend", "maturite-numerique": "Stell’ Maturité numérique", "niveau-ia": "Stell’ Niveau IA", "temps-gagne": "Stell’ Temps gagné", "prompt": "Stell’ Prompt", "panorama-ia": "Stell’ Panorama IA", "pitch": "Stell’ Pitch", "mon-reseau": "Stell’ Mon réseau", "contacts": "Stell’ Contacts", "locaux": "Stell’ Locaux", "maintenance": "Stell’ Maintenance", "demenagement": "Stell’ Déménagement", "contrats": "Stell’ Contrats", "dettes": "Stell’ Dettes", "partage": "Stell’ Partage", "boussole": "Stell’ Boussole", "respiration": "Stell’ Respiration", "vide-tete": "Stell’ Vide-tête", "trousse": "Stell’ Trousse"}</script>
+<div hidden data-espace-config data-apercu=""></div>
+<script type="module" src="../assets/js/compte/espace.js"></script>
+</main>
+
+<footer class="pied">
+  <div class="conteneur pied__grille">
+    <div class="pied__marque">
+      <p class="pied__nom">Stell’ A-cademy</p>
+      <p class="pied__devise" lang="en">Exception is you</p>
+      <p>Accompagnement, formation, mise en relation et solutions pratiques, en Belgique.</p>
+      <p><a href="../contact/">Prendre rendez-vous</a></p>
+    </div>
+
+    <nav class="pied__colonne" aria-label="Nos 6 pôles">
+      <h2>Nos 6 pôles</h2>
+      <ul>
+        <li><a href="../poles/formation-coaching/">Formation &amp; Coaching</a></li>
+        <li><a href="../poles/reseautage-mise-en-relation/">Réseautage &amp; Mise en relation</a></li>
+        <li><a href="../poles/comptabilite-fiscalite-entrepreneuriat/">Comptabilité, Fiscalité &amp; Entrepreneuriat</a></li>
+        <li><a href="../poles/project-facility-management/">Project &amp; Facility Management</a></li>
+        <li><a href="../poles/image-creativite/">Image &amp; Créativité</a></li>
+        <li><a href="../poles/innovation-intelligence-artificielle/">Digitalisation &amp; Intelligence Artificielle</a></li>
+      </ul>
+    </nav>
+
+    <nav class="pied__colonne" aria-label="Stell’ A-cademy">
+      <h2>Stell’ A-cademy</h2>
+      <ul>
+        <li><a href="../services-phares/">Services phares</a></li>
+        <li><a href="../outils/">Simulateurs &amp; Outils</a></li>
+        <li><a href="../consultation-decouverte/">Consultation découverte</a></li>
+        <li><a href="../demander-un-devis/">Demander un devis</a></li>
+        <li><a href="../nos-partenaires/">Nos partenaires</a></li>
+        <li><a href="../actualites/">Actualités</a></li>
+        <li><a href="../a-propos/">À propos</a></li>
+        <li><a href="../contact/">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="pied__colonne">
+      <h2>Informations légales</h2>
+      <dl class="pied__legal">
+        <div><dt>Nom légal</dt><dd><span class="a-completer">[À COMPLÉTER : nom légal et forme juridique]</span></dd></div>
+        <div><dt>Adresse</dt><dd><span class="a-completer">[À COMPLÉTER : adresse]</span></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:contact@stellacademy.com">contact@stellacademy.com</a></dd></div>
+        <div><dt>Téléphone</dt><dd><span class="a-completer">[À COMPLÉTER : téléphone]</span></dd></div>
+        <div><dt>N° d’entreprise (BCE)</dt><dd><span class="a-completer">[À COMPLÉTER : numéro BCE]</span></dd></div>
+        <div><dt>TVA</dt><dd><span class="a-completer">[À COMPLÉTER : numéro de TVA, si assujettie]</span></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/stell_a_cademy/" rel="noopener">@stell_a_cademy</a></dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="conteneur pied__bas">
+    <p>© 2026 Stell’ A-cademy</p>
+    <ul>
+      <li><a href="../mentions-legales/">Mentions légales</a></li>
+      <li><a href="../confidentialite/">Confidentialité</a></li>
+      <li><a href="../conditions-generales/">Conditions générales</a></li>
+      <li><a href="../cookies/">Cookies</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

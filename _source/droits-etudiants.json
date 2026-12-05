@@ -1,0 +1,162 @@
+{
+  "_lisezmoi": "Droits des étudiants affichés dans l'espace membre (profil étudiant uniquement). Informations générales pour l'enseignement supérieur de la Fédération Wallonie-Bruxelles. Chaque règle a une source officielle ou institutionnelle et une date de vérification ; elles sont revérifiées chaque semaine (tâche planifiée). Textes reformulés, jamais copiés. En cas de doute sur une règle, la retirer plutôt que la deviner.",
+  "verifie_le": "2026-12-04",
+  "perimetre": "Enseignement supérieur en Fédération Wallonie-Bruxelles (Bruxelles et Wallonie francophones), année académique 2026-2027.",
+  "onglets": {
+    "ue": "Étudiant·e belge ou de l’Union européenne",
+    "hors-ue": "Étudiant·e hors Union européenne"
+  },
+  "droits": [
+    {
+      "id": "job-etudiant",
+      "pour": ["ue", "hors-ue"],
+      "theme": "Travail",
+      "titre": "Le job étudiant : 650 heures par an à cotisations réduites",
+      "texte": "Chaque année civile, vous pouvez travailler 650 heures sous contrat étudiant en ne payant qu’une cotisation de solidarité de 2,71 % sur votre salaire brut. Au-delà, les cotisations ordinaires s’appliquent. Suivez votre compteur d’heures sur Student@work, surtout si vous avez plusieurs employeurs.",
+      "sources": [
+        { "nom": "Wikifin (FSMA) — vous êtes étudiant", "url": "https://www.wikifin.be/fr/impots-emploi-et-revenus/declaration-dimpots/vos-revenus-professionnels/vous-etes-etudiant" },
+        { "nom": "Student@work (ONSS)", "url": "https://www.studentatwork.be" }
+      ],
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "minerval",
+      "pour": ["ue", "hors-ue"],
+      "theme": "Études",
+      "titre": "Le minerval 2026-2027 : selon les revenus du ménage",
+      "texte": "Depuis la rentrée 2026, le minerval est progressif : 1 194 € au taux plein, 835 € au taux intermédiaire, 374 € au taux modeste et 0 € pour les étudiants boursiers. Les réductions se demandent à la Direction des allocations d’études de la Fédération Wallonie-Bruxelles, au plus tard le 31 octobre. Un acompte de 50 € est à payer à votre établissement avant le 31 octobre.",
+      "sources": [
+        { "nom": "UCLouvain — réduction des droits d’inscription 2026-2027", "url": "https://www.uclouvain.be/fr/aide/reduction-droits-d-inscription" },
+        { "nom": "Circulaire minerval 2026-2027 (Fédération Wallonie-Bruxelles)", "url": "https://gallilex.cfwb.be/sites/default/files/circulaires/2026-03/53185_0000.pdf" }
+      ],
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "bourse",
+      "pour": ["ue", "hors-ue"],
+      "theme": "Argent",
+      "titre": "La bourse d’études (allocation d’études)",
+      "texte": "La Fédération Wallonie-Bruxelles accorde des allocations d’études aux étudiants de condition peu aisée. Pour 2026-2027, la demande se fait en ligne entre le 1er juillet et le 31 octobre 2026 (31 janvier 2027 dans certaines situations exceptionnelles). Les étudiants de nationalité étrangère doivent remplir des conditions supplémentaires : vérifiez-les avant de faire la demande.",
+      "sources": [
+        { "nom": "Allocations d’études — Fédération Wallonie-Bruxelles", "url": "https://allocations-etudes.cfwb.be" },
+        { "nom": "Bruxelles-J — calendrier des aides 2026-2027", "url": "https://www.bruxelles-j.be/actus/calendrier-aides-etudiants-dates-demarches/" }
+      ],
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "allocations-familiales",
+      "pour": ["ue", "hors-ue"],
+      "theme": "Argent",
+      "titre": "Les allocations familiales jusqu’à 25 ans",
+      "texte": "Les allocations familiales continuent jusqu’à 25 ans si vous poursuivez des études de plein exercice. Les règles pour les garder en travaillant dépendent de la région : en Wallonie, jusqu’à 650 heures par an sous contrat étudiant ; à Bruxelles, au maximum 240 heures par trimestre, sauf en juillet, août et septembre. En cas de doute, contactez votre caisse d’allocations familiales.",
+      "sources": [
+        { "nom": "Wikifin (FSMA) — travailler comme étudiant", "url": "https://www.wikifin.be/fr/famille/etudier/job-detudiant/pouvez-vous-travailler-comme-etudiant-autant-que-vous-le-souhaitez" }
+      ],
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "sante-tous",
+      "pour": ["ue", "hors-ue"],
+      "theme": "Santé",
+      "titre": "Être couvert·e pour les soins de santé",
+      "texte": "En Belgique, chaque étudiant doit être couvert par une assurance soins de santé. Une mutualité rembourse une grande partie de vos frais médicaux : sans couverture, vous paieriez tout vous-même. Le service social ou le service santé de votre établissement peut vous aider dans les démarches.",
+      "sources": [
+        { "nom": "UCLouvain — étudiants internationaux", "url": "https://www.uclouvain.be/fr/inscriptions/bienvenue-aux-etudiants-internationaux" }
+      ],
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "sejour-ue",
+      "pour": ["ue"],
+      "theme": "Séjour",
+      "titre": "Séjourner plus de 3 mois : s’enregistrer à la commune",
+      "texte": "Si vous êtes citoyen·ne d’un autre pays de l’Union et que vous restez plus de 3 mois, demandez une attestation d’enregistrement (annexe 19) à la commune où vous habitez. Depuis le 1er septembre 2025, le dossier doit être complet dès la demande, sinon il n’est pas pris en compte : préparez votre attestation d’inscription et vos justificatifs avant le rendez-vous.",
+      "sources": [
+        { "nom": "Office des étrangers — citoyens de l’Union", "url": "https://dofi.ibz.be/fr/themes/citizens-european-union/droit-dentrer-et-de-sejourner" },
+        { "nom": "Office des étrangers — changement au 1er septembre 2025", "url": "https://dofi.ibz.be/fr/news/changement-pour-les-demandes-de-sejour-de-citoyens-eu" }
+      ],
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "travail-ue",
+      "pour": ["ue"],
+      "theme": "Travail",
+      "titre": "Travailler sans permis, comme un·e étudiant·e belge",
+      "texte": "Les étudiants de l’Espace économique européen et de Suisse n’ont pas besoin de permis de travail. Ils bénéficient du même régime de job étudiant que les Belges, avec les 650 heures à cotisations réduites.",
+      "sources": [
+        { "nom": "Bruxelles-J — étudiants étrangers et contrat étudiant", "url": "https://www.bruxelles-j.be/travailler/travailler-pendant-tes-etudes/les-etudiants-etrangers-peuvent-ils-conclure-un-contrat-doccupation-etudiant/" }
+      ],
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "sante-ue",
+      "pour": ["ue"],
+      "theme": "Santé",
+      "titre": "Votre carte européenne d’assurance maladie (CEAM)",
+      "texte": "Si vous êtes assuré·e dans un autre pays de l’Union, demandez gratuitement votre carte européenne d’assurance maladie à votre organisme : elle prouve votre couverture pendant vos études en Belgique. Vous pouvez aussi vous inscrire dans une mutualité belge pour faciliter les remboursements.",
+      "sources": [
+        { "nom": "L’Europe est à vous — CEAM", "url": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/ehic/index_fr.htm" },
+        { "nom": "UCLouvain — étudiants internationaux", "url": "https://www.uclouvain.be/fr/inscriptions/arrivee-uclouvain-internationale" }
+      ],
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "sejour-hors-ue",
+      "pour": ["hors-ue"],
+      "theme": "Séjour",
+      "titre": "Le séjour étudiant : visa, titre de séjour et moyens de subsistance",
+      "texte": "Pour étudier à temps plein en Belgique, il faut une autorisation de séjour de plus de 90 jours (visa D), puis un titre de séjour étudiant à renouveler chaque année. Vous devez notamment prouver des moyens de subsistance suffisants : pour 2026-2027, le minimum est de 1 062 € par mois (compte bloqué, bourse ou engagement de prise en charge d’un garant).",
+      "sources": [
+        { "nom": "UMONS — budget annuel 2026-2027 (référence au Moniteur belge du 16 février 2026)", "url": "https://web.umons.ac.be/app/uploads/2026/02/Budget-annuel-2026-27-version-16-02.pdf" },
+        { "nom": "Office des étrangers — moyens de subsistance suffisants", "url": "https://dofi.ibz.be/fr/themes/ressortissants-dun-pays-tiers/etudes/favoris/moyens-de-subsistance-suffisants" }
+      ],
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "travail-hors-ue",
+      "pour": ["hors-ue"],
+      "theme": "Travail",
+      "titre": "Travailler : 20 heures par semaine pendant les cours",
+      "texte": "Avec un séjour étudiant, vous pouvez travailler au maximum 20 heures par semaine pendant l’année académique, tous emplois confondus, et sans limite pendant les vacances scolaires. Le travail doit rester compatible avec vos études : en faire trop peut compliquer le renouvellement de votre titre de séjour. Le dos de votre carte de séjour indique votre accès au marché du travail.",
+      "sources": [
+        { "nom": "Service public de Wallonie — recrutement d’étudiants hors UE", "url": "https://emploi.wallonie.be/files/DOCS/permis-de-travail/PermisTravail_2024_%c3%a9tudiants%20(1).pdf" },
+        { "nom": "Bruxelles-J — étudiants étrangers et contrat étudiant", "url": "https://www.bruxelles-j.be/travailler/travailler-pendant-tes-etudes/les-etudiants-etrangers-peuvent-ils-conclure-un-contrat-doccupation-etudiant/" }
+      ],
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "droits-inscription-hors-ue",
+      "pour": ["hors-ue"],
+      "theme": "Études",
+      "titre": "Les droits d’inscription : la contribution supplémentaire",
+      "texte": "Dans les universités, les étudiants hors Union européenne qui ne peuvent pas être assimilés à des étudiants belges paient le minerval plein et une contribution supplémentaire de 4 175 €. Des exemptions existent (par exemple selon le pays d’origine ou la situation de séjour) : vérifiez votre cas auprès du service des inscriptions de votre établissement, qui applique la circulaire de l’ARES.",
+      "sources": [
+        { "nom": "ARES — circulaire n° 2026-001 (contribution supplémentaire)", "url": "https://www.ares-ac.be/sites/default/files/2026-02/circulaire-ndeg2026-001-du-12-02-2026.pdf" },
+        { "nom": "UMONS — budget annuel 2026-2027", "url": "https://web.umons.ac.be/app/uploads/2026/02/Budget-annuel-2026-27-version-16-02.pdf" }
+      ],
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "sante-hors-ue",
+      "pour": ["hors-ue"],
+      "theme": "Santé",
+      "titre": "S’inscrire à une mutualité dès votre titre de séjour",
+      "texte": "Une assurance santé est exigée pour le visa. Une fois votre titre de séjour obtenu à la commune, inscrivez-vous dans une mutualité belge de votre choix, ou à la CAAMI (caisse publique), pour être remboursé·e de vos soins.",
+      "sources": [
+        { "nom": "UCLouvain — mutuelle pour les étudiants hors UE", "url": "https://www.uclouvain.be/fr/aide/students-hors-ue-mutuelle" }
+      ],
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "apres-etudes-hors-ue",
+      "pour": ["hors-ue"],
+      "theme": "Après les études",
+      "titre": "Une année pour chercher un emploi après le diplôme",
+      "texte": "Après vos études en Belgique, vous pouvez demander à prolonger votre séjour jusqu’à 12 mois pour trouver un emploi ou créer votre entreprise. Si c’est accordé, vous recevez une carte A portant la mention « recherche d’emploi ».",
+      "sources": [
+        { "nom": "Office des étrangers — année de recherche d’un emploi", "url": "https://dofi.ibz.be/fr/themes/third-country-nationals/study/annee-de-recherche-dun-emploi-apres-les-etudes-superieures" }
+      ],
+      "verifie_le": "2026-12-04"
+    }
+  ]
+}

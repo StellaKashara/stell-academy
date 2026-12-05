@@ -288,11 +288,11 @@ def outil_visible(slug):
     return any(o["slug"] == slug for o in registre_outils()[1])
 
 
-def carte_outil(o, categories):
+def carte_outil(o, categories, categorie_filtre=None):
     badge = {"test": '<span class="badge-test">Version de test</span>',
              "revue": '<span class="badge-test badge-test--revue">En relecture · aperçu privé</span>'}.get(o["statut"], "")
     poles = " ".join(f"pole-{n}" for n in o["poles"])
-    return f'''<li class="carte-outil" data-categorie="{o["categorie"]}" data-publics="{e(" ".join(o["publics"]))}" data-poles="{poles}" data-texte="{e((o["nom"] + " " + o["accroche"] + " " + o["description"] + " " + o["mots_cles"]).lower())}">
+    return f'''<li class="carte-outil" data-slug="{o["slug"]}" data-categorie="{categorie_filtre or o["categorie"]}" data-publics="{e(" ".join(o["publics"]))}" data-poles="{poles}" data-texte="{e((o["nom"] + " " + o["accroche"] + " " + o["description"] + " " + o["mots_cles"]).lower())}">
         <p class="carte-outil__cat">{e(categories[o["categorie"]])} {badge}</p>
         <div class="carte-outil__tete">{illustration(o["slug"])}<h3><a href="{{{{racine}}}}outils/{o["slug"]}/">{e(o["nom"])}</a></h3></div>
         <p class="carte-outil__accroche">{e(o["accroche"])}</p>
@@ -304,10 +304,24 @@ def carte_outil(o, categories):
 def catalogue_outils(_m):
     donnees, visibles = registre_outils()
     categories = donnees["categories"]
-    options = "".join(f'<option value="{k}">{e(v)}</option>' for k, v in categories.items())
+    rubriques = donnees.get("rubriques", {})
+    options = "".join(f'<option value="{k}">{e(r["nom"])}</option>' for k, r in rubriques.items())
+    options += "".join(f'<option value="{k}">{e(v)}</option>' for k, v in categories.items())
     publics = sorted({p for o in visibles for p in o["publics"]})
     options_publics = "".join(f'<option value="{e(p)}">{e(p)}</option>' for p in publics)
     sections = []
+    for cle, r in rubriques.items():
+        outils = [o for o in visibles if cle in o.get("rubriques", [])]
+        if not outils:
+            continue
+        cartes = "\n      ".join(carte_outil(o, categories, cle) for o in outils)
+        sections.append(f'''<section class="catalogue__categorie catalogue__categorie--rubrique" data-categorie-section="{cle}" aria-labelledby="cat-{cle}">
+    <h2 id="cat-{cle}" class="catalogue__titre">{e(r["nom"])}</h2>
+    <p class="catalogue__intro">{e(r["intro"])}</p>
+    <ul class="cartes-outils">
+      {cartes}
+    </ul>
+  </section>''')
     for cle, libelle in categories.items():
         outils = [o for o in visibles if o["categorie"] == cle]
         if not outils:
@@ -358,16 +372,21 @@ def outils_lies(m):
 def outils_choisis(m):
     """{{outils-choisis:slug1,slug2 beige|phrase d’intro facultative}} : sélection d'outils (dans cet ordre) pour une page de pôle."""
     slugs, beige = m.group(1).split(","), bool(m.group(2))
-    intro = (m.group(3) or "").strip() or "Des outils gratuits et pédagogiques pour avancer par vous-même, à votre rythme."
+    morceaux = (m.group(3) or "").split("|")
+    intro = morceaux[0].strip() or "Des outils gratuits et pédagogiques pour avancer par vous-même, à votre rythme."
+    titre = (morceaux[1].strip() if len(morceaux) > 1 else "") or "Outils <em>liés.</em>"
+    ident = "titre-outils-" + re.sub(r"[^a-z]+", "-", html_mod.unescape(re.sub(r"<[^>]+>", "", titre)).lower()
+        .translate(str.maketrans("éèêàâîôûç", "eeeaaiouc"))).strip("-")
     donnees, visibles = registre_outils()
     par_slug = {o["slug"]: o for o in visibles}
     cartes = "\n      ".join(carte_outil(par_slug[s], donnees["categories"]) for s in slugs if s in par_slug)
     if not cartes:
         return ""
-    return f'''<section class="bloc{" beige" if beige else ""}" aria-labelledby="titre-outils-lies">
+    ident = "titre-outils-lies" if titre == "Outils <em>liés.</em>" else ident
+    return f'''<section class="bloc{" beige" if beige else ""}" aria-labelledby="{ident}">
   <div class="conteneur">
     <div class="tete">
-      <h2 id="titre-outils-lies">Outils <em>liés.</em></h2>
+      <h2 id="{ident}">{titre}</h2>
       <p>{intro}</p>
     </div>
     <ul class="cartes-outils">
@@ -388,6 +407,8 @@ def carte_expert(o):
           <a class="bouton bouton--plein" href="{{{{racine}}}}contact/?{requete}#rendez-vous">Prendre rendez-vous avec un expert</a>
         </aside>'''
 
+
+AVERTISSEMENT_BIEN_ETRE = '''<p class="avertissement avertissement--doux" role="note"><strong>Outil de bien-être, pas un soin.</strong> Il ne remplace pas un professionnel de santé. Si vous n’allez pas bien, parlez-en à quelqu’un&nbsp;: Télé-Accueil au <a href="tel:107">107</a> (gratuit, anonyme, 24&nbsp;h/24), ou le <a href="tel:112">112</a> en cas de danger. Vos réponses restent sur votre appareil.</p>'''
 
 AVERTISSEMENT_OUTIL = '''<p class="avertissement" role="note"><strong>Outil pédagogique et informatif.</strong> Résultats indicatifs fondés sur les hypothèses saisies ; ils ne constituent ni certification, ni avis professionnel personnalisé. Stell’\u00a0A-cademy n’exécute pas de missions réservées. Consultez un professionnel habilité pour votre situation.</p>'''
 
@@ -437,11 +458,11 @@ def outil_resultats(m):
           <p class="impression-entete__nom">Stell’\u00a0A-cademy · {nom}</p>
           <p data-impression-date></p>
         </div>
-        {carte_expert(o)}
+        {"" if o.get("type") == "bien-etre" else carte_expert(o)}
         <h2 id="titre-resultats" class="outil__titre">{e(o.get("titre_resultats", "Résultats"))}</h2>
         <p class="visuellement-cache" role="status" aria-live="polite" id="annonce"></p>
         <div id="res"><p class="note">Les résultats s’affichent ici dès que vos {e(o.get("saisie", "hypothèses"))} sont complètes.</p></div>
-        {AVERTISSEMENT_OUTIL}
+        {AVERTISSEMENT_BIEN_ETRE if o.get("type") == "bien-etre" else AVERTISSEMENT_OUTIL}
         <div class="actions outil__actions sans-impression">
           <button type="button" class="bouton bouton--plein" id="pdf">Télécharger le PDF</button>
           <button type="button" class="bouton bouton--trait" id="imprimer">Imprimer</button>
@@ -575,6 +596,74 @@ def lire_page(fichier):
     return infos
 
 
+
+# --- Sessions (ateliers, rencontres) : source unique _source/sessions.json ---------------------------
+JOURS_COURTS = ["Lun.", "Mar.", "Mer.", "Jeu.", "Ven.", "Sam.", "Dim."]
+NBSP = " "
+
+
+def registre_sessions():
+    return json.loads((SOURCE / "sessions.json").read_text(encoding="utf-8"))["sessions"]
+
+
+def heure_fr(h):
+    hh, mm = h.split(":")
+    return f"{int(hh)}{NBSP}h" + (f"{NBSP}{mm}" if mm != "00" else "")
+
+
+def prix_fr(n):
+    return "Gratuit" if n == 0 else f"{n:g}{NBSP}€".replace(".", ",")
+
+
+def prix_session(s):
+    extras = []
+    if s.get("prix_etudiant") is not None:
+        extras.append(f"étudiants&nbsp;: {prix_fr(s['prix_etudiant'])}")
+    if s.get("prix_membre") is not None:
+        extras.append("gratuit pour les membres" if s["prix_membre"] == 0 else f"membres&nbsp;: {prix_fr(s['prix_membre'])}")
+    note = f'<br><span class="note">{" · ".join(extras)}</span>' if extras else ""
+    return prix_fr(s["prix"]) + note
+
+
+def sessions_tableau(m):
+    """{{sessions:N}} : tableau des prochaines sessions d'un pôle, avec inscription par l'espace membre."""
+    import datetime
+    pole = int(m.group(1))
+    etiquette = "titre-rencontres" if pole == 2 else "titre-sessions"
+    lignes = []
+    for s in sorted((x for x in registre_sessions() if x["pole"] == pole), key=lambda x: x["date"]):
+        j = datetime.date.fromisoformat(s["date"])
+        horaire = f"{heure_fr(s['debut'])} – {heure_fr(s['fin'])}" if s.get("debut") else "sur rendez-vous"
+        jour = "1er" if j.day == 1 else str(j.day)
+        lieu = e(s["lieu"]) if s.get("lieu") else "[[lieu de la rencontre]]"
+        date = f"{JOURS_COURTS[j.weekday()]}{NBSP}{jour}{NBSP}{MOIS[j.month - 1]}"
+        lignes.append(
+            "          <tr>\n"
+            f'            <td class="tableau__date">{date}<br><span class="note">{j.year} · {horaire}</span></td>\n'
+            f'            <td><strong>{e(s["titre"])}</strong></td>\n'
+            f'            <td>{e(s["format"])}</td>\n'
+            f"            <td>{lieu}</td>\n"
+            f"            <td>{prix_session(s)}</td>\n"
+            f'            <td class="tableau__action"><a href="{{{{racine}}}}mon-espace/?inscription={s["id"]}" data-session="{s["id"]}">S’inscrire<span class="visuellement-cache"> à « {e(s["titre"])} »</span> →</a><span class="tableau__places" data-places="{s["id"]}"></span></td>\n'
+            "          </tr>"
+        )
+    if not lignes:
+        return '<p class="note">Les prochaines dates seront annoncées ici.</p>'
+    theme = "Rencontre" if pole == 2 else "Thème"
+    return (
+        f'<div class="tableau-defile" tabindex="0" role="region" aria-labelledby="{etiquette}">\n'
+        '      <table class="tableau tableau--sessions">\n'
+        "        <thead>\n"
+        f'          <tr><th scope="col">Date</th><th scope="col">{theme}</th><th scope="col">Format</th><th scope="col">Lieu</th><th scope="col">Prix</th><th scope="col"><span class="visuellement-cache">Inscription</span></th></tr>\n'
+        "        </thead>\n        <tbody>\n" + "\n".join(lignes) + "\n        </tbody>\n      </table>\n    </div>\n"
+        '    <p class="note sessions__note">Prix TVA comprise. L’inscription se fait avec un compte gratuit, créé en une minute avec votre e-mail.</p>\n'
+        '    <script type="module" src="{{racine}}assets/js/compte/places.js"></script>'
+    )
+
+
+def sessions_donnees():
+    return f'<script type="application/json" id="sessions-donnees">{json.dumps(registre_sessions(), ensure_ascii=False)}</script>'
+
 def emplacements(html):
     return re.sub(
         r"\[\[(.+?)\]\]",
@@ -588,12 +677,29 @@ def construire_page(gabarit, page):
     profondeur = 0 if not chemin else chemin.count("/") + 1
     racine = "../" * profondeur or "./"
     html = gabarit.replace("{{menu-permis}}", menu_permis())
-    html = html.replace("{{contenu}}", page["contenu"].strip())
+    contenu = page["contenu"].strip()
+    trouve = re.search(r"\{\{outil-hero:([a-z0-9-]+)\}\}", contenu)
+    slug_outil = page.get("outil") or (trouve.group(1) if trouve else None)
+    if slug_outil:
+        # « Enregistrer dans mon espace » (actif seulement quand l'espace membre est branché, ou en aperçu)
+        nom_outil = e(outil_par_slug(slug_outil)[0]["nom"])
+        contenu += (f'\n<div hidden data-sauvegarde data-outil="{slug_outil}" data-nom="{nom_outil}" '
+                    'data-racine="{{racine}}" data-apercu="{{mode-apercu}}"></div>\n'
+                    '<script type="module" src="{{racine}}assets/js/compte/sauvegarde.js"></script>')
+    html = html.replace("{{contenu}}", contenu)
     if "{{permis-donnees}}" in html:
         html = html.replace("{{permis-donnees}}", permis_donnees(None))
     if "{{permis-chapitres}}" in html:
         html = html.replace("{{permis-chapitres}}", permis_chapitres(None))
     html = re.sub(r"\{\{formulaire:([a-z]+)\}\}", formulaire, html)
+    html = re.sub(r"\{\{sessions:(\d)\}\}", sessions_tableau, html)
+    if "{{droits-etudiants}}" in html:
+        droits = json.loads((SOURCE / "droits-etudiants.json").read_text(encoding="utf-8"))
+        droits.pop("_lisezmoi", None)
+        html = html.replace("{{droits-etudiants}}", f'<script type="application/json" id="droits-etudiants">{json.dumps(droits, ensure_ascii=False)}</script>')
+    if "{{sessions-donnees}}" in html:
+        html = html.replace("{{sessions-donnees}}", sessions_donnees())
+    html = html.replace("{{mode-apercu}}", "1" if MODE_APERCU else "")
     html = re.sub(r"\{\{actualites\}\}", actualites, html)
     html = re.sub(r"\{\{partenaires\}\}", partenaires, html)
     html = re.sub(r"\{\{catalogue-outils\}\}", catalogue_outils, html)
@@ -608,6 +714,7 @@ def construire_page(gabarit, page):
         visibles = {o["slug"]: o["nom"] for o in registre_outils()[1]}
         html = html.replace("{{outils-visibles}}", f'<script type="application/json" id="outils-visibles">{json.dumps(visibles, ensure_ascii=False)}</script>')
     html = html.replace("{{avertissement-outil}}", AVERTISSEMENT_OUTIL)
+    html = html.replace("{{avertissement-bien-etre}}", AVERTISSEMENT_BIEN_ETRE)
     html = re.sub(r"\{\{photo:(\d\d)([^}]*)\}\}", photo, html)
     html = re.sub(r"\{\{autres-poles:(\d)\}\}", autres_poles, html)
     html = html.replace("{{titre}}", page["titre"])

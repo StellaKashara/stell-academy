@@ -7,7 +7,8 @@
     "formation": "Formation & pédagogie",
     "methodes": "Générateurs, méthodes & processus",
     "organisation": "Organisation & lieux de travail",
-    "reseau": "Réseau & relations"
+    "reseau": "Réseau & relations",
+    "bien-etre": "Bien-être & orientation"
   },
   "statuts_publies": [
     "test",
@@ -83,7 +84,10 @@
       "sensibilite": "faible",
       "version": "1.0.0",
       "description": "Construisez votre budget à la semaine, au mois ou à l’année : méthode classique, 50/30/20, base zéro ou enveloppes, avec le suivi de ce que vous avez réellement dépensé.",
-      "mots_cles": "budget dépenses revenus 50/30/20 base zéro enveloppes épargne suivi"
+      "mots_cles": "budget dépenses revenus 50/30/20 base zéro enveloppes épargne suivi",
+      "rubriques": [
+        "vie-quotidienne"
+      ]
     },
     {
       "id": "F6",
@@ -105,7 +109,10 @@
       "sensibilite": "faible",
       "version": "1.0.0",
       "description": "Combien mettre de côté, et pendant combien de temps ? Simulez vos objectifs d’épargne (voyage, études, réserve de sécurité…) avec un rendement et une inflation hypothétiques.",
-      "mots_cles": "épargne objectif capital versement intérêts composés inflation réserve urgence"
+      "mots_cles": "épargne objectif capital versement intérêts composés inflation réserve urgence",
+      "rubriques": [
+        "vie-quotidienne"
+      ]
     },
     {
       "id": "E6",
@@ -402,7 +409,10 @@
         "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
         "date": "2026-12-01",
         "objet": "Dossier de relecture du lot 04 : validé sans correction"
-      }
+      },
+      "rubriques": [
+        "vie-quotidienne"
+      ]
     },
     {
       "id": "F3",
@@ -720,7 +730,10 @@
       "sensibilite": "faible",
       "version": "1.0.0",
       "description": "Douze méthodes expliquées simplement, avec avantages, limites et un petit outil pour chacune : minuteur, matrice d’Eisenhower, Pareto, 5 pourquoi…",
-      "mots_cles": "méthodes productivité apprentissage eisenhower pareto pdca smart feynman 5s design thinking"
+      "mots_cles": "méthodes productivité apprentissage eisenhower pareto pdca smart feynman 5s design thinking",
+      "rubriques": [
+        "bien-etre"
+      ]
     },
     {
       "id": "H6",
@@ -884,7 +897,10 @@
         "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
         "date": "2026-12-01",
         "objet": "Dossier de relecture du lot 06, groupe B : validé"
-      }
+      },
+      "rubriques": [
+        "vie-quotidienne"
+      ]
     },
     {
       "id": "D1",
@@ -911,7 +927,10 @@
         "par": "Expert-comptable / conseiller fiscal certifié ITAA (mandaté par la fondatrice)",
         "date": "2026-12-01",
         "objet": "Dossier de relecture du lot 06, groupe B : validé"
-      }
+      },
+      "rubriques": [
+        "vie-quotidienne"
+      ]
     },
     {
       "id": "E2",
@@ -1311,7 +1330,10 @@
       "description": "À partir de votre date de déménagement, un rétroplanning complet (J-90, J-30, J-7…) pour un logement ou des bureaux, avec cases à cocher et export vers l’agenda.",
       "mots_cles": "déménagement rétroplanning checklist bureaux logement transfert adresse planning",
       "titre_resultats": "Votre rétroplanning",
-      "saisie": "réponses"
+      "saisie": "réponses",
+      "rubriques": [
+        "vie-quotidienne"
+      ]
     },
     {
       "id": "P4",
@@ -1335,9 +1357,192 @@
       "mots_cles": "contrats fournisseurs comparatif devis offres coût total préavis prestataire facility",
       "titre_resultats": "Comparaison",
       "saisie": "réponses"
+    },
+    {
+      "id": "V1",
+      "slug": "dettes",
+      "nom": "Stell’ Dettes",
+      "accroche": "Rembourser ses dettes, dans le bon ordre",
+      "categorie": "finance",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Particuliers",
+        "Étudiants",
+        "Indépendants"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "moyenne",
+      "version": "1.0.0",
+      "description": "Listez vos crédits et vos dettes : l’outil propose un ordre de remboursement (avalanche ou boule de neige), la date à laquelle vous serez libéré·e et les intérêts économisés.",
+      "mots_cles": "dettes crédit remboursement rembourser avalanche boule de neige intérêts mensualité carte de crédit prêt surendettement",
+      "rubriques": [
+        "vie-quotidienne"
+      ],
+      "chapeau": "Listez vos crédits et vos dettes, indiquez ce que vous pouvez rembourser chaque mois : voyez dans quel ordre rembourser, quand vous serez libéré·e et combien d’intérêts vous économisez.",
+      "titre_resultats": "Votre plan de remboursement",
+      "saisie": "réponses"
+    },
+    {
+      "id": "V2",
+      "slug": "partage",
+      "nom": "Stell’ Partage",
+      "accroche": "Partager les dépenses, sans calcul compliqué",
+      "categorie": "finance",
+      "poles": [
+        3
+      ],
+      "publics": [
+        "Particuliers",
+        "Étudiants"
+      ],
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "description": "Couple, colocation, vacances entre amis : indiquez ce que chacun a payé et voyez qui doit combien à qui, avec le moins de virements possible.",
+      "mots_cles": "partage dépenses partager comptes colocation couple vacances amis rembourser qui doit combien tricount",
+      "rubriques": [
+        "vie-quotidienne"
+      ],
+      "chapeau": "Couple, colocation, vacances entre amis : indiquez ce que chacun a payé, choisissez parts égales, par parts ou selon les revenus, et voyez qui doit combien à qui.",
+      "titre_resultats": "Qui doit combien à qui",
+      "saisie": "réponses"
+    },
+    {
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "poles": [
+        1
+      ],
+      "categorie": "bien-etre",
+      "rubriques": [
+        "bien-etre"
+      ],
+      "type": "bien-etre",
+      "saisie": "réponses",
+      "id": "W1",
+      "slug": "boussole",
+      "nom": "Stell’ Boussole",
+      "accroche": "Faire le point sur son orientation",
+      "publics": [
+        "Étudiants",
+        "Particuliers"
+      ],
+      "description": "Ce que vous aimez, ce qui vous pèse, vos forces, ce qui compte pour vous, vos contraintes, puis vos pistes : un guide en 6 étapes et un bilan d’une page à garder ou à apporter en rendez-vous.",
+      "chapeau": "Un guide de réflexion en 6 étapes pour y voir plus clair dans vos études ou votre métier, et un bilan d’une page. Ce n’est pas un test : c’est vous qui décidez.",
+      "mots_cles": "orientation réorientation études métier reconversion choix hésiter boussole bilan projet",
+      "titre_resultats": "Mon bilan d’orientation"
+    },
+    {
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "poles": [
+        1
+      ],
+      "categorie": "bien-etre",
+      "rubriques": [
+        "bien-etre"
+      ],
+      "type": "bien-etre",
+      "saisie": "réponses",
+      "id": "W2",
+      "slug": "respiration",
+      "nom": "Stell’ Respiration",
+      "accroche": "Se poser deux minutes",
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "description": "Un rythme de respiration guidé à l’écran, de 1 à 5 minutes, pour faire une vraie pause avant un examen, une réunion ou quand la tête est trop pleine.",
+      "chapeau": "Un rythme de respiration guidé, de 1 à 5 minutes, pour faire une vraie pause. Suivez simplement le cercle.",
+      "mots_cles": "respiration respirer pause stress calme détente cohérence se poser examen",
+      "titre_resultats": "Votre pause"
+    },
+    {
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "poles": [
+        1
+      ],
+      "categorie": "bien-etre",
+      "rubriques": [
+        "bien-etre"
+      ],
+      "type": "bien-etre",
+      "saisie": "réponses",
+      "id": "W3",
+      "slug": "vide-tete",
+      "nom": "Stell’ Vide-tête",
+      "accroche": "Vider sa tête et choisir une seule priorité",
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "description": "Écrivez ce qui vous occupe l’esprit, triez-le en trois cases (je peux agir, je laisse de côté, j’ai besoin d’aide), puis choisissez une seule priorité et un premier pas de 10 minutes.",
+      "chapeau": "Écrivez ce qui vous occupe l’esprit, triez-le en trois cases, puis choisissez une seule priorité pour aujourd’hui et un premier pas de 10 minutes.",
+      "mots_cles": "charge mentale stress tête pleine priorité trier pensées organiser débordé",
+      "titre_resultats": "Votre tête, rangée"
+    },
+    {
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "poles": [
+        1
+      ],
+      "categorie": "bien-etre",
+      "rubriques": [
+        "bien-etre"
+      ],
+      "type": "bien-etre",
+      "saisie": "réponses",
+      "id": "W4",
+      "slug": "trousse",
+      "nom": "Stell’ Trousse",
+      "accroche": "Ce qui me fait du bien",
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "description": "Préparez, quand ça va, votre trousse pour les jours difficiles : petites choses en 5 minutes, activités, personnes à qui parler, lieux et phrases qui vous aident.",
+      "chapeau": "Préparez quand ça va votre trousse pour les jours plus difficiles : ce qui vous fait du bien, à relire et à garder sur vous.",
+      "mots_cles": "bien-être prendre soin de soi ressources moral jours difficiles trousse soutien",
+      "titre_resultats": "Ma trousse"
     }
   ],
   "statuts_apercu": [
     "revue"
-  ]
+  ],
+  "rubriques": {
+    "vie-quotidienne": {
+      "nom": "Vie quotidienne",
+      "intro": "Budget, épargne, crédit, logement, voiture, dettes, dépenses partagées : les simulateurs utiles au quotidien, pour tout le monde."
+    },
+    "bien-etre": {
+      "nom": "Bien-être",
+      "intro": "Faire le point sur son orientation, se poser deux minutes, vider sa tête, prendre soin de soi : de petits outils simples et privés, pour tout le monde."
+    }
+  }
 }

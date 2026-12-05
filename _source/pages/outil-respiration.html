@@ -1,0 +1,54 @@
+chemin: outils/respiration/
+titre: Stell’ Respiration — se poser deux minutes — Stell’ A-cademy
+description: Exercice gratuit de respiration guidée à l’écran, de 1 à 5 minutes, pour faire une vraie pause avant un examen, une réunion ou quand la tête est trop pleine.
+menu: outils
+outil: respiration
+---
+{{outil-hero:respiration}}
+
+<section class="bloc outil-bloc" aria-label="Exercice">
+  <div class="conteneur">
+    {{avertissement-bien-etre}}
+    <noscript><p class="avertissement">Cet exercice a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="respiration-grille">
+      <form class="outil__saisie" id="form" aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Mon rythme</h2>
+        <fieldset class="groupe">
+          <legend>Rythme</legend>
+          <div class="choix-colonne">
+            <label class="choix"><input type="radio" name="rythme" value="equilibre" checked><span>Équilibre · inspirer 5 s, expirer 5 s</span></label>
+            <label class="choix"><input type="radio" name="rythme" value="apaisant"><span>Apaisant · inspirer 4 s, expirer 6 s</span></label>
+            <label class="choix"><input type="radio" name="rythme" value="carre"><span>Carré · 4 s, 4 s, 4 s, 4 s</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="segment">
+          <legend>Durée</legend>
+          <span>
+            <label><input type="radio" name="duree" value="1"><span>1 min</span></label>
+            <label><input type="radio" name="duree" value="2" checked><span>2 min</span></label>
+            <label><input type="radio" name="duree" value="3"><span>3 min</span></label>
+            <label><input type="radio" name="duree" value="5"><span>5 min</span></label>
+          </span>
+        </fieldset>
+        <p class="note">Si vous vous sentez étourdi·e, reprenez simplement une respiration normale.</p>
+      </form>
+      <div class="respiration" id="respiration" data-phase="">
+        <div class="respiration__cercle" id="cercle" aria-hidden="true"><span class="respiration__compte" id="compte"></span></div>
+        <p class="respiration__consigne" id="consigne" aria-live="polite">Prêt·e ?</p>
+        <p class="note" id="etat"></p>
+        <button type="button" class="bouton bouton--plein" id="demarrer">Commencer</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Deux minutes <em>pour soi.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Comment faire</h3><p>Asseyez-vous confortablement, pieds au sol, épaules relâchées. Suivez le cercle : il grandit quand vous inspirez, il rétrécit quand vous expirez.</p></article><article class="guide__bloc"><h3>Quand l’utiliser</h3><p>Avant un examen, un entretien ou une réunion, après une mauvaise nouvelle, ou simplement pour faire une vraie pause dans la journée.</p></article><article class="guide__bloc"><h3>Bon à savoir</h3><p>C’est un exercice de détente, pas un soin. Si le stress ou l’angoisse durent, parlez-en à votre médecin traitant ou à quelqu’un de confiance.</p></article>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/respiration.js"></script>

@@ -13,17 +13,18 @@ document.addEventListener("DOMContentLoaded", function () {
     var q = normaliser(form.elements.q.value).trim();
     var cat = form.elements.categorie.value;
     var pub = form.elements.public.value;
-    var n = 0;
+    var vus = {};
     cartes.forEach(function (c) {
       var ok = (!cat || c.dataset.categorie === cat) &&
         (!pub || c.dataset.publics.split(" ").indexOf(pub) !== -1 || c.dataset.publics.indexOf(pub) !== -1) &&
         (!q || q.split(/\s+/).every(function (mot) { return normaliser(c.dataset.texte).indexOf(mot) !== -1; }));
       c.hidden = !ok;
-      if (ok) n++;
+      if (ok) vus[c.dataset.slug || c.dataset.texte] = true;
     });
     sections.forEach(function (s) {
       s.hidden = !s.querySelector(".carte-outil:not([hidden])");
     });
+    var n = Object.keys(vus).length; // un outil présent dans une rubrique et dans sa catégorie ne compte qu'une fois
     compte.textContent = n + (n > 1 ? " outils" : " outil");
     vide.hidden = n !== 0;
   }

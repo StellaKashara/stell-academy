@@ -1,0 +1,880 @@
+// Espace membre : connexion par lien e-mail, profil, inscriptions aux sessions, adhésion.
+import { estConfigure } from "./config.js";
+import {
+  PROFILS, FORMULES, libelleDate, prixPour, libellePrix, libellePlaces, peutAnnuler, estPassee,
+  emailValide, erreurMotDePasse, erreursProfil, messageErreur, trierInscriptions,
+  outilsPour, resumePermis, choisirProgression, domainesPour, libelleDomaine,
+} from "./logique.js";
+import { serviceSupabase, serviceDemo } from "./service.js";
+import { pointPour, confirmationDue, batterieDuJour, niveauAide, NIVEAUX, CONSEIL_BAS, AIDE, OUTILS_BATTERIE } from "./bien-etre.js";
+
+const $ = (sel, racine = document) => racine.querySelector(sel);
+const $$ = (sel, racine = document) => [...racine.querySelectorAll(sel)];
+const config = $("[data-espace-config]");
+const apercu = config?.dataset.apercu === "1";
+const NB = " ";
+const POLES = {
+  1: "Formation & Coaching", 2: "Réseautage & Mise en relation", 6: "Digitalisation & Intelligence Artificielle",
+};
+
+/** Lien vers une autre page du site (en aperçu, les pages se terminent par index.html). */
+const lienSite = (chemin) => `../${chemin}${apercu ? "index.html" : ""}`;
+
+/** Crée un élément : h("p", { class: "note" }, "texte", autreElement). Le texte est toujours échappé. */
+function h(balise, attributs = {}, ...enfants) {
+  const el = document.createElement(balise);
+  for (const [cle, valeur] of Object.entries(attributs)) {
+    if (valeur == null || valeur === false) continue;
+    if (cle.startsWith("on")) el.addEventListener(cle.slice(2), valeur);
+    else el.setAttribute(cle, valeur === true ? "" : valeur);
+  }
+  for (const enfant of enfants.flat()) {
+    if (enfant == null || enfant === false) continue;
+    el.append(enfant instanceof Node ? enfant : document.createTextNode(String(enfant)));
+  }
+  return el;
+}
+
+const outilsVisibles = (() => {
+  try { return JSON.parse($("#outils-visibles")?.textContent || "{}"); } catch { return {}; }
+})();
+const droitsEtudiants = (() => {
+  try { return JSON.parse($("#droits-etudiants")?.textContent || "null"); } catch { return null; }
+})();
+const CLE_PERMIS = "stell-permis-v1";
+const lirePermisLocal = () => {
+  try { return JSON.parse(localStorage.getItem(CLE_PERMIS) || "null"); } catch { return null; }
+};
+const ecrirePermisLocal = (d) => {
+  try { localStorage.setItem(CLE_PERMIS, JSON.stringify(d)); return true; } catch { return false; }
+};
+
+const sessionsPage = (() => {
+  try { return JSON.parse($("#sessions-donnees")?.textContent || "[]"); } catch { return []; }
+})();
+
+const parametres = new URLSearchParams(window.location.search);
+let enAttente = parametres.get("inscription");
+// Retour depuis l’e-mail « mot de passe oublié » (lu avant que la bibliothèque ne nettoie l’adresse)
+const retourRecuperation = /type=recovery/.test(window.location.hash);
+let service = null;
+let profilCourant = null;
+
+// --- Affichage des états -------------------------------------------------------------------------
+function montrer(etat) {
+  $$("[data-etat]").forEach((bloc) => { bloc.hidden = bloc.dataset.etat !== etat; });
+}
+
+function erreurs(form, liste) {
+  $$("[data-erreur]", form).forEach((el) => {
+    const message = liste[el.dataset.erreur];
+    el.hidden = !message;
+    el.textContent = message || "";
+  });
+  const premier = Object.keys(liste)[0];
+  if (premier) form.querySelector(`[name="${premier}"]`)?.focus();
+}
+
+function erreurGenerale(form, message) {
+  const el = $("[data-erreur-generale]", form);
+  el.textContent = message || "";
+  el.hidden = !message;
+}
+
+function oublierAttente() {
+  enAttente = null;
+  parametres.delete("inscription");
+  const requete = parametres.toString();
+  history.replaceState(null, "", window.location.pathname + (requete ? `?${requete}` : "") + window.location.hash);
+}
+
+function carteSession(s, { places, prix, enfants = [] } = {}) {
+  return h("article", { class: "session-carte" },
+    h("p", { class: "surtitre" }, `Pôle ${s.pole} · ${POLES[s.pole] || ""}`),
+    h("h3", {}, s.titre),
+    h("p", { class: "session-carte__infos" },
+      libelleDate(s), h("br"), `${s.format} · ${s.lieu || "lieu communiqué bientôt"}`),
+    h("p", { class: "session-carte__prix" },
+      prix != null ? libellePrix(prix) : null,
+      places != null ? h("span", { class: places <= 0 ? "places places--complet" : "places" }, libellePlaces(places)) : null),
+    enfants);
+}
+
+const titreInitial = $("[data-titre]").innerHTML;
+const introInitiale = $("[data-intro]").textContent;
+
+// --- Connexion -------------------------------------------------------------------------------------
+function afficherConnexion({ garderTitre = false } = {}) {
+  if (!garderTitre) {
+    $("[data-titre]").innerHTML = titreInitial;
+    $("[data-intro]").textContent = introInitiale;
+  }
+  const modeParDefaut = $("input[name=mode-connexion][value=connexion]");
+  if (modeParDefaut && !modeParDefaut.checked) { modeParDefaut.checked = true; }
+  if (typeof appliquerMode === "function") appliquerMode();
+  const rappel = $("[data-rappel-session]");
+  const s = sessionsPage.find((x) => x.id === enAttente);
+  rappel.replaceChildren();
+  rappel.hidden = !s;
+  if (s) {
+    rappel.append(
+      h("p", { class: "note" }, "Pour vous inscrire à cette session, connectez-vous ou créez votre compte gratuit :"),
+      carteSession(s, { prix: s.prix }),
+    );
+  }
+  montrer("connexion");
+}
+
+const formConnexion = $("[data-form-connexion]");
+const urlRetour = () => window.location.origin + window.location.pathname
+  + (enAttente ? `?inscription=${encodeURIComponent(enAttente)}` : "");
+const modeConnexion = () => $("input[name=mode-connexion]:checked")?.value || "connexion";
+
+function appliquerMode() {
+  const creation = modeConnexion() === "creation";
+  formConnexion.mdp.autocomplete = creation ? "new-password" : "current-password";
+  $("[data-libelle-mdp]").textContent = creation ? "Choisissez un mot de passe" : "Mot de passe";
+  $("[data-aide-mdp]").hidden = !creation;
+  $("[data-mdp-oublie]").hidden = creation;
+  $("[data-bouton-connexion]").textContent = creation ? "Créer mon compte" : "Se connecter";
+  erreurs(formConnexion, {});
+  erreurGenerale(formConnexion, "");
+}
+$$("input[name=mode-connexion]").forEach((r) => r.addEventListener("change", appliquerMode));
+
+function lienEnvoye(email, titreHtml, texte) {
+  $("[data-titre-envoye]").innerHTML = titreHtml;
+  $("[data-texte-envoye]").textContent = texte;
+  $("[data-email-envoye]").textContent = email.trim();
+  montrer("lien-envoye");
+  $("[data-etat=lien-envoye]").focus();
+}
+
+/** Vérifie l’e-mail du formulaire ; renvoie l’adresse ou null. */
+function emailSaisi() {
+  const email = formConnexion.email.value;
+  if (!emailValide(email)) {
+    erreurs(formConnexion, { email: "Indiquez une adresse e-mail complète, par exemple prenom@exemple.be." });
+    return null;
+  }
+  return email;
+}
+
+async function occupe(bouton, action) {
+  erreurGenerale(formConnexion, "");
+  bouton.disabled = true;
+  try { await action(); } catch (e) { erreurGenerale(formConnexion, messageErreur(e)); } finally { bouton.disabled = false; }
+}
+
+// Connexion ou création de compte avec mot de passe
+formConnexion.addEventListener("submit", (evenement) => {
+  evenement.preventDefault();
+  const email = emailSaisi();
+  const mdp = formConnexion.mdp.value;
+  const erreurMdp = erreurMotDePasse(mdp);
+  if (!email || erreurMdp) {
+    erreurs(formConnexion, { ...(email ? {} : { email: "Indiquez une adresse e-mail complète, par exemple prenom@exemple.be." }), ...(erreurMdp ? { mdp: erreurMdp } : {}) });
+    return;
+  }
+  erreurs(formConnexion, {});
+  occupe(formConnexion.querySelector("[data-bouton-connexion]"), async () => {
+    if (modeConnexion() === "creation") {
+      const aConfirmer = await service.creerCompte(email, mdp, urlRetour());
+      if (aConfirmer) {
+        lienEnvoye(email, "Confirmez <em>votre adresse.</em>", "Pour activer votre compte, touchez le lien que nous venons d’envoyer à");
+        return;
+      }
+    } else {
+      await service.connexionMotDePasse(email, mdp);
+    }
+    formConnexion.mdp.value = "";
+    await afficher();
+  });
+});
+
+// Connexion sans mot de passe : lien par e-mail
+$("[data-lien-magique]").addEventListener("click", (evenement) => {
+  const email = emailSaisi();
+  if (!email) return;
+  erreurs(formConnexion, {});
+  occupe(evenement.currentTarget, async () => {
+    await service.envoyerLien(email, urlRetour());
+    if (service.demo) await afficher();
+    else lienEnvoye(email, "Votre lien de connexion <em>est parti.</em>", "Nous venons d’écrire à");
+  });
+});
+
+// Mot de passe oublié : lien pour en choisir un nouveau
+$("[data-mdp-oublie]").addEventListener("click", (evenement) => {
+  const email = emailSaisi();
+  if (!email) return;
+  erreurs(formConnexion, {});
+  occupe(evenement.currentTarget, async () => {
+    await service.motDePasseOublie(email, window.location.origin + window.location.pathname);
+    lienEnvoye(email, "Réinitialisez <em>votre mot de passe.</em>",
+      service.demo ? "Démonstration : aucun e-mail n’est envoyé. En vrai, nous écririons à" : "Si un compte existe, nous venons d’envoyer un lien pour choisir un nouveau mot de passe à");
+  });
+});
+
+$("[data-autre-email]").addEventListener("click", () => afficherConnexion());
+
+// Nouveau mot de passe (après « mot de passe oublié », ou depuis le profil)
+const formNouveauMdp = $("[data-form-nouveau-mdp]");
+function afficherNouveauMdp() {
+  formNouveauMdp.reset();
+  erreurs(formNouveauMdp, {});
+  erreurGenerale(formNouveauMdp, "");
+  montrer("nouveau-mdp");
+  formNouveauMdp.mdp.focus();
+}
+formNouveauMdp.addEventListener("submit", async (evenement) => {
+  evenement.preventDefault();
+  const mdp = formNouveauMdp.mdp.value;
+  const erreurMdp = erreurMotDePasse(mdp);
+  erreurs(formNouveauMdp, erreurMdp ? { mdp: erreurMdp } : {});
+  if (erreurMdp) return;
+  const bouton = formNouveauMdp.querySelector("button[type=submit]");
+  bouton.disabled = true;
+  try {
+    await service.changerMotDePasse(mdp);
+    await afficher();
+    $("[data-confirmation]").prepend(h("div", { class: "espace__carte espace__carte--succes" },
+      h("p", {}, h("strong", {}, "Votre mot de passe est enregistré."), " Vous pourrez l’utiliser à votre prochaine connexion.")));
+  } catch (e) {
+    erreurGenerale(formNouveauMdp, messageErreur(e));
+  } finally {
+    bouton.disabled = false;
+  }
+});
+
+// --- Profil ----
+const formProfil = $("[data-form-profil]");
+function majDomaines(valeur = null) {
+  const profil = formProfil.querySelector("input[name=profil]:checked")?.value;
+  const champ = $("[data-champ-domaine]");
+  const select = formProfil.domaine;
+  const garde = valeur ?? select.value;
+  champ.hidden = !profil;
+  if (!profil) return;
+  const { libelle, choix } = domainesPour(profil);
+  $("[data-libelle-domaine]").textContent = libelle;
+  select.replaceChildren(h("option", { value: "" }, "Choisissez…"),
+    ...Object.entries(choix).map(([cle, nom]) => h("option", { value: cle, selected: cle === garde }, nom)));
+}
+$$("input[name=profil]", formProfil).forEach((r) => r.addEventListener("change", () => majDomaines()));
+// ---
+function afficherProfil(modification = false) {
+  const form = $("[data-form-profil]");
+  erreurs(form, {});
+  erreurGenerale(form, "");
+  $("[data-titre-profil]").innerHTML = modification ? "Modifier mon <em>profil.</em>" : "Faisons <em>connaissance.</em>";
+  $("[data-intro-profil]").hidden = modification;
+  $("[data-annuler-profil]").hidden = !modification;
+  const p = profilCourant || {};
+  form.prenom.value = p.prenom || "";
+  form.nom.value = p.nom || "";
+  form.telephone.value = p.telephone || "";
+  form.newsletter.checked = Boolean(p.newsletter);
+  form.accord.checked = modification;
+  $$("input[name=profil]", form).forEach((r) => { r.checked = r.value === p.profil; });
+  form.metier.value = p.metier || "";
+  majDomaines(p.domaine || "");
+  montrer("profil");
+  form.prenom.focus();
+}
+
+$("[data-form-profil]").addEventListener("submit", async (evenement) => {
+  evenement.preventDefault();
+  const form = evenement.currentTarget;
+  const donnees = {
+    prenom: form.prenom.value.trim(),
+    nom: form.nom.value.trim(),
+    profil: form.querySelector("input[name=profil]:checked")?.value || "",
+    domaine: form.domaine.value,
+    metier: form.metier.value.trim(),
+    telephone: form.telephone.value.trim(),
+    accord: form.accord.checked,
+  };
+  const liste = erreursProfil(donnees);
+  erreurs(form, liste);
+  if (Object.keys(liste).length) return;
+  const bouton = form.querySelector("button[type=submit]");
+  bouton.disabled = true;
+  try {
+    await service.enregistrerProfil({
+      prenom: donnees.prenom, nom: donnees.nom, profil: donnees.profil,
+      domaine: donnees.domaine || null, metier: donnees.metier || null,
+      telephone: donnees.telephone || null, newsletter: form.newsletter.checked,
+    });
+    await afficher();
+  } catch (e) {
+    erreurGenerale(form, messageErreur(e));
+  } finally {
+    bouton.disabled = false;
+  }
+});
+
+$("[data-annuler-profil]").addEventListener("click", () => afficher());
+$("[data-modifier-profil]").addEventListener("click", () => afficherProfil(true));
+$("[data-changer-mdp]").addEventListener("click", () => afficherNouveauMdp());
+$("[data-deconnexion]").addEventListener("click", async () => {
+  await service.deconnexion();
+  profilCourant = null;
+  await afficher();
+});
+
+// --- Suppression du compte (confirmation dans la page, sans fenêtre surgissante) -------------------
+$("[data-supprimer]").addEventListener("click", () => {
+  $("[data-confirmer-suppression]").hidden = false;
+  $("[data-supprimer-non]").focus();
+});
+$("[data-supprimer-non]").addEventListener("click", () => { $("[data-confirmer-suppression]").hidden = true; });
+$("[data-supprimer-oui]").addEventListener("click", async (evenement) => {
+  evenement.currentTarget.disabled = true;
+  try {
+    await service.supprimerCompte();
+    profilCourant = null;
+    $("[data-confirmer-suppression]").hidden = true;
+    $("[data-titre]").innerHTML = "Votre compte <em>est supprimé.</em>";
+    $("[data-intro]").textContent = "Toutes vos données ont été effacées. Vous pouvez recréer un compte à tout moment.";
+    afficherConnexion({ garderTitre: true });
+  } catch (e) {
+    evenement.currentTarget.disabled = false;
+    $("[data-confirmer-suppression]").append(h("p", { class: "formulaire__erreur", role: "alert" }, messageErreur(e)));
+  }
+});
+
+// --- Tableau de bord -------------------------------------------------------------------------------
+function texteAdhesion(a) {
+  const f = FORMULES[a.formule];
+  const prix = a.rythme === "mensuel" ? `${f.mensuel}${NB}€ par mois` : `${f.annuel}${NB}€ par an`;
+  return `${f.nom} · ${prix}`;
+}
+
+function blocAdhesion(adhesion, rafraichir) {
+  if (adhesion && adhesion.statut === "active") {
+    const fin = adhesion.fin ? new Date(adhesion.fin).toLocaleDateString("fr-BE", { day: "numeric", month: "long", year: "numeric" }) : null;
+    return h("div", { class: "espace__carte espace__carte--douce" },
+      h("p", { class: "statut statut--ok" }, "Adhésion active"),
+      h("p", {}, h("strong", {}, texteAdhesion(adhesion)), fin ? ` · jusqu’au ${fin}` : ""),
+      h("p", { class: "note" }, "Vos tarifs membre s’appliquent automatiquement à vos inscriptions."));
+  }
+  if (adhesion && adhesion.statut === "demandee") {
+    return h("div", { class: "espace__carte espace__carte--douce" },
+      h("p", { class: "statut" }, "Demande reçue"),
+      h("p", {}, h("strong", {}, texteAdhesion(adhesion))),
+      h("p", { class: "texte-2" }, "Nous vous envoyons par e-mail les informations de paiement. Votre adhésion est activée dès réception, et vos tarifs membre s’appliquent alors automatiquement."));
+  }
+  const form = h("form", { class: "formulaire adhesion-choix" },
+    h("fieldset", {},
+      h("legend", {}, "Choisissez votre formule"),
+      h("div", { class: "choix-grille" },
+        Object.entries(FORMULES).map(([cle, f]) => h("label", { class: "choix" },
+          h("input", { type: "radio", name: "formule", value: cle, checked: cle === "etudiant" && profilCourant?.profil === "etudiant" }),
+          h("span", {}, f.nom, h("br"), h("small", {}, f.mensuel ? `${f.mensuel}${NB}€/mois ou ${f.annuel}${NB}€/an` : `${f.annuel}${NB}€/an`)))))),
+    h("fieldset", {},
+      h("legend", {}, "Paiement"),
+      h("div", { class: "choix-grille" },
+        h("label", { class: "choix" }, h("input", { type: "radio", name: "rythme", value: "annuel", checked: true }), h("span", {}, "À l’année")),
+        h("label", { class: "choix" }, h("input", { type: "radio", name: "rythme", value: "mensuel" }), h("span", {}, "Au mois")))),
+    h("p", { class: "note" }, "Sans reconduction automatique. La formule Entreprise se règle à l’année. ",
+      h("a", { href: `${lienSite("poles/reseautage-mise-en-relation/")}#adhesion` }, "Voir le détail des formules")),
+    h("div", { class: "formulaire__pied" }, h("button", { class: "bouton bouton--plein", type: "submit" }, "Demander mon adhésion")),
+    h("p", { class: "formulaire__erreur", role: "alert", hidden: true }));
+  form.addEventListener("submit", async (evenement) => {
+    evenement.preventDefault();
+    const formule = form.querySelector("input[name=formule]:checked")?.value;
+    const rythme = form.querySelector("input[name=rythme]:checked")?.value || "annuel";
+    const erreur = form.querySelector(".formulaire__erreur");
+    if (!formule) { erreur.textContent = "Choisissez une formule."; erreur.hidden = false; return; }
+    try {
+      await service.demanderAdhesion(formule, formule === "entreprise" ? "annuel" : rythme);
+      await rafraichir();
+    } catch (e) { erreur.textContent = messageErreur(e); erreur.hidden = false; }
+  });
+  return h("div", {}, h("p", { class: "texte-2" }, "Rejoignez le Cercle Stell’ A-cademy : rencontres réseau gratuites, tarifs membre sur les ateliers, mises en relation offertes."), form);
+}
+
+function libellePaiement(i) {
+  if (i.statut === "annulee") return "Annulée";
+  if (i.paiement === "offert") return "Gratuit";
+  if (i.paiement === "paye") return `Payé · ${libellePrix(Number(i.montant))}`;
+  return `À régler · ${libellePrix(Number(i.montant))}`;
+}
+
+function blocOutils() {
+  const slugs = outilsPour(profilCourant.profil, outilsVisibles, profilCourant.domaine);
+  return h("div", {},
+    h("ul", { class: "raccourcis" }, slugs.map((slug) =>
+      h("li", {}, h("a", { href: lienSite(`outils/${slug}/`) }, outilsVisibles[slug])))),
+    h("p", {}, h("a", { class: "lien-fleche", href: lienSite("outils/") }, "Voir tous les simulateurs et outils")));
+}
+
+function blocSimulations(liste, rafraichir) {
+  if (!liste.length) {
+    return h("p", { class: "texte-2" }, "Aucune simulation enregistrée pour le moment. Dans chaque outil, touchez « Enregistrer dans mon espace » pour retrouver vos calculs ici, sur tous vos appareils.");
+  }
+  return h("ul", { class: "espace__liste" }, liste.map((sim) => {
+    const supprimer = h("button", {
+      class: "bouton-lien", type: "button",
+      onclick: async (evenement) => {
+        evenement.currentTarget.disabled = true;
+        await service.supprimerSimulation(sim.id);
+        await rafraichir();
+      },
+    }, "Supprimer", h("span", { class: "visuellement-cache" }, ` ${sim.titre}`));
+    const resume = Array.isArray(sim.resume) && sim.resume.length
+      ? h("p", { class: "note" }, sim.resume.slice(0, 3).map(([t, v]) => `${t} : ${v}`).join(" · "))
+      : null;
+    return h("li", { class: "espace__ligne" },
+      h("div", {}, h("h3", {}, sim.titre), resume),
+      h("div", { class: "espace__ligne-droite" },
+        h("a", { class: "bouton bouton--trait", href: `${lienSite(`outils/${sim.outil}/`)}?reprendre=${encodeURIComponent(sim.id)}` }, "Reprendre"),
+        supprimer));
+  }));
+}
+
+async function blocPermis() {
+  const locale = lirePermisLocal();
+  let compte = null;
+  try { compte = (await service.permis())?.donnees || null; } catch { compte = null; }
+  const choix = choisirProgression(locale, compte);
+  let message = "";
+  if (choix.donnees && choix.source === "compte" && ecrirePermisLocal(choix.donnees)) {
+    message = "Votre progression enregistrée dans votre compte a été récupérée sur cet appareil.";
+  } else if (choix.donnees && choix.source === "appareil" && resumePermis(choix.donnees).questions + resumePermis(choix.donnees).examens > 0) {
+    try { await service.enregistrerPermis(choix.donnees); message = "Votre progression est sauvegardée dans votre compte : vous la retrouverez sur vos autres appareils."; } catch { message = ""; }
+  }
+  const r = resumePermis(choix.donnees);
+  if (!r.questions && !r.examens) {
+    return h("div", {},
+      h("p", { class: "texte-2" }, "Vous n’avez pas encore commencé la théorie du permis. Leçons, exercices et examens blancs sont gratuits ; connecté·e, votre progression vous suit sur tous vos appareils."),
+      h("a", { class: "bouton bouton--trait", href: lienSite("permis/") }, "Commencer la théorie du permis"));
+  }
+  return h("div", {},
+    h("dl", { class: "chiffres chiffres--espace" },
+      h("div", { class: "chiffre" }, h("dt", {}, "Questions répondues"), h("dd", {}, h("span", { class: "chiffre__valeur" }, String(r.questions)))),
+      h("div", { class: "chiffre" }, h("dt", {}, "Bonnes réponses"), h("dd", {}, h("span", { class: "chiffre__valeur" }, r.reussite == null ? "—" : `${r.reussite}${NB}%`))),
+      h("div", { class: "chiffre" }, h("dt", {}, "Chapitres travaillés"), h("dd", {}, h("span", { class: "chiffre__valeur" }, `${r.chapitres}/20`))),
+      h("div", { class: "chiffre" }, h("dt", {}, "Examens blancs"), h("dd", {}, h("span", { class: "chiffre__valeur" }, String(r.examens)),
+        r.dernierScore ? h("span", { class: "chiffre__detail" }, `dernier : ${r.dernierScore}`) : null))),
+    message ? h("p", { class: "note" }, message) : null,
+    h("div", { class: "espace__actions" },
+      h("a", { class: "bouton bouton--trait", href: lienSite("permis/progression/") }, "Voir ma progression détaillée"),
+      h("a", { class: "bouton-lien", href: lienSite("permis/entrainement/") }, "Continuer l’entraînement")));
+}
+
+function blocRessources(liste, inscriptions, parId) {
+  const ouvertes = liste.filter((r) => !r.session_id);
+  const ateliers = liste.filter((r) => r.session_id);
+  const enAttenteSupports = inscriptions.filter((i) => i.statut === "inscrite" && !ateliers.some((r) => r.session_id === i.session_id));
+  const ligne = (r) => h("li", { class: "espace__ligne" },
+    h("div", {}, h("h3", {}, r.titre), r.description ? h("p", { class: "note" }, r.description) : null,
+      r.session_id && parId[r.session_id] ? h("p", { class: "statut" }, `Support · ${parId[r.session_id].titre}`) : null),
+    h("div", { class: "espace__ligne-droite" }, h("a", { class: "bouton bouton--trait", href: r.lien }, "Ouvrir")));
+  return h("div", {},
+    h("p", { class: "texte-2" }, "Fiches, modèles et supports des ateliers. Les supports d’un atelier sont ajoutés ici après la séance, pour les participants et les membres."),
+    ouvertes.length || ateliers.length ? h("ul", { class: "espace__liste" }, [...ateliers, ...ouvertes].map(ligne)) : null,
+    enAttenteSupports.length ? h("ul", { class: "espace__liste espace__liste--attente" }, enAttenteSupports.map((i) => {
+      const s = parId[i.session_id];
+      return s ? h("li", { class: "espace__ligne" }, h("div", {}, h("h3", {}, s.titre),
+        h("p", { class: "note" }, `Le support sera disponible ici après l’atelier (${libelleDate(s)}).`))) : null;
+    })) : null);
+}
+
+// --- Comment allez-vous ? (point de situation + batterie) ---------------------------------------
+const plusTard = {
+  lire: (cle) => { try { return sessionStorage.getItem(`stell-plus-tard-${cle}`) === "1"; } catch { return false; } },
+  noter: (cle) => { try { sessionStorage.setItem(`stell-plus-tard-${cle}`, "1"); } catch { /* sans stockage */ } },
+};
+const dateCourte = (d) => new Date(d).toLocaleDateString("fr-BE", { day: "numeric", month: "long" });
+const lienRdv = (pole, sujet) => `${lienSite("contact/")}?pole=${pole}&sujet=${encodeURIComponent(sujet)}#rendez-vous`;
+
+function liensOutils(slugs) {
+  const visibles = slugs.filter((slug) => slug in outilsVisibles);
+  return visibles.length ? h("ul", { class: "raccourcis raccourcis--petits" }, visibles.map((slug) =>
+    h("li", {}, h("a", { href: lienSite(`outils/${slug}/`) }, outilsVisibles[slug])))) : null;
+}
+
+function formulairePoint(cfg, point, rafraichir) {
+  const erreur = h("p", { class: "formulaire__erreur", role: "alert", hidden: true });
+  const form = h("form", { class: "formulaire point-form" },
+    h("fieldset", {},
+      h("legend", {}, cfg.titre),
+      h("div", { class: "choix-colonne" }, Object.entries(cfg.reponses).map(([cle, r]) =>
+        h("label", { class: "choix" }, h("input", { type: "radio", name: "reponse", value: cle, checked: point?.reponse === cle }), h("span", {}, r.libelle))))),
+    h("label", { class: "case" }, h("input", { type: "checkbox", name: "recontact", checked: Boolean(profilCourant.recontact) }),
+      h("span", {}, "J’accepte que Stell’ A-cademy voie ma réponse pour me recontacter si besoin (facultatif).")),
+    h("div", { class: "espace__actions" },
+      h("button", { class: "bouton bouton--plein", type: "submit" }, "Enregistrer"),
+      point ? h("button", { class: "bouton-lien", type: "button", onclick: () => rafraichir() }, "Annuler")
+        : h("button", { class: "bouton-lien", type: "button", onclick: () => { plusTard.noter("point"); rafraichir(); } }, "Plus tard")),
+    erreur);
+  form.addEventListener("submit", async (evenement) => {
+    evenement.preventDefault();
+    const reponse = form.querySelector("input[name=reponse]:checked")?.value;
+    if (!reponse) { erreur.textContent = "Choisissez la réponse qui vous correspond le mieux."; erreur.hidden = false; return; }
+    try {
+      const recontact = form.recontact.checked;
+      if (recontact !== Boolean(profilCourant.recontact)) {
+        await service.majAccords({ recontact });
+        profilCourant = { ...profilCourant, recontact };
+      }
+      await service.enregistrerPoint(reponse);
+      await rafraichir();
+    } catch (e) { erreur.textContent = messageErreur(e); erreur.hidden = false; }
+  });
+  return h("div", { class: "espace__carte point" }, form);
+}
+
+function blocPoint(point, rafraichir) {
+  const cfg = pointPour(profilCourant.profil);
+  const r = point && cfg.reponses[point.reponse];
+  if (!r) {
+    if (plusTard.lire("point")) {
+      return h("p", { class: "note" }, h("button", { class: "bouton-lien", type: "button", onclick: () => { try { sessionStorage.removeItem("stell-plus-tard-point"); } catch { /* */ } rafraichir(); } }, cfg.titre.replace(" ?", "") + " : répondre maintenant"));
+    }
+    return formulairePoint(cfg, null, rafraichir);
+  }
+  const zone = h("div", {});
+  const changer = () => zone.replaceChildren(formulairePoint(cfg, point, rafraichir));
+  const confirmation = confirmationDue(point) ? h("div", { class: "point__confirmer" },
+    h("p", {}, h("strong", {}, "Est-ce toujours le cas ?")),
+    h("div", { class: "espace__actions" },
+      h("button", { class: "bouton bouton--trait", type: "button", onclick: async () => { await service.enregistrerPoint(point.reponse); await rafraichir(); } }, "Oui, toujours"),
+      h("button", { class: "bouton bouton--trait", type: "button", onclick: changer }, "Ça a changé"))) : null;
+  zone.append(h("div", { class: "espace__carte point" },
+    h("p", { class: "statut statut--ok" }, `Votre situation · ${dateCourte(point.cree_le)}`),
+    h("p", { class: "point__reponse" }, r.libelle),
+    h("p", { class: "texte-2" }, r.message),
+    liensOutils(r.outils),
+    r.pole ? h("a", { class: "bouton bouton--plein", href: lienRdv(r.pole, cfg.rdv) }, `Prendre rendez-vous : ${cfg.rdv.charAt(0).toLowerCase()}${cfg.rdv.slice(1)}`) : null,
+    confirmation || h("button", { class: "bouton-lien", type: "button", onclick: changer }, "Ma situation a changé")));
+  return zone;
+}
+
+function blocAide(niveau) {
+  const conseil = CONSEIL_BAS[profilCourant.profil] || CONSEIL_BAS.particulier;
+  if (niveau === "douce") {
+    return h("div", { class: "aide aide--douce" }, h("p", {}, conseil), h("a", { class: "bouton-lien", href: lienRdv(1, "Faire le point avec quelqu’un") }, "Prendre un moment pour en parler avec nous"));
+  }
+  return h("div", { class: "aide", role: "note" },
+    h("p", {}, h("strong", {}, "Vous traversez peut-être une période difficile. Vous n’avez pas à la porter seul·e.")),
+    h("p", {}, conseil),
+    h("ul", { class: "aide__liste" }, AIDE.map((a) => h("li", {}, h("a", { href: `tel:${a.tel.replace(/\s/g, "")}` }, `${a.nom} : ${a.tel}`), ` · ${a.detail}`))),
+    h("a", { class: "bouton bouton--trait", href: lienRdv(1, "Faire le point avec quelqu’un") }, "Demander un rendez-vous avec nous"));
+}
+
+function courbeBatterie(historique) {
+  const points = [...historique].slice(0, 14).reverse();
+  if (points.length < 2) return null;
+  return h("figure", { class: "batterie__courbe" },
+    h("div", { class: "batterie__barres", role: "img", "aria-label": `Vos ${points.length} derniers niveaux : ${points.map((b) => NIVEAUX[b.niveau].libelle.toLowerCase()).join(", ")}` },
+      points.map((b) => h("span", { class: `batterie__barre batterie__barre--${b.niveau}`, style: `height:${b.niveau * 20}%`, title: `${dateCourte(b.cree_le)} : ${NIVEAUX[b.niveau].libelle}` }))),
+    h("figcaption", { class: "note" }, "Vos derniers niveaux, du plus ancien au plus récent."));
+}
+
+function blocBatterie(historique, rafraichir) {
+  const p = profilCourant;
+  if (!p.accord_batterie) {
+    if (plusTard.lire("batterie")) return null;
+    const erreur = h("p", { class: "formulaire__erreur", role: "alert", hidden: true });
+    const form = h("form", { class: "formulaire" },
+      h("p", { class: "texte-2" }, "Chaque jour, si vous le souhaitez, indiquez votre niveau d’énergie en un geste. Vous suivez votre courbe, et nous vous proposons de l’aide quand ça ne va pas."),
+      h("label", { class: "case" }, h("input", { type: "checkbox", name: "accord" }),
+        h("span", {}, "J’accepte que mon niveau d’énergie soit enregistré dans mon compte. Je peux l’effacer à tout moment.")),
+      h("label", { class: "case" }, h("input", { type: "checkbox", name: "partage" }),
+        h("span", {}, "J’accepte que Stell’ A-cademy voie mon niveau pour me proposer de l’aide (facultatif).")),
+      h("div", { class: "espace__actions" },
+        h("button", { class: "bouton bouton--trait", type: "submit" }, "Activer ma batterie"),
+        h("button", { class: "bouton-lien", type: "button", onclick: () => { plusTard.noter("batterie"); rafraichir(); } }, "Non merci")),
+      erreur);
+    form.addEventListener("submit", async (evenement) => {
+      evenement.preventDefault();
+      if (!form.accord.checked) { erreur.textContent = "Cochez la première case pour activer votre batterie."; erreur.hidden = false; return; }
+      const accords = { accord_batterie: new Date().toISOString(), partage_batterie: form.partage.checked };
+      await service.majAccords(accords);
+      profilCourant = { ...profilCourant, ...accords };
+      await rafraichir();
+    });
+    return h("div", { class: "espace__carte batterie" }, h("h3", {}, "Ma batterie"), form);
+  }
+  const aujourdhui = batterieDuJour(historique);
+  const choisir = h("div", { class: "batterie__choix", role: "group", "aria-label": "Votre niveau d’énergie aujourd’hui" },
+    Object.entries(NIVEAUX).map(([n, info]) => h("button", {
+      class: `batterie__bouton batterie__bouton--${n}`, type: "button", "aria-pressed": String(aujourdhui?.niveau === Number(n)),
+      onclick: async (evenement) => {
+        evenement.currentTarget.disabled = true;
+        try { await service.enregistrerBatterie(Number(n)); await rafraichir(); } catch (e) { evenement.currentTarget.disabled = false; }
+      },
+    }, h("span", { class: "batterie__icone", "aria-hidden": "true" }, h("span", { style: `width:${n * 20}%` })), info.libelle)));
+  const enfants = [h("h3", {}, "Ma batterie")];
+  if (!aujourdhui) {
+    if (plusTard.lire("batterie-jour")) {
+      enfants.push(h("p", { class: "note" }, "Pas de niveau aujourd’hui. ", h("button", { class: "bouton-lien", type: "button", onclick: () => { try { sessionStorage.removeItem("stell-plus-tard-batterie-jour"); } catch { /* */ } rafraichir(); } }, "L’indiquer maintenant")));
+    } else {
+      enfants.push(h("p", { class: "texte-2" }, "Comment est votre batterie aujourd’hui ?"), choisir,
+        h("button", { class: "bouton-lien", type: "button", onclick: () => { plusTard.noter("batterie-jour"); rafraichir(); } }, "Pas aujourd’hui"));
+    }
+  } else {
+    const aide = niveauAide(historique);
+    enfants.push(
+      h("p", { class: "statut statut--ok" }, `Aujourd’hui · ${NIVEAUX[aujourdhui.niveau].libelle}`),
+      h("p", { class: "texte-2" }, NIVEAUX[aujourdhui.niveau].message),
+      aide !== "aucune" ? blocAide(aide) : null,
+      liensOutils(OUTILS_BATTERIE[aujourdhui.niveau] || []),
+      h("details", { class: "batterie__modifier" }, h("summary", {}, "Modifier mon niveau du jour"), choisir));
+  }
+  enfants.push(courbeBatterie(historique));
+  const partage = h("label", { class: "case case--petite" }, h("input", {
+    type: "checkbox", checked: Boolean(p.partage_batterie),
+    onchange: async (evenement) => {
+      const partage_batterie = evenement.currentTarget.checked;
+      await service.majAccords({ partage_batterie });
+      profilCourant = { ...profilCourant, partage_batterie };
+    },
+  }), h("span", {}, "Stell’ A-cademy peut voir mon niveau pour me proposer de l’aide"));
+  enfants.push(h("div", { class: "batterie__reglages" }, partage,
+    h("button", { class: "bouton-lien", type: "button", onclick: async () => { await service.effacerBatteries(); await rafraichir(); } }, "Effacer mon historique")));
+  return h("div", { class: "espace__carte batterie" }, enfants);
+}
+
+// --- Mes droits d’étudiant·e (profil étudiant uniquement) -------------------------------------
+function blocDroits() {
+  const d = droitsEtudiants;
+  if (!d || !Array.isArray(d.droits)) return null;
+  const memo = (() => { try { return localStorage.getItem("stell-droits-onglet"); } catch { return null; } })();
+  let actif = d.onglets[memo] ? memo : "ue";
+  const date = (iso) => new Date(`${iso}T12:00:00`).toLocaleDateString("fr-BE", { day: "numeric", month: "long", year: "numeric" });
+  const panneau = h("div", { class: "droits__panneau", role: "tabpanel", id: "droits-panneau", tabindex: "0" });
+  const onglets = Object.entries(d.onglets).map(([cle, nom]) => h("button", {
+    class: "droits__onglet", type: "button", role: "tab", id: `droits-onglet-${cle}`, "aria-controls": "droits-panneau",
+    onclick: () => choisir(cle),
+    onkeydown: (evenement) => {
+      if (evenement.key !== "ArrowRight" && evenement.key !== "ArrowLeft") return;
+      const cles = Object.keys(d.onglets);
+      const suivant = cles[(cles.indexOf(cle) + (evenement.key === "ArrowRight" ? 1 : cles.length - 1)) % cles.length];
+      choisir(suivant);
+      $(`#droits-onglet-${suivant}`).focus();
+    },
+  }, nom));
+  function choisir(cle) {
+    actif = cle;
+    try { localStorage.setItem("stell-droits-onglet", cle); } catch { /* sans stockage */ }
+    onglets.forEach((b) => {
+      const oui = b.id === `droits-onglet-${cle}`;
+      b.setAttribute("aria-selected", String(oui));
+      b.tabIndex = oui ? 0 : -1;
+    });
+    panneau.setAttribute("aria-labelledby", `droits-onglet-${cle}`);
+    panneau.replaceChildren(h("ul", { class: "droits__liste" }, d.droits.filter((x) => x.pour.includes(cle)).map((x) =>
+      h("li", {}, h("details", { class: "droits__item" },
+        h("summary", {}, h("span", { class: "statut" }, x.theme), h("span", { class: "droits__titre" }, x.titre)),
+        h("p", {}, x.texte),
+        h("p", { class: "note" }, "Source : ", ...x.sources.flatMap((s, i) => [i ? " · " : "", h("a", { href: s.url, rel: "noopener", target: "_blank" }, s.nom)]),
+          ` · vérifié le ${date(x.verifie_le)}`))))));
+  }
+  choisir(actif);
+  return h("div", { class: "droits" },
+    h("p", { class: "texte-2" }, "Vos principaux droits, selon votre nationalité. Touchez un thème pour lire le détail."),
+    h("div", { class: "droits__onglets", role: "tablist", "aria-label": "Votre situation" }, onglets),
+    panneau,
+    h("p", { class: "note droits__avertissement" },
+      `${d.perimetre} Informations générales, vérifiées chaque semaine (dernière vérification : ${date(d.verifie_le)}). `,
+      "Ce ne sont pas des conseils juridiques : votre établissement, votre commune ou l’organisme cité confirment votre situation."));
+}
+
+async function afficherTableau() {
+  const [sessions, places, inscriptions, adhesion, simulations, ressources, point, batteries] = await Promise.all([
+    service.sessions(), service.placesRestantes(), service.mesInscriptions(), service.monAdhesion(),
+    service.mesSimulations().catch(() => []), service.ressources().catch(() => []),
+    service.monPoint().catch(() => null), service.mesBatteries().catch(() => []),
+  ]);
+  const parId = Object.fromEntries(sessions.map((s) => [s.id, s]));
+  const membre = adhesion?.statut === "active";
+  const tarif = (s) => prixPour(s, { profil: profilCourant.profil, membre });
+  const rafraichir = () => afficherTableau();
+
+  $("[data-titre]").innerHTML = "";
+  $("[data-titre]").append("Bonjour ", h("em", {}, `${profilCourant.prenom}.`));
+  $("[data-intro]").textContent = "Vos outils, vos simulations, votre progression au permis et vos inscriptions, au même endroit.";
+
+  // Confirmation d’une inscription demandée depuis un tableau de sessions
+  const zone = $("[data-confirmation]");
+  zone.replaceChildren();
+  const deja = inscriptions.find((i) => i.session_id === enAttente && i.statut === "inscrite");
+  const cible = parId[enAttente];
+  if (enAttente && deja) oublierAttente();
+  else if (enAttente && !cible) {
+    zone.append(h("p", { class: "formulaire__erreur", role: "alert" }, messageErreur("session_inconnue")));
+    oublierAttente();
+  } else if (cible) {
+    const restantes = places[cible.id];
+    const prix = tarif(cible);
+    const erreur = h("p", { class: "formulaire__erreur", role: "alert", hidden: true });
+    const confirmer = h("button", {
+      class: "bouton bouton--plein", type: "button", disabled: restantes <= 0 || estPassee(cible),
+      onclick: async (evenement) => {
+        evenement.currentTarget.disabled = true;
+        try {
+          const ligne = await service.sInscrire(cible.id);
+          oublierAttente();
+          await afficherTableau();
+          $("[data-confirmation]").append(h("div", { class: "espace__carte espace__carte--succes", tabindex: "-1" },
+            h("span", { class: "formulaire__merci-mot" }, "C’est noté."),
+            h("h2", {}, "Votre place est ", h("em", {}, "réservée.")),
+            h("p", { class: "texte-2" }, `« ${cible.titre} » · ${libelleDate(cible)}.`),
+            Number(ligne.montant) > 0
+              ? h("p", { class: "texte-2" }, `Montant : ${libellePrix(Number(ligne.montant))}. Nous vous envoyons par e-mail les informations de paiement par virement.`)
+              : h("p", { class: "texte-2" }, "Cette session est gratuite pour vous."),
+            cible.debut ? null : h("p", { class: "texte-2" }, "Séance individuelle : nous vous contactons pour fixer l’heure ensemble."),
+            service.demo ? h("p", { class: "note" }, "Démonstration : aucun e-mail n’est envoyé.") : null));
+          $("[data-confirmation] .espace__carte--succes").focus();
+        } catch (e) {
+          evenement.currentTarget.disabled = false;
+          erreur.textContent = messageErreur(e);
+          erreur.hidden = false;
+        }
+      },
+    }, restantes <= 0 ? "Complet" : "Confirmer mon inscription");
+    zone.append(h("div", { class: "espace__carte espace__carte--accent" },
+      h("p", { class: "surtitre" }, "Inscription"),
+      h("h2", {}, "Confirmez ", h("em", {}, "votre place.")),
+      carteSession(cible, { places: restantes, prix }),
+      prix < cible.prix ? h("p", { class: "note" }, membre ? "Tarif membre appliqué." : "Tarif étudiant appliqué.") : null,
+      h("div", { class: "espace__actions" }, confirmer,
+        h("button", { class: "bouton bouton--trait", type: "button", onclick: () => { oublierAttente(); afficherTableau(); } }, "Pas maintenant")),
+      erreur));
+  }
+
+  // Comment allez-vous ?
+  $("[data-point]").replaceChildren(blocPoint(point, rafraichir));
+  $("[data-batterie]").replaceChildren(...[blocBatterie(batteries, rafraichir)].filter(Boolean));
+
+  // Droits des étudiants : seulement dans l’espace étudiant
+  const estEtudiant = profilCourant.profil === "etudiant";
+  $("[data-section-droits]").hidden = !estEtudiant;
+  $("[data-droits]").replaceChildren(...(estEtudiant ? [blocDroits()].filter(Boolean) : []));
+
+  // Outils, simulations, Permis, ressources (gratuits, pour tout le monde)
+  $("[data-mes-outils]").replaceChildren(blocOutils());
+  $("[data-simulations]").replaceChildren(blocSimulations(simulations, rafraichir));
+  blocPermis().then((bloc) => $("[data-permis]").replaceChildren(bloc));
+  $("[data-ressources]").replaceChildren(blocRessources(ressources, inscriptions, parId));
+
+  // Mes inscriptions
+  const liste = $("[data-inscriptions]");
+  liste.replaceChildren();
+  if (!inscriptions.length) {
+    liste.append(h("p", { class: "texte-2" }, "Aucune inscription pour le moment. Les ateliers et rencontres à venir sont un peu plus bas."));
+  } else {
+    liste.append(h("ul", { class: "espace__liste" }, trierInscriptions(inscriptions, parId).map((i) => {
+      const s = parId[i.session_id];
+      if (!s) return null;
+      const passee = estPassee(s);
+      const annulable = i.statut === "inscrite" && peutAnnuler(s);
+      const confirmerAnnulation = h("div", { class: "espace__actions", hidden: true },
+        h("span", { class: "note" }, "Annuler cette inscription ?"),
+        h("button", {
+          class: "bouton bouton--trait", type: "button",
+          onclick: async (evenement) => {
+            evenement.currentTarget.disabled = true;
+            try { await service.annuler(i.id); await afficherTableau(); } catch (e) {
+              evenement.currentTarget.disabled = false;
+              confirmerAnnulation.append(h("p", { class: "formulaire__erreur", role: "alert" }, messageErreur(e)));
+            }
+          },
+        }, "Oui, annuler"),
+        h("button", { class: "bouton-lien", type: "button", onclick: () => { confirmerAnnulation.hidden = true; } }, "Non"));
+      return h("li", { class: `espace__ligne${i.statut === "annulee" ? " espace__ligne--annulee" : ""}` },
+        h("div", {},
+          h("p", { class: "statut" }, i.statut === "annulee" ? "Annulée" : passee ? "Passée" : "À venir"),
+          h("h3", {}, s.titre),
+          h("p", { class: "note" }, `${libelleDate(s)} · ${s.lieu || "lieu communiqué bientôt"}`)),
+        h("div", { class: "espace__ligne-droite" },
+          h("p", { class: i.paiement === "a_payer" && i.statut !== "annulee" ? "statut statut--attente" : "statut" }, libellePaiement(i)),
+          annulable ? h("button", { class: "bouton-lien", type: "button", onclick: () => { confirmerAnnulation.hidden = false; } }, "Annuler") : null,
+          confirmerAnnulation));
+    })));
+  }
+
+  // Prochaines sessions
+  const inscrites = new Set(inscriptions.filter((i) => i.statut === "inscrite").map((i) => i.session_id));
+  const aVenir = sessions.filter((s) => !inscrites.has(s.id) && !estPassee(s) && s.id !== enAttente);
+  const zoneAVenir = $("[data-a-venir]");
+  const montrerTout = zoneAVenir.dataset.tout === "1";
+  const visibles = montrerTout ? aVenir : aVenir.slice(0, 4);
+  zoneAVenir.replaceChildren(aVenir.length
+    ? h("div", { class: "sessions-grille" }, visibles.map((s) => carteSession(s, {
+      places: places[s.id], prix: tarif(s),
+      enfants: h("button", {
+        class: "bouton bouton--trait", type: "button", disabled: places[s.id] <= 0,
+        onclick: () => {
+          enAttente = s.id;
+          afficherTableau().then(() => $("[data-confirmation]").scrollIntoView({ behavior: "smooth", block: "start" }));
+        },
+      }, places[s.id] <= 0 ? "Complet" : "M’inscrire"),
+    })))
+    : h("p", { class: "texte-2" }, "Vous êtes inscrit·e à toutes les sessions annoncées. Les prochaines dates arrivent bientôt."));
+  if (aVenir.length > visibles.length) {
+    zoneAVenir.append(h("button", {
+      class: "bouton-lien espace__plus", type: "button",
+      onclick: () => { zoneAVenir.dataset.tout = "1"; afficherTableau(); },
+    }, `Voir les ${aVenir.length - visibles.length} autres sessions`));
+  }
+
+  // Adhésion et profil
+  $("[data-adhesion]").replaceChildren(blocAdhesion(adhesion, rafraichir));
+  const p = profilCourant;
+  $("[data-resume-profil]").replaceChildren(h("dl", { class: "espace__profil" },
+    h("dt", {}, "Nom"), h("dd", {}, `${p.prenom} ${p.nom}`),
+    h("dt", {}, "Profil"), h("dd", {}, PROFILS[p.profil] || "—"),
+    h("dt", {}, p.profil === "etudiant" ? "Études" : "Domaine"), h("dd", {}, libelleDomaine(p.profil, p.domaine) || "—"),
+    h("dt", {}, "Métier / études"), h("dd", {}, p.metier || "—"),
+    h("dt", {}, "E-mail"), h("dd", {}, (await service.utilisateur())?.email || "—"),
+    h("dt", {}, "Téléphone"), h("dd", {}, p.telephone || "—"),
+    h("dt", {}, "Actualités"), h("dd", {}, p.newsletter ? "Oui" : "Non")));
+
+  montrer("tableau");
+}
+
+// --- Aiguillage ------------------------------------------------------------------------------------
+async function afficher() {
+  try {
+    const utilisateur = await service.utilisateur();
+    if (!utilisateur) { afficherConnexion(); return; }
+    profilCourant = await service.profil();
+    if (!profilCourant) { afficherProfil(false); return; }
+    await afficherTableau();
+  } catch (e) {
+    montrer("chargement");
+    $("[data-etat=chargement]").replaceChildren(h("p", { class: "formulaire__erreur", role: "alert" }, messageErreur(e)));
+  }
+}
+
+async function demarrer() {
+  if (estConfigure()) {
+    service = await serviceSupabase();
+  } else if (apercu) {
+    service = serviceDemo(sessionsPage);
+    $("[data-demo]").hidden = false;
+  } else {
+    const s = sessionsPage.find((x) => x.id === enAttente);
+    if (s) {
+      const lien = $("[data-lien-contact]");
+      lien.href = `${lienSite("contact/")}?pole=${s.pole}&session=${encodeURIComponent(s.titre)}`;
+    }
+    montrer("bientot");
+    return;
+  }
+  service.surChangement((evenement) => (evenement === "recuperation" ? afficherNouveauMdp() : afficher()));
+  if (retourRecuperation && await service.utilisateur()) { afficherNouveauMdp(); return; }
+  await afficher();
+}
+
+demarrer().catch((e) => {
+  montrer("chargement");
+  $("[data-etat=chargement]").replaceChildren(h("p", { class: "formulaire__erreur", role: "alert" },
+    "L’espace membre n’a pas pu se charger. Vérifiez votre connexion internet, puis rechargez la page."));
+  console.error(e);
+});

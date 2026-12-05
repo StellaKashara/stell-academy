@@ -1,0 +1,71 @@
+chemin: outils/boussole/
+titre: Stell’ Boussole — faire le point sur son orientation — Stell’ A-cademy
+description: Guide gratuit pour faire le point sur ses études ou son métier : ce que vous aimez, vos forces, ce qui compte, vos contraintes et vos pistes, avec un bilan d’une page.
+menu: outils
+outil: boussole
+---
+{{outil-hero:boussole}}
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    {{avertissement-bien-etre}}
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Mon orientation</h2>
+        <fieldset class="groupe">
+          <legend>Étapes 1 à 5 · Faire le point</legend>
+          <label class="champ">Ce que j’aime <span class="champ__aide">(matières, activités, sujets qui vous donnent de l’énergie)</span>
+            <textarea name="aime" rows="3" aria-describedby="err-aime" placeholder="Une idée par ligne"></textarea>
+            <span class="champ__erreur" id="err-aime" hidden></span></label>
+          <label class="champ">Ce qui me pèse <span class="champ__aide">(ce qui vous fatigue, vous ennuie ou vous inquiète)</span>
+            <textarea name="pese" rows="3" aria-describedby="err-pese" placeholder="Une idée par ligne"></textarea>
+            <span class="champ__erreur" id="err-pese" hidden></span></label>
+          <label class="champ">Mes forces <span class="champ__aide">(ce que vous faites bien, ce qu’on vous dit souvent)</span>
+            <textarea name="forces" rows="3" aria-describedby="err-forces" placeholder="Une idée par ligne"></textarea>
+            <span class="champ__erreur" id="err-forces" hidden></span></label>
+          <label class="champ">Ce qui compte pour moi <span class="champ__aide">(aider, créer, la sécurité, l’indépendance…)</span>
+            <textarea name="valeurs" rows="3" aria-describedby="err-valeurs" placeholder="Une idée par ligne"></textarea>
+            <span class="champ__erreur" id="err-valeurs" hidden></span></label>
+          <label class="champ">Mes contraintes <span class="champ__aide">(durée, budget, ville, langue, famille…)</span>
+            <textarea name="contraintes" rows="3" aria-describedby="err-contraintes" placeholder="Une idée par ligne"></textarea>
+            <span class="champ__erreur" id="err-contraintes" hidden></span></label>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Étape 6 · Mes pistes</legend>
+          <p class="champ__aide">Notez de 1 à 5 chaque piste, selon vous. Il n’y a pas de bonne ou de mauvaise réponse.</p>
+          <div class="produits" id="pistes"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter une piste</button>
+          <p class="zone-erreurs" id="erreurs" hidden></p>
+        </fieldset>
+        <p class="note">Vos réponses restent sur votre appareil. Connecté·e, vous pouvez les enregistrer dans votre espace.</p>
+        <div class="actions outil__actions"><button type="button" class="bouton bouton--trait" id="exemple">Voir un exemple</button><button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button></div>
+      </form>
+      {{outil-resultats:boussole}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Une boussole, <em>pas une carte.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Ce n’est pas un test</h3><p>Aucun outil ne peut décider à votre place. La Boussole vous aide à mettre de l’ordre dans vos idées, pour en parler et décider en connaissance de cause.</p></article><article class="guide__bloc"><h3>Hésiter, c’est normal</h3><p>Beaucoup d’étudiants et d’adultes changent de voie. Se réorienter n’est pas un échec : c’est souvent le signe qu’on se connaît mieux.</p></article><article class="guide__bloc"><h3>Et après ?</h3><p>Choisissez un premier petit pas pour la piste qui vous parle le plus : une journée portes ouvertes, un échange avec un professionnel, un stage d’observation.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Faire le point<br><em>avec quelqu’un&nbsp;?</em></h2>
+      <p>Apportez votre bilan : nous en parlons ensemble, sans jugement.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="{{racine}}contact/?pole=1&amp;sujet=Faire%20le%20point%20sur%20mon%20orientation#rendez-vous">Prendre rendez-vous</a>
+      <a class="bouton bouton--trait" href="{{racine}}outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/boussole.js"></script>

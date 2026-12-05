@@ -1,0 +1,65 @@
+chemin: outils/trousse/
+titre: Stell’ Trousse — ce qui me fait du bien — Stell’ A-cademy
+description: Outil gratuit pour préparer sa trousse de bien-être : petites choses en 5 minutes, activités, personnes à qui parler, lieux et phrases qui aident, à relire les jours difficiles.
+menu: outils
+outil: trousse
+---
+{{outil-hero:trousse}}
+
+<section class="bloc outil-bloc" aria-label="Outil">
+  <div class="conteneur">
+    {{avertissement-bien-etre}}
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Ce qui me fait du bien</h2>
+        <fieldset class="groupe">
+          <legend>Ma trousse</legend>
+          <label class="champ">En 5 minutes <span class="champ__aide">(une musique, un verre d’eau, ouvrir la fenêtre…)</span>
+            <textarea name="cinqMinutes" rows="3" aria-describedby="err-cinqMinutes" placeholder="Une idée par ligne"></textarea>
+            <span class="champ__erreur" id="err-cinqMinutes" hidden></span></label>
+          <label class="champ">Les activités qui me ressourcent <span class="champ__aide">(sport, dessin, cuisine, lecture, nature…)</span>
+            <textarea name="activites" rows="3" aria-describedby="err-activites" placeholder="Une idée par ligne"></textarea>
+            <span class="champ__erreur" id="err-activites" hidden></span></label>
+          <label class="champ">Les personnes à qui je peux parler <span class="champ__aide">(un prénom suffit)</span>
+            <textarea name="personnes" rows="3" aria-describedby="err-personnes" placeholder="Une idée par ligne"></textarea>
+            <span class="champ__erreur" id="err-personnes" hidden></span></label>
+          <label class="champ">Les lieux où je me sens bien <span class="champ__aide">(un parc, une bibliothèque, un café calme…)</span>
+            <textarea name="lieux" rows="3" aria-describedby="err-lieux" placeholder="Une idée par ligne"></textarea>
+            <span class="champ__erreur" id="err-lieux" hidden></span></label>
+          <label class="champ">Les phrases qui m’aident <span class="champ__aide">(« Un pas à la fois. »)</span>
+            <textarea name="phrases" rows="3" aria-describedby="err-phrases" placeholder="Une idée par ligne"></textarea>
+            <span class="champ__erreur" id="err-phrases" hidden></span></label>
+          <p class="zone-erreurs" id="erreurs" hidden></p>
+        </fieldset>
+        <p class="note">Vos réponses restent sur votre appareil. Connecté·e, vous pouvez les enregistrer dans votre espace.</p>
+        <div class="actions outil__actions"><button type="button" class="bouton bouton--trait" id="exemple">Voir un exemple</button><button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button></div>
+      </form>
+      {{outil-resultats:trousse}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Se préparer <em>quand ça va.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Pourquoi maintenant ?</h3><p>Quand ça va mal, c’est difficile de se souvenir de ce qui aide. Préparer sa trousse quand ça va, c’est un cadeau pour soi plus tard.</p></article><article class="guide__bloc"><h3>Petit et concret</h3><p>Des choses simples et faisables tout de suite marchent mieux que de grands projets : une chanson, une marche de 10 minutes, un message à un ami.</p></article><article class="guide__bloc"><h3>Pas seul·e</h3><p>Notez au moins une personne. Et si personne n’est disponible, Télé-Accueil répond au 107, gratuitement et de façon anonyme, 24 h/24.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Envie d’en parler<br><em>avec quelqu’un&nbsp;?</em></h2>
+      <p>Nous pouvons faire le point ensemble, sans jugement.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="{{racine}}contact/?pole=1&amp;sujet=Faire%20le%20point%20avec%20quelqu%E2%80%99un#rendez-vous">Parler avec nous</a>
+      <a class="bouton bouton--trait" href="{{racine}}outils/">Voir tous les outils</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/trousse.js"></script>

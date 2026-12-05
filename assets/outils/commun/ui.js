@@ -93,7 +93,11 @@ export function listeDynamique({ conteneur, boutonAjouter, champs, max = 10, min
       onChange && onChange();
     });
   }
-  return { remplir, lire, nombre: () => conteneur.children.length };
+  const api = { remplir, lire, nombre: () => conteneur.children.length };
+  // Permet à « Enregistrer dans mon espace » de sauvegarder et de reprendre les lignes de la liste.
+  conteneur.dataset.liste = "";
+  conteneur.stellListe = api;
+  return api;
 }
 
 /**

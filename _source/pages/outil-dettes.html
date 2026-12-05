@@ -1,0 +1,69 @@
+chemin: outils/dettes/
+titre: Stell’ Dettes — rembourser ses dettes dans le bon ordre — Stell’ A-cademy
+description: Simulateur gratuit de remboursement de dettes : méthode avalanche ou boule de neige, date de fin, intérêts économisés par rapport aux seules mensualités minimales. Outil pédagogique.
+menu: outils
+outil: dettes
+---
+{{outil-hero:dettes}}
+
+<section class="bloc outil-bloc" aria-label="Simulateur">
+  <div class="conteneur">
+    {{avertissement-outil}}
+    <noscript><p class="avertissement">Cet outil a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="outil">
+      <form class="outil__saisie" id="form" novalidate aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Vos dettes</h2>
+        <fieldset class="groupe">
+          <legend>Ce que vous pouvez rembourser</legend>
+          <label class="champ">Montant consacré aux dettes chaque mois <span class="champ__aide">(au moins la somme des mensualités minimales)</span>
+            <span class="champ__unite"><input type="text" inputmode="decimal" name="budget" value="450" aria-describedby="err-budget" autocomplete="off"><span aria-hidden="true">€/mois</span></span>
+            <span class="champ__erreur" id="err-budget" hidden></span></label>
+          <fieldset class="segment">
+            <legend>Méthode</legend>
+            <span>
+              <label><input type="radio" name="methode" value="avalanche" checked><span>Avalanche</span></label>
+              <label><input type="radio" name="methode" value="boule"><span>Boule de neige</span></label>
+            </span>
+          </fieldset>
+          <p class="champ__aide">Avalanche : le taux le plus élevé d’abord (moins d’intérêts). Boule de neige : la plus petite dette d’abord (des victoires plus rapides).</p>
+        </fieldset>
+        <fieldset class="groupe">
+          <legend>Vos crédits et vos dettes</legend>
+          <p class="champ__aide">Carte de crédit, prêt voiture, achat à crédit, découvert, argent prêté par un proche… Le taux et la mensualité figurent sur votre contrat ou votre relevé.</p>
+          <div class="produits" id="dettes"></div>
+          <button type="button" class="bouton bouton--trait bouton--petit" id="ajouter">Ajouter une dette</button>
+          <p class="zone-erreurs" id="erreurs" hidden></p>
+        </fieldset>
+        <p class="note">Vos réponses restent sur votre appareil.</p>
+        <div class="actions outil__actions"><button type="button" class="bouton bouton--trait" id="exemple">Recharger l’exemple fictif</button><button type="button" class="bouton bouton--trait" id="effacer">Tout effacer</button></div>
+      </form>
+      {{outil-resultats:dettes}}
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Sortir de ses dettes, <em>pas à pas.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Le principe</h3><p>Payez toujours au moins la mensualité minimale de chaque dette. Tout ce que vous pouvez mettre en plus va sur une seule dette à la fois. Quand elle est soldée, son montant s’ajoute à la suivante : l’effort grossit comme une boule de neige.</p></article>
+      <article class="guide__bloc"><h3>Avalanche ou boule de neige ?</h3><p>L’avalanche commence par le taux le plus élevé : c’est elle qui coûte le moins d’intérêts. La boule de neige commence par la plus petite dette : on voit plus vite des dettes disparaître, ce qui aide à tenir. Les deux fonctionnent ; le plus important est de ne pas lâcher.</p></article>
+      <article class="guide__bloc"><h3>Si les mensualités deviennent trop lourdes</h3><p>Ne restez pas seul·e : parlez-en tôt à votre prêteur, et sachez qu’il existe en Belgique des services de médiation de dettes agréés, par exemple via le CPAS de votre commune. Méfiez-vous des offres de « regroupement de crédits » qui allongent la durée et augmentent le coût total.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sombre appel" aria-labelledby="titre-appel">
+  <div class="conteneur">
+    <div>
+      <h2 id="titre-appel">Faire le point sur<br><em>votre budget&nbsp;?</em></h2>
+      <p>Parlons-en lors d’une consultation découverte gratuite, en toute confidentialité.</p>
+    </div>
+    <div class="actions">
+      <a class="bouton bouton--nude" href="{{racine}}consultation-decouverte/?pole=3">Réserver une consultation</a>
+      <a class="bouton bouton--trait" href="{{racine}}outils/budget/">Faire mon budget</a>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/dettes.js"></script>
