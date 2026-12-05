@@ -64,6 +64,20 @@ document.addEventListener("DOMContentLoaded", function () {
     if (sessionDemandee && zoneMessage && !zoneMessage.value) {
       zoneMessage.value = "Je souhaite m’inscrire à la session « " + sessionDemandee.slice(0, 100) + " ».\nMon profil (étudiant, indépendant, entreprise…) : \nMon téléphone (facultatif) : ";
     }
+    // Aide sur un outil : « …/contact/?aide=montrer&outil=Stell’ Budget » (montrer, comparer, simulation)
+    var aide = new URLSearchParams(window.location.search).get("aide");
+    var champOutil = form.querySelector('input[name="outil"]');
+    if (outil && champOutil) champOutil.value = outil.slice(0, 120);
+    if (aide && outil && zoneMessage && !zoneMessage.value) {
+      var nomOutil = "« " + outil.slice(0, 80) + " »";
+      var detail = (new URLSearchParams(window.location.search).get("detail") || "").slice(0, 600);
+      zoneMessage.value = aide === "comparer"
+        ? "J’hésite entre deux résultats avec l’outil " + nomOutil + " et j’aimerais de l’aide pour les comparer.\nMes deux options : \nMes questions : "
+        : aide === "simulation"
+          ? "J’ai une question sur ma simulation enregistrée avec l’outil " + nomOutil + "." + (detail ? "\nRésumé : " + detail : "") + "\nMa question : "
+          : "J’aimerais qu’on me montre comment utiliser l’outil " + nomOutil + ".\nCe que je cherche à calculer : \nMes disponibilités (visio ou téléphone) : ";
+      outil = null;
+    }
     if (outil && zoneMessage && !zoneMessage.value) {
       zoneMessage.value = "Demande de rendez-vous avec un expert pour relire et expliquer mes résultats du simulateur « " + outil.slice(0, 80) + " ».\nMes questions : \nMes disponibilités : ";
     }
@@ -78,26 +92,38 @@ document.addEventListener("DOMContentLoaded", function () {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       erreur.hidden = true;
-      // TODO : tant que l'identifiant Formspree n'est pas renseigné, on montre seulement le message.
-      if (form.action.indexOf("VOTRE-IDENTIFIANT") !== -1) {
-        afficherMerci(true);
-        return;
-      }
       var envoi = form.querySelector('button[type="submit"]');
+      var donnees = new FormData(form);
+      // Champ piège invisible : les robots le remplissent, les personnes non.
+      if (donnees.get("site_web")) { afficherMerci(false); return; }
+      var racineScript = document.querySelector('script[src*="assets/js/site.js"]');
+      var urlConfig = racineScript ? new URL("compte/config.js", racineScript.src).href : null;
       envoi.disabled = true;
-      fetch(form.action, {
-        method: "POST",
-        body: new FormData(form),
-        headers: { Accept: "application/json" }
-      }).then(function (r) {
-        if (!r.ok) throw new Error("envoi");
-        form.reset();
-        afficherMerci(false);
-      }).catch(function () {
-        erreur.hidden = false;
-      }).then(function () {
-        envoi.disabled = false;
-      });
+      (urlConfig ? import(urlConfig) : Promise.reject(new Error("config")))
+        .then(function (config) {
+          if (!config.estConfigure()) return "apercu";
+          var texte = function (nom, max) { var v = String(donnees.get(nom) || "").trim(); return v ? v.slice(0, max) : null; };
+          var ligne = {
+            sorte: champOutil && champOutil.value ? "outil" : (form.dataset.sorte || "contact"),
+            pole: texte("pole", 10), nom: texte("nom", 120), email: texte("email", 200),
+            activite: texte("activite", 200), message: texte("message", 5000), outil: texte("outil", 120),
+            page: window.location.pathname.slice(0, 200)
+          };
+          return fetch(config.SUPABASE_URL + "/rest/v1/demandes", {
+            method: "POST",
+            headers: {
+              apikey: config.SUPABASE_CLE_PUBLIQUE,
+              "Content-Type": "application/json", Prefer: "return=minimal"
+            },
+            body: JSON.stringify(ligne)
+          }).then(function (r) { if (!r.ok) throw new Error("envoi"); return "envoye"; });
+        })
+        .then(function (resultat) {
+          if (resultat === "envoye") form.reset();
+          afficherMerci(resultat === "apercu");
+        })
+        .catch(function () { erreur.hidden = false; })
+        .then(function () { envoi.disabled = false; });
     });
 
     bloc.querySelector("[data-nouvelle-demande]").addEventListener("click", function () {

@@ -45,8 +45,9 @@ test("vue d’ensemble : chiffres", () => {
       { session_id: "a", statut: "annulee", paiement: "a_payer", montant: 99 },
     ],
     adhesions: [{ statut: "demandee" }, { statut: "active", fin: "2027-12-01" }, { statut: "active", fin: "2026-01-01" }],
+    demandes: [{ statut: "nouvelle" }, { statut: "en_cours" }, { statut: "nouvelle" }, { statut: "traitee" }],
   }, "2026-12-05");
-  assert.deepEqual(r, { comptes: 2, nouveaux7j: 1, inscriptionsAVenir: 2, aPayer: 2, montantAPayer: 35, adhesionsEnAttente: 1, membresActifs: 1 });
+  assert.deepEqual(r, { comptes: 2, nouveaux7j: 1, inscriptionsAVenir: 2, aPayer: 2, montantAPayer: 35, adhesionsEnAttente: 1, membresActifs: 1, demandesNouvelles: 2 });
 });
 
 test("formulaire de session : valeurs correctes acceptées, prix avec virgule", () => {

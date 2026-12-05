@@ -88,11 +88,9 @@ POLES = {
     6: ("poles/innovation-intelligence-artificielle/", "Digitalisation &amp; Intelligence Artificielle"),
 }
 
-# Adresse d'envoi du formulaire.
-# TODO (à configurer une fois) : créer un formulaire gratuit sur https://formspree.io avec
-# l'adresse e-mail de Stell’ A-cademy, puis remplacer VOTRE-IDENTIFIANT par le code fourni.
-# Tant que ce n'est pas fait, le formulaire affiche un message d'aperçu sans rien envoyer.
-FORMULAIRE_ACTION = "https://formspree.io/f/VOTRE-IDENTIFIANT"
+# Les formulaires (contact, devis, consultation) enregistrent les demandes dans la base Supabase
+# (table « demandes », _source/supabase/admin.sql) ; elles se lisent dans l’espace admin.
+# Sans base branchée (aperçu), le formulaire affiche seulement un message d’aperçu.
 
 FORMULAIRES = {
     "contact": ("Quel pôle vous intéresse ?", "Votre message", "Envoyer ma demande", "Nouveau message depuis le site"),
@@ -139,8 +137,9 @@ def formulaire(m):
         for valeur, nom in choix
     )
     return f'''<div class="formulaire-carte" id="rendez-vous" data-formulaire>
-  <form class="formulaire" action="{FORMULAIRE_ACTION}" method="post">
-    <input type="hidden" name="_subject" value="{sujet}">
+  <form class="formulaire" action="#" method="post" data-sorte="{sorte}">
+    <input type="hidden" name="outil" value="">
+    <label class="visuellement-cache" aria-hidden="true">Ne pas remplir <input type="text" name="site_web" tabindex="-1" autocomplete="off"></label>
     <fieldset class="formulaire__poles">
       <legend>{legende}</legend>
       <div class="choix-grille">
@@ -400,11 +399,13 @@ def carte_expert(o):
     """Proposition de rendez-vous avec un expert, au-dessus des résultats d'un outil."""
     from urllib.parse import urlencode
     requete = e(urlencode({"pole": o["poles"][0], "outil": o["nom"]}))
+    aide = lambda sorte: e(urlencode({"pole": o["poles"][0], "aide": sorte, "outil": o["nom"]}))
     return f'''<aside class="expert-carte sans-impression" aria-labelledby="titre-expert">
           <p class="surtitre">Rendez-vous avec un expert</p>
           <h3 id="titre-expert">Besoin d’aide pour lire vos résultats&nbsp;? Prenez rendez-vous avec un expert.</h3>
           <p>Un expert de Stell’\u00a0A-cademy relit avec vous votre simulation, vous explique vos résultats et répond à vos questions.</p>
           <a class="bouton bouton--plein" href="{{{{racine}}}}contact/?{requete}#rendez-vous">Prendre rendez-vous avec un expert</a>
+          <p class="expert-carte__aide">Une question plus simple&nbsp;? <a href="{{{{racine}}}}contact/?{aide("montrer")}#rendez-vous">Qu’on me montre comment utiliser cet outil</a> · <a href="{{{{racine}}}}contact/?{aide("comparer")}#rendez-vous">J’hésite entre deux résultats</a></p>
         </aside>'''
 
 

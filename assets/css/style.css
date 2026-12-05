@@ -1612,3 +1612,11 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 .admin .pastille { white-space: nowrap; }
 .admin__onglets > span { gap: 6px; }
 .admin__onglets label + label > span { border-left: 1px solid var(--texte); }
+.expert-carte__aide { font-size: 14px; line-height: 1.6; color: var(--texte-2); margin: 0; }
+.admin__cartes--larges { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+.admin__demande h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.admin__demande--nouvelle { border-left: 4px solid var(--lien); }
+.admin__message { white-space: pre-line; padding: 12px 14px; background: var(--fond-alt); border: 1px solid var(--filet-clair); margin: 0; }
+.admin__demande-pied { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 12px; }
+@media (max-width: 560px) { .admin__demande-pied { grid-template-columns: 1fr; } }
+.admin__demande select, .admin__demande textarea { font: inherit; padding: 8px 10px; background: var(--fond); color: var(--texte); border: 1px solid var(--filet-clair); width: 100%; }

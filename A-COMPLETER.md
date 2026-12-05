@@ -86,9 +86,7 @@ Vos propres nouvelles (atelier, offre, événement) : envoyez-les, elles passent
 ## 8. Logo
 - [ ] Fichier du logo officiel (en attendant, le nom est écrit en texte et l’icône d’onglet est un simple aplat de couleur).
 
-## 9. Formulaires (contact, devis, consultation) — configuration technique, une seule fois
-Le site n’a pas de serveur : les formulaires passent par le service gratuit Formspree.
-1. Créer un compte sur formspree.io avec l’e-mail de Stell’ A-cademy et créer un formulaire.
-2. Copier son identifiant (ex. `xyzabcd`) et le remplacer dans `_source/construire.py`, ligne `FORMULAIRE_ACTION`.
-3. Reconstruire le site.
-Tant que ce n’est pas fait, le formulaire affiche le message de remerciement avec la mention « Aperçu : rien n’a été envoyé ».
+## 9. Formulaires (contact, devis, consultation, questions sur un outil)
+Les formulaires enregistrent les demandes dans la base Supabase (table `demandes`) ; elles se lisent et se traitent
+dans l’espace admin, onglet « Demandes ». Installation : coller une fois `_source/supabase/admin.sql` dans le SQL Editor.
+- [ ] Plus tard (facultatif) : recevoir aussi un e-mail à chaque nouvelle demande.

@@ -138,6 +138,10 @@ export async function serviceSupabase() {
     async estAdmin() {
       try { return (await sb.rpc("est_admin")).data === true; } catch { return false; }
     },
+    async nbDemandesNouvelles() {
+      const { count, error } = await sb.from("demandes").select("id", { count: "exact", head: true }).eq("statut", "nouvelle");
+      return error ? 0 : count || 0;
+    },
   };
 }
 
@@ -260,5 +264,6 @@ export function serviceDemo(sessionsPage = [], { racine = "../" } = {}) {
     async majAccords(accords) { maj((e) => { e.profil = { ...e.profil, ...accords }; }); },
     async supprimerCompte() { await pause(); ecrire({}); },
     async estAdmin() { return false; },
+    async nbDemandesNouvelles() { return 0; },
   };
 }

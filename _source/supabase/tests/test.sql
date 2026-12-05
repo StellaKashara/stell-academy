@@ -118,3 +118,23 @@ update public.inscriptions set paiement = 'offert';
 update public.sessions set prix = 1;
 reset role;
 select count(*) filter (where paiement = 'offert' and montant > 0) as offerts_par_non_admin, (select prix from public.sessions where id = '2027-02-06-p1-etudes') as prix_inchange from public.inscriptions;
+
+-- Demandes : tout le monde peut envoyer, seule l’administratrice lit
+set role anon; set request.jwt.claim.sub = '';
+insert into public.demandes (sorte, nom, email, message, outil) values ('outil', 'Amina', 'amina@exemple.be', 'Pouvez-vous me montrer ?', 'Budget');
+select count(*) as demandes_vues_par_anonyme from public.demandes;
+select 'ERREUR ATTENDUE (statut imposé) :' as test;
+insert into public.demandes (nom, email, message, statut) values ('X', 'x@exemple.be', 'm', 'traitee');
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+select count(*) as demandes_vues_par_non_admin from public.demandes;
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';
+update public.demandes set statut = 'traitee', note_admin = 'Rappelée' where email = 'amina@exemple.be';
+select count(*) as demandes_traitees_par_admin from public.demandes where statut = 'traitee';
+reset role;
+set role anon; set request.jwt.claim.sub = '';
+insert into public.demandes (nom, email, message) select 'Spam', 'spam@exemple.be', 'm' from generate_series(1, 5);
+select 'ERREUR ATTENDUE (6e demande en une heure) :' as test;
+insert into public.demandes (nom, email, message) values ('Spam', 'spam@exemple.be', 'm');
+reset role;

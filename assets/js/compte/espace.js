@@ -410,6 +410,13 @@ function blocOutils() {
     h("p", {}, h("a", { class: "lien-fleche", href: lienSite("outils/") }, "Voir tous les simulateurs et outils")));
 }
 
+/** Lien vers le formulaire de contact, prérempli avec l’outil et le résumé de la simulation. */
+function lienQuestion(sim) {
+  const resume = Array.isArray(sim.resume) ? sim.resume.slice(0, 4).map(([t, v]) => `${t} : ${v}`).join(" · ") : "";
+  const requete = new URLSearchParams({ aide: "simulation", outil: outilsVisibles[sim.outil] || sim.titre, detail: `${sim.titre}${resume ? ` — ${resume}` : ""}` });
+  return `${lienSite("contact/")}?${requete}#rendez-vous`;
+}
+
 function blocSimulations(liste, rafraichir) {
   if (!liste.length) {
     return h("p", { class: "texte-2" }, "Aucune simulation enregistrée pour le moment. Dans chaque outil, touchez « Enregistrer dans mon espace » pour retrouver vos calculs ici, sur tous vos appareils.");
@@ -430,6 +437,7 @@ function blocSimulations(liste, rafraichir) {
       h("div", {}, h("h3", {}, sim.titre), resume),
       h("div", { class: "espace__ligne-droite" },
         h("a", { class: "bouton bouton--trait", href: `${lienSite(`outils/${sim.outil}/`)}?reprendre=${encodeURIComponent(sim.id)}` }, "Reprendre"),
+        h("a", { class: "bouton-lien", href: lienQuestion(sim) }, "Poser une question", h("span", { class: "visuellement-cache" }, ` sur ${sim.titre}`)),
         supprimer));
   }));
 }
@@ -837,7 +845,14 @@ async function afficherTableau() {
 
   // Lien vers l’espace admin (seulement si la base confirme que la personne est administratrice)
   const lienAdmin = $("[data-lien-admin]");
-  if (lienAdmin) lienAdmin.hidden = !(await service.estAdmin().catch(() => false));
+  if (lienAdmin) {
+    const admin = await service.estAdmin().catch(() => false);
+    lienAdmin.hidden = !admin;
+    if (admin) {
+      const n = await service.nbDemandesNouvelles().catch(() => 0);
+      $("[data-nb-demandes]").textContent = n ? `Vous avez ${n} nouvelle${n > 1 ? "s" : ""} demande${n > 1 ? "s" : ""}. ` : "";
+    }
+  }
 
   montrer("tableau");
 }

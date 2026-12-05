@@ -29,17 +29,19 @@ export async function adminSupabase() {
       return !error && data === true;
     },
     async tout() {
-      const [comptes, sessions, inscriptions, adhesions, points, batteries] = await Promise.all([
+      const [comptes, sessions, inscriptions, adhesions, points, batteries, demandes] = await Promise.all([
         sb.rpc("admin_comptes").then(verifier),
         sb.from("sessions").select("*").order("jour").then(verifier),
         sb.from("inscriptions").select("*").order("cree_le", { ascending: false }).then(verifier),
         sb.from("adhesions").select("*").order("cree_le", { ascending: false }).then(verifier),
         sb.from("points_situation").select("utilisateur, reponse, cree_le").order("cree_le", { ascending: false }).limit(500).then(verifier),
         sb.from("batteries").select("utilisateur, niveau, cree_le").order("cree_le", { ascending: false }).limit(500).then(verifier),
+        sb.from("demandes").select("*").order("cree_le", { ascending: false }).limit(500).then(verifier),
       ]);
-      return { comptes, sessions: sessions.map(normaliser), inscriptions, adhesions, points, batteries };
+      return { comptes, sessions: sessions.map(normaliser), inscriptions, adhesions, points, batteries, demandes };
     },
     async majInscription(id, champs) { verifier(await sb.from("inscriptions").update(champs).eq("id", id)); },
+    async majDemande(id, champs) { verifier(await sb.from("demandes").update(champs).eq("id", id)); },
     async majAdhesion(id, champs) { verifier(await sb.from("adhesions").update(champs).eq("id", id)); },
     async majSession(id, ligne) { verifier(await sb.from("sessions").update(versBase(ligne)).eq("id", id)); },
     async creerSession(ligne) { verifier(await sb.from("sessions").insert(versBase(ligne))); },
@@ -77,15 +79,26 @@ export function adminDemo(sessionsPage = []) {
   let sessions = sessionsPage.map((x) => ({ ...x, publiee: true })).sort((a, b) => a.date.localeCompare(b.date));
   const points = [{ utilisateur: "a3", reponse: "reorientation", cree_le: jours(1) }];
   const batteries = [{ utilisateur: "a3", niveau: 2, cree_le: jours(0) }];
+  let demandes = [
+    { id: "d1", cree_le: jours(0), sorte: "outil", pole: "3", nom: "Lucas Peeters", email: "lucas.peeters@exemple.be", activite: "Graphiste indépendant",
+      outil: "Stell’ Budget", message: "J’aimerais qu’on me montre comment utiliser l’outil « Stell’ Budget ».\nCe que je cherche à calculer : mon budget mensuel avec des revenus irréguliers.\nMes disponibilités (visio ou téléphone) : mardi après-midi", statut: "nouvelle", note_admin: null, page: "/contact/" },
+    { id: "d2", cree_le: jours(1), sorte: "outil", pole: "3", nom: "Amina Diallo", email: "amina.diallo@exemple.be", activite: null,
+      outil: "Simulateur de crédit", message: "J’hésite entre deux résultats avec l’outil « Simulateur de crédit » et j’aimerais de l’aide pour les comparer.\nMes deux options : 10 ans à 3,2 % ou 15 ans à 3,6 %.\nMes questions : laquelle coûte le moins au total ?", statut: "en_cours", note_admin: "Rendez-vous proposé jeudi 10 h.", page: "/contact/" },
+    { id: "d3", cree_le: jours(3), sorte: "devis", pole: "6", nom: "Marc Dubois", email: "marc.dubois@exemple.be", activite: "Agence immobilière (8 personnes)",
+      outil: null, message: "Nous voudrions une formation IA pour toute l’équipe, en mars si possible.", statut: "nouvelle", note_admin: null, page: "/demander-un-devis/" },
+    { id: "d4", cree_le: jours(6), sorte: "contact", pole: "autre", nom: "Nadia Kabongo", email: "nadia.kabongo@exemple.be", activite: null,
+      outil: null, message: "Bonjour, proposez-vous des ateliers le samedi ?", statut: "traitee", note_admin: "Répondu par e-mail.", page: "/contact/" },
+  ];
   const pause = () => new Promise((r) => setTimeout(r, 200));
   return {
     demo: true,
     async utilisateur() { return { id: "admin-demo", email: "contact@stellacademy.com" }; },
     async estAdmin() { return true; },
     async tout() {
-      return { comptes, sessions: [...sessions], inscriptions: [...inscriptions], adhesions: [...adhesions], points, batteries };
+      return { comptes, sessions: [...sessions], inscriptions: [...inscriptions], adhesions: [...adhesions], points, batteries, demandes: [...demandes] };
     },
     async majInscription(id, champs) { await pause(); inscriptions = inscriptions.map((i) => (i.id === id ? { ...i, ...champs } : i)); },
+    async majDemande(id, champs) { await pause(); demandes = demandes.map((d) => (d.id === id ? { ...d, ...champs } : d)); },
     async majAdhesion(id, champs) { await pause(); adhesions = adhesions.map((a) => (a.id === id ? { ...a, ...champs } : a)); },
     async majSession(id, ligne) {
       await pause();

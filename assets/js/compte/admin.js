@@ -5,7 +5,7 @@ import { PROFILS, FORMULES, libelleDate, libellePrix, libelleDomaine } from "./l
 import { POINTS, NIVEAUX } from "./bien-etre.js";
 import {
   finAdhesion, aujourdhui, nomCompte, inscritsDe, resume, verifierSession, idSession, csv,
-  STATUT_PAIEMENT, STATUT_ADHESION, libelleRemplissage,
+  STATUT_PAIEMENT, STATUT_ADHESION, STATUT_DEMANDE, SORTE_DEMANDE, libelleRemplissage,
 } from "./admin-logique.js";
 import { adminSupabase, adminDemo } from "./admin-service.js";
 
@@ -94,6 +94,7 @@ function panneauApercu() {
   const tuile = (chiffre, libelle, onglet) => h("button", { class: "admin__tuile", type: "button", onclick: () => ouvrirOnglet(onglet) },
     h("span", { class: "admin__chiffre" }, chiffre), h("span", {}, libelle));
   const afaire = [];
+  if (r.demandesNouvelles) afaire.push(h("li", {}, `${r.demandesNouvelles} nouvelle${r.demandesNouvelles > 1 ? "s" : ""} demande${r.demandesNouvelles > 1 ? "s" : ""}`, " · ", h("button", { class: "bouton-lien", type: "button", onclick: () => ouvrirOnglet("demandes") }, "Voir")));
   if (r.adhesionsEnAttente) afaire.push(h("li", {}, `${r.adhesionsEnAttente} demande${r.adhesionsEnAttente > 1 ? "s" : ""} d’adhésion à valider`, " · ", h("button", { class: "bouton-lien", type: "button", onclick: () => ouvrirOnglet("adhesions") }, "Voir")));
   if (r.aPayer) afaire.push(h("li", {}, `${r.aPayer} inscription${r.aPayer > 1 ? "s" : ""} à encaisser (${libellePrix(r.montantAPayer)})`, " · ", h("button", { class: "bouton-lien", type: "button", onclick: () => ouvrirOnglet("sessions") }, "Voir")));
   return [
@@ -240,6 +241,45 @@ function panneauSessions() {
   ];
 }
 
+// --- Demandes (formulaires du site) ---------------------------------------------------------------
+let filtreDemandes = "a-traiter";
+
+function carteDemande(d) {
+  const statut = h("select", { "aria-label": `Statut de la demande de ${d.nom}`, onchange: (ev) => agir(ev.target, () => service.majDemande(d.id, { statut: ev.target.value })) },
+    Object.entries(STATUT_DEMANDE).map(([v, l]) => h("option", { value: v, selected: v === d.statut }, l)));
+  const note = h("textarea", { rows: "2", maxlength: "5000", placeholder: "Note pour vous (rappel, rendez-vous fixé…)" }, d.note_admin || "");
+  const sujet = `Votre demande${d.outil ? ` sur ${d.outil}` : ""} — Stell’ A-cademy`;
+  const corps = `Bonjour ${d.nom.split(" ")[0]},\n\nMerci pour votre message.\n\n\n\n— Votre message —\n${d.message}`;
+  return h("article", { class: `espace__carte admin__demande${d.statut === "nouvelle" ? " admin__demande--nouvelle" : ""}` },
+    h("p", { class: "surtitre" }, `${dateCourte(d.cree_le)} · ${SORTE_DEMANDE[d.sorte] || d.sorte}`,
+      d.pole && d.pole !== "autre" ? ` · Pôle ${d.pole}` : ""),
+    h("h3", {}, d.nom, d.statut === "nouvelle" ? h("span", { class: "pastille" }, "Nouvelle") : null),
+    h("p", {}, h("a", { href: `mailto:${d.email}` }, d.email), d.activite ? [h("br"), h("span", { class: "note" }, d.activite)] : null),
+    d.outil ? h("p", {}, h("strong", {}, "Outil : "), d.outil) : null,
+    h("p", { class: "admin__message" }, d.message),
+    h("div", { class: "admin__demande-pied" },
+      h("label", { class: "champ" }, "Statut", statut),
+      h("label", { class: "champ" }, "Note interne", note)),
+    h("div", { class: "espace__actions" },
+      h("a", { class: "bouton bouton--plein", href: `mailto:${d.email}?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(corps)}`,
+        onclick: () => { if (d.statut === "nouvelle") service.majDemande(d.id, { statut: "en_cours" }).then(charger).catch(() => {}); } }, "Répondre par e-mail"),
+      h("button", { class: "bouton bouton--trait", type: "button", onclick: (ev) => agir(ev.target, () => service.majDemande(d.id, { note_admin: note.value.trim() || null })) }, "Enregistrer la note"),
+      d.statut !== "traitee" ? h("button", { class: "bouton-lien", type: "button", onclick: (ev) => agir(ev.target, () => service.majDemande(d.id, { statut: "traitee" })) }, "Marquer comme traitée") : null));
+}
+
+function panneauDemandes() {
+  const toutes = donnees.demandes || [];
+  const liste = filtreDemandes === "a-traiter" ? toutes.filter((d) => d.statut !== "traitee") : toutes;
+  const filtre = (valeur, libelle) => h("label", {}, h("input", { type: "radio", name: "filtre-demandes", value: valeur, checked: filtreDemandes === valeur,
+    onchange: () => { filtreDemandes = valeur; afficher(); } }), h("span", {}, libelle));
+  return [
+    h("p", { class: "note" }, "Tous les messages envoyés depuis le site : contact, devis, consultation et questions sur les outils. « Répondre par e-mail » ouvre votre messagerie avec un brouillon et passe la demande « En cours »."),
+    h("fieldset", { class: "segment" }, h("legend", { class: "visuellement-cache" }, "Afficher"),
+      h("span", {}, filtre("a-traiter", `À traiter (${toutes.filter((d) => d.statut !== "traitee").length})`), filtre("toutes", `Toutes (${toutes.length})`))),
+    liste.length ? h("div", { class: "admin__cartes admin__cartes--larges" }, liste.map(carteDemande)) : h("p", { class: "note" }, "Aucune demande à traiter. 🎉"),
+  ];
+}
+
 // --- Adhésions -------------------------------------------------------------------------------------
 function panneauAdhesions() {
   const parId = comptesParId();
@@ -345,7 +385,7 @@ function panneauBienEtre() {
 }
 
 // --- Onglets et chargement -------------------------------------------------------------------------
-const PANNEAUX = { apercu: panneauApercu, sessions: panneauSessions, adhesions: panneauAdhesions, comptes: panneauComptes, "bien-etre": panneauBienEtre };
+const PANNEAUX = { apercu: panneauApercu, demandes: panneauDemandes, sessions: panneauSessions, adhesions: panneauAdhesions, comptes: panneauComptes, "bien-etre": panneauBienEtre };
 
 function ongletActif() { return $("input[name=onglet]:checked")?.value || "apercu"; }
 
@@ -365,6 +405,8 @@ function afficher() {
   });
   const attente = donnees.adhesions.filter((a) => a.statut === "demandee").length;
   $("[data-badge=adhesions]").textContent = attente ? `(${attente})` : "";
+  const nouvelles = (donnees.demandes || []).filter((d) => d.statut === "nouvelle").length;
+  $("[data-badge=demandes]").textContent = nouvelles ? `(${nouvelles})` : "";
 }
 
 async function charger() {

@@ -33,7 +33,7 @@ export function inscritsDe(sessionId, inscriptions, comptesParId) {
 }
 
 /** Chiffres de la vue d’ensemble. */
-export function resume({ comptes = [], sessions = [], inscriptions = [], adhesions = [] }, jour = aujourdhui()) {
+export function resume({ comptes = [], sessions = [], inscriptions = [], adhesions = [], demandes = [] }, jour = aujourdhui()) {
   const actives = inscriptions.filter((i) => i.statut === "inscrite");
   const aVenir = new Set(sessions.filter((s) => s.date >= jour).map((s) => s.id));
   const aPayer = actives.filter((i) => i.paiement === "a_payer");
@@ -45,6 +45,7 @@ export function resume({ comptes = [], sessions = [], inscriptions = [], adhesio
     montantAPayer: aPayer.reduce((t, i) => t + (Number(i.montant) || 0), 0),
     adhesionsEnAttente: adhesions.filter((a) => a.statut === "demandee").length,
     membresActifs: adhesions.filter((a) => a.statut === "active" && (!a.fin || a.fin >= jour)).length,
+    demandesNouvelles: demandes.filter((d) => d.statut === "nouvelle").length,
   };
 }
 
@@ -95,6 +96,9 @@ export function csv(lignes, colonnes) {
 }
 
 export const STATUT_PAIEMENT = { a_payer: "À payer", paye: "Payé", offert: "Offert" };
+export const STATUT_DEMANDE = { nouvelle: "Nouvelle", en_cours: "En cours", traitee: "Traitée" };
+export const SORTE_DEMANDE = { contact: "Contact", devis: "Demande de devis", consultation: "Consultation découverte", outil: "Question sur un outil" };
+
 export const STATUT_ADHESION = { demandee: "Demandée", active: "Active", expiree: "Expirée", annulee: "Annulée" };
 
 /** « 3/12 inscrits » */
