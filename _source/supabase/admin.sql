@@ -68,3 +68,68 @@ $$;
 drop trigger if exists demandes_limite on public.demandes;
 create trigger demandes_limite before insert on public.demandes
   for each row execute function public.limiter_demandes();
+
+-- Messagerie : une conversation par compte, entre la personne et Stell’ A-cademy.
+-- La personne ne voit que sa conversation ; l’administratrice voit et répond à toutes.
+create table if not exists public.messages (
+  id uuid primary key default gen_random_uuid(),
+  cree_le timestamptz not null default now(),
+  utilisateur uuid not null references auth.users (id) on delete cascade,
+  de_admin boolean not null default false,
+  texte text not null check (char_length(btrim(texte)) between 1 and 4000),
+  outil text check (outil is null or char_length(outil) <= 120),
+  simulation jsonb check (simulation is null or pg_column_size(simulation) < 4000),
+  lu boolean not null default false
+);
+create index if not exists messages_conversation on public.messages (utilisateur, cree_le);
+alter table public.messages enable row level security;
+drop policy if exists "messages : lire sa conversation" on public.messages;
+create policy "messages : lire sa conversation" on public.messages
+  for select using (utilisateur = auth.uid() or public.est_admin());
+drop policy if exists "messages : écrire dans sa conversation" on public.messages;
+create policy "messages : écrire dans sa conversation" on public.messages
+  for insert with check (
+    (utilisateur = auth.uid() and not de_admin and not lu)
+    or (public.est_admin() and de_admin and not lu)
+  );
+grant select, insert on public.messages to authenticated;
+
+-- Marquer comme lus les messages reçus : la personne lit les réponses, l’administratrice lit une conversation.
+create or replace function public.marquer_messages_lus(conversation uuid default null)
+returns void language plpgsql security definer set search_path = public as $$
+begin
+  if auth.uid() is null then raise exception 'connexion_requise'; end if;
+  if conversation is not null then
+    if not public.est_admin() then raise exception 'reserve_admin'; end if;
+    update public.messages set lu = true where utilisateur = conversation and not de_admin and not lu;
+  else
+    update public.messages set lu = true where utilisateur = auth.uid() and de_admin and not lu;
+  end if;
+end;
+$$;
+revoke all on function public.marquer_messages_lus(uuid) from public, anon;
+grant execute on function public.marquer_messages_lus(uuid) to authenticated;
+
+-- Anti-abus : 20 messages par heure et par personne.
+create or replace function public.limiter_messages()
+returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  if not new.de_admin and (select count(*) from public.messages
+      where utilisateur = new.utilisateur and not de_admin and cree_le > now() - interval '1 hour') >= 20 then
+    raise exception 'trop_de_messages';
+  end if;
+  return new;
+end;
+$$;
+drop trigger if exists messages_limite on public.messages;
+create trigger messages_limite before insert on public.messages
+  for each row execute function public.limiter_messages();
+
+-- Messages en direct (sans recharger la page), si la publication Realtime de Supabase existe.
+do $$
+begin
+  if exists (select 1 from pg_publication where pubname = 'supabase_realtime')
+     and not exists (select 1 from pg_publication_tables where pubname = 'supabase_realtime' and schemaname = 'public' and tablename = 'messages') then
+    alter publication supabase_realtime add table public.messages;
+  end if;
+end $$;

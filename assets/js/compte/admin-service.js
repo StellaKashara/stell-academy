@@ -29,7 +29,7 @@ export async function adminSupabase() {
       return !error && data === true;
     },
     async tout() {
-      const [comptes, sessions, inscriptions, adhesions, points, batteries, demandes] = await Promise.all([
+      const [comptes, sessions, inscriptions, adhesions, points, batteries, demandes, messages] = await Promise.all([
         sb.rpc("admin_comptes").then(verifier),
         sb.from("sessions").select("*").order("jour").then(verifier),
         sb.from("inscriptions").select("*").order("cree_le", { ascending: false }).then(verifier),
@@ -37,11 +37,23 @@ export async function adminSupabase() {
         sb.from("points_situation").select("utilisateur, reponse, cree_le").order("cree_le", { ascending: false }).limit(500).then(verifier),
         sb.from("batteries").select("utilisateur, niveau, cree_le").order("cree_le", { ascending: false }).limit(500).then(verifier),
         sb.from("demandes").select("*").order("cree_le", { ascending: false }).limit(500).then(verifier),
+        sb.from("messages").select("*").order("cree_le", { ascending: false }).limit(2000).then(verifier),
       ]);
-      return { comptes, sessions: sessions.map(normaliser), inscriptions, adhesions, points, batteries, demandes };
+      return { comptes, sessions: sessions.map(normaliser), inscriptions, adhesions, points, batteries, demandes, messages };
     },
     async majInscription(id, champs) { verifier(await sb.from("inscriptions").update(champs).eq("id", id)); },
     async majDemande(id, champs) { verifier(await sb.from("demandes").update(champs).eq("id", id)); },
+    async repondre(utilisateur, texte) {
+      return verifier(await sb.from("messages").insert({ utilisateur, texte, de_admin: true }).select().single());
+    },
+    async marquerLus(utilisateur) { verifier(await sb.rpc("marquer_messages_lus", { conversation: utilisateur })); },
+    /** Nouveaux messages en direct (toutes les conversations). */
+    ecouter(rappel) {
+      const canal = sb.channel("messages-admin")
+        .on("postgres_changes", { event: "INSERT", schema: "public", table: "messages" }, (charge) => rappel(charge.new))
+        .subscribe();
+      return () => sb.removeChannel(canal);
+    },
     async majAdhesion(id, champs) { verifier(await sb.from("adhesions").update(champs).eq("id", id)); },
     async majSession(id, ligne) { verifier(await sb.from("sessions").update(versBase(ligne)).eq("id", id)); },
     async creerSession(ligne) { verifier(await sb.from("sessions").insert(versBase(ligne))); },
@@ -89,15 +101,34 @@ export function adminDemo(sessionsPage = []) {
     { id: "d4", cree_le: jours(6), sorte: "contact", pole: "autre", nom: "Nadia Kabongo", email: "nadia.kabongo@exemple.be", activite: null,
       outil: null, message: "Bonjour, proposez-vous des ateliers le samedi ?", statut: "traitee", note_admin: "Répondu par e-mail.", page: "/contact/" },
   ];
+  const msg = (id, utilisateur, n, de_admin, texte, extra = {}) => ({ id, utilisateur, cree_le: new Date(Date.now() - n * 36e5).toISOString(), de_admin, texte, lu: de_admin || n > 30, outil: null, simulation: null, ...extra });
+  let messages = [
+    msg("m1", "a1", 50, false, "Bonjour, est-ce que l’atelier du 6 février est adapté si je suis en première année ?"),
+    msg("m2", "a1", 48, true, "Bonjour Amina ! Oui, tout à fait : il est pensé pour les étudiants de toutes les années. À bientôt !"),
+    msg("m3", "a1", 2, false, "Ma question sur ma simulation « Budget de février » : je ne comprends pas pourquoi mon reste à vivre est négatif.", {
+      outil: "Stell’ Budget", simulation: { titre: "Budget de février", resume: [["Revenus", "850 €"], ["Dépenses", "910 €"], ["Reste", "−60 €"]] } }),
+    msg("m4", "a2", 5, false, "Pouvez-vous m’expliquer comment utiliser l’outil « Simulateur de crédit » ?\nCe que je cherche à calculer : le coût total pour un utilitaire.", { outil: "Simulateur de crédit" }),
+    msg("m5", "a4", 80, false, "Merci pour la formation, c’était top !"),
+    msg("m6", "a4", 79, true, "Merci beaucoup Marc, au plaisir de vous revoir !"),
+  ];
+  const ecouteurs = [];
   const pause = () => new Promise((r) => setTimeout(r, 200));
   return {
     demo: true,
     async utilisateur() { return { id: "admin-demo", email: "contact@stellacademy.com" }; },
     async estAdmin() { return true; },
     async tout() {
-      return { comptes, sessions: [...sessions], inscriptions: [...inscriptions], adhesions: [...adhesions], points, batteries, demandes: [...demandes] };
+      return { comptes, sessions: [...sessions], inscriptions: [...inscriptions], adhesions: [...adhesions], points, batteries, demandes: [...demandes], messages: [...messages] };
     },
     async majInscription(id, champs) { await pause(); inscriptions = inscriptions.map((i) => (i.id === id ? { ...i, ...champs } : i)); },
+    async repondre(utilisateur, texte) {
+      await pause();
+      const ligne = { id: `m${Date.now()}`, utilisateur, cree_le: new Date().toISOString(), de_admin: true, texte, lu: false, outil: null, simulation: null };
+      messages = [ligne, ...messages];
+      return ligne;
+    },
+    async marquerLus(utilisateur) { messages = messages.map((m) => (m.utilisateur === utilisateur && !m.de_admin ? { ...m, lu: true } : m)); },
+    ecouter(rappel) { ecouteurs.push(rappel); return () => {}; },
     async majDemande(id, champs) { await pause(); demandes = demandes.map((d) => (d.id === id ? { ...d, ...champs } : d)); },
     async majAdhesion(id, champs) { await pause(); adhesions = adhesions.map((a) => (a.id === id ? { ...a, ...champs } : a)); },
     async majSession(id, ligne) {

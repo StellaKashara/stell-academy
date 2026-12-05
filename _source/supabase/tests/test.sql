@@ -138,3 +138,27 @@ insert into public.demandes (nom, email, message) select 'Spam', 'spam@exemple.b
 select 'ERREUR ATTENDUE (6e demande en une heure) :' as test;
 insert into public.demandes (nom, email, message) values ('Spam', 'spam@exemple.be', 'm');
 reset role;
+
+-- Messagerie : chacun sa conversation, l’administratrice répond
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
+insert into public.messages (utilisateur, texte, outil) values ('00000000-0000-0000-0000-00000000000b', 'Comment lire mon budget ?', 'Budget');
+select 'ERREUR ATTENDUE (écrire dans la conversation d’un autre) :' as test;
+insert into public.messages (utilisateur, texte) values ('00000000-0000-0000-0000-00000000000c', 'intrus');
+select 'ERREUR ATTENDUE (se faire passer pour l’admin) :' as test;
+insert into public.messages (utilisateur, texte, de_admin) values ('00000000-0000-0000-0000-00000000000b', 'faux', true);
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+select count(*) as messages_vus_par_un_autre from public.messages;
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';
+select public.marquer_messages_lus('00000000-0000-0000-0000-00000000000b');
+insert into public.messages (utilisateur, texte, de_admin) values ('00000000-0000-0000-0000-00000000000b', 'Bonjour, voici comment faire…', true);
+select count(*) filter (where de_admin) as reponses_admin, count(*) filter (where not de_admin and lu) as lus_par_admin from public.messages;
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
+select count(*) as ma_conversation from public.messages;
+select public.marquer_messages_lus();
+select count(*) filter (where de_admin and lu) as reponses_lues from public.messages;
+select 'ERREUR ATTENDUE (non admin lit une autre conversation) :' as test;
+select public.marquer_messages_lus('00000000-0000-0000-0000-00000000000a');
+reset role;

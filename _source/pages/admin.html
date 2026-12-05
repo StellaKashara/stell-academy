@@ -34,6 +34,7 @@ robots: noindex
           <legend class="visuellement-cache">Rubrique</legend>
           <span>
             <label><input type="radio" name="onglet" value="apercu" checked><span>Vue d’ensemble</span></label>
+            <label><input type="radio" name="onglet" value="messages"><span>Messages&nbsp;<b class="admin__badge" data-badge="messages"></b></span></label>
             <label><input type="radio" name="onglet" value="demandes"><span>Demandes&nbsp;<b class="admin__badge" data-badge="demandes"></b></span></label>
             <label><input type="radio" name="onglet" value="sessions"><span>Sessions</span></label>
             <label><input type="radio" name="onglet" value="adhesions"><span>Adhésions&nbsp;<b class="admin__badge" data-badge="adhesions"></b></span></label>
@@ -43,6 +44,7 @@ robots: noindex
         </fieldset>
         <p class="formulaire__erreur" role="alert" data-erreur-admin hidden></p>
         <div class="admin__panneau" data-panneau="apercu"></div>
+        <div class="admin__panneau" data-panneau="messages" hidden></div>
         <div class="admin__panneau" data-panneau="demandes" hidden></div>
         <div class="admin__panneau" data-panneau="sessions" hidden></div>
         <div class="admin__panneau" data-panneau="adhesions" hidden></div>

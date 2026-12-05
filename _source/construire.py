@@ -399,13 +399,13 @@ def carte_expert(o):
     """Proposition de rendez-vous avec un expert, au-dessus des résultats d'un outil."""
     from urllib.parse import urlencode
     requete = e(urlencode({"pole": o["poles"][0], "outil": o["nom"]}))
-    aide = lambda sorte: e(urlencode({"pole": o["poles"][0], "aide": sorte, "outil": o["nom"]}))
+    aide = lambda sorte: e(urlencode({"question": sorte, "outil": o["nom"]}))
     return f'''<aside class="expert-carte sans-impression" aria-labelledby="titre-expert">
           <p class="surtitre">Rendez-vous avec un expert</p>
           <h3 id="titre-expert">Besoin d’aide pour lire vos résultats&nbsp;? Prenez rendez-vous avec un expert.</h3>
           <p>Un expert de Stell’\u00a0A-cademy relit avec vous votre simulation, vous explique vos résultats et répond à vos questions.</p>
           <a class="bouton bouton--plein" href="{{{{racine}}}}contact/?{requete}#rendez-vous">Prendre rendez-vous avec un expert</a>
-          <p class="expert-carte__aide">Une question plus simple&nbsp;? <a href="{{{{racine}}}}contact/?{aide("montrer")}#rendez-vous">Qu’on me montre comment utiliser cet outil</a> · <a href="{{{{racine}}}}contact/?{aide("comparer")}#rendez-vous">J’hésite entre deux résultats</a></p>
+          <p class="expert-carte__aide">Une question plus simple&nbsp;? <a href="{{{{racine}}}}mon-espace/?{aide("montrer")}#messages">Qu’on m’explique comment utiliser cet outil</a> · <a href="{{{{racine}}}}mon-espace/?{aide("comparer")}#messages">J’hésite entre deux résultats</a> <span class="note">(réponse écrite dans votre espace)</span></p>
         </aside>'''
 
 

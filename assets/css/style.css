@@ -1620,3 +1620,35 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 .admin__demande-pied { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 12px; }
 @media (max-width: 560px) { .admin__demande-pied { grid-template-columns: 1fr; } }
 .admin__demande select, .admin__demande textarea { font: inherit; padding: 8px 10px; background: var(--fond); color: var(--texte); border: 1px solid var(--filet-clair); width: 100%; }
+
+/* ---------- Messagerie (Mon espace et espace admin) ---------- */
+.fil { list-style: none; margin: 0; padding: 16px; display: flex; flex-direction: column; gap: 12px; max-height: 460px; overflow-y: auto; background: var(--fond-alt); border: 1px solid var(--filet-clair); }
+.fil__vide { color: var(--texte-2); font-size: 15px; text-align: center; padding: 18px 0; }
+.fil__message { max-width: min(85%, 560px); padding: 10px 14px; border: 1px solid var(--filet-clair); display: flex; flex-direction: column; gap: 4px; }
+.fil__message p { margin: 0; }
+.fil__message--recu { align-self: flex-start; background: var(--surface); }
+.fil__message--envoye { align-self: flex-end; background: var(--fond); border-color: var(--texte-2); }
+.fil__auteur { font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: var(--texte-2); display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.fil__texte { white-space: pre-line; overflow-wrap: anywhere; line-height: 1.55; }
+.fil__outil, .fil__simulation { font-size: 13px; color: var(--texte-2); }
+.fil__simulation { padding: 6px 8px; border-left: 3px solid var(--lien); background: var(--fond-alt); }
+.fil__formulaire { margin-top: 12px; }
+.fil__formulaire textarea { width: 100%; font: inherit; padding: 10px 12px; background: var(--fond); color: var(--texte); border: 1px solid var(--filet-clair); }
+.fil__jointe { margin: 0; font-size: 14px; padding: 8px 10px; border-left: 3px solid var(--lien); background: var(--fond-alt); }
+.admin__messagerie { display: grid; grid-template-columns: minmax(220px, 1fr) minmax(0, 2.2fr); gap: 20px; align-items: start; }
+.admin__conversations { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; border: 1px solid var(--filet-clair); background: var(--surface); max-height: 640px; overflow-y: auto; }
+.admin__conversations li + li { border-top: 1px solid var(--filet-clair); }
+.admin__conversation { width: 100%; display: flex; flex-direction: column; gap: 3px; padding: 12px 14px; text-align: left; background: transparent; border: 0; color: var(--texte); font: inherit; cursor: pointer; }
+.admin__conversation:hover { background: var(--fond-alt); }
+.admin__conversation--active { background: var(--fond-alt); box-shadow: inset 4px 0 0 var(--lien); }
+.admin__conversation:focus-visible { outline: 3px solid var(--lien); outline-offset: -3px; }
+.admin__conversation-nom { font-weight: 700; display: flex; align-items: center; gap: 8px; }
+.admin__fil { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.admin__fil-entete h2 { font-size: clamp(22px, 3vw, 28px); margin: 0; }
+.admin__fil-entete p { margin: 4px 0 0; }
+.admin__retour { display: none; }
+@media (max-width: 899px) {
+  .admin__messagerie { grid-template-columns: 1fr; }
+  .admin__messagerie--ouverte .admin__conversations { display: none; }
+  .admin__retour { display: inline; margin-bottom: 6px; }
+}

@@ -9,7 +9,8 @@ Il ne contient **aucun secret**.
   (`s_inscrire`, `annuler_inscription`, `demander_adhesion`, `supprimer_mon_compte`, `places_restantes`).
 - `sessions.sql` : les sessions, générées depuis `_source/sessions.json` avec
   `python3 _source/supabase/generer_sessions.py`. Ne pas modifier à la main.
-- `admin.sql` : liste des comptes pour l’espace admin (fonction `admin_comptes`). À coller une fois après `schema.sql`.
+- `admin.sql` : espace admin — liste des comptes (`admin_comptes`), demandes des formulaires (`demandes`)
+  et messagerie (`messages`, `marquer_messages_lus`, Realtime). À coller une fois après `schema.sql` (peut être rejoué).
 - `tests/verifier.sh` : rejoue tout sur un PostgreSQL local jetable et vérifie les accès
   (les lignes « ERROR » du test sont attendues : ce sont les refus voulus).
 
@@ -40,7 +41,8 @@ de réserver par le formulaire de contact. L’aperçu privé montre un mode dé
 - Accessible depuis « Mon espace » quand le compte connecté figure dans `public.admins`.
 - Vue d’ensemble, sessions (inscrits, paiement à payer / payé / offert, annulation, modification et ajout
   de sessions), adhésions (activer après paiement, offrir, refuser, mettre fin), comptes (export CSV,
-  liste « actualités » pour Klaviyo), personnes ayant accepté d’être recontactées.
+  liste « actualités » pour Klaviyo), personnes ayant accepté d’être recontactées, demandes des formulaires,
+  messagerie (une conversation par compte ; « Mes messages » dans Mon espace ; réponses en direct).
 - **Depuis l’espace admin, la base fait foi pour les sessions** : les tableaux des pages pôles et
   « Mon espace » lisent les dates, lieux, prix et places dans la base (`assets/js/compte/places.js`).
   `_source/sessions.json` ne sert plus que de secours (page sans réseau) et pour l’aperçu.

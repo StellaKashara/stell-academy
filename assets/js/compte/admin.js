@@ -8,6 +8,7 @@ import {
   STATUT_PAIEMENT, STATUT_ADHESION, STATUT_DEMANDE, SORTE_DEMANDE, libelleRemplissage,
 } from "./admin-logique.js";
 import { adminSupabase, adminDemo } from "./admin-service.js";
+import { segmenterLiens, erreurMessage, regrouperConversations, texteRendezVous, horodatage } from "./messages-logique.js";
 
 const $ = (sel, racine = document) => racine.querySelector(sel);
 const $$ = (sel, racine = document) => [...racine.querySelectorAll(sel)];
@@ -94,6 +95,8 @@ function panneauApercu() {
   const tuile = (chiffre, libelle, onglet) => h("button", { class: "admin__tuile", type: "button", onclick: () => ouvrirOnglet(onglet) },
     h("span", { class: "admin__chiffre" }, chiffre), h("span", {}, libelle));
   const afaire = [];
+  const attente = regrouperConversations(donnees.messages || []).filter((c) => c.enAttente).length;
+  if (attente) afaire.push(h("li", {}, `${attente} conversation${attente > 1 ? "s" : ""} en attente de réponse`, " · ", h("button", { class: "bouton-lien", type: "button", onclick: () => ouvrirOnglet("messages") }, "Voir")));
   if (r.demandesNouvelles) afaire.push(h("li", {}, `${r.demandesNouvelles} nouvelle${r.demandesNouvelles > 1 ? "s" : ""} demande${r.demandesNouvelles > 1 ? "s" : ""}`, " · ", h("button", { class: "bouton-lien", type: "button", onclick: () => ouvrirOnglet("demandes") }, "Voir")));
   if (r.adhesionsEnAttente) afaire.push(h("li", {}, `${r.adhesionsEnAttente} demande${r.adhesionsEnAttente > 1 ? "s" : ""} d’adhésion à valider`, " · ", h("button", { class: "bouton-lien", type: "button", onclick: () => ouvrirOnglet("adhesions") }, "Voir")));
   if (r.aPayer) afaire.push(h("li", {}, `${r.aPayer} inscription${r.aPayer > 1 ? "s" : ""} à encaisser (${libellePrix(r.montantAPayer)})`, " · ", h("button", { class: "bouton-lien", type: "button", onclick: () => ouvrirOnglet("sessions") }, "Voir")));
@@ -241,6 +244,98 @@ function panneauSessions() {
   ];
 }
 
+// --- Messages ------------------------------------------------------------------------------------
+let conversationOuverte = null;
+const brouillons = {};
+
+const texteAvecLiens = (texte) => segmenterLiens(texte).map((m) => (m.lien ? h("a", { href: m.lien, target: "_blank", rel: "noopener" }, m.lien) : m.texte));
+
+function bulleAdmin(m, nom) {
+  const sim = m.simulation;
+  return h("li", { class: `fil__message${m.de_admin ? " fil__message--envoye" : " fil__message--recu"}` },
+    h("p", { class: "fil__auteur" }, m.de_admin ? "Vous (Stell’ A-cademy)" : nom, " · ", h("time", { datetime: m.cree_le }, horodatage(m.cree_le)),
+      !m.de_admin && !m.lu ? h("span", { class: "pastille" }, "Nouveau") : null),
+    m.outil ? h("p", { class: "fil__outil" }, `Outil : ${m.outil}`) : null,
+    sim ? h("p", { class: "fil__simulation" }, `Simulation jointe : ${sim.titre}`,
+      Array.isArray(sim.resume) && sim.resume.length ? [h("br"), sim.resume.map(([t, v]) => `${t} : ${v}`).join(" · ")] : null) : null,
+    h("p", { class: "fil__texte" }, texteAvecLiens(m.texte)));
+}
+
+function ouvrirConversation(utilisateur) {
+  conversationOuverte = utilisateur;
+  ouvrirOnglet("messages");
+}
+
+function panneauMessages() {
+  const parId = comptesParId();
+  const conversations = regrouperConversations(donnees.messages || [], parId);
+  if (conversationOuverte && !conversations.some((c) => c.utilisateur === conversationOuverte)) {
+    conversations.unshift({ utilisateur: conversationOuverte, compte: parId[conversationOuverte] || null, messages: [], nonLus: 0, dernier: null, enAttente: false });
+  }
+  if (!conversationOuverte && conversations.length && window.matchMedia("(min-width: 900px)").matches) conversationOuverte = conversations[0].utilisateur;
+  const active = conversations.find((c) => c.utilisateur === conversationOuverte) || null;
+
+  const liste = h("ul", { class: "admin__conversations" }, conversations.map((c) => h("li", {},
+    h("button", { type: "button", class: `admin__conversation${c === active ? " admin__conversation--active" : ""}`, "aria-current": c === active ? "true" : null,
+      onclick: () => { conversationOuverte = c.utilisateur; afficher(); } },
+      h("span", { class: "admin__conversation-nom" }, nomCompte(c.compte), c.nonLus ? h("span", { class: "pastille" }, String(c.nonLus)) : null),
+      c.dernier ? h("span", { class: "note" }, `${c.dernier.de_admin ? "Vous : " : ""}${c.dernier.texte.slice(0, 70)}${c.dernier.texte.length > 70 ? "…" : ""}`) : h("span", { class: "note" }, "Nouvelle conversation"),
+      c.dernier ? h("span", { class: "note" }, horodatage(c.dernier.cree_le), c.enAttente ? " · en attente de réponse" : "") : null))));
+
+  let fil = h("p", { class: "note" }, conversations.length ? "Choisissez une conversation." : "Pas encore de message. Les questions posées depuis « Mon espace » arriveront ici.");
+  if (active) {
+    const c = active.compte;
+    if (active.nonLus) {
+      service.marquerLus(active.utilisateur).catch(() => {});
+      donnees.messages = donnees.messages.map((m) => (m.utilisateur === active.utilisateur && !m.de_admin ? { ...m, lu: true } : m));
+      setTimeout(majBadges, 0);
+    }
+    const zone = h("textarea", { rows: "4", maxlength: "4000", "aria-label": `Réponse à ${nomCompte(c)}`, placeholder: "Votre réponse…" });
+    zone.value = brouillons[active.utilisateur] || "";
+    zone.addEventListener("input", () => { brouillons[active.utilisateur] = zone.value; });
+    const erreurZone = h("p", { class: "formulaire__erreur", role: "alert", hidden: true });
+    const lienRdv = new URL(`../consultation-decouverte/${apercu ? "index.html" : ""}`, window.location.href).href;
+    const form = h("form", { class: "formulaire fil__formulaire", novalidate: true }, zone,
+      h("div", { class: "formulaire__pied" },
+        h("button", { class: "bouton bouton--trait", type: "button", onclick: () => { zone.value = texteRendezVous(lienRdv); brouillons[active.utilisateur] = zone.value; zone.focus(); } }, "Proposer un rendez-vous"),
+        h("button", { class: "bouton bouton--plein", type: "submit" }, "Envoyer")), erreurZone);
+    form.addEventListener("submit", async (ev) => {
+      ev.preventDefault();
+      const probleme = erreurMessage(zone.value);
+      erreurZone.textContent = probleme; erreurZone.hidden = !probleme;
+      if (probleme) return;
+      const bouton = form.querySelector("[type=submit]");
+      bouton.disabled = true;
+      try {
+        const ligne = await service.repondre(active.utilisateur, zone.value.trim());
+        if (!donnees.messages.some((m) => m.id === ligne.id)) donnees.messages = [ligne, ...donnees.messages];
+        brouillons[active.utilisateur] = "";
+        afficher();
+        $(".admin__fil textarea")?.focus();
+      } catch (e) {
+        console.error(e);
+        erreurZone.textContent = "La réponse n’a pas pu partir. Vérifiez votre connexion et réessayez.";
+        erreurZone.hidden = false;
+        bouton.disabled = false;
+      }
+    });
+    const bulles = h("ol", { class: "fil" }, active.messages.length ? active.messages.map((m) => bulleAdmin(m, nomCompte(c)))
+      : h("li", { class: "fil__vide" }, "Écrivez le premier message : il apparaîtra dans l’espace de la personne."));
+    fil = h("div", { class: "admin__fil" },
+      h("div", { class: "admin__fil-entete" },
+        h("button", { class: "bouton-lien admin__retour", type: "button", onclick: () => { conversationOuverte = null; afficher(); } }, "← Conversations"),
+        h("h2", {}, nomCompte(c)),
+        h("p", { class: "note" }, [libelleProfil(c), c?.domaine ? libelleDomaine(c.profil, c.domaine) : ""].filter(Boolean).join(" · "),
+          c?.email ? [" · ", h("a", { href: `mailto:${c.email}` }, c.email)] : null)),
+      bulles, form);
+    setTimeout(() => { bulles.scrollTop = bulles.scrollHeight; }, 0);
+  }
+  return [
+    h("p", { class: "note" }, "Les réponses apparaissent dans « Mon espace » de la personne, en direct si elle est connectée. Pour une analyse détaillée, utilisez « Proposer un rendez-vous »."),
+    h("div", { class: `admin__messagerie${active ? " admin__messagerie--ouverte" : ""}` }, liste, fil),
+  ];
+}
+
 // --- Demandes (formulaires du site) ---------------------------------------------------------------
 let filtreDemandes = "a-traiter";
 
@@ -349,12 +444,13 @@ function panneauComptes() {
       abonnes.length ? h("button", { class: "bouton bouton--trait", type: "button", onclick: () => telecharger(`actualites-stell-academy-${aujourdhui()}.csv`, csv(abonnes, COLONNES_CSV)) }, `Inscrits aux actualités (${abonnes.length})`) : null),
     h("p", { class: "note" }, "La liste « actualités » contient seulement les personnes qui ont coché la case : c’est celle à importer dans Klaviyo."),
     h("div", { class: "tableau-defile" }, h("table", { class: "tableau tableau--compact admin__table" },
-      h("thead", {}, h("tr", {}, ["Personne", "Profil", "Créé le", "Actualités"].map((t) => h("th", { scope: "col" }, t)))),
+      h("thead", {}, h("tr", {}, ["Personne", "Profil", "Créé le", "Actualités", ""].map((t) => h("th", { scope: "col" }, t)))),
       h("tbody", {}, comptes.map((c) => h("tr", {},
         h("td", {}, c.prenom ? [h("strong", {}, nomCompte(c)), h("br")] : null, h("a", { href: `mailto:${c.email}` }, c.email), c.confirme === false ? h("span", { class: "pastille pastille--en-attente" }, "e-mail non confirmé") : null),
         h("td", {}, libelleProfil(c), c.domaine ? [h("br"), h("span", { class: "note" }, libelleDomaine(c.profil, c.domaine))] : null, c.metier ? [h("br"), h("span", { class: "note" }, c.metier)] : null),
         h("td", {}, dateCourte(c.cree_le)),
-        h("td", {}, c.newsletter ? "Oui" : "Non")))))),
+        h("td", {}, c.newsletter ? "Oui" : "Non"),
+        h("td", {}, h("button", { class: "bouton-lien", type: "button", onclick: () => ouvrirConversation(c.id) }, "Message"))))))),
   ];
 }
 
@@ -385,7 +481,7 @@ function panneauBienEtre() {
 }
 
 // --- Onglets et chargement -------------------------------------------------------------------------
-const PANNEAUX = { apercu: panneauApercu, demandes: panneauDemandes, sessions: panneauSessions, adhesions: panneauAdhesions, comptes: panneauComptes, "bien-etre": panneauBienEtre };
+const PANNEAUX = { apercu: panneauApercu, messages: panneauMessages, demandes: panneauDemandes, sessions: panneauSessions, adhesions: panneauAdhesions, comptes: panneauComptes, "bien-etre": panneauBienEtre };
 
 function ongletActif() { return $("input[name=onglet]:checked")?.value || "apercu"; }
 
@@ -403,10 +499,16 @@ function afficher() {
     p.hidden = p.dataset.panneau !== actif;
     if (!p.hidden) p.replaceChildren(...PANNEAUX[p.dataset.panneau]().flat().filter(Boolean));
   });
+  majBadges();
+}
+
+function majBadges() {
   const attente = donnees.adhesions.filter((a) => a.statut === "demandee").length;
   $("[data-badge=adhesions]").textContent = attente ? `(${attente})` : "";
   const nouvelles = (donnees.demandes || []).filter((d) => d.statut === "nouvelle").length;
   $("[data-badge=demandes]").textContent = nouvelles ? `(${nouvelles})` : "";
+  const nonLus = (donnees.messages || []).filter((m) => !m.de_admin && !m.lu).length;
+  $("[data-badge=messages]").textContent = nonLus ? `(${nonLus})` : "";
 }
 
 async function charger() {
@@ -430,6 +532,11 @@ async function demarrer() {
   try {
     await charger();
     montrer("tableau");
+    service.ecouter((m) => {
+      if (!donnees || donnees.messages.some((x) => x.id === m.id)) return;
+      donnees.messages = [m, ...donnees.messages];
+      if (ongletActif() === "messages" && !$(".admin__fil textarea:focus")) afficher(); else majBadges();
+    });
   } catch (e) {
     console.error(e);
     montrer("tableau");

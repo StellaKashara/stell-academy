@@ -138,6 +138,27 @@ export async function serviceSupabase() {
     async estAdmin() {
       try { return (await sb.rpc("est_admin")).data === true; } catch { return false; }
     },
+    async mesMessages() {
+      return verifier(await sb.from("messages").select("*").order("cree_le").limit(500));
+    },
+    async envoyerMessage({ texte, outil = null, simulation = null }) {
+      const u = await this.utilisateur();
+      return verifier(await sb.from("messages").insert({ utilisateur: u.id, texte, outil, simulation }).select().single());
+    },
+    async marquerMessagesLus() { await sb.rpc("marquer_messages_lus"); },
+    async nbMessagesNonLus() {
+      const { count, error } = await sb.from("messages").select("id", { count: "exact", head: true }).eq("de_admin", true).eq("lu", false);
+      return error ? 0 : count || 0;
+    },
+    /** Nouveaux messages en direct (réponses de Stell’ A-cademy). Renvoie une fonction pour arrêter. */
+    async ecouterMessages(rappel) {
+      const u = await this.utilisateur();
+      if (!u) return () => {};
+      const canal = sb.channel(`messages-${u.id}`)
+        .on("postgres_changes", { event: "INSERT", schema: "public", table: "messages", filter: `utilisateur=eq.${u.id}` }, (charge) => rappel(charge.new))
+        .subscribe();
+      return () => sb.removeChannel(canal);
+    },
     async nbDemandesNouvelles() {
       const { count, error } = await sb.from("demandes").select("id", { count: "exact", head: true }).eq("statut", "nouvelle");
       return error ? 0 : count || 0;
@@ -161,6 +182,7 @@ export function serviceDemo(sessionsPage = [], { racine = "../" } = {}) {
   const pause = () => new Promise((r) => setTimeout(r, 250));
   const erreur = (code) => Object.assign(new Error(code), { message: code });
   const rappels = [];
+  const ecouteurs = [];
   const occupees = { "2027-02-06-p6-premiers-pas": 9, "2027-02-07-p2-brunch": 18, "2027-02-06-p1-etudes": 7 };
 
   return {
@@ -265,5 +287,22 @@ export function serviceDemo(sessionsPage = [], { racine = "../" } = {}) {
     async supprimerCompte() { await pause(); ecrire({}); },
     async estAdmin() { return false; },
     async nbDemandesNouvelles() { return 0; },
+    async mesMessages() { return etat().messages || []; },
+    async envoyerMessage({ texte, outil = null, simulation = null }) {
+      await pause();
+      const ligne = { id: `demo-msg-${Date.now()}`, cree_le: new Date().toISOString(), utilisateur: "demo", de_admin: false, texte, outil, simulation, lu: false };
+      maj((e) => { e.messages = [...(e.messages || []), ligne]; });
+      // Démonstration : réponse automatique de Stell’ A-cademy quelques secondes plus tard.
+      setTimeout(() => {
+        const reponse = { id: `demo-msg-${Date.now()}`, cree_le: new Date().toISOString(), utilisateur: "demo", de_admin: true, lu: false, outil: null, simulation: null,
+          texte: "Bonjour ! (Réponse de démonstration.) Merci pour votre message : nous vous répondons ici, dans votre espace, et la réponse apparaît en direct." };
+        maj((e) => { e.messages = [...(e.messages || []), reponse]; });
+        ecouteurs.forEach((f) => f(reponse));
+      }, 2500);
+      return ligne;
+    },
+    async marquerMessagesLus() { maj((e) => { e.messages = (e.messages || []).map((m) => (m.de_admin ? { ...m, lu: true } : m)); }); },
+    async nbMessagesNonLus() { return (etat().messages || []).filter((m) => m.de_admin && !m.lu).length; },
+    async ecouterMessages(rappel) { ecouteurs.push(rappel); return () => {}; },
   };
 }

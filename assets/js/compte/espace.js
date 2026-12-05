@@ -6,6 +6,7 @@ import {
   outilsPour, resumePermis, choisirProgression, domainesPour, libelleDomaine,
 } from "./logique.js";
 import { serviceSupabase, serviceDemo } from "./service.js";
+import { segmenterLiens, erreurMessage, debutQuestion, horodatage } from "./messages-logique.js";
 import { pointPour, confirmationDue, batterieDuJour, niveauAide, NIVEAUX, CONSEIL_BAS, AIDE, OUTILS_BATTERIE } from "./bien-etre.js";
 
 const $ = (sel, racine = document) => racine.querySelector(sel);
@@ -55,6 +56,9 @@ const sessionsPage = (() => {
 
 const parametres = new URLSearchParams(window.location.search);
 let enAttente = parametres.get("inscription");
+// Question venue d’un outil : « …/mon-espace/?question=montrer&outil=Stell’ Budget#messages »
+let questionEnAttente = parametres.get("question")
+  ? { aide: parametres.get("question"), outil: (parametres.get("outil") || "").slice(0, 120) || null } : null;
 // Retour depuis l’e-mail « mot de passe oublié » (lu avant que la bibliothèque ne nettoie l’adresse)
 const retourRecuperation = /type=recovery/.test(window.location.hash);
 let service = null;
@@ -115,7 +119,14 @@ function afficherConnexion({ garderTitre = false } = {}) {
   const rappel = $("[data-rappel-session]");
   const s = sessionsPage.find((x) => x.id === enAttente);
   rappel.replaceChildren();
-  rappel.hidden = !s;
+  rappel.hidden = !s && !questionEnAttente;
+  if (!s && questionEnAttente) {
+    const q = questionEnAttente;
+    const requete = new URLSearchParams({ aide: q.aide, ...(q.outil ? { outil: q.outil } : {}) });
+    rappel.append(h("p", { class: "note" },
+      `Pour poser votre question${q.outil ? ` sur « ${q.outil} »` : ""} et suivre la réponse dans votre espace, connectez-vous ou créez votre compte gratuit. `,
+      "Vous préférez ne pas créer de compte ? ", h("a", { href: `${lienSite("contact/")}?${requete}#rendez-vous` }, "Écrivez-nous par le formulaire"), "."));
+  }
   if (s) {
     rappel.append(
       h("p", { class: "note" }, "Pour vous inscrire à cette session, connectez-vous ou créez votre compte gratuit :"),
@@ -127,7 +138,8 @@ function afficherConnexion({ garderTitre = false } = {}) {
 
 const formConnexion = $("[data-form-connexion]");
 const urlRetour = () => window.location.origin + window.location.pathname
-  + (enAttente ? `?inscription=${encodeURIComponent(enAttente)}` : "");
+  + (enAttente ? `?inscription=${encodeURIComponent(enAttente)}` : "")
+  + (!enAttente && questionEnAttente ? `?${new URLSearchParams({ question: questionEnAttente.aide, ...(questionEnAttente.outil ? { outil: questionEnAttente.outil } : {}) })}#messages` : "");
 const modeConnexion = () => $("input[name=mode-connexion]:checked")?.value || "connexion";
 
 function appliquerMode() {
@@ -410,11 +422,99 @@ function blocOutils() {
     h("p", {}, h("a", { class: "lien-fleche", href: lienSite("outils/") }, "Voir tous les simulateurs et outils")));
 }
 
-/** Lien vers le formulaire de contact, prérempli avec l’outil et le résumé de la simulation. */
-function lienQuestion(sim) {
-  const resume = Array.isArray(sim.resume) ? sim.resume.slice(0, 4).map(([t, v]) => `${t} : ${v}`).join(" · ") : "";
-  const requete = new URLSearchParams({ aide: "simulation", outil: outilsVisibles[sim.outil] || sim.titre, detail: `${sim.titre}${resume ? ` — ${resume}` : ""}` });
-  return `${lienSite("contact/")}?${requete}#rendez-vous`;
+/** Résumé d’une simulation enregistrée, joint à un message. */
+const resumeSimulation = (sim) => ({
+  id: sim.id, outil: sim.outil, titre: sim.titre,
+  resume: Array.isArray(sim.resume) ? sim.resume.slice(0, 6).map(([t, v]) => [String(t).slice(0, 80), String(v).slice(0, 80)]) : [],
+});
+
+// --- Messagerie ----------------------------------------------------------------------------------
+let messagesCourants = [];
+let brouillon = { texte: "", outil: null, simulation: null };
+let arretEcoute = null;
+
+function texteAvecLiens(texte) {
+  return segmenterLiens(texte).map((m) => (m.lien ? h("a", { href: m.lien, target: "_blank", rel: "noopener" }, m.lien) : m.texte));
+}
+
+function bulle(m) {
+  const sim = m.simulation;
+  return h("li", { class: `fil__message${m.de_admin ? " fil__message--recu" : " fil__message--envoye"}` },
+    h("p", { class: "fil__auteur" }, m.de_admin ? "Stell’ A-cademy" : "Vous", " · ", h("time", { datetime: m.cree_le }, horodatage(m.cree_le))),
+    m.outil ? h("p", { class: "fil__outil" }, `Outil : ${m.outil}`) : null,
+    sim ? h("p", { class: "fil__simulation" }, `Simulation jointe : ${sim.titre}`,
+      Array.isArray(sim.resume) && sim.resume.length ? [h("br"), sim.resume.map(([t, v]) => `${t} : ${v}`).join(" · ")] : null) : null,
+    h("p", { class: "fil__texte" }, texteAvecLiens(m.texte)));
+}
+
+function dessinerMessages() {
+  const zone = $("[data-messages]");
+  if (!zone) return;
+  const fil = h("ol", { class: "fil", "aria-label": "Conversation avec Stell’ A-cademy" },
+    messagesCourants.length ? messagesCourants.map(bulle)
+      : h("li", { class: "fil__vide" }, "Pas encore de message. Posez votre première question ci-dessous."));
+  const zoneTexte = h("textarea", { name: "message", rows: "4", maxlength: "4000", "aria-label": "Votre message", placeholder: "Votre question…" });
+  zoneTexte.value = brouillon.texte;
+  zoneTexte.addEventListener("input", () => { brouillon.texte = zoneTexte.value; });
+  const jointe = brouillon.simulation || brouillon.outil
+    ? h("p", { class: "fil__jointe" }, brouillon.simulation ? `Simulation jointe : ${brouillon.simulation.titre}` : `Outil : ${brouillon.outil}`, " ",
+      h("button", { class: "bouton-lien", type: "button", onclick: () => { brouillon.simulation = null; brouillon.outil = null; dessinerMessages(); } }, "Retirer"))
+    : null;
+  const erreurZone = h("p", { class: "formulaire__erreur", role: "alert", hidden: true });
+  const form = h("form", { class: "formulaire fil__formulaire", novalidate: true }, jointe, zoneTexte,
+    h("div", { class: "formulaire__pied" }, h("button", { class: "bouton bouton--plein", type: "submit" }, "Envoyer")), erreurZone);
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    const probleme = erreurMessage(zoneTexte.value);
+    erreurZone.textContent = probleme; erreurZone.hidden = !probleme;
+    if (probleme) return;
+    const bouton = form.querySelector("[type=submit]");
+    bouton.disabled = true;
+    try {
+      const envoye = await service.envoyerMessage({ texte: zoneTexte.value.trim(), outil: brouillon.simulation ? (outilsVisibles[brouillon.simulation.outil] || brouillon.outil) : brouillon.outil, simulation: brouillon.simulation });
+      if (!messagesCourants.some((m) => m.id === envoye.id)) messagesCourants.push(envoye);
+      brouillon = { texte: "", outil: null, simulation: null };
+      dessinerMessages();
+      $("[data-messages] textarea")?.focus();
+    } catch (e) {
+      erreurZone.textContent = /trop_de_messages/.test(String(e?.message)) ? "Beaucoup de messages en peu de temps : réessayez dans un moment." : "Le message n’a pas pu partir. Vérifiez votre connexion et réessayez.";
+      erreurZone.hidden = false;
+      bouton.disabled = false;
+    }
+  });
+  zone.replaceChildren(fil, form);
+  fil.scrollTop = fil.scrollHeight;
+  const nonLus = messagesCourants.filter((m) => m.de_admin && !m.lu).length;
+  const badge = $("[data-badge-messages]");
+  badge.hidden = !nonLus;
+  badge.textContent = nonLus ? `${nonLus} nouveau${nonLus > 1 ? "x" : ""}` : "";
+}
+
+/** Ouvre la messagerie avec une question préparée (outil, simulation). */
+function poserQuestion({ aide, outil = null, titre = null, simulation = null }) {
+  brouillon = { texte: debutQuestion({ aide, outil, titre }), outil, simulation };
+  dessinerMessages();
+  const zone = $("#messages");
+  zone?.scrollIntoView({ behavior: "smooth", block: "start" });
+  const t = $("[data-messages] textarea");
+  if (t) { t.focus({ preventScroll: true }); t.setSelectionRange(t.value.length, t.value.length); }
+}
+
+async function chargerMessages() {
+  messagesCourants = await service.mesMessages().catch(() => []);
+  dessinerMessages();
+  if (messagesCourants.some((m) => m.de_admin && !m.lu)) {
+    // Marqués lus côté base ; le badge reste visible pour cette visite.
+    service.marquerMessagesLus().catch(() => {});
+  }
+  if (!arretEcoute) {
+    arretEcoute = await service.ecouterMessages((m) => {
+      if (messagesCourants.some((x) => x.id === m.id)) return;
+      messagesCourants.push(m);
+      dessinerMessages();
+      if (m.de_admin) service.marquerMessagesLus().catch(() => {});
+    }).catch(() => null);
+  }
 }
 
 function blocSimulations(liste, rafraichir) {
@@ -437,7 +537,8 @@ function blocSimulations(liste, rafraichir) {
       h("div", {}, h("h3", {}, sim.titre), resume),
       h("div", { class: "espace__ligne-droite" },
         h("a", { class: "bouton bouton--trait", href: `${lienSite(`outils/${sim.outil}/`)}?reprendre=${encodeURIComponent(sim.id)}` }, "Reprendre"),
-        h("a", { class: "bouton-lien", href: lienQuestion(sim) }, "Poser une question", h("span", { class: "visuellement-cache" }, ` sur ${sim.titre}`)),
+        h("button", { class: "bouton-lien", type: "button", onclick: () => poserQuestion({ aide: "simulation", outil: outilsVisibles[sim.outil] || null, titre: sim.titre, simulation: resumeSimulation(sim) }) },
+          "Poser une question", h("span", { class: "visuellement-cache" }, ` sur ${sim.titre}`)),
         supprimer));
   }));
 }
@@ -843,6 +944,15 @@ async function afficherTableau() {
     h("dt", {}, "Téléphone"), h("dd", {}, p.telephone || "—"),
     h("dt", {}, "Actualités"), h("dd", {}, p.newsletter ? "Oui" : "Non")));
 
+  await chargerMessages();
+  if (questionEnAttente) {
+    const q = questionEnAttente;
+    questionEnAttente = null;
+    ["question", "outil"].forEach((cle) => parametres.delete(cle));
+    history.replaceState(null, "", window.location.pathname + (parametres.toString() ? `?${parametres}` : ""));
+    setTimeout(() => poserQuestion(q), 50);
+  }
+
   // Lien vers l’espace admin (seulement si la base confirme que la personne est administratrice)
   const lienAdmin = $("[data-lien-admin]");
   if (lienAdmin) {
@@ -872,11 +982,12 @@ async function afficher() {
 }
 
 async function demarrer() {
-  if (estConfigure()) {
-    service = await serviceSupabase();
-  } else if (apercu) {
+  if (apercu) {
+    // Aperçu privé : toujours la démonstration (les vrais comptes se testent sur le site).
     service = serviceDemo(sessionsPage);
     $("[data-demo]").hidden = false;
+  } else if (estConfigure()) {
+    service = await serviceSupabase();
   } else {
     const s = sessionsPage.find((x) => x.id === enAttente);
     if (s) {
@@ -886,6 +997,8 @@ async function demarrer() {
     montrer("bientot");
     return;
   }
+  // Déconnexion : arrêter d’écouter les messages de la session précédente.
+  service.surChangement((evenement) => { if (evenement === "SIGNED_OUT" && arretEcoute) { arretEcoute(); arretEcoute = null; } });
   service.surChangement((evenement) => (evenement === "recuperation" ? afficherNouveauMdp() : afficher()));
   if (retourRecuperation && await service.utilisateur()) { afficherNouveauMdp(); return; }
   await afficher();
