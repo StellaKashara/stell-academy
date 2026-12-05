@@ -401,11 +401,14 @@ def carte_expert(o):
     requete = e(urlencode({"pole": o["poles"][0], "outil": o["nom"]}))
     aide = lambda sorte: e(urlencode({"question": sorte, "outil": o["nom"]}))
     return f'''<aside class="expert-carte sans-impression" aria-labelledby="titre-expert">
-          <p class="surtitre">Rendez-vous avec un expert</p>
-          <h3 id="titre-expert">Besoin d’aide pour lire vos résultats&nbsp;? Prenez rendez-vous avec un expert.</h3>
+          <p class="surtitre">Une question sur vos résultats&nbsp;?</p>
+          <h3 id="titre-expert">Besoin d’aide pour lire vos résultats&nbsp;?</h3>
           <p>Un expert de Stell’\u00a0A-cademy relit avec vous votre simulation, vous explique vos résultats et répond à vos questions. <span class="note">Rendez-vous payant&nbsp;: le tarif vous est communiqué avant de confirmer.</span></p>
-          <a class="bouton bouton--plein" href="{{{{racine}}}}contact/?{requete}#rendez-vous">Prendre rendez-vous avec un expert</a>
-          <p class="expert-carte__aide">Une question plus simple&nbsp;? <a href="{{{{racine}}}}mon-espace/?{aide("montrer")}#messages">Qu’on m’explique comment utiliser cet outil</a> · <a href="{{{{racine}}}}mon-espace/?{aide("comparer")}#messages">J’hésite entre deux résultats</a> <span class="note">(réponse écrite dans votre espace)</span></p>
+          <div class="actions">
+            <a class="bouton bouton--plein" href="{{{{racine}}}}contact/?{requete}#rendez-vous">Prendre rendez-vous avec un expert</a>
+            <a class="bouton bouton--trait" href="{{{{racine}}}}mon-espace/?{aide("simulation")}#messages" data-poser-question>Poser une question sur ma simulation</a>
+          </div>
+          <p class="expert-carte__aide">Votre question part avec vos résultats&nbsp;; la réponse, gratuite, arrive par écrit dans votre espace sous 48&nbsp;heures ouvrables. Pas encore de résultat&nbsp;? <a href="{{{{racine}}}}mon-espace/?{aide("montrer")}#messages">Qu’on m’explique comment utiliser cet outil</a></p>
         </aside>'''
 
 

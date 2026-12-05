@@ -950,6 +950,20 @@ async function afficherTableau() {
     questionEnAttente = null;
     ["question", "outil"].forEach((cle) => parametres.delete(cle));
     history.replaceState(null, "", window.location.pathname + (parametres.toString() ? `?${parametres}` : ""));
+    if (q.aide === "simulation") {
+      // Résultats gardés par la page de l’outil : enregistrés dans « Mes simulations » et joints au message.
+      let attente = null;
+      try { attente = JSON.parse(localStorage.getItem("stell-question-simulation") || "null"); localStorage.removeItem("stell-question-simulation"); } catch { attente = null; }
+      if (attente && Date.now() - (attente.ts || 0) < 864e5 && attente.outil) {
+        const date = new Date().toLocaleDateString("fr-BE", { day: "numeric", month: "long", year: "numeric" });
+        const titre = `${attente.nom || q.outil || "Simulation"} · ${date}`;
+        let id = null;
+        try { id = (await service.enregistrerSimulation({ outil: attente.outil, titre, resume: attente.resume || [], donnees: attente.donnees || {} }))?.id || null; } catch { id = null; }
+        q.titre = titre;
+        q.simulation = resumeSimulation({ id, outil: attente.outil, titre, resume: attente.resume || [] });
+        if (id) $("[data-simulations]")?.replaceChildren(blocSimulations(await service.mesSimulations().catch(() => []), afficherTableau));
+      }
+    }
     setTimeout(() => poserQuestion(q), 50);
   }
 

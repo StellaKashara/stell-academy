@@ -88,11 +88,28 @@ function dire(note, ...morceaux) {
 }
 function lien(texte, href) { return Object.assign(document.createElement("a"), { textContent: texte, href }); }
 
+/** « Poser une question sur ma simulation » : garde les résultats affichés, puis ouvre la messagerie. */
+export const CLE_QUESTION = "stell-question-simulation";
+function poserQuestion(evenement) {
+  evenement.preventDefault();
+  try {
+    localStorage.setItem(CLE_QUESTION, JSON.stringify({ outil, nom: nomOutil, resume: resumer(), donnees: capturer(), ts: Date.now() }));
+  } catch { /* sans stockage : la question part sans les chiffres */ }
+  window.location.href = lienEspace(`?question=simulation&outil=${encodeURIComponent(nomOutil)}#messages`);
+}
+
 async function demarrer() {
   if (!outil || (!estConfigure() && !apercu)) return;
+  document.querySelectorAll("[data-poser-question]").forEach((a) => a.addEventListener("click", poserQuestion));
   const elements = ui();
   if (!elements) return;
-  const service = estConfigure() ? await serviceSupabase() : serviceDemo([], { racine });
+  const question = Object.assign(document.createElement("a"), {
+    href: lienEspace(`?question=simulation&outil=${encodeURIComponent(nomOutil)}#messages`),
+    className: "bouton bouton--trait", textContent: "Poser une question sur ma simulation",
+  });
+  question.addEventListener("click", poserQuestion);
+  elements.bouton.after(question);
+  const service = apercu || !estConfigure() ? serviceDemo([], { racine }) : await serviceSupabase();
 
   elements.bouton.addEventListener("click", async () => {
     const { bouton, note } = elements;
