@@ -85,3 +85,36 @@ set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-000
 delete from public.batteries;
 select count(*) as batteries_apres_effacement from public.batteries;  -- 0
 reset role;
+
+-- Espace admin : liste des comptes réservée à l’administratrice
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';
+select count(*) >= 3 as admin_voit_les_comptes, bool_or(email is not null) as admin_voit_les_emails from public.admin_comptes();
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+select 'ERREUR ATTENDUE (non admin) :' as test; select count(*) from public.admin_comptes();
+reset role;
+set role anon; set request.jwt.claim.sub = '';
+select 'ERREUR ATTENDUE (anonyme) :' as test; select count(*) from public.admin_comptes();
+reset role;
+-- L’administratrice valide une adhésion et marque une inscription payée
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
+select statut, paiement from public.s_inscrire('2027-02-06-p1-etudes');
+select statut from public.demander_adhesion('professionnel', 'annuel');
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';
+select (select count(*) from public.adhesions) as adhesions_total, (select count(*) from public.inscriptions) as inscriptions_total;
+update public.adhesions set statut = 'active', paiement = 'paye', debut = current_date, fin = current_date + 365 where statut = 'demandee';
+select count(*) as adhesions_activees_par_admin from public.adhesions where statut = 'active';
+update public.inscriptions set paiement = 'paye' where paiement = 'a_payer';
+select count(*) as inscriptions_payees from public.inscriptions where paiement = 'paye';
+update public.sessions set prix = 50, places = 15 where id = '2027-02-06-p1-etudes';
+select prix, places from public.sessions where id = '2027-02-06-p1-etudes';
+reset role;
+-- Un compte ordinaire ne peut pas marquer « payé » ni changer un prix
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+update public.inscriptions set paiement = 'offert';
+update public.sessions set prix = 1;
+reset role;
+select count(*) filter (where paiement = 'offert' and montant > 0) as offerts_par_non_admin, (select prix from public.sessions where id = '2027-02-06-p1-etudes') as prix_inchange from public.inscriptions;

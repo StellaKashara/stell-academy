@@ -11,6 +11,7 @@ su postgres -c "$BIN/initdb -D $TMP/data -A trust -U postgres >/dev/null && $BIN
 P="psql -h $TMP -p 5545 -U postgres -q -X -d postgres"
 $P -f "$ICI/mock.sql"
 $P -v ON_ERROR_STOP=1 -f "$ICI/../schema.sql" 2>&1 | grep -v NOTICE || true
+$P -v ON_ERROR_STOP=1 -f "$ICI/../admin.sql" 2>&1 | grep -v NOTICE || true
 $P -c "grant select, insert, update, delete on all tables in schema public to anon, authenticated;"
 $P -v ON_ERROR_STOP=1 -f "$ICI/../sessions.sql"
 $P -f "$ICI/test.sql"

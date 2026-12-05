@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espace admin — Stell’ A-cademy</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Espace réservé à l’administratrice de Stell’ A-cademy.">
+<meta name="theme-color" content="#2E211A" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F0A07" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:site_name" content="Stell’ A-cademy">
+<meta property="og:title" content="Espace admin — Stell’ A-cademy">
+<meta property="og:description" content="Espace réservé à l’administratrice de Stell’ A-cademy.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/bodoni-moda-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>document.documentElement.classList.add("js");</script>
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <div class="conteneur entete__inner">
+    <!-- [À FOURNIR : fichier du logo officiel]
+         En attendant, le nom est écrit en simple texte. Ne jamais le remplacer par un logo recréé. -->
+    <a class="marque" href="../">
+      <span class="marque__nom">Stell’ A-cademy</span>
+      <span class="marque__devise" lang="en">Exception is you</span>
+    </a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-bouton__trait" aria-hidden="true"></span>Menu
+    </button>
+    <nav class="menu" id="menu" aria-label="Menu principal">
+      <ul class="menu__liens">
+        <li><a href="../poles/">Nos 6 pôles</a></li>
+        <li><a href="../services-phares/">Services phares</a></li>
+        <li><a href="../outils/">Simulateurs &amp; Outils</a></li>
+        <li><a href="../permis/">Permis de conduire</a></li>
+        <li><a href="../consultation-decouverte/">Consultation découverte</a></li>
+        <li><a href="../nos-partenaires/">Nos partenaires</a></li>
+        <li><a href="../actualites/">Actualités</a></li>
+        <li><a href="../a-propos/">À propos</a></li>
+      </ul>
+      <a class="bouton bouton--nude menu__contact" href="../contact/">Contact</a>
+      <a class="menu__compte" href="../mon-espace/"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Mon espace</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="bloc admin" aria-labelledby="titre-admin">
+  <div class="conteneur">
+    <p class="surtitre">Espace admin</p>
+    <h1 id="titre-admin">Gérer <em>Stell’&nbsp;A-cademy.</em></h1>
+    <p class="admin__demo" data-demo hidden><strong>Aperçu privé · démonstration.</strong> Les personnes et inscriptions affichées sont inventées. Vous pouvez tout essayer&nbsp;: rien n’est enregistré.</p>
+
+    <div class="admin__contenu" aria-live="polite">
+      <div class="espace__carte" data-etat="chargement"><p class="note">Chargement…</p></div>
+
+      <div class="espace__carte" data-etat="bientot" hidden>
+        <h2>L’espace admin n’est pas <em>encore branché.</em></h2>
+        <p class="texte-2">Il fonctionnera dès que la base de données sera reliée au site.</p>
+      </div>
+
+      <div class="espace__carte" data-etat="connexion" hidden>
+        <h2>Connectez-vous <em>d’abord.</em></h2>
+        <p class="texte-2">Connectez-vous dans «&nbsp;Mon espace&nbsp;» avec le compte administrateur, puis revenez sur cette page.</p>
+        <div class="actions"><a class="bouton bouton--plein" href="../mon-espace/">Aller à Mon espace</a></div>
+      </div>
+
+      <div class="espace__carte" data-etat="refuse" hidden>
+        <h2>Page <em>réservée.</em></h2>
+        <p class="texte-2">Cette page est réservée à l’administratrice de Stell’&nbsp;A-cademy.</p>
+        <div class="actions"><a class="bouton bouton--trait" href="../mon-espace/">Retour à Mon espace</a></div>
+      </div>
+
+      <div data-etat="tableau" hidden>
+        <fieldset class="segment admin__onglets">
+          <legend class="visuellement-cache">Rubrique</legend>
+          <span>
+            <label><input type="radio" name="onglet" value="apercu" checked><span>Vue d’ensemble</span></label>
+            <label><input type="radio" name="onglet" value="sessions"><span>Sessions</span></label>
+            <label><input type="radio" name="onglet" value="adhesions"><span>Adhésions <span data-badge="adhesions"></span></span></label>
+            <label><input type="radio" name="onglet" value="comptes"><span>Comptes</span></label>
+            <label><input type="radio" name="onglet" value="bien-etre"><span>À recontacter</span></label>
+          </span>
+        </fieldset>
+        <p class="formulaire__erreur" role="alert" data-erreur-admin hidden></p>
+        <div class="admin__panneau" data-panneau="apercu"></div>
+        <div class="admin__panneau" data-panneau="sessions" hidden></div>
+        <div class="admin__panneau" data-panneau="adhesions" hidden></div>
+        <div class="admin__panneau" data-panneau="comptes" hidden></div>
+        <div class="admin__panneau" data-panneau="bien-etre" hidden></div>
+      </div>
+    </div>
+  </div>
+</section>
+<script type="application/json" id="sessions-donnees">[{"id": "2027-02-06-p1-etudes", "pole": 1, "date": "2027-02-06", "debut": "10:00", "fin": "13:00", "titre": "Organiser ses études et gérer son temps", "format": "Atelier collectif", "lieu": "En ligne", "places": 12, "prix": 45, "prix_membre": 36, "prix_etudiant": 25}, {"id": "2027-02-13-p1-budget", "pole": 1, "date": "2027-02-13", "debut": "10:00", "fin": "13:00", "titre": "Gérer son budget d’étudiant", "format": "Atelier collectif", "lieu": "En ligne", "places": 12, "prix": 45, "prix_membre": 36, "prix_etudiant": 25}, {"id": "2027-02-20-p1-individuel", "pole": 1, "date": "2027-02-20", "debut": null, "fin": null, "titre": "Méthodes de travail et préparation aux examens", "format": "Formation individuelle", "lieu": "En ligne ou sur place", "places": 6, "prix": 60, "prix_membre": 48, "prix_etudiant": null}, {"id": "2027-02-07-p2-brunch", "pole": 2, "date": "2027-02-07", "debut": "10:30", "fin": "13:00", "titre": "Brunch réseau des indépendants", "format": "Rencontre réseau", "lieu": null, "places": 30, "prix": 15, "prix_membre": 0, "prix_etudiant": null}, {"id": "2027-02-14-p2-pitch", "pole": 2, "date": "2027-02-14", "debut": "10:30", "fin": "13:00", "titre": "Atelier pitch & speed networking", "format": "Rencontre réseau", "lieu": null, "places": 30, "prix": 15, "prix_membre": 0, "prix_etudiant": null}, {"id": "2027-02-21-p2-etudiants-entreprises", "pole": 2, "date": "2027-02-21", "debut": "14:00", "fin": "17:00", "titre": "Rencontre étudiants & entreprises", "format": "Événement partenaire", "lieu": null, "places": 40, "prix": 15, "prix_membre": 0, "prix_etudiant": null}, {"id": "2027-02-06-p6-premiers-pas", "pole": 6, "date": "2027-02-06", "debut": "14:00", "fin": "17:00", "titre": "Premiers pas avec l’IA", "format": "Atelier collectif", "lieu": "En ligne", "places": 12, "prix": 49, "prix_membre": 39, "prix_etudiant": null}, {"id": "2027-02-13-p6-demandes", "pole": 6, "date": "2027-02-13", "debut": "14:00", "fin": "17:00", "titre": "Bien formuler ses demandes à une IA", "format": "Atelier collectif", "lieu": "En ligne", "places": 12, "prix": 49, "prix_membre": 39, "prix_etudiant": null}, {"id": "2027-02-20-p6-individuel", "pole": 6, "date": "2027-02-20", "debut": null, "fin": null, "titre": "Gagner du temps avec l’IA dans votre activité", "format": "Accompagnement individuel", "lieu": "En ligne ou sur place", "places": 6, "prix": 95, "prix_membre": 76, "prix_etudiant": null}]</script>
+<div hidden data-admin-config data-apercu=""></div>
+<script type="module" src="../assets/js/compte/admin.js"></script>
+</main>
+
+<footer class="pied">
+  <div class="conteneur pied__grille">
+    <div class="pied__marque">
+      <p class="pied__nom">Stell’ A-cademy</p>
+      <p class="pied__devise" lang="en">Exception is you</p>
+      <p>Accompagnement, formation, mise en relation et solutions pratiques, en Belgique.</p>
+      <p><a href="../contact/">Prendre rendez-vous</a></p>
+    </div>
+
+    <nav class="pied__colonne" aria-label="Nos 6 pôles">
+      <h2>Nos 6 pôles</h2>
+      <ul>
+        <li><a href="../poles/formation-coaching/">Formation &amp; Coaching</a></li>
+        <li><a href="../poles/reseautage-mise-en-relation/">Réseautage &amp; Mise en relation</a></li>
+        <li><a href="../poles/comptabilite-fiscalite-entrepreneuriat/">Comptabilité, Fiscalité &amp; Entrepreneuriat</a></li>
+        <li><a href="../poles/project-facility-management/">Project &amp; Facility Management</a></li>
+        <li><a href="../poles/image-creativite/">Image &amp; Créativité</a></li>
+        <li><a href="../poles/innovation-intelligence-artificielle/">Digitalisation &amp; Intelligence Artificielle</a></li>
+      </ul>
+    </nav>
+
+    <nav class="pied__colonne" aria-label="Stell’ A-cademy">
+      <h2>Stell’ A-cademy</h2>
+      <ul>
+        <li><a href="../services-phares/">Services phares</a></li>
+        <li><a href="../outils/">Simulateurs &amp; Outils</a></li>
+        <li><a href="../consultation-decouverte/">Consultation découverte</a></li>
+        <li><a href="../demander-un-devis/">Demander un devis</a></li>
+        <li><a href="../nos-partenaires/">Nos partenaires</a></li>
+        <li><a href="../actualites/">Actualités</a></li>
+        <li><a href="../a-propos/">À propos</a></li>
+        <li><a href="../contact/">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="pied__colonne">
+      <h2>Informations légales</h2>
+      <dl class="pied__legal">
+        <div><dt>Nom légal</dt><dd><span class="a-completer">[À COMPLÉTER : nom légal et forme juridique]</span></dd></div>
+        <div><dt>Adresse</dt><dd><span class="a-completer">[À COMPLÉTER : adresse]</span></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:contact@stellacademy.com">contact@stellacademy.com</a></dd></div>
+        <div><dt>Téléphone</dt><dd><span class="a-completer">[À COMPLÉTER : téléphone]</span></dd></div>
+        <div><dt>N° d’entreprise (BCE)</dt><dd><span class="a-completer">[À COMPLÉTER : numéro BCE]</span></dd></div>
+        <div><dt>TVA</dt><dd><span class="a-completer">[À COMPLÉTER : numéro de TVA, si assujettie]</span></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/stell_a_cademy/" rel="noopener">@stell_a_cademy</a></dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="conteneur pied__bas">
+    <p>© 2026 Stell’ A-cademy</p>
+    <ul>
+      <li><a href="../mentions-legales/">Mentions légales</a></li>
+      <li><a href="../confidentialite/">Confidentialité</a></li>
+      <li><a href="../conditions-generales/">Conditions générales</a></li>
+      <li><a href="../cookies/">Cookies</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

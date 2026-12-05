@@ -18,11 +18,12 @@ export function client() {
 }
 
 const court = (h) => (h ? String(h).slice(0, 5) : null);
-const normaliser = (s) => ({
+export const normaliser = (s) => ({
   id: s.id, pole: s.pole, date: s.jour, debut: court(s.debut), fin: court(s.fin),
   titre: s.titre, format: s.format, lieu: s.lieu, places: s.places,
   prix: Number(s.prix), prix_membre: s.prix_membre == null ? null : Number(s.prix_membre),
   prix_etudiant: s.prix_etudiant == null ? null : Number(s.prix_etudiant),
+  publiee: s.publiee !== false,
 });
 
 function verifier({ data, error }) {
@@ -74,7 +75,7 @@ export async function serviceSupabase() {
       verifier(await sb.from("profils").upsert(ligne));
     },
     async sessions() {
-      return verifier(await sb.from("sessions").select("*").order("jour")).map(normaliser);
+      return verifier(await sb.from("sessions").select("*").eq("publiee", true).order("jour")).map(normaliser);
     },
     async placesRestantes() {
       const lignes = verifier(await sb.rpc("places_restantes"));
@@ -133,6 +134,9 @@ export async function serviceSupabase() {
     async supprimerCompte() {
       verifier(await sb.rpc("supprimer_mon_compte"));
       await sb.auth.signOut();
+    },
+    async estAdmin() {
+      try { return (await sb.rpc("est_admin")).data === true; } catch { return false; }
     },
   };
 }
@@ -255,5 +259,6 @@ export function serviceDemo(sessionsPage = [], { racine = "../" } = {}) {
     async effacerBatteries() { maj((e) => { e.batteries = []; }); },
     async majAccords(accords) { maj((e) => { e.profil = { ...e.profil, ...accords }; }); },
     async supprimerCompte() { await pause(); ecrire({}); },
+    async estAdmin() { return false; },
   };
 }

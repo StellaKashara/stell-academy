@@ -651,7 +651,7 @@ def sessions_tableau(m):
         return '<p class="note">Les prochaines dates seront annoncées ici.</p>'
     theme = "Rencontre" if pole == 2 else "Thème"
     return (
-        f'<div class="tableau-defile" tabindex="0" role="region" aria-labelledby="{etiquette}">\n'
+        f'<div class="tableau-defile" tabindex="0" role="region" aria-labelledby="{etiquette}" data-sessions-pole="{pole}" data-racine="{{{{racine}}}}" data-apercu="{{{{mode-apercu}}}}">\n'
         '      <table class="tableau tableau--sessions">\n'
         "        <thead>\n"
         f'          <tr><th scope="col">Date</th><th scope="col">{theme}</th><th scope="col">Format</th><th scope="col">Lieu</th><th scope="col">Prix</th><th scope="col"><span class="visuellement-cache">Inscription</span></th></tr>\n'
@@ -717,6 +717,8 @@ def construire_page(gabarit, page):
     html = html.replace("{{avertissement-bien-etre}}", AVERTISSEMENT_BIEN_ETRE)
     html = re.sub(r"\{\{photo:(\d\d)([^}]*)\}\}", photo, html)
     html = re.sub(r"\{\{autres-poles:(\d)\}\}", autres_poles, html)
+    if page.get("robots") == "noindex":
+        html = html.replace("<meta name=\"description\"", "<meta name=\"robots\" content=\"noindex, nofollow\">\n<meta name=\"description\"", 1)
     html = html.replace("{{titre}}", page["titre"])
     html = html.replace("{{description}}", page["description"])
     menu = page.get("menu", "")
@@ -840,7 +842,8 @@ def main():
         cible = sortie / chemin / "index.html" if chemin else sortie / "index.html"
         cible.parent.mkdir(parents=True, exist_ok=True)
         cible.write_text(html, encoding="utf-8")
-        construites.append(chemin)
+        if page.get("robots") != "noindex":
+            construites.append(chemin)  # les pages « noindex » (espace admin) restent hors de la recherche
         print("écrit", cible.relative_to(sortie))
     # Pages générées de la rubrique Permis (leçons, panneaux) à partir des questions publiées
     if permis_visible():

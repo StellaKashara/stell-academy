@@ -835,6 +835,10 @@ async function afficherTableau() {
     h("dt", {}, "Téléphone"), h("dd", {}, p.telephone || "—"),
     h("dt", {}, "Actualités"), h("dd", {}, p.newsletter ? "Oui" : "Non")));
 
+  // Lien vers l’espace admin (seulement si la base confirme que la personne est administratrice)
+  const lienAdmin = $("[data-lien-admin]");
+  if (lienAdmin) lienAdmin.hidden = !(await service.estAdmin().catch(() => false));
+
   montrer("tableau");
 }
 

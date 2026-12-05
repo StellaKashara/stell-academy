@@ -1,32 +1,67 @@
-// Tableaux de sessions : affiche les places restantes quand la base est branchée.
+// Tableaux de sessions des pages pôles : quand la base est branchée, les dates, lieux, prix et places
+// viennent de la base (modifiables dans l’espace admin). Sans réseau, le tableau écrit dans la page reste affiché.
 import { estConfigure } from "./config.js";
-import { libellePlaces } from "./logique.js";
-import { client } from "./service.js";
+import { libellePlaces, celluleDate, cellulePrix } from "./logique.js";
+import { client, normaliser } from "./service.js";
 
-async function afficherPlaces() {
-  const cibles = document.querySelectorAll("[data-places]");
-  if (!cibles.length || !estConfigure()) return;
+function h(balise, attributs = {}, ...enfants) {
+  const el = document.createElement(balise);
+  for (const [cle, valeur] of Object.entries(attributs)) if (valeur != null) el.setAttribute(cle, valeur);
+  for (const enfant of enfants.flat()) {
+    if (enfant == null || enfant === false) continue;
+    el.append(enfant instanceof Node ? enfant : document.createTextNode(String(enfant)));
+  }
+  return el;
+}
+
+function ligne(s, restantes, lienInscription) {
+  const d = celluleDate(s);
+  const p = cellulePrix(s);
+  const complet = restantes != null && restantes <= 0;
+  const action = complet
+    ? h("a", { href: lienInscription.contact, "aria-disabled": "true" }, "Complet — nous écrire")
+    : h("a", { href: lienInscription.session(s.id) }, "S’inscrire", h("span", { class: "visuellement-cache" }, ` à « ${s.titre} »`), " →");
+  return h("tr", {},
+    h("td", { class: "tableau__date" }, d.jour, h("br"), h("span", { class: "note" }, d.detail)),
+    h("td", {}, h("strong", {}, s.titre)),
+    h("td", {}, s.format),
+    h("td", {}, s.lieu || "Lieu communiqué bientôt"),
+    h("td", {}, p.prix, p.details ? [h("br"), h("span", { class: "note" }, p.details)] : null),
+    h("td", { class: "tableau__action" }, action,
+      h("span", { class: `tableau__places${complet ? " tableau__places--complet" : ""}` }, libellePlaces(restantes))));
+}
+
+async function actualiser() {
+  const tableaux = document.querySelectorAll("[data-sessions-pole]");
+  if (!tableaux.length || !estConfigure()) return;
   try {
     const sb = await client();
-    const { data, error } = await sb.rpc("places_restantes");
-    if (error || !Array.isArray(data)) return;
-    const parSession = Object.fromEntries(data.map((l) => [l.session_id, l.restantes]));
-    cibles.forEach((el) => {
-      const id = el.dataset.places;
-      if (!(id in parSession)) return;
-      const restantes = parSession[id];
-      el.textContent = libellePlaces(restantes);
-      el.classList.toggle("tableau__places--complet", restantes <= 0);
-      const lien = document.querySelector(`[data-session="${CSS.escape(id)}"]`);
-      if (lien && restantes <= 0) {
-        lien.setAttribute("aria-disabled", "true");
-        lien.firstChild.textContent = "Complet — nous écrire";
-        lien.href = lien.href.replace(/mon-espace\/(index\.html)?\?inscription=.*/, "contact/");
-      }
+    const aujourdhui = new Date().toISOString().slice(0, 10);
+    const [sessions, places] = await Promise.all([
+      sb.from("sessions").select("*").eq("publiee", true).gte("jour", aujourdhui).order("jour"),
+      sb.rpc("places_restantes"),
+    ]);
+    if (sessions.error || !Array.isArray(sessions.data)) return;
+    const restantes = places.error || !Array.isArray(places.data)
+      ? {} : Object.fromEntries(places.data.map((l) => [l.session_id, l.restantes]));
+    const toutes = sessions.data.map(normaliser);
+    tableaux.forEach((zone) => {
+      const pole = Number(zone.dataset.sessionsPole);
+      const racine = zone.dataset.racine || "../../";
+      const fin = zone.dataset.apercu === "1" ? "index.html" : "";
+      const liens = {
+        session: (id) => `${racine}mon-espace/${fin}?inscription=${encodeURIComponent(id)}`,
+        contact: `${racine}contact/${fin}`,
+      };
+      const lignes = toutes.filter((s) => s.pole === pole).map((s) => ligne(s, restantes[s.id], liens));
+      const corps = zone.querySelector("tbody");
+      if (!corps) return;
+      if (lignes.length) corps.replaceChildren(...lignes);
+      else zone.replaceWith(h("p", { class: "note" }, "Les prochaines dates seront annoncées ici."));
     });
   } catch {
-    // Sans réseau ou sans base : le tableau reste utilisable tel quel.
+    // Sans réseau ou sans base : le tableau écrit dans la page reste utilisable.
   }
 }
 
-afficherPlaces();
+actualiser();

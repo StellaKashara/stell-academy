@@ -256,3 +256,23 @@ export function choisirProgression(locale, compte) {
   if (!locale || n(locale) === 0) return { source: "compte", donnees: compte };
   return n(compte) > n(locale) ? { source: "compte", donnees: compte } : { source: "appareil", donnees: locale };
 }
+
+const JOURS_LUNDI = ["Lun.", "Mar.", "Mer.", "Jeu.", "Ven.", "Sam.", "Dim."];
+
+/** Cellule « Date » des tableaux de sessions : { jour: "Sam. 6 février", detail: "2027 · 10 h – 13 h" }. */
+export function celluleDate(session) {
+  const [a, m, j] = session.date.split("-").map(Number);
+  const jourSemaine = (new Date(Date.UTC(a, m - 1, j)).getUTCDay() + 6) % 7;
+  const horaire = session.debut ? `${heure(session.debut)} – ${heure(session.fin)}` : "sur rendez-vous";
+  return { jour: `${JOURS_LUNDI[jourSemaine]}${NB}${j === 1 ? "1er" : j}${NB}${MOIS[m - 1]}`, detail: `${a} · ${horaire}` };
+}
+
+/** Cellule « Prix » : { prix: "45 €", details: "étudiants : 25 € · membres : 36 €" }. */
+export function cellulePrix(session) {
+  const extras = [];
+  if (session.prix_etudiant != null) extras.push(`étudiants${NB}: ${libellePrix(Number(session.prix_etudiant))}`);
+  if (session.prix_membre != null) {
+    extras.push(Number(session.prix_membre) === 0 ? "gratuit pour les membres" : `membres${NB}: ${libellePrix(Number(session.prix_membre))}`);
+  }
+  return { prix: libellePrix(Number(session.prix)), details: extras.join(" · ") };
+}

@@ -1,0 +1,55 @@
+chemin: admin/
+titre: Espace admin — Stell’ A-cademy
+description: Espace réservé à l’administratrice de Stell’ A-cademy.
+robots: noindex
+---
+<section class="bloc admin" aria-labelledby="titre-admin">
+  <div class="conteneur">
+    <p class="surtitre">Espace admin</p>
+    <h1 id="titre-admin">Gérer <em>Stell’&nbsp;A-cademy.</em></h1>
+    <p class="admin__demo" data-demo hidden><strong>Aperçu privé · démonstration.</strong> Les personnes et inscriptions affichées sont inventées. Vous pouvez tout essayer&nbsp;: rien n’est enregistré.</p>
+
+    <div class="admin__contenu" aria-live="polite">
+      <div class="espace__carte" data-etat="chargement"><p class="note">Chargement…</p></div>
+
+      <div class="espace__carte" data-etat="bientot" hidden>
+        <h2>L’espace admin n’est pas <em>encore branché.</em></h2>
+        <p class="texte-2">Il fonctionnera dès que la base de données sera reliée au site.</p>
+      </div>
+
+      <div class="espace__carte" data-etat="connexion" hidden>
+        <h2>Connectez-vous <em>d’abord.</em></h2>
+        <p class="texte-2">Connectez-vous dans «&nbsp;Mon espace&nbsp;» avec le compte administrateur, puis revenez sur cette page.</p>
+        <div class="actions"><a class="bouton bouton--plein" href="{{racine}}mon-espace/">Aller à Mon espace</a></div>
+      </div>
+
+      <div class="espace__carte" data-etat="refuse" hidden>
+        <h2>Page <em>réservée.</em></h2>
+        <p class="texte-2">Cette page est réservée à l’administratrice de Stell’&nbsp;A-cademy.</p>
+        <div class="actions"><a class="bouton bouton--trait" href="{{racine}}mon-espace/">Retour à Mon espace</a></div>
+      </div>
+
+      <div data-etat="tableau" hidden>
+        <fieldset class="segment admin__onglets">
+          <legend class="visuellement-cache">Rubrique</legend>
+          <span>
+            <label><input type="radio" name="onglet" value="apercu" checked><span>Vue d’ensemble</span></label>
+            <label><input type="radio" name="onglet" value="sessions"><span>Sessions</span></label>
+            <label><input type="radio" name="onglet" value="adhesions"><span>Adhésions&nbsp;<b class="admin__badge" data-badge="adhesions"></b></span></label>
+            <label><input type="radio" name="onglet" value="comptes"><span>Comptes</span></label>
+            <label><input type="radio" name="onglet" value="bien-etre"><span>À recontacter</span></label>
+          </span>
+        </fieldset>
+        <p class="formulaire__erreur" role="alert" data-erreur-admin hidden></p>
+        <div class="admin__panneau" data-panneau="apercu"></div>
+        <div class="admin__panneau" data-panneau="sessions" hidden></div>
+        <div class="admin__panneau" data-panneau="adhesions" hidden></div>
+        <div class="admin__panneau" data-panneau="comptes" hidden></div>
+        <div class="admin__panneau" data-panneau="bien-etre" hidden></div>
+      </div>
+    </div>
+  </div>
+</section>
+{{sessions-donnees}}
+<div hidden data-admin-config data-apercu="{{mode-apercu}}"></div>
+<script type="module" src="{{racine}}assets/js/compte/admin.js"></script>
