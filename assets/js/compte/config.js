@@ -5,8 +5,8 @@
 //
 // Tant que ces deux valeurs sont vides, l’espace membre affiche « bientôt disponible »
 // (et un mode démonstration dans l’aperçu privé).
-export const SUPABASE_URL = "";
-export const SUPABASE_CLE_PUBLIQUE = "";
+export const SUPABASE_URL = "https://fseqcgpfuzrvrwfsbhnb.supabase.co";
+export const SUPABASE_CLE_PUBLIQUE = "sb_publishable_ANxdwuXlQmKJXlAxbUnj_g_YFl89Uz5";
 
 // Bibliothèque officielle Supabase, chargée seulement quand la connexion est configurée.
 export const SUPABASE_JS = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";

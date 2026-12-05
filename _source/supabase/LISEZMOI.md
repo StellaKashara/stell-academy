@@ -14,7 +14,7 @@ Il ne contient **aucun secret**.
 
 ## Mise en route (une seule fois, avec la fondatrice)
 
-1. Projet Supabase au nom de la fondatrice, région **Central EU (Frankfurt)**.
+1. Projet Supabase au nom de la fondatrice, région UE (Paris ou Frankfurt).
 2. SQL Editor : coller et exécuter `schema.sql`, puis `sessions.sql`.
 3. Authentication > URL Configuration :
    - Site URL : l’adresse du site (préprod : `https://stellakashara.github.io/stell-academy/`).

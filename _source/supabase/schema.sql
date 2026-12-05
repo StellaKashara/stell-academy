@@ -352,3 +352,10 @@ drop policy if exists "batteries : admin si partage accepté" on public.batterie
 create policy "batteries : admin si partage accepté" on public.batteries
   for select using (public.est_admin() and exists (
     select 1 from public.profils p where p.id = batteries.utilisateur and p.partage_batterie));
+
+-- 11. Droits d’accès explicites ----------------------------------------------------
+-- Les règles ci-dessus (Row Level Security) décident de ce que chacun voit ; ces lignes
+-- ouvrent simplement l’accès aux tables, au cas où le projet ne le fait pas par défaut.
+grant usage on schema public to anon, authenticated;
+grant select on public.sessions to anon;
+grant select, insert, update, delete on all tables in schema public to authenticated;
