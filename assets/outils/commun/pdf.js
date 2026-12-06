@@ -92,25 +92,32 @@ export function creerPDF(doc) {
   const pages = [];
   const images = [];
   let ops = [], y = 0;
-  const texte = (x, yy, f, t, s, couleur = C.espresso) => ops.push(`BT ${rvb(couleur)} rg /${f} ${t} Tf ${x.toFixed(2)} ${yy.toFixed(2)} Td (${echapper(s)}) Tj ET`);
+  const texte = (x, yy, f, t, s, couleur = C.espresso, espacement = 0) => ops.push(`BT ${rvb(couleur)} rg /${f} ${t} Tf ${espacement} Tc ${x.toFixed(2)} ${yy.toFixed(2)} Td (${echapper(s)}) Tj ET`);
   const rect = (x, yy, w, h, couleur) => ops.push(`${rvb(couleur)} rg ${x.toFixed(2)} ${yy.toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)} re f`);
   const trait = (x1, y1, x2, y2, couleur = C.taupe, e = 0.5) => ops.push(`${rvb(couleur)} RG ${e} w ${x1.toFixed(2)} ${y1.toFixed(2)} m ${x2.toFixed(2)} ${y2.toFixed(2)} l S`);
 
+  // En-tête : la marque en grand, puis « STELL’ » en petite signature au-dessus du nom de l’outil.
+  const titreComplet = String(doc.titre || "Stell’ A-cademy");
+  const signe = /^Stell[’'] /.test(titreComplet) && !/^Stell[’'] A-cademy/i.test(titreComplet);
+  const nomOutilCourt = signe ? titreComplet.replace(/^Stell[’'] /, "") : titreComplet;
   const bandeau = (premiere) => {
     if (premiere) {
-      rect(0, H - 118, W, 118, C.espresso);
-      texte(M, H - 40, "F3", 10.5, versWinAnsi("STELL’ A-CADEMY"), C.nude);
+      const lignes = decouper(nomOutilCourt, 19, U, "F4").slice(0, 2);
+      const haut = 134 + (lignes.length - 1) * 22 + (signe ? 0 : -12);
+      rect(0, H - haut, W, haut, C.espresso);
+      texte(M, H - 58, "F4", 30, versWinAnsi("Stell’ A-cademy"), C.creme);
       if (doc.date) { const d = versWinAnsi(doc.date); texte(W - M - larg(d, 9.5, "F1"), H - 40, "F1", 9.5, d, C.nude); }
-      const lignes = decouper(doc.titre || "Stell’ A-cademy", 26, U, "F4");
-      lignes.slice(0, 2).forEach((l, i) => texte(M, H - 72 - i * 28, "F4", 26, l, C.creme));
-      trait(M, H - 118 + 14, M + 60, H - 118 + 14, C.nude, 1.2);
-      y = H - 118 - 22;
+      let yt = H - 84;
+      if (signe) { texte(M, yt, "F2", 7.5, versWinAnsi("STELL’"), C.nude, 1.6); yt -= 19; } else yt -= 7;
+      lignes.forEach((l, i) => texte(M, yt - i * 22, "F4", 19, l, C.nude));
+      trait(M, H - haut + 12, M + 60, H - haut + 12, C.nude, 1.2);
+      y = H - haut - 22;
       for (const l of doc.entete || []) for (const ll of decouper(l, 8.5, U)) { texte(M, y, "F1", 8.5, ll, C.marron); y -= 12; }
       y -= 8;
     } else {
       rect(0, H - 34, W, 34, C.espresso);
       texte(M, H - 22, "F3", 9, versWinAnsi("STELL’ A-CADEMY"), C.nude);
-      const t = versWinAnsi(doc.titre || "");
+      const t = versWinAnsi(nomOutilCourt);
       if (doc.date) {
         const d = versWinAnsi(doc.date);
         texte(M + larg(versWinAnsi("STELL’ A-CADEMY"), 9, "F3") + 14, H - 22, "F4", 10, t, C.creme);

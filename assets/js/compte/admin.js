@@ -1,7 +1,7 @@
 // Espace admin : vue d’ensemble, sessions (inscrits, paiements, modification), adhésions, comptes,
 // personnes ayant accepté d’être recontactées. Réservé à l’administratrice (vérifié par la base).
 import { estConfigure } from "./config.js";
-import { PROFILS, FORMULES, libelleDate, libellePrix, libelleDomaine } from "./logique.js";
+import { PROFILS, FORMULES, libelleDate, libellePrix, libelleDomaine, nomCourt } from "./logique.js";
 import { POINTS, NIVEAUX } from "./bien-etre.js";
 import {
   finAdhesion, aujourdhui, nomCompte, inscritsDe, resume, verifierSession, idSession, csv,
@@ -26,7 +26,7 @@ function h(balise, attributs = {}, ...enfants) {
     if (cle.startsWith("on")) el.addEventListener(cle.slice(2), valeur);
     else el.setAttribute(cle, valeur === true ? "" : valeur);
   }
-  for (const enfant of enfants.flat()) {
+  for (const enfant of enfants.flat(Infinity)) {
     if (enfant == null || enfant === false) continue;
     el.append(enfant instanceof Node ? enfant : document.createTextNode(String(enfant)));
   }
@@ -250,13 +250,16 @@ const brouillons = {};
 
 const texteAvecLiens = (texte) => segmenterLiens(texte).map((m) => (m.lien ? h("a", { href: m.lien, target: "_blank", rel: "noopener" }, m.lien) : m.texte));
 
+/** « STELL’ » en petites capitales devant le nom d’un outil, dans une ligne de texte. */
+const nomSigneLigne = (nom) => (nomCourt(nom) === nom ? nom : [h("span", { class: "marque-outil marque-outil--ligne" }, "Stell’"), " ", nomCourt(nom)]);
+
 function bulleAdmin(m, nom) {
   const sim = m.simulation;
   return h("li", { class: `fil__message${m.de_admin ? " fil__message--envoye" : " fil__message--recu"}` },
     h("p", { class: "fil__auteur" }, m.de_admin ? "Vous (Stell’ A-cademy)" : nom, " · ", h("time", { datetime: m.cree_le }, horodatage(m.cree_le)),
       !m.de_admin && !m.lu ? h("span", { class: "pastille" }, "Nouveau") : null),
-    m.outil ? h("p", { class: "fil__outil" }, `Outil : ${m.outil}`) : null,
-    sim ? h("p", { class: "fil__simulation" }, `Simulation jointe : ${sim.titre}`,
+    m.outil ? h("p", { class: "fil__outil" }, "Outil : ", nomSigneLigne(m.outil)) : null,
+    sim ? h("p", { class: "fil__simulation" }, "Simulation jointe : ", nomSigneLigne(sim.titre),
       Array.isArray(sim.resume) && sim.resume.length ? [h("br"), sim.resume.map(([t, v]) => `${t} : ${v}`).join(" · ")] : null) : null,
     h("p", { class: "fil__texte" }, texteAvecLiens(m.texte)));
 }
@@ -399,7 +402,7 @@ function carteDemande(d) {
       d.pole && d.pole !== "autre" ? ` · Pôle ${d.pole}` : ""),
     h("h3", {}, d.nom, d.statut === "nouvelle" ? h("span", { class: "pastille" }, "Nouvelle") : null),
     h("p", {}, h("a", { href: `mailto:${d.email}` }, d.email), d.activite ? [h("br"), h("span", { class: "note" }, d.activite)] : null),
-    d.outil ? h("p", {}, h("strong", {}, "Outil : "), d.outil) : null,
+    d.outil ? h("p", {}, h("strong", {}, "Outil : "), nomSigneLigne(d.outil)) : null,
     h("p", { class: "admin__message" }, d.message),
     h("div", { class: "admin__demande-pied" },
       h("label", { class: "champ" }, "Statut", statut),

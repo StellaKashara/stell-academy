@@ -29,7 +29,7 @@ function h(balise, attributs = {}, ...enfants) {
     if (cle.startsWith("on")) el.addEventListener(cle.slice(2), valeur);
     else el.setAttribute(cle, valeur === true ? "" : valeur);
   }
-  for (const enfant of enfants.flat()) {
+  for (const enfant of enfants.flat(Infinity)) {
     if (enfant == null || enfant === false) continue;
     el.append(enfant instanceof Node ? enfant : document.createTextNode(String(enfant)));
   }
@@ -38,6 +38,8 @@ function h(balise, attributs = {}, ...enfants) {
 
 /** « STELL’ » en petit au-dessus du nom de l’outil (comme dans le catalogue). */
 const nomSigne = (nom) => (nomCourt(nom) === nom ? nom : [h("span", { class: "marque-outil" }, "Stell’"), " ", nomCourt(nom)]);
+/** Même chose dans une ligne de texte (« Outil : STELL’ Budget ») : signature en petites capitales sur la ligne. */
+const nomSigneLigne = (nom) => (nomCourt(nom) === nom ? nom : [h("span", { class: "marque-outil marque-outil--ligne" }, "Stell’"), " ", nomCourt(nom)]);
 
 const outilsVisibles = (() => {
   try { return JSON.parse($("#outils-visibles")?.textContent || "{}"); } catch { return {}; }
@@ -444,8 +446,8 @@ function bulle(m) {
   const sim = m.simulation;
   return h("li", { class: `fil__message${m.de_admin ? " fil__message--recu" : " fil__message--envoye"}` },
     h("p", { class: "fil__auteur" }, m.de_admin ? "Stell’ A-cademy" : "Vous", " · ", h("time", { datetime: m.cree_le }, horodatage(m.cree_le))),
-    m.outil ? h("p", { class: "fil__outil" }, `Outil : ${m.outil}`) : null,
-    sim ? h("p", { class: "fil__simulation" }, `Simulation jointe : ${sim.titre}`,
+    m.outil ? h("p", { class: "fil__outil" }, "Outil : ", nomSigneLigne(m.outil)) : null,
+    sim ? h("p", { class: "fil__simulation" }, "Simulation jointe : ", nomSigneLigne(sim.titre),
       Array.isArray(sim.resume) && sim.resume.length ? [h("br"), sim.resume.map(([t, v]) => `${t} : ${v}`).join(" · ")] : null) : null,
     h("p", { class: "fil__texte" }, texteAvecLiens(m.texte)));
 }
@@ -460,7 +462,7 @@ function dessinerMessages() {
   zoneTexte.value = brouillon.texte;
   zoneTexte.addEventListener("input", () => { brouillon.texte = zoneTexte.value; });
   const jointe = brouillon.simulation || brouillon.outil
-    ? h("p", { class: "fil__jointe" }, brouillon.simulation ? `Simulation jointe : ${brouillon.simulation.titre}` : `Outil : ${brouillon.outil}`, " ",
+    ? h("p", { class: "fil__jointe" }, brouillon.simulation ? ["Simulation jointe : ", nomSigneLigne(brouillon.simulation.titre)] : ["Outil : ", nomSigneLigne(brouillon.outil)], " ",
       h("button", { class: "bouton-lien", type: "button", onclick: () => { brouillon.simulation = null; brouillon.outil = null; dessinerMessages(); } }, "Retirer"))
     : null;
   const erreurZone = h("p", { class: "formulaire__erreur", role: "alert", hidden: true });
@@ -537,7 +539,7 @@ function blocSimulations(liste, rafraichir) {
       ? h("p", { class: "note" }, sim.resume.slice(0, 3).map(([t, v]) => `${t} : ${v}`).join(" · "))
       : null;
     return h("li", { class: "espace__ligne" },
-      h("div", {}, h("h3", {}, sim.titre), resume),
+      h("div", {}, h("h3", {}, nomSigne(sim.titre)), resume),
       h("div", { class: "espace__ligne-droite" },
         h("a", { class: "bouton bouton--trait", href: `${lienSite(`outils/${sim.outil}/`)}?reprendre=${encodeURIComponent(sim.id)}` }, "Reprendre"),
         h("button", { class: "bouton-lien", type: "button", onclick: () => poserQuestion({ aide: "simulation", outil: outilsVisibles[sim.outil] || null, titre: sim.titre, simulation: resumeSimulation(sim) }) },

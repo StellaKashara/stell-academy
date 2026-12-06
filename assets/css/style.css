@@ -1662,3 +1662,6 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 /* Nom des outils dans les listes : « STELL’ » en petite signature au-dessus du nom */
 .marque-outil { display: block; font-family: var(--police-texte); font-style: normal; font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--texte-2); line-height: 1.4; margin-bottom: 2px; }
 .carte-outil__tete h3 { min-width: 0; overflow-wrap: break-word; hyphens: auto; }
+.marque-outil--ligne { display: inline; font-size: 0.68em; letter-spacing: 0.18em; margin: 0; vertical-align: 0.08em; }
+.raccourcis a:has(.marque-outil) { flex-direction: column; align-items: flex-start; justify-content: center; gap: 0; }
+.raccourcis a .marque-outil { margin-bottom: 1px; }
