@@ -103,11 +103,12 @@ export function creerPDF(doc) {
   const bandeau = (premiere) => {
     if (premiere) {
       const lignes = decouper(nomOutilCourt, 19, U, "F4").slice(0, 2);
-      const haut = 134 + (lignes.length - 1) * 22 + (signe ? 0 : -12);
+      const haut = 148 + (lignes.length - 1) * 22 + (signe ? 0 : -12);
       rect(0, H - haut, W, haut, C.espresso);
       texte(M, H - 58, "F4", 30, versWinAnsi("Stell’ A-cademy"), C.creme);
+      texte(M, H - 74, "F1", 7.5, versWinAnsi("EXCEPTION IS YOU"), C.taupe, 1.8); // devise, comme sur le site
       if (doc.date) { const d = versWinAnsi(doc.date); texte(W - M - larg(d, 9.5, "F1"), H - 40, "F1", 9.5, d, C.nude); }
-      let yt = H - 84;
+      let yt = H - 98;
       if (signe) { texte(M, yt, "F2", 7.5, versWinAnsi("STELL’"), C.nude, 1.6); yt -= 19; } else yt -= 7;
       lignes.forEach((l, i) => texte(M, yt - i * 22, "F4", 19, l, C.nude));
       trait(M, H - haut + 12, M + 60, H - haut + 12, C.nude, 1.2);
