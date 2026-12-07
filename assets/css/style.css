@@ -1681,3 +1681,17 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
   .entete__actions { flex: 1; justify-content: space-between; }
   .entete__actions .recherche-bouton { border-color: transparent; padding-inline: 10px; }
 }
+/* Téléphone : « Stell’ A-cademy » toujours sur une ligne, la devise juste en dessous ; loupe plus petite. */
+@media (max-width: 640px) {
+  .marque { flex-shrink: 0; }
+  .marque__nom, .marque__devise { white-space: nowrap; }
+  .entete__actions .recherche-bouton { min-height: 40px; padding: 6px 8px; }
+  .entete__actions .recherche-bouton svg { width: 16px; height: 16px; }
+}
+@media (max-width: 360px) {
+  .marque__nom { font-size: 20px; }
+  .marque__devise { font-size: 9.5px; letter-spacing: 0.18em; }
+  .entete__actions { gap: 4px; }
+  .menu-bouton { padding-inline: 12px; }
+}
+@media (max-width: 640px) { .entete__actions .recherche-bouton span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } }
