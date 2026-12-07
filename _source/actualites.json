@@ -2,6 +2,59 @@
   "nos_nouvelles": [],
   "semaines": [
     {
+      "semaine": "2026-12-07",
+      "articles": [
+        {
+          "pole": 1,
+          "titre": "Bruxelles Formation : deux séances d’information le 8 décembre",
+          "resume": "Bruxelles Formation organise le 8 décembre deux séances d’information : l’une sur les tests d’entrée des formations administratives et d’accueil (Gare Maritime), l’autre, en visioconférence, sur les formations aux métiers de la communication et du marketing. Les chercheurs d’emploi qui n’habitent pas à Bruxelles doivent aussi s’adresser au Forem ou au VDAB.",
+          "date": "2026-12-08",
+          "source": "Bruxelles Formation",
+          "url": "https://www.bruxellesformation.brussels/seances-information-bf/seance-dinformation_16498/"
+        },
+        {
+          "pole": 2,
+          "titre": "Liège : premier rendez-vous du TSL Business Club",
+          "resume": "Le TSL Business Club, un nouveau réseau qui réunit à Liège et en Wallonie des entrepreneurs, des étudiants porteurs de projet et des investisseurs, a tenu son premier rendez-vous le 3 décembre au VentureLab de Liège.",
+          "date": "2026-12-03",
+          "source": "TSL Business Club",
+          "url": "https://tslbusinessclub.be/"
+        },
+        {
+          "pole": 3,
+          "titre": "Pension minimum des indépendants : les organisations donnent leur avis",
+          "resume": "Le Comité général de gestion du statut social des indépendants a rendu le 30 novembre un avis sur la réforme de la pension minimum. L’UCM soutient un meilleur ciblage de la solidarité, mais demande que l’INASTI reçoive les moyens nécessaires pour établir les carrières des indépendants.",
+          "date": "2026-12-03",
+          "source": "UCM Voice",
+          "url": "https://www.ucmvoice.be/2026/12/03/pension-minimum-mieux-reconnaitre-le-travail-et-mieux-cibler-la-solidarite/"
+        },
+        {
+          "pole": 4,
+          "titre": "Charleroi : 4 500 vitres d’hôpital traitées pour laisser passer le réseau mobile",
+          "resume": "Le Grand Hôpital de Charleroi a fait traiter au laser ses 4 500 vitres par deux robots, en six mois et sans perturber l’activité, avec la technologie Wavetruth d’AGC Glass. Le traitement laisse passer le réseau mobile sans nuire à l’isolation ; le directeur du facility management de l’hôpital estime le coût à la moitié de celui d’autres solutions.",
+          "date": "2026-12-01",
+          "source": "L’Avenir",
+          "url": "https://lavenir.net/regions/charleroi/charleroi/2026/12/01/a-gosselies-agc-a-mis-au-point-un-traitement-laser-des-vitres-qui-laissent-passer-le-reseau-mobile-sans-nuire-a-lisolation-MP6BK2AH3JFCPCWR452OTJXRKU"
+        },
+        {
+          "pole": 5,
+          "titre": "Instagram ne recommande plus les contenus IA non signalés",
+          "resume": "Depuis le 2 décembre, Instagram ne suggère plus aux utilisateurs les contenus générés par intelligence artificielle qui ne sont pas étiquetés comme tels. Les entreprises qui publient des visuels créés ou retouchés avec l’IA ont donc intérêt à utiliser l’étiquette prévue pour garder leur visibilité.",
+          "date": "2026-12-02",
+          "source": "Blog du Modérateur (France)",
+          "url": "https://blogdumoderateur.com/instagram-durcit-regles-utilisation-ia"
+        },
+        {
+          "pole": 6,
+          "titre": "Une entreprise belge sur deux utilise désormais l’IA",
+          "resume": "Selon Statbel, 50,3 % des entreprises belges d’au moins dix personnes utilisent l’intelligence artificielle, contre 34,5 % en 2025 et 24,7 % en 2024. La part grimpe avec la taille : 45,2 % des entreprises de 10 à 49 personnes, 67,2 % de 50 à 249 personnes et 89,6 % à partir de 250 personnes.",
+          "date": "2026-12-03",
+          "source": "La Libre (d’après Statbel)",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/03/une-entreprise-belge-sur-deux-utilise-lintelligence-artificielle-P7DZLOH76VERFI4AVEUT5HVNQ4/"
+        }
+      ]
+    },
+    {
       "semaine": "2026-11-30",
       "articles": [
         {
