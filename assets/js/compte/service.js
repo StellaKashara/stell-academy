@@ -159,6 +159,19 @@ export async function serviceSupabase() {
         .subscribe();
       return () => sb.removeChannel(canal);
     },
+    async mesRetractations() {
+      return verifier(await sb.from("retractations").select("*").order("recue_le", { ascending: false }));
+    },
+    /** « Renoncer au contrat ici » : enregistre la déclaration (et annule le contrat) côté base. */
+    async renoncer(sorte, id, nom) {
+      return verifier(await sb.rpc("renoncer_contrat", { sorte_contrat: sorte, contrat: id, nom_declare: nom }));
+    },
+    /** Demande l’envoi immédiat de l’accusé de réception par e-mail. */
+    async envoyerAccuse(id) {
+      const { data, error } = await sb.functions.invoke("accuse-retractation", { body: { id } });
+      if (error || !data?.envoye_le) throw error || new Error("envoi_impossible");
+      return data;
+    },
     async nbDemandesNouvelles() {
       const { count, error } = await sb.from("demandes").select("id", { count: "exact", head: true }).eq("statut", "nouvelle");
       return error ? 0 : count || 0;
@@ -249,7 +262,7 @@ export function serviceDemo(sessionsPage = [], { racine = "../" } = {}) {
     async demanderAdhesion(formule, rythme) {
       await pause();
       if (etat().adhesion && ["demandee", "active"].includes(etat().adhesion.statut)) throw erreur("adhesion_existante");
-      const ligne = { formule, rythme, statut: "demandee", paiement: "a_payer", cree_le: new Date().toISOString() };
+      const ligne = { id: `demo-adh-${Date.now()}`, formule, rythme, statut: "demandee", paiement: "a_payer", cree_le: new Date().toISOString() };
       maj((e) => { e.adhesion = ligne; });
       return ligne;
     },
@@ -304,5 +317,35 @@ export function serviceDemo(sessionsPage = [], { racine = "../" } = {}) {
     async marquerMessagesLus() { maj((e) => { e.messages = (e.messages || []).map((m) => (m.de_admin ? { ...m, lu: true } : m)); }); },
     async nbMessagesNonLus() { return (etat().messages || []).filter((m) => m.de_admin && !m.lu).length; },
     async ecouterMessages(rappel) { ecouteurs.push(rappel); return () => {}; },
+    async mesRetractations() { return etat().retractations || []; },
+    async renoncer(sorte, id, nom) {
+      await pause();
+      const e = etat();
+      const deja = (e.retractations || []).find((r) => r.sorte === sorte && r.cible === id);
+      if (deja) return deja;
+      const contrat = sorte === "inscription" ? e.inscriptions.find((i) => i.id === id && i.statut === "inscrite")
+        : (e.adhesion?.id === id && ["demandee", "active"].includes(e.adhesion.statut) ? e.adhesion : null);
+      if (!contrat) throw erreur("contrat_inconnu");
+      const s = sorte === "inscription" ? sessionsPage.find((x) => x.id === contrat.session_id) : null;
+      const libelle = sorte === "inscription"
+        ? `Inscription : « ${s?.titre || "session"} » · ${s?.date ? s.date.split("-").reverse().join("/") : ""}`
+        : `Adhésion ${contrat.formule} (${contrat.rythme})`;
+      const ligne = {
+        id: `demo-ret-${Date.now()}`, sorte, cible: id, libelle, nom: String(nom).trim(), email: e.utilisateur?.email || "",
+        conclu_le: contrat.cree_le, recue_le: new Date().toISOString(), accuse_envoye_le: null, statut: "recue",
+      };
+      maj((x) => {
+        x.retractations = [ligne, ...(x.retractations || [])];
+        if (sorte === "inscription") x.inscriptions = x.inscriptions.map((i) => (i.id === id ? { ...i, statut: "annulee" } : i));
+        else x.adhesion = { ...x.adhesion, statut: "annulee" };
+      });
+      return ligne;
+    },
+    async envoyerAccuse(id) {
+      await pause();
+      const envoye_le = new Date().toISOString();
+      maj((x) => { x.retractations = (x.retractations || []).map((r) => (r.id === id ? { ...r, accuse_envoye_le: envoye_le } : r)); });
+      return { envoye_le };
+    },
   };
 }

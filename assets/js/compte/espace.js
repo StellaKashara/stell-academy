@@ -7,6 +7,7 @@ import {
 } from "./logique.js";
 import { serviceSupabase, serviceDemo } from "./service.js";
 import { segmenterLiens, erreurMessage, debutQuestion, horodatage } from "./messages-logique.js";
+import { contratsRenoncables, erreursDeclaration, texteAccuse, jourEnLettres, horodatageLettres } from "./retractation.js";
 import { pointPour, confirmationDue, batterieDuJour, niveauAide, NIVEAUX, CONSEIL_BAS, AIDE, OUTILS_BATTERIE } from "./bien-etre.js";
 
 const $ = (sel, racine = document) => racine.querySelector(sel);
@@ -394,7 +395,7 @@ function blocAdhesion(adhesion, rafraichir) {
       h("div", { class: "choix-grille" },
         h("label", { class: "choix" }, h("input", { type: "radio", name: "rythme", value: "annuel", checked: true }), h("span", {}, "À l’année")),
         h("label", { class: "choix" }, h("input", { type: "radio", name: "rythme", value: "mensuel" }), h("span", {}, "Au mois")))),
-    h("p", { class: "note" }, "Sans reconduction automatique. La formule Entreprise se règle à l’année. ",
+    h("p", { class: "note" }, "Sans reconduction automatique. La formule Entreprise se règle à l’année. Vous pouvez changer d’avis pendant 14 jours (« Renoncer au contrat ici »). ",
       h("a", { href: `${lienSite("poles/reseautage-mise-en-relation/")}#adhesion` }, "Voir le détail des formules")),
     h("div", { class: "formulaire__pied" }, h("button", { class: "bouton bouton--plein", type: "submit" }, "Demander mon adhésion")),
     h("p", { class: "formulaire__erreur", role: "alert", hidden: true }));
@@ -798,11 +799,109 @@ function blocDroits() {
       "Ce ne sont pas des conseils juridiques : votre établissement, votre commune ou l’organisme cité confirment votre situation."));
 }
 
+// --- Renoncer au contrat ici (droit de rétractation, 14 jours) ----------------------------------
+let dernierAccuse = null;
+const STATUT_RETRACTATION = { recue: "Reçue", remboursee: "Remboursée", traitee: "Traitée" };
+
+function carteAccuse(r, envoi) {
+  return h("div", { class: "espace__carte espace__carte--succes", tabindex: "-1", "data-accuse": "" },
+    h("span", { class: "formulaire__merci-mot" }, "C’est noté."),
+    h("h3", {}, "Votre rétractation est ", h("em", {}, "enregistrée.")),
+    texteAccuse(r).map((l) => h("p", { class: "texte-2" }, l)),
+    envoi === "ok"
+      ? h("p", { class: "note" }, `Un accusé de réception vient de vous être envoyé par e-mail à ${r.email}.`)
+      : h("p", { class: "note" }, "L’e-mail d’accusé de réception n’a pas pu partir tout de suite : gardez cette page (une capture d’écran suffit). Votre rétractation est bien enregistrée à l’heure indiquée, et nous vous envoyons l’accusé au plus vite."),
+    service.demo ? h("p", { class: "note" }, "Démonstration : aucun e-mail n’est envoyé.") : null);
+}
+
+function declaration(contrat, emailCompte, surFin) {
+  const nomParDefaut = profilCourant ? `${profilCourant.prenom} ${profilCourant.nom}` : "";
+  const erreur = h("p", { class: "formulaire__erreur", role: "alert", hidden: true });
+  const champNom = h("input", { type: "text", name: "nom", autocomplete: "name", value: nomParDefaut, required: true, maxlength: "160" });
+  const form = h("form", { class: "formulaire renoncer__form", novalidate: true },
+    h("p", { class: "surtitre" }, "Déclaration de rétractation"),
+    h("label", { class: "champ" }, "Votre nom", champNom),
+    h("dl", { class: "espace__profil" },
+      h("dt", {}, "Contrat"), h("dd", {}, contrat.libelle),
+      h("dt", {}, "Accusé de réception envoyé à"), h("dd", {}, emailCompte || "l’adresse de votre compte")),
+    h("p", { class: "note" }, "En confirmant, vous renoncez à ce contrat. L’inscription ou l’adhésion est annulée."),
+    h("div", { class: "formulaire__pied" },
+      h("button", { class: "bouton bouton--trait", type: "button", onclick: surFin }, "Retour"),
+      h("button", { class: "bouton bouton--plein", type: "submit" }, "Confirmer la rétractation")),
+    erreur);
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    const erreurs = erreursDeclaration({ nom: champNom.value, contrat });
+    if (Object.keys(erreurs).length) { erreur.textContent = Object.values(erreurs)[0]; erreur.hidden = false; return; }
+    const bouton = form.querySelector("[type=submit]");
+    bouton.disabled = true;
+    erreur.hidden = true;
+    let r;
+    try {
+      r = await service.renoncer(contrat.sorte, contrat.id, champNom.value.trim());
+    } catch (e) {
+      bouton.disabled = false;
+      erreur.textContent = messageErreur(e);
+      erreur.hidden = false;
+      return;
+    }
+    let envoi = "ok";
+    if (!r.accuse_envoye_le) {
+      try { await service.envoyerAccuse(r.id); } catch { envoi = "echec"; }
+    }
+    dernierAccuse = { r, envoi };
+    await afficherTableau();
+    $("[data-accuse]")?.focus();
+  });
+  return form;
+}
+
+async function blocRenoncer(inscriptions, adhesion, parId, retractations) {
+  const emailCompte = (await service.utilisateur())?.email || "";
+  const contrats = contratsRenoncables({ inscriptions, adhesion, sessions: parId });
+  const zone = h("div", { class: "renoncer" });
+  if (dernierAccuse) zone.append(carteAccuse(dernierAccuse.r, dernierAccuse.envoi));
+  zone.append(h("p", { class: "texte-2" },
+    "Vous avez 14 jours après une inscription ou une adhésion pour changer d’avis, sans donner de raison. ",
+    h("a", { href: `${lienSite("conditions-generales/")}#retractation` }, "Vos droits en détail")));
+  if (!contrats.length) {
+    zone.append(h("p", { class: "note" }, "Aucun contrat en cours de délai de rétractation pour le moment. Vous pouvez aussi nous écrire à ",
+      h("a", { href: "mailto:contact@stellacademy.com" }, "contact@stellacademy.com"), "."));
+  } else {
+    zone.append(h("ul", { class: "espace__liste" }, contrats.map((c) => {
+      const ici = h("div", { class: "renoncer__declaration", hidden: true });
+      const bouton = h("button", {
+        class: "bouton bouton--trait", type: "button",
+        onclick: () => {
+          ici.replaceChildren(declaration(c, emailCompte, () => { ici.hidden = true; bouton.hidden = false; }));
+          ici.hidden = false; bouton.hidden = true;
+          ici.querySelector("input")?.focus();
+        },
+      }, "Renoncer au contrat ici");
+      return h("li", { class: "espace__ligne renoncer__ligne" },
+        h("div", {},
+          h("h3", {}, c.libelle),
+          h("p", { class: "note" }, `Possible jusqu’au ${jourEnLettres(c.fin)} inclus`, c.detail ? ` · ${c.detail}` : "")),
+        h("div", { class: "espace__ligne-droite" }, bouton),
+        ici);
+    })));
+  }
+  if (retractations.length) {
+    zone.append(h("details", { class: "renoncer__historique" },
+      h("summary", {}, `Mes rétractations (${retractations.length})`),
+      h("ul", { class: "espace__liste" }, retractations.map((r) => h("li", { class: "espace__ligne" },
+        h("div", {}, h("h3", {}, r.libelle), h("p", { class: "note" }, `Reçue le ${horodatageLettres(r.recue_le)}`)),
+        h("div", { class: "espace__ligne-droite" }, h("p", { class: "statut" }, STATUT_RETRACTATION[r.statut] || r.statut)))))));
+  }
+  return zone;
+}
+
 async function afficherTableau() {
-  const [sessions, places, inscriptions, adhesion, simulations, ressources, point, batteries] = await Promise.all([
+  const [sessions, places, inscriptions, adhesion, simulations, ressources, point, batteries, retractations] = await Promise.all([
     service.sessions(), service.placesRestantes(), service.mesInscriptions(), service.monAdhesion(),
     service.mesSimulations().catch(() => []), service.ressources().catch(() => []),
     service.monPoint().catch(() => null), service.mesBatteries().catch(() => []),
+    service.mesRetractations().catch(() => []),
   ]);
   const parId = Object.fromEntries(sessions.map((s) => [s.id, s]));
   const membre = adhesion?.statut === "active";
@@ -842,6 +941,7 @@ async function afficherTableau() {
               ? h("p", { class: "texte-2" }, `Montant : ${libellePrix(Number(ligne.montant))}. Nous vous envoyons par e-mail les informations de paiement par virement.`)
               : h("p", { class: "texte-2" }, "Cette session est gratuite pour vous."),
             cible.debut ? null : h("p", { class: "texte-2" }, "Séance individuelle : nous vous contactons pour fixer l’heure ensemble."),
+            h("p", { class: "note" }, "Vous pouvez changer d’avis pendant 14 jours : bouton « Renoncer au contrat ici », plus bas dans votre espace."),
             service.demo ? h("p", { class: "note" }, "Démonstration : aucun e-mail n’est envoyé.") : null));
           $("[data-confirmation] .espace__carte--succes").focus();
         } catch (e) {
@@ -911,6 +1011,9 @@ async function afficherTableau() {
           confirmerAnnulation));
     })));
   }
+
+  // Renoncer au contrat ici
+  $("[data-renoncer]").replaceChildren(await blocRenoncer(inscriptions, adhesion, parId, retractations));
 
   // Prochaines sessions
   const inscrites = new Set(inscriptions.filter((i) => i.statut === "inscrite").map((i) => i.session_id));

@@ -11,6 +11,14 @@ Il ne contient **aucun secret**.
   `python3 _source/supabase/generer_sessions.py`. Ne pas modifier à la main.
 - `admin.sql` : espace admin — liste des comptes (`admin_comptes`), demandes des formulaires (`demandes`)
   et messagerie (`messages`, `marquer_messages_lus`, Realtime). À coller une fois après `schema.sql` (peut être rejoué).
+- `retractation.sql` : « Renoncer au contrat ici » (art. VI.61/2 CDE) — table `retractations` (preuve gardée même
+  si le compte est supprimé), fonction `renoncer_contrat` (délai de 14 jours, heure de Bruxelles ; annule l’inscription
+  ou l’adhésion). À coller une fois après `admin.sql` (peut être rejoué).
+- `fonctions/accuse-retractation/index.ts` : fonction Supabase (Edge Function) qui envoie tout de suite l’accusé de
+  réception par e-mail (SMTP OVH, copie à contact@). À créer dans Edge Functions > Deploy a new function > Via Editor,
+  nom `accuse-retractation`, « Verify JWT » désactivé (la fonction vérifie elle-même la connexion).
+  Secret à ajouter (Edge Functions > Secrets) par la fondatrice : `SMTP_MOT_DE_PASSE`.
+  Si l’e-mail ne part pas, la rétractation reste enregistrée et l’espace admin indique « accusé PAS envoyé ».
 - `tests/verifier.sh` : rejoue tout sur un PostgreSQL local jetable et vérifie les accès
   (les lignes « ERROR » du test sont attendues : ce sont les refus voulus).
 

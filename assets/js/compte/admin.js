@@ -99,6 +99,8 @@ function panneauApercu() {
   if (attente) afaire.push(h("li", {}, `${attente} conversation${attente > 1 ? "s" : ""} en attente de réponse`, " · ", h("button", { class: "bouton-lien", type: "button", onclick: () => ouvrirOnglet("messages") }, "Voir")));
   if (r.demandesNouvelles) afaire.push(h("li", {}, `${r.demandesNouvelles} nouvelle${r.demandesNouvelles > 1 ? "s" : ""} demande${r.demandesNouvelles > 1 ? "s" : ""}`, " · ", h("button", { class: "bouton-lien", type: "button", onclick: () => ouvrirOnglet("demandes") }, "Voir")));
   if (r.adhesionsEnAttente) afaire.push(h("li", {}, `${r.adhesionsEnAttente} demande${r.adhesionsEnAttente > 1 ? "s" : ""} d’adhésion à valider`, " · ", h("button", { class: "bouton-lien", type: "button", onclick: () => ouvrirOnglet("adhesions") }, "Voir")));
+  const retractationsOuvertes = (donnees.retractations || []).filter((x) => x.statut === "recue");
+  if (retractationsOuvertes.length) afaire.push(h("li", {}, `${retractationsOuvertes.length} rétractation${retractationsOuvertes.length > 1 ? "s" : ""} à traiter (rembourser si déjà payé)`));
   if (r.aPayer) afaire.push(h("li", {}, `${r.aPayer} inscription${r.aPayer > 1 ? "s" : ""} à encaisser (${libellePrix(r.montantAPayer)})`, " · ", h("button", { class: "bouton-lien", type: "button", onclick: () => ouvrirOnglet("sessions") }, "Voir")));
   return [
     h("div", { class: "admin__tuiles" },
@@ -115,8 +117,23 @@ function panneauApercu() {
           return h("li", {}, h("strong", {}, s.titre), ` — ${libelleDate(s)} · ${libelleRemplissage(n, s.places)}`);
         }))
         : h("p", { class: "note" }, "Aucune session dans les 15 prochains jours.")),
+    blocRetractations(),
     h("p", { class: "note" }, "Les dates, prix et places que vous modifiez ici se mettent à jour automatiquement sur les pages des pôles et dans « Mon espace »."),
   ];
+}
+
+const STATUTS_RETRACTATION = { recue: "Reçue — à traiter", remboursee: "Remboursée", traitee: "Traitée (rien à rembourser)" };
+function blocRetractations() {
+  const liste = donnees.retractations || [];
+  return h("section", { class: "admin__bloc" }, h("h2", {}, "Rétractations ", h("em", {}, "(14 jours).")),
+    liste.length
+      ? h("ul", { class: "admin__liste" }, liste.map((x) => h("li", {},
+        h("strong", {}, x.nom), ` — ${x.libelle} · reçue le ${horodatage(x.recue_le)} · ${x.email}`,
+        x.accuse_envoye_le ? " · accusé envoyé" : " · accusé PAS envoyé : envoyez-le à la main",
+        " ",
+        h("select", { "aria-label": `Suivi de la rétractation de ${x.nom}`, onchange: (ev) => agir(ev.target, () => service.majRetractation(x.id, { statut: ev.target.value })) },
+          Object.entries(STATUTS_RETRACTATION).map(([v, l]) => h("option", { value: v, selected: v === x.statut }, l))))))
+      : h("p", { class: "note" }, "Aucune rétractation. Quand quelqu’un utilise « Renoncer au contrat ici », elle apparaît ici et son inscription ou son adhésion est annulée automatiquement."));
 }
 
 // --- Sessions --------------------------------------------------------------------------------------

@@ -29,7 +29,7 @@ export async function adminSupabase() {
       return !error && data === true;
     },
     async tout() {
-      const [comptes, sessions, inscriptions, adhesions, points, batteries, demandes, messages, reponsesTypes] = await Promise.all([
+      const [comptes, sessions, inscriptions, adhesions, points, batteries, demandes, messages, reponsesTypes, retractations] = await Promise.all([
         sb.rpc("admin_comptes").then(verifier),
         sb.from("sessions").select("*").order("jour").then(verifier),
         sb.from("inscriptions").select("*").order("cree_le", { ascending: false }).then(verifier),
@@ -39,11 +39,13 @@ export async function adminSupabase() {
         sb.from("demandes").select("*").order("cree_le", { ascending: false }).limit(500).then(verifier),
         sb.from("messages").select("*").order("cree_le", { ascending: false }).limit(2000).then(verifier),
         sb.from("reponses_types").select("*").order("ordre").order("titre").then(verifier).catch(() => []),
+        sb.from("retractations").select("*").order("recue_le", { ascending: false }).then(verifier).catch(() => []),
       ]);
-      return { comptes, sessions: sessions.map(normaliser), inscriptions, adhesions, points, batteries, demandes, messages, reponsesTypes };
+      return { comptes, sessions: sessions.map(normaliser), inscriptions, adhesions, points, batteries, demandes, messages, reponsesTypes, retractations };
     },
     async majInscription(id, champs) { verifier(await sb.from("inscriptions").update(champs).eq("id", id)); },
     async majDemande(id, champs) { verifier(await sb.from("demandes").update(champs).eq("id", id)); },
+    async majRetractation(id, champs) { verifier(await sb.from("retractations").update(champs).eq("id", id)); },
     async repondre(utilisateur, texte) {
       return verifier(await sb.from("messages").insert({ utilisateur, texte, de_admin: true }).select().single());
     },
@@ -117,6 +119,7 @@ export function adminDemo(sessionsPage = []) {
     msg("m5", "a4", 80, false, "Merci pour la formation, c’était top !"),
     msg("m6", "a4", 79, true, "Merci beaucoup Marc, au plaisir de vous revoir !"),
   ];
+  let retractations = [{ id: "ret1", utilisateur: "a2", sorte: "inscription", cible: "x", libelle: "Inscription : « Premiers pas avec l’IA » · 06/02/2027", nom: "Exemple Démo", email: "exemple@demo.be", conclu_le: jours(3), recue_le: jours(1), accuse_envoye_le: jours(1), statut: "recue" }];
   const ecouteurs = [];
   let reponsesTypes = [
     { id: "r1", titre: "Merci pour votre message", ordre: 10, texte: "Bonjour {prenom},\n\nMerci pour votre message ! Je reviens vers vous très vite avec une réponse complète.\n\nBelle journée,\nStell’ A-cademy" },
@@ -131,7 +134,7 @@ export function adminDemo(sessionsPage = []) {
     async utilisateur() { return { id: "admin-demo", email: "contact@stellacademy.com" }; },
     async estAdmin() { return true; },
     async tout() {
-      return { comptes, sessions: [...sessions], inscriptions: [...inscriptions], adhesions: [...adhesions], points, batteries, demandes: [...demandes], messages: [...messages], reponsesTypes: [...reponsesTypes].sort((a, b) => a.ordre - b.ordre) };
+      return { comptes, sessions: [...sessions], inscriptions: [...inscriptions], adhesions: [...adhesions], points, batteries, demandes: [...demandes], messages: [...messages], reponsesTypes: [...reponsesTypes].sort((a, b) => a.ordre - b.ordre), retractations: [...retractations] };
     },
     async majInscription(id, champs) { await pause(); inscriptions = inscriptions.map((i) => (i.id === id ? { ...i, ...champs } : i)); },
     async repondre(utilisateur, texte) {
@@ -149,6 +152,7 @@ export function adminDemo(sessionsPage = []) {
     async marquerLus(utilisateur) { messages = messages.map((m) => (m.utilisateur === utilisateur && !m.de_admin ? { ...m, lu: true } : m)); },
     ecouter(rappel) { ecouteurs.push(rappel); return () => {}; },
     async majDemande(id, champs) { await pause(); demandes = demandes.map((d) => (d.id === id ? { ...d, ...champs } : d)); },
+    async majRetractation(id, champs) { await pause(); retractations = retractations.map((x) => (x.id === id ? { ...x, ...champs } : x)); },
     async majAdhesion(id, champs) { await pause(); adhesions = adhesions.map((a) => (a.id === id ? { ...a, ...champs } : a)); },
     async majSession(id, ligne) {
       await pause();

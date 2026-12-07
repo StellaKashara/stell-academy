@@ -172,3 +172,42 @@ select count(*) as reponses_types_de_depart from public.reponses_types;
 insert into public.reponses_types (titre, texte) values ('Test', 'Bonjour {prenom}');
 select count(*) as apres_ajout from public.reponses_types;
 reset role;
+
+-- Renoncer au contrat ici (rétractation dans les 14 jours)
+insert into auth.users (id, email) values ('00000000-0000-0000-0000-00000000000e', 'e@x');
+insert into public.inscriptions (session_id, utilisateur, montant) values
+  ('2027-02-13-p1-budget', '00000000-0000-0000-0000-00000000000e', 25),
+  ('2027-02-20-p1-individuel', '00000000-0000-0000-0000-00000000000e', 60);
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000e';
+select 'ERREUR ATTENDUE (insertion directe interdite) :' as test;
+insert into public.retractations (utilisateur, sorte, cible, libelle, nom, email, conclu_le)
+  values ('00000000-0000-0000-0000-00000000000e', 'inscription', gen_random_uuid(), 'x', 'x', 'x', now());
+select (public.renoncer_contrat('inscription', (select id from public.inscriptions where statut = 'inscrite' limit 1), 'Eve Test')).statut as retractation_recue;
+select count(*) filter (where statut = 'annulee') >= 1 as inscription_annulee from public.inscriptions;
+select (public.renoncer_contrat('inscription', (select cible from public.retractations limit 1), 'Eve Test')).statut as deuxieme_fois_meme_preuve;
+select count(*) as mes_retractations from public.retractations;
+reset role;
+-- Délai dépassé : une inscription vieille de 20 jours
+update public.inscriptions set cree_le = now() - interval '20 days', statut = 'inscrite'
+  where id = (select id from public.inscriptions where utilisateur = '00000000-0000-0000-0000-00000000000e'
+              and id not in (select cible from public.retractations) limit 1);
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000e';
+select 'ERREUR ATTENDUE (délai dépassé) :' as test;
+select public.renoncer_contrat('inscription', (select id from public.inscriptions where cree_le < now() - interval '15 days' limit 1), 'Eve Test');
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
+select count(*) as retractations_vues_par_un_autre from public.retractations;
+select 'ERREUR ATTENDUE (renoncer au contrat d’un autre) :' as test;
+select public.renoncer_contrat('inscription', (select id from public.inscriptions where utilisateur = '00000000-0000-0000-0000-00000000000e' limit 1), 'Intrus');
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';
+select count(*) as retractations_vues_par_admin from public.retractations;
+update public.retractations set statut = 'remboursee';
+select statut from public.retractations;
+reset role;
+select public.fin_delai_retractation('2026-12-07 23:30:00+00') as fin_pour_conclusion_le_8_a_bruxelles;
+insert into public.adhesions (utilisateur, formule, rythme) values ('00000000-0000-0000-0000-00000000000e', 'etudiant', 'mensuel');
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000e';
+select (public.renoncer_contrat('adhesion', (select id from public.adhesions limit 1), 'Eve Test')).libelle as libelle_adhesion;
+select statut as adhesion_annulee from public.adhesions;
+reset role;

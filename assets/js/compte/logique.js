@@ -112,6 +112,10 @@ const MESSAGES = {
   adhesion_existante: "Vous avez déjà une adhésion en cours ou en attente.",
   rythme_invalide: "La formule Entreprise se règle à l’année.",
   accord_requis: "Activez d’abord votre batterie en donnant votre accord.",
+  contrat_inconnu: "Ce contrat est introuvable ou a déjà été annulé.",
+  delai_depasse: "Le délai de 14 jours est dépassé : écrivez-nous si vous souhaitez annuler (voir nos conditions générales).",
+  nom_requis: "Indiquez votre nom.",
+  envoi_impossible: "L’e-mail d’accusé de réception n’a pas pu partir.",
   limite_simulations: "Vous avez atteint 50 simulations enregistrées : supprimez-en une pour en ajouter une nouvelle.",
 };
 
