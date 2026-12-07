@@ -16,7 +16,7 @@ Il ne contient **aucun secret**.
   ou l’adhésion). À coller une fois après `admin.sql` (peut être rejoué).
 - `fonctions/accuse-retractation/index.ts` : fonction Supabase (Edge Function) qui envoie tout de suite l’accusé de
   réception par e-mail (SMTP OVH, copie à contact@). À créer dans Edge Functions > Deploy a new function > Via Editor,
-  nom `accuse-retractation`, « Verify JWT » désactivé (la fonction vérifie elle-même la connexion).
+  nom `accuse-retractation`, « Verify JWT » laissé activé (réglage par défaut ; la fonction vérifie aussi la connexion).
   Secret à ajouter (Edge Functions > Secrets) par la fondatrice : `SMTP_MOT_DE_PASSE`.
   Si l’e-mail ne part pas, la rétractation reste enregistrée et l’espace admin indique « accusé PAS envoyé ».
 - `tests/verifier.sh` : rejoue tout sur un PostgreSQL local jetable et vérifie les accès
