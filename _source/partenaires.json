@@ -56,5 +56,41 @@
         "url": "https://www.instagram.com/lerat_ios/"
       }
     ]
+  },
+  {
+    "nom": "O-MOY International",
+    "poles": [
+      1
+    ],
+    "presentation": "Une boutique en ligne basée en Belgique, avec des produits de bien-être pour le quotidien, comme un bonnet rafraîchissant pour les maux de tête. Livraison dans de nombreux pays.",
+    "logo": "o-moy.png",
+    "liens": [
+      {
+        "texte": "Voir le site",
+        "url": "https://o-moy.com/"
+      },
+      {
+        "texte": "Suivre sur Instagram",
+        "url": "https://www.instagram.com/omoy_international/"
+      }
+    ]
+  },
+  {
+    "nom": "Dlui&Kelle",
+    "poles": [
+      5
+    ],
+    "presentation": "Des bijoux personnalisés, fabriqués sur commande et pensés pour durer (bracelets, colliers, bagues, porte-clés), mais aussi des sacs, des faux cils et des idées cadeaux. Livraison partout en Europe.",
+    "logo": "dlui-et-kelle.png",
+    "liens": [
+      {
+        "texte": "Voir le site",
+        "url": "https://dlui-kelle.com/"
+      },
+      {
+        "texte": "Suivre sur Instagram",
+        "url": "https://www.instagram.com/dlui_kelle/"
+      }
+    ]
   }
 ]
