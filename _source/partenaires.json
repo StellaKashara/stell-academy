@@ -23,7 +23,7 @@
     "poles": [
       3
     ],
-    "presentation": "Une application iPhone pour suivre son budget et ses dépenses : on prend en photo un ticket de caisse, les lignes sont lues et traduites, le montant et la catégorie sont proposés. Elle gère aussi les devises.",
+    "presentation": "Une application pour suivre ses dépenses et ses revenus : on prend en photo un ticket de caisse, les lignes sont lues et traduites, le montant et la catégorie sont proposés. Elle gère aussi les devises.",
     "logo": "le-rat.png"
   }
 ]

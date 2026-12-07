@@ -756,23 +756,25 @@ legend.visuellement-cache { top: 0; left: 0; }
   gap: 48px 24px;
 }
 .partenaire { display: flex; flex-direction: column; gap: 14px; }
+/* Les cartes s’alignent ligne par ligne (logo, pôle, nom, texte, lien), même quand un texte est plus long. */
+@supports (grid-template-rows: subgrid) {
+  .partenaire { display: grid; grid-row: span 5; grid-template-rows: subgrid; align-content: start; row-gap: 14px; }
+}
 .partenaire h2 { font-size: clamp(26px, 2.4vw, 32px); }
 .partenaire p { color: var(--texte-2); font-size: 16px; }
+.partenaire__poles { display: flex; flex-wrap: wrap; gap: 6px; align-self: start; }
 .partenaire__logo {
   display: flex;
   align-items: center;
-  justify-content: center;
-  aspect-ratio: 3 / 2;
-  padding: 28px;
-  background: var(--blanc-chaud);
-  border: 1px solid var(--filet-clair);
+  justify-content: flex-start;
+  height: 150px;
   color: var(--texte-3);
   font-size: 14px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
 }
-.partenaire__logo img { max-height: 100%; width: auto; object-fit: contain; }
-.partenaire__logo--attente { background: var(--fond-alt); border-style: dashed; border-color: var(--taupe); }
+.partenaire__logo img { height: 100%; width: auto; max-width: 100%; object-fit: contain; }
+.partenaire__logo--attente { width: 150px; justify-content: center; background: var(--fond-alt); border: 1px dashed var(--taupe); }
 .partenaire .lien-fleche { align-self: flex-start; }
 
 /* ======================================================================

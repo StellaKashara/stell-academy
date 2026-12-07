@@ -251,7 +251,7 @@ def partenaires(_m):
         for _ in range(3):
             cartes.append('''<article class="partenaire">
         <div class="partenaire__logo partenaire__logo--attente" aria-hidden="true">Logo</div>
-        <p class="etiquette-pole">[[pôle lié]]</p>
+        <div class="partenaire__poles"><p class="etiquette-pole">[[pôle lié]]</p></div>
         <h2>[[nom du partenaire]]</h2>
         <p>[[2 ou 3 phrases sur ce que fait ce partenaire]]</p>
         <p>[[lien du site]]</p>
@@ -264,7 +264,7 @@ def partenaires(_m):
         poles = "\n        ".join(etiquette_pole(n) for n in p.get("poles", []))
         cartes.append(f'''<article class="partenaire">
         <div class="partenaire__logo">{logo}</div>
-        {poles}
+        <div class="partenaire__poles">{poles}</div>
         <h2>{e(p["nom"])}</h2>
         <p>{e(p["presentation"])}</p>
         {lien}
