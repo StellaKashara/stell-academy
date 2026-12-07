@@ -129,7 +129,9 @@ function blocRetractations() {
     liste.length
       ? h("ul", { class: "admin__liste" }, liste.map((x) => h("li", {},
         h("strong", {}, x.nom), ` — ${x.libelle} · reçue le ${horodatage(x.recue_le)} · ${x.email}`,
-        x.accuse_envoye_le ? " · accusé envoyé" : " · accusé PAS envoyé : envoyez-le à la main",
+        x.accuse_envoye_le ? " · accusé envoyé" : " · accusé pas encore envoyé ",
+        x.accuse_envoye_le ? null : h("button", { class: "bouton bouton--trait", type: "button",
+          onclick: (ev) => agir(ev.target, () => service.renvoyerAccuse(x.id)) }, "Renvoyer l’e-mail"),
         " ",
         h("select", { "aria-label": `Suivi de la rétractation de ${x.nom}`, onchange: (ev) => agir(ev.target, () => service.majRetractation(x.id, { statut: ev.target.value })) },
           Object.entries(STATUTS_RETRACTATION).map(([v, l]) => h("option", { value: v, selected: v === x.statut }, l))))))

@@ -4,9 +4,10 @@
 //
 // Secret à créer dans Supabase (Edge Functions > Secrets), tapé par la fondatrice elle-même :
 //   SMTP_MOT_DE_PASSE = le mot de passe de la boîte contact@stellacademy.com
-// SUPABASE_URL et SUPABASE_SERVICE_ROLE_KEY sont fournis automatiquement par Supabase.
+// SUPABASE_URL et la clé secrète du projet sont fournis automatiquement par Supabase.
+// Les appels à la base se font avec l’en-tête « apikey » seul (les nouvelles clés sb_secret ne passent pas en « Bearer »).
+// L’administratrice peut aussi demander l’envoi (bouton « Renvoyer l’e-mail » de l’espace admin).
 // Ce fichier ne contient aucun secret.
-import { createClient } from "npm:@supabase/supabase-js@2";
 import nodemailer from "npm:nodemailer@6";
 
 const EXPEDITEUR = "contact@stellacademy.com";
@@ -68,20 +69,48 @@ function courrielHtml({ prenom, titre, intro, lignes, apres, pied }) {
 }
 // --- FIN-GABARIT
 
+const URL_PROJET = Deno.env.get("SUPABASE_URL")!;
+function cleSecrete() {
+  try {
+    const cles = JSON.parse(Deno.env.get("SUPABASE_SECRET_KEYS") || "{}");
+    const premiere = cles.default || Object.values(cles)[0];
+    if (premiere) return String(premiere);
+  } catch { /* ancien système */ }
+  return Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") || "";
+}
+const CLE = cleSecrete();
+const base = (chemin: string, init: RequestInit = {}) =>
+  fetch(`${URL_PROJET}${chemin}`, { ...init, headers: { apikey: CLE, "Content-Type": "application/json", ...(init.headers || {}) } });
+
+async function utilisateurDuJeton(jeton: string) {
+  const rep = await base("/auth/v1/user", { headers: { Authorization: `Bearer ${jeton}` } });
+  if (!rep.ok) { console.error("jeton refusé", rep.status, await rep.text()); return null; }
+  return await rep.json();
+}
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
   if (req.method !== "POST") return json({ erreur: "methode" }, 405);
 
   const jeton = (req.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
-  const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
-  const { data: qui, error: erreurQui } = await admin.auth.getUser(jeton);
-  if (erreurQui || !qui?.user) return json({ erreur: "connexion_requise" }, 401);
+  const qui = jeton ? await utilisateurDuJeton(jeton) : null;
+  if (!qui?.id) return json({ erreur: "connexion_requise" }, 401);
 
   let id = "";
   try { id = String((await req.json()).id || ""); } catch { /* corps vide */ }
-  const { data: r } = await admin.from("retractations").select("*").eq("id", id).maybeSingle();
-  if (!r || r.utilisateur !== qui.user.id) return json({ erreur: "contrat_inconnu" }, 404);
-  if (r.accuse_envoye_le) return json({ envoye_le: r.accuse_envoye_le });
+  if (!/^[0-9a-f-]{36}$/i.test(id)) return json({ erreur: "contrat_inconnu" }, 404);
+
+  const repR = await base(`/rest/v1/retractations?id=eq.${id}&select=*`);
+  if (!repR.ok) { console.error("lecture impossible", repR.status, await repR.text()); return json({ erreur: "lecture_impossible" }, 500); }
+  const r = (await repR.json())[0];
+  if (!r) { console.error("rétractation introuvable", id); return json({ erreur: "contrat_inconnu" }, 404); }
+  if (r.utilisateur !== qui.id) {
+    const repA = await base(`/rest/v1/admins?utilisateur=eq.${qui.id}&select=utilisateur`);
+    const estAdmin = repA.ok && (await repA.json()).length > 0;
+    if (!estAdmin) { console.error("demande refusée pour", id); return json({ erreur: "contrat_inconnu" }, 404); }
+  }
+  const renvoi = r.utilisateur !== qui.id;
+  if (r.accuse_envoye_le && !renvoi) return json({ envoye_le: r.accuse_envoye_le });
 
   const quand = horodatage(r.recue_le);
   const lignes = [
@@ -134,6 +163,7 @@ Deno.serve(async (req) => {
   }
 
   const maintenant = new Date().toISOString();
-  await admin.from("retractations").update({ accuse_envoye_le: maintenant }).eq("id", r.id);
+  const repM = await base(`/rest/v1/retractations?id=eq.${r.id}`, { method: "PATCH", body: JSON.stringify({ accuse_envoye_le: maintenant }) });
+  if (!repM.ok) console.error("heure d’envoi non notée", repM.status, await repM.text());
   return json({ envoye_le: maintenant });
 });

@@ -46,6 +46,10 @@ export async function adminSupabase() {
     async majInscription(id, champs) { verifier(await sb.from("inscriptions").update(champs).eq("id", id)); },
     async majDemande(id, champs) { verifier(await sb.from("demandes").update(champs).eq("id", id)); },
     async majRetractation(id, champs) { verifier(await sb.from("retractations").update(champs).eq("id", id)); },
+    async renvoyerAccuse(id) {
+      const { data, error } = await sb.functions.invoke("accuse-retractation", { body: { id } });
+      if (error || !data?.envoye_le) throw error || new Error("envoi_impossible");
+    },
     async repondre(utilisateur, texte) {
       return verifier(await sb.from("messages").insert({ utilisateur, texte, de_admin: true }).select().single());
     },
@@ -153,6 +157,7 @@ export function adminDemo(sessionsPage = []) {
     ecouter(rappel) { ecouteurs.push(rappel); return () => {}; },
     async majDemande(id, champs) { await pause(); demandes = demandes.map((d) => (d.id === id ? { ...d, ...champs } : d)); },
     async majRetractation(id, champs) { await pause(); retractations = retractations.map((x) => (x.id === id ? { ...x, ...champs } : x)); },
+    async renvoyerAccuse(id) { await pause(); retractations = retractations.map((x) => (x.id === id ? { ...x, accuse_envoye_le: new Date().toISOString() } : x)); },
     async majAdhesion(id, champs) { await pause(); adhesions = adhesions.map((a) => (a.id === id ? { ...a, ...champs } : a)); },
     async majSession(id, ligne) {
       await pause();
