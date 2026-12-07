@@ -1668,3 +1668,7 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 /* Titre des pages d’outils : « STELL’ » en petite signature au-dessus, couleur des surtitres sur fond sombre */
 .hero .titre-outil .marque-outil, .hero h1 .marque-outil { font-size: 13px; letter-spacing: 0.26em; margin-bottom: 10px; line-height: 1.2; }
 .sombre .marque-outil { color: var(--surtitre-sombre); }
+
+/* Pied de page sur téléphone : seulement la présentation, les informations légales et les liens du bas
+   (les pôles et les pages restent accessibles par le menu). */
+@media (max-width: 640px) { .pied__colonne--plan { display: none; } }
