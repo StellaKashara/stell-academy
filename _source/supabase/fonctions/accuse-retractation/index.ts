@@ -26,6 +26,48 @@ function horodatage(iso: string) {
   return `${jour} à ${heure}`;
 }
 
+// --- Gabarit de l’e-mail (couleurs et typographie de Stell’ A-cademy) -------- DEBUT-GABARIT
+const echapper = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+function courrielHtml({ prenom, titre, intro, lignes, apres, pied }) {
+  const TITRE = "font-family:'Bodoni 72','Bodoni Moda',Didot,'Didot LT STD',Georgia,'Times New Roman',serif;";
+  const TEXTE = "font-family:'Avenir Next',Manrope,'Helvetica Neue',Helvetica,Arial,sans-serif;";
+  const detail = lignes.map(([cle, val]) => `
+          <tr>
+            <td style="${TEXTE}padding:12px 0;border-top:1px solid #E2D6C4;font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:#6B4A36;width:38%;vertical-align:top;">${echapper(cle)}</td>
+            <td style="${TEXTE}padding:12px 0 12px 12px;border-top:1px solid #E2D6C4;font-size:15px;line-height:22px;color:#2E211A;vertical-align:top;">${echapper(val)}</td>
+          </tr>`).join("");
+  return `<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light only"><title>${echapper(titre)}</title></head>
+<body style="margin:0;padding:0;background:#F6F0E6;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F6F0E6;">
+    <tr><td align="center" style="padding:32px 14px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;">
+        <tr><td align="center" style="background:#2E211A;padding:34px 24px 28px;">
+          <div style="${TITRE}font-size:30px;line-height:34px;color:#F6F0E6;">Stell&#8217;&nbsp;A-cademy</div>
+          <div style="${TEXTE}font-size:10px;letter-spacing:4px;color:#D9B9A0;padding-top:10px;">EXCEPTION IS YOU</div>
+        </td></tr>
+        <tr><td style="background:#FFFDF9;padding:38px 34px 30px;border-left:1px solid #E2D6C4;border-right:1px solid #E2D6C4;">
+          <div style="${TEXTE}font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:#6B4A36;">${echapper(titre)}</div>
+          <div style="${TITRE}font-size:28px;line-height:34px;color:#2E211A;padding:12px 0 18px;">Bonjour <i>${echapper(prenom)}.</i></div>
+          <div style="${TEXTE}font-size:15px;line-height:24px;color:#4A362A;">${echapper(intro)}</div>
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:24px 0 6px;border-bottom:1px solid #E2D6C4;">${detail}
+          </table>
+          ${apres.map((p) => `<div style="${TEXTE}font-size:15px;line-height:24px;color:#4A362A;padding-top:16px;">${echapper(p)}</div>`).join("")}
+          <div style="${TITRE}font-size:18px;font-style:italic;color:#6B4A36;padding-top:28px;">Stell&#8217;&nbsp;A-cademy</div>
+        </td></tr>
+        <tr><td align="center" style="background:#E8DCCB;padding:20px 24px;${TEXTE}font-size:12px;line-height:19px;color:#5E4636;">
+          ${echapper(pied)}<br>
+          <a href="mailto:contact@stellacademy.com" style="color:#6B4A36;">contact@stellacademy.com</a>
+          &nbsp;·&nbsp; <a href="https://www.instagram.com/stell_a_cademy/" style="color:#6B4A36;">@stell_a_cademy</a>
+        </td></tr>
+      </table>
+    </td></tr>
+  </table>
+</body></html>`;
+}
+// --- FIN-GABARIT
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
   if (req.method !== "POST") return json({ erreur: "methode" }, 405);
@@ -60,6 +102,19 @@ Deno.serve(async (req) => {
     EXPEDITEUR,
   ];
 
+  const prenom = String(r.nom).trim().split(/\s+/)[0] || r.nom;
+  const html = courrielHtml({
+    prenom,
+    titre: "Accusé de réception · Rétractation",
+    intro: "Nous avons bien reçu votre rétractation (« Renoncer au contrat ici »). Votre inscription ou votre adhésion est annulée.",
+    lignes: [["Contrat", r.libelle], ["Déclarée par", `${r.nom} (${r.email})`], ["Reçue le", `${quand} (heure de Bruxelles)`]],
+    apres: [
+      "Si vous avez déjà payé, vous êtes remboursé·e dans les 14 jours, par virement sur le compte qui a servi au paiement (moins la partie déjà suivie, si la session avait commencé à votre demande).",
+      "Gardez cet e-mail : il vaut accusé de réception.",
+    ],
+    pied: "Vous recevez cet e-mail parce que vous avez utilisé « Renoncer au contrat ici » dans votre espace.",
+  });
+
   try {
     const transport = nodemailer.createTransport({
       host: "smtp.mail.ovh.net", port: 465, secure: true,
@@ -71,6 +126,7 @@ Deno.serve(async (req) => {
       bcc: EXPEDITEUR,
       subject: "Accusé de réception de votre rétractation — Stell’ A-cademy",
       text: lignes.join("\n"),
+      html,
     });
   } catch (e) {
     console.error("envoi impossible", e);
