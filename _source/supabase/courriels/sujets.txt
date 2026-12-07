@@ -1,0 +1,4 @@
+1-confirmer-inscription : Bienvenue chez Stell’ A-cademy — confirmez votre adresse
+2-lien-de-connexion : Votre lien de connexion — Stell’ A-cademy
+3-mot-de-passe-oublie : Choisir un nouveau mot de passe — Stell’ A-cademy
+4-changement-adresse : Confirmez votre nouvelle adresse — Stell’ A-cademy
