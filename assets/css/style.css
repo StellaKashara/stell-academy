@@ -1674,3 +1674,10 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 /* Pied de page sur téléphone : seulement la présentation, les informations légales et les liens du bas
    (les pôles et les pages restent accessibles par le menu). */
 @media (max-width: 640px) { .pied__colonne--plan { display: none; } }
+
+/* Téléphone : la loupe se place juste après le nom, le bouton Menu tout à droite (plus collés ensemble). */
+@media (max-width: 640px) {
+  .entete__inner { flex-wrap: nowrap; }
+  .entete__actions { flex: 1; justify-content: space-between; }
+  .entete__actions .recherche-bouton { border-color: transparent; padding-inline: 10px; }
+}
