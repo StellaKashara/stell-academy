@@ -211,3 +211,7 @@ set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-000
 select (public.renoncer_contrat('adhesion', (select id from public.adhesions limit 1), 'Eve Test')).libelle as libelle_adhesion;
 select statut as adhesion_annulee from public.adhesions;
 reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000e';
+select public.noter_accuse_envoye((select id from public.retractations order by recue_le limit 1));
+select count(*) filter (where accuse_envoye_le is not null) as accuses_notes from public.retractations;
+reset role;

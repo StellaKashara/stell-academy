@@ -95,3 +95,12 @@ $$;
 
 revoke all on function public.renoncer_contrat(text, uuid, text) from public, anon;
 grant execute on function public.renoncer_contrat(text, uuid, text) to authenticated;
+
+-- Note l’heure d’envoi de l’accusé (appelée par la fonction « accuse-retractation », avec la connexion de la personne).
+create or replace function public.noter_accuse_envoye(retractation uuid)
+returns void language sql security definer set search_path = public as $$
+  update public.retractations set accuse_envoye_le = now()
+  where id = retractation and (utilisateur = auth.uid() or public.est_admin());
+$$;
+revoke all on function public.noter_accuse_envoye(uuid) from public, anon;
+grant execute on function public.noter_accuse_envoye(uuid) to authenticated;

@@ -4,8 +4,7 @@
 //
 // Secret à créer dans Supabase (Edge Functions > Secrets), tapé par la fondatrice elle-même :
 //   SMTP_MOT_DE_PASSE = le mot de passe de la boîte contact@stellacademy.com
-// SUPABASE_URL et la clé secrète du projet sont fournis automatiquement par Supabase.
-// Les appels à la base se font avec l’en-tête « apikey » seul (les nouvelles clés sb_secret ne passent pas en « Bearer »).
+// SUPABASE_URL est fourni automatiquement par Supabase. Aucune clé secrète n’est utilisée.
 // L’administratrice peut aussi demander l’envoi (bouton « Renvoyer l’e-mail » de l’espace admin).
 // Ce fichier ne contient aucun secret.
 import nodemailer from "npm:nodemailer@6";
@@ -70,45 +69,33 @@ function courrielHtml({ prenom, titre, intro, lignes, apres, pied }) {
 // --- FIN-GABARIT
 
 const URL_PROJET = Deno.env.get("SUPABASE_URL")!;
-function cleSecrete() {
-  try {
-    const cles = JSON.parse(Deno.env.get("SUPABASE_SECRET_KEYS") || "{}");
-    const premiere = cles.default || Object.values(cles)[0];
-    if (premiere) return String(premiere);
-  } catch { /* ancien système */ }
-  return Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") || "";
-}
-const CLE = cleSecrete();
-const base = (chemin: string, init: RequestInit = {}) =>
-  fetch(`${URL_PROJET}${chemin}`, { ...init, headers: { apikey: CLE, "Content-Type": "application/json", ...(init.headers || {}) } });
-
-async function utilisateurDuJeton(jeton: string) {
-  const rep = await base("/auth/v1/user", { headers: { Authorization: `Bearer ${jeton}` } });
-  if (!rep.ok) { console.error("jeton refusé", rep.status, await rep.text()); return null; }
-  return await rep.json();
-}
+// Clé publique du projet (la même que dans le site, elle n’est pas secrète). Les lectures se font avec la connexion
+// de la personne : la base ne laisse voir que sa propre rétractation (ou toutes pour l’administratrice).
+const CLE_PUBLIQUE = "sb_publishable_ANxdwuXlQmKJXlAxbUnj_g_YFl89Uz5";
+const base = (chemin: string, jeton: string, init: RequestInit = {}) =>
+  fetch(`${URL_PROJET}${chemin}`, {
+    ...init,
+    headers: { apikey: CLE_PUBLIQUE, Authorization: `Bearer ${jeton}`, "Content-Type": "application/json", ...(init.headers || {}) },
+  });
 
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
   if (req.method !== "POST") return json({ erreur: "methode" }, 405);
 
   const jeton = (req.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
-  const qui = jeton ? await utilisateurDuJeton(jeton) : null;
-  if (!qui?.id) return json({ erreur: "connexion_requise" }, 401);
+  if (!jeton || jeton === CLE_PUBLIQUE) return json({ erreur: "connexion_requise" }, 401);
+  const repU = await base("/auth/v1/user", jeton);
+  if (!repU.ok) { console.error("jeton refusé", repU.status, await repU.text()); return json({ erreur: "connexion_requise" }, 401); }
+  const qui = await repU.json();
 
   let id = "";
   try { id = String((await req.json()).id || ""); } catch { /* corps vide */ }
   if (!/^[0-9a-f-]{36}$/i.test(id)) return json({ erreur: "contrat_inconnu" }, 404);
 
-  const repR = await base(`/rest/v1/retractations?id=eq.${id}&select=*`);
+  const repR = await base(`/rest/v1/retractations?id=eq.${id}&select=*`, jeton);
   if (!repR.ok) { console.error("lecture impossible", repR.status, await repR.text()); return json({ erreur: "lecture_impossible" }, 500); }
   const r = (await repR.json())[0];
-  if (!r) { console.error("rétractation introuvable", id); return json({ erreur: "contrat_inconnu" }, 404); }
-  if (r.utilisateur !== qui.id) {
-    const repA = await base(`/rest/v1/admins?utilisateur=eq.${qui.id}&select=utilisateur`);
-    const estAdmin = repA.ok && (await repA.json()).length > 0;
-    if (!estAdmin) { console.error("demande refusée pour", id); return json({ erreur: "contrat_inconnu" }, 404); }
-  }
+  if (!r) { console.error("rétractation introuvable ou pas à cette personne", id); return json({ erreur: "contrat_inconnu" }, 404); }
   const renvoi = r.utilisateur !== qui.id;
   if (r.accuse_envoye_le && !renvoi) return json({ envoye_le: r.accuse_envoye_le });
 
@@ -163,7 +150,7 @@ Deno.serve(async (req) => {
   }
 
   const maintenant = new Date().toISOString();
-  const repM = await base(`/rest/v1/retractations?id=eq.${r.id}`, { method: "PATCH", body: JSON.stringify({ accuse_envoye_le: maintenant }) });
+  const repM = await base("/rest/v1/rpc/noter_accuse_envoye", jeton, { method: "POST", body: JSON.stringify({ retractation: r.id }) });
   if (!repM.ok) console.error("heure d’envoi non notée", repM.status, await repM.text());
   return json({ envoye_le: maintenant });
 });
