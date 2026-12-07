@@ -1665,3 +1665,6 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 .marque-outil--ligne { display: inline; font-size: 0.68em; letter-spacing: 0.18em; margin: 0; vertical-align: 0.08em; }
 .raccourcis a:has(.marque-outil) { flex-direction: column; align-items: flex-start; justify-content: center; gap: 0; }
 .raccourcis a .marque-outil { margin-bottom: 1px; }
+/* Titre des pages d’outils : « STELL’ » en petite signature au-dessus, couleur des surtitres sur fond sombre */
+.hero .titre-outil .marque-outil, .hero h1 .marque-outil { font-size: 13px; letter-spacing: 0.26em; margin-bottom: 10px; line-height: 1.2; }
+.sombre .marque-outil { color: var(--surtitre-sombre); }

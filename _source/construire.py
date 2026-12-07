@@ -300,6 +300,14 @@ def nom_signe(o):
     return f'<span class="marque-outil">Stell’</span> {e(court)}'
 
 
+def nom_signe_ligne(o):
+    """Variante sur une seule ligne (en-tête d’impression) : « STELL’ » en petites capitales devant le nom."""
+    court = nom_court(o)
+    if court == o["nom"]:
+        return e(o["nom"])
+    return f'<span class="marque-outil marque-outil--ligne">Stell’</span> {e(court)}'
+
+
 def carte_outil(o, categories, categorie_filtre=None):
     badge = {"test": '<span class="badge-test">Version de test</span>',
              "revue": '<span class="badge-test badge-test--revue">En relecture · aperçu privé</span>'}.get(o["statut"], "")
@@ -449,14 +457,14 @@ def outil_hero(m):
       <ol>
         <li><a href="{{{{racine}}}}">Accueil</a></li>
         <li><a href="{{{{racine}}}}outils/">Simulateurs &amp; Outils</a></li>
-        <li aria-current="page">{nom}</li>
+        <li aria-current="page">{e(nom_court(o))}</li>
       </ol>
     </nav>
     <div class="hero__grille hero__grille--bas">
       <div class="hero__texte">
         {illustration(o["slug"])}
         <p class="surtitre">{e(categories[o["categorie"]])}{test}</p>
-        <h1 id="titre-outil" class="titre-outil">{nom}</h1>
+        <h1 id="titre-outil" class="titre-outil">{nom_signe(o)}</h1>
       </div>
       <div class="empile">
         <p class="chapeau">{e(o.get("chapeau", o["description"]))}</p>
@@ -473,7 +481,7 @@ def outil_resultats(m):
     pole = o["poles"][0]
     return f'''<div class="outil__resultats" aria-labelledby="titre-resultats">
         <div class="impression-entete" aria-hidden="true">
-          <p class="impression-entete__nom">Stell’\u00a0A-cademy · {nom}</p>
+          <p class="impression-entete__nom">Stell’\u00a0A-cademy · {nom_signe_ligne(o)}</p>
           <p data-impression-date></p>
         </div>
         {"" if o.get("type") == "bien-etre" else carte_expert(o)}
