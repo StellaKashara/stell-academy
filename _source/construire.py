@@ -259,7 +259,7 @@ def partenaires(_m):
     for p in liste:
         logo = (f'<img src="{{{{racine}}}}images/partenaires/{e(p["logo"])}" alt="Logo de {e(p["nom"])}" loading="lazy" decoding="async">'
                 if p.get("logo") else '<span aria-hidden="true">Logo</span>')
-        lien = (f'<a class="lien-fleche" href="{e(p["site"])}" target="_blank" rel="noopener">Voir le site<span class="visuellement-cache"> de {e(p["nom"])} (nouvel onglet)</span></a>'
+        lien = (f'<a class="lien-fleche" href="{e(p["site"])}" target="_blank" rel="noopener">{e(p.get("lien_texte", "Voir le site"))}<span class="visuellement-cache"> de {e(p["nom"])} (nouvel onglet)</span></a>'
                 if p.get("site") else "")
         poles = "\n        ".join(etiquette_pole(n) for n in p.get("poles", []))
         cartes.append(f'''<article class="partenaire">

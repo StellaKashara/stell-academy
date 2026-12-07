@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "nom": "TalentConnect",
+    "poles": [
+      2
+    ],
+    "presentation": "Une plateforme qui met en relation entreprises et particuliers (B2B et B2C) avec des talents, freelances et indépendants, autour de trois valeurs : sécurité, transparence et humain. Lancement prochainement.",
+    "site": "https://www.instagram.com/talent_connect.app/",
+    "logo": "talentconnect.png",
+    "lien_texte": "Voir sur Instagram"
+  },
+  {
+    "nom": "SOH & CO institut",
+    "poles": [
+      5
+    ],
+    "presentation": "Un institut de beauté à Liège (rue Dossin 45) : ongles, cils, maquillage, nail art et microshading, avec réservation en ligne.",
+    "site": "https://www.sohcoinstitute.be/",
+    "logo": "soh-et-co.png"
+  },
+  {
+    "nom": "Le Rat : Budget & Dépenses",
+    "poles": [
+      3
+    ],
+    "presentation": "Une application iPhone pour suivre son budget et ses dépenses : on prend en photo un ticket de caisse, les lignes sont lues et traduites, le montant et la catégorie sont proposés. Elle gère aussi les devises.",
+    "logo": "le-rat.png"
+  }
+]
