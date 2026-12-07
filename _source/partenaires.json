@@ -37,6 +37,24 @@
       3
     ],
     "presentation": "Une application pour suivre ses dépenses et ses revenus : on prend en photo un ticket de caisse, les lignes sont lues et traduites, le montant et la catégorie sont proposés. Elle gère aussi les devises.",
-    "logo": "le-rat.png"
+    "logo": "le-rat.png",
+    "liens": [
+      {
+        "texte": "Télécharger sur l’App Store",
+        "url": "https://apps.apple.com/app/id6794769096"
+      },
+      {
+        "texte": "Télécharger sur Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.sekaijin.lerat"
+      },
+      {
+        "texte": "Voir le site",
+        "url": "https://lerat.app/"
+      },
+      {
+        "texte": "Suivre sur Instagram",
+        "url": "https://www.instagram.com/lerat_ios/"
+      }
+    ]
   }
 ]
