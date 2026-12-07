@@ -775,7 +775,7 @@ legend.visuellement-cache { top: 0; left: 0; }
 }
 .partenaire__logo img { height: 100%; width: auto; max-width: 100%; object-fit: contain; }
 .partenaire__logo--attente { width: 150px; justify-content: center; background: var(--fond-alt); border: 1px dashed var(--taupe); }
-.partenaire .lien-fleche { align-self: flex-start; }
+.partenaire__liens { display: flex; flex-wrap: wrap; gap: 10px 24px; align-self: start; }
 
 /* ======================================================================
    Simulateurs & Outils

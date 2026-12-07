@@ -259,8 +259,11 @@ def partenaires(_m):
     for p in liste:
         logo = (f'<img src="{{{{racine}}}}images/partenaires/{e(p["logo"])}" alt="Logo de {e(p["nom"])}" loading="lazy" decoding="async">'
                 if p.get("logo") else '<span aria-hidden="true">Logo</span>')
-        lien = (f'<a class="lien-fleche" href="{e(p["site"])}" target="_blank" rel="noopener">{e(p.get("lien_texte", "Voir le site"))}<span class="visuellement-cache"> de {e(p["nom"])} (nouvel onglet)</span></a>'
-                if p.get("site") else "")
+        # Plusieurs liens possibles : « liens » = [{"texte": "Voir le site", "url": "…"}, …] (ancien champ « site » accepté)
+        liens_p = p.get("liens") or ([{"texte": p.get("lien_texte", "Voir le site"), "url": p["site"]}] if p.get("site") else [])
+        lien = ('<div class="partenaire__liens">' + "".join(
+            f'<a class="lien-fleche" href="{e(l["url"])}" target="_blank" rel="noopener">{e(l["texte"])}<span class="visuellement-cache"> — {e(p["nom"])} (nouvel onglet)</span></a>'
+            for l in liens_p) + "</div>") if liens_p else ""
         poles = "\n        ".join(etiquette_pole(n) for n in p.get("poles", []))
         cartes.append(f'''<article class="partenaire">
         <div class="partenaire__logo">{logo}</div>

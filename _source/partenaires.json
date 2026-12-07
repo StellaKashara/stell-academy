@@ -5,9 +5,13 @@
       2
     ],
     "presentation": "Une plateforme qui met en relation entreprises et particuliers (B2B et B2C) avec des talents, freelances et indépendants, autour de trois valeurs : sécurité, transparence et humain. Lancement prochainement.",
-    "site": "https://www.instagram.com/talent_connect.app/",
     "logo": "talentconnect.png",
-    "lien_texte": "Voir sur Instagram"
+    "liens": [
+      {
+        "texte": "Suivre sur Instagram",
+        "url": "https://www.instagram.com/talent_connect.app/"
+      }
+    ]
   },
   {
     "nom": "SOH & CO institut",
@@ -15,8 +19,17 @@
       5
     ],
     "presentation": "Un institut de beauté à Liège (rue Dossin 45) : ongles, cils, maquillage, nail art et microshading, avec réservation en ligne.",
-    "site": "https://www.sohcoinstitute.be/",
-    "logo": "soh-et-co.png"
+    "logo": "soh-et-co.png",
+    "liens": [
+      {
+        "texte": "Voir le site",
+        "url": "https://www.sohcoinstitute.be/"
+      },
+      {
+        "texte": "Suivre sur Instagram",
+        "url": "https://www.instagram.com/soh.et.co_institut/"
+      }
+    ]
   },
   {
     "nom": "Le Rat : Budget & Dépenses",
