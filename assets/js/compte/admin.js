@@ -2,7 +2,7 @@
 // personnes ayant accepté d’être recontactées. Réservé à l’administratrice (vérifié par la base).
 import { estConfigure } from "./config.js";
 import { communicationStructuree } from "./suivi.js";
-import { PROFILS, FORMULES, libelleDate, libellePrix, libelleDomaine, nomCourt } from "./logique.js";
+import { initiales, PROFILS, FORMULES, libelleDate, libellePrix, libelleDomaine, nomCourt } from "./logique.js";
 import { POINTS, NIVEAUX } from "./bien-etre.js";
 import {
   finAdhesion, aujourdhui, nomCompte, inscritsDe, resume, verifierSession, idSession, csv,
@@ -306,7 +306,7 @@ function panneauMessages() {
   const liste = h("ul", { class: "admin__conversations" }, conversations.map((c) => h("li", {},
     h("button", { type: "button", class: `admin__conversation${c === active ? " admin__conversation--active" : ""}`, "aria-current": c === active ? "true" : null,
       onclick: () => { conversationOuverte = c.utilisateur; afficher(); } },
-      h("span", { class: "admin__conversation-nom" }, nomCompte(c.compte), c.nonLus ? h("span", { class: "pastille" }, String(c.nonLus)) : null),
+      h("span", { class: "admin__conversation-nom" }, h("span", { class: "avatar-initiales avatar-initiales--petit", "aria-hidden": "true" }, initiales(c.compte?.prenom, c.compte?.nom)), nomCompte(c.compte), c.nonLus ? h("span", { class: "pastille" }, String(c.nonLus)) : null),
       c.dernier ? h("span", { class: "note" }, `${c.dernier.de_admin ? "Vous : " : ""}${c.dernier.texte.slice(0, 70)}${c.dernier.texte.length > 70 ? "…" : ""}`) : h("span", { class: "note" }, "Nouvelle conversation"),
       c.dernier ? h("span", { class: "note" }, horodatage(c.dernier.cree_le), c.enAttente ? " · en attente de réponse" : "") : null))));
 

@@ -283,3 +283,12 @@ export function cellulePrix(session) {
   }
   return { prix: libellePrix(Number(session.prix)), details: extras.join(" · ") };
 }
+
+/** Initiales pour l’avatar (« Stella Kashara » → « SK », « Jean-Marc » → « JM »). */
+export function initiales(prenom = "", nom = "") {
+  const lettre = (t) => (String(t).trim().match(/\p{L}/u) || [""])[0].toUpperCase();
+  const p = String(prenom).trim(), n = String(nom).trim();
+  if (p && n) return lettre(p) + lettre(n);
+  const parts = (p || n).split(/[\s-]+/).filter(Boolean);
+  return (parts.length > 1 ? lettre(parts[0]) + lettre(parts[1]) : lettre(parts[0] || "")) || "?";
+}

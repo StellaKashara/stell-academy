@@ -66,3 +66,11 @@ test("communication structurée : format belge et chiffres de contrôle", () => 
   assert.ok(communicationValide("+++090/9337/55493+++"));
   assert.ok(!communicationValide("+++090/9337/55494+++"));
 });
+
+import { initiales } from "../assets/js/compte/logique.js";
+test("initiales de l’avatar", () => {
+  assert.equal(initiales("Stella", "Kashara"), "SK");
+  assert.equal(initiales("élodie", "  "), "É");
+  assert.equal(initiales("Jean-Marc", ""), "JM");
+  assert.equal(initiales("", ""), "?");
+});

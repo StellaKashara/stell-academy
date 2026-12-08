@@ -1786,3 +1786,11 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 }
 .cartes-outils--espace .illustration-outil { width: auto; height: auto; flex: none; }
 @media (max-width: 640px) { .cartes-outils--espace .illustration-outil svg { width: 60px; } }
+/* Avatar : initiales dans un rond aux couleurs de la charte */
+.avatar-initiales { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 46px; height: 46px; border-radius: 50%;
+  background: #2E211A; color: #F6F0E6; font-family: var(--police-titre); font-size: 19px; letter-spacing: .04em; box-shadow: 0 0 0 2px var(--fond), 0 0 0 3.5px #B88A4E; }
+.avatar-initiales--clair { background: #F6F0E6; color: #2E211A; box-shadow: 0 0 0 2px #2E211A, 0 0 0 3.5px #B88A4E; }
+.avatar-initiales--petit { width: 30px; height: 30px; font-size: 13px; margin-right: 8px; box-shadow: 0 0 0 1.5px #B88A4E; }
+.espace__profil-court { display: flex; align-items: center; gap: 14px; }
+.carte-membre__haut { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.admin__conversation-nom { display: flex; align-items: center; }

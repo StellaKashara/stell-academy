@@ -1,7 +1,7 @@
 // Espace membre : connexion par lien e-mail, profil, inscriptions aux sessions, adhésion.
 import { estConfigure, VIREMENT, virementPret } from "./config.js";
 import {
-  PROFILS, FORMULES, libelleDate, prixPour, libellePrix, libellePlaces, peutAnnuler, estPassee,
+  initiales, PROFILS, FORMULES, libelleDate, prixPour, libellePrix, libellePlaces, peutAnnuler, estPassee,
   emailValide, erreurMotDePasse, erreursProfil, messageErreur, trierInscriptions,
   outilsPour, resumePermis, choisirProgression, domainesPour, libelleDomaine, nomCourt,
 } from "./logique.js";
@@ -385,7 +385,7 @@ function blocAdhesion(adhesion, rafraichir) {
     const joursRestants = adhesion.fin ? Math.round((Date.parse(`${adhesion.fin}T12:00:00`) - Date.now()) / 86400000) : null;
     const bientotFini = joursRestants !== null && joursRestants <= 30;
     return h("div", { class: "carte-membre" },
-      h("p", { class: "carte-membre__marque" }, "Stell’\u00a0A-cademy · Le Cercle"),
+      h("div", { class: "carte-membre__haut" }, h("p", { class: "carte-membre__marque" }, "Stell’\u00a0A-cademy · Le Cercle"), avatarInitiales(profilCourant, "avatar-initiales--clair")),
       h("p", { class: "carte-membre__nom" }, `${profilCourant.prenom} ${profilCourant.nom}`),
       h("p", { class: "carte-membre__formule" }, libelleFormule(adhesion), " · ", adhesion.rythme === "mensuel" ? "au mois" : "à l’année"),
       h("p", { class: "carte-membre__dates" },
@@ -1007,6 +1007,8 @@ function boutonAttestation(i, s) {
   }, "Mon attestation (PDF)");
 }
 
+const avatarInitiales = (p, classe = "") => h("span", { class: `avatar-initiales ${classe}`.trim(), "aria-hidden": "true" }, initiales(p?.prenom, p?.nom));
+
 function blocAFaire(liste) {
   if (!liste.length) return null;
   return h("div", { class: "espace__carte espace__a-faire" },
@@ -1197,7 +1199,8 @@ async function afficherTableau() {
   // Adhésion et profil
   $("[data-adhesion]").replaceChildren(blocAdhesion(adhesion, rafraichir));
   const p = profilCourant;
-  $("[data-profil-court]").textContent = [PROFILS[p.profil], libelleDomaine(p.profil, p.domaine), p.metier].filter(Boolean).join(" · ");
+  $("[data-profil-court]").replaceChildren(avatarInitiales(p),
+    h("span", {}, [PROFILS[p.profil], libelleDomaine(p.profil, p.domaine), p.metier].filter(Boolean).join(" · ")));
   $("[data-resume-profil]").replaceChildren(h("dl", { class: "espace__profil" },
     h("dt", {}, "Nom"), h("dd", {}, `${p.prenom} ${p.nom}`),
     h("dt", {}, "Profil"), h("dd", {}, PROFILS[p.profil] || "—"),
