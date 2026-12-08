@@ -92,5 +92,32 @@
         "url": "https://www.instagram.com/dlui_kelle/"
       }
     ]
+  },
+  {
+    "nom": "À Nos Livres Éditions",
+    "poles": [
+      5
+    ],
+    "presentation": "Une maison d’édition indépendante en langue française qui accompagne les auteurs du manuscrit au livre fini : correction, mise en page, couverture, ISBN et dépôt légal, puis diffusion en ligne.",
+    "logo": "a-nos-livres.png",
+    "liens": [
+      {
+        "texte": "Voir le site",
+        "url": "https://www.anoslivres.com/"
+      },
+      {
+        "texte": "Suivre sur Instagram",
+        "url": "https://www.instagram.com/a_nos_livres/"
+      }
+    ]
+  },
+  {
+    "nom": "DAR · Aide à la réussite ICC Liège",
+    "poles": [
+      1
+    ],
+    "presentation": "Le service d’aide à la réussite d’ICC Liège, qui accompagne les élèves et les étudiants dans leur parcours scolaire.",
+    "logo": "dar-icc-liege.png",
+    "liens": []
   }
 ]
