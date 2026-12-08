@@ -1751,3 +1751,4 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 .virement .espace__profil dt { margin-top: 10px; font-size: 13px; }
 .virement .espace__profil dd { margin: 2px 0 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
 .virement__valeur { white-space: nowrap; font-weight: 600; }
+.espace__annulees { margin-top: 14px; } .espace__annulees > summary { cursor: pointer; font-size: 14px; color: var(--texte-2); }

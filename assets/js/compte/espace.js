@@ -1113,7 +1113,7 @@ async function afficherTableau() {
   if (!inscriptions.length) {
     liste.append(h("p", { class: "texte-2" }, "Aucune inscription pour le moment. Les ateliers et rencontres à venir sont un peu plus bas."));
   } else {
-    liste.append(h("ul", { class: "espace__liste" }, trierInscriptions(inscriptions, parId).map((i) => {
+    const ligneInscription = (i) => {
       const s = parId[i.session_id];
       if (!s) return null;
       const passee = estPassee(s);
@@ -1143,7 +1143,18 @@ async function afficherTableau() {
           attestationDisponible(i, s) ? boutonAttestation(i, s) : null,
           annulable ? h("button", { class: "bouton-lien", type: "button", onclick: () => { confirmerAnnulation.hidden = false; } }, "Annuler") : null,
           confirmerAnnulation));
-    })));
+    };
+    const triees = trierInscriptions(inscriptions, parId);
+    const actives = triees.filter((i) => i.statut !== "annulee");
+    const annulees = triees.filter((i) => i.statut === "annulee");
+    liste.append(actives.length
+      ? h("ul", { class: "espace__liste" }, actives.map(ligneInscription))
+      : h("p", { class: "texte-2" }, "Aucune inscription en cours. Les ateliers et rencontres à venir sont un peu plus bas."));
+    if (annulees.length) {
+      liste.append(h("details", { class: "espace__annulees" },
+        h("summary", {}, `Inscriptions annulées (${annulees.length})`),
+        h("ul", { class: "espace__liste" }, annulees.map(ligneInscription))));
+    }
   }
 
   // Renoncer au contrat ici
