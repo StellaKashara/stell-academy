@@ -1752,3 +1752,10 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 .virement .espace__profil dd { margin: 2px 0 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
 .virement__valeur { white-space: nowrap; font-weight: 600; }
 .espace__annulees { margin-top: 14px; } .espace__annulees > summary { cursor: pointer; font-size: 14px; color: var(--texte-2); }
+/* Mon espace : textes d’explication en petit, pour aller droit à l’essentiel (souhait de la fondatrice, 08/12/2026) */
+[data-etat="tableau"] .texte-2 { font-size: 15px; line-height: 1.55; }
+[data-etat="tableau"] .espace__section > .note { font-size: 13px; }
+.espace__profil-court { font-size: 15px; }
+section[aria-labelledby="titre-espace"] p[data-intro] { font-size: 16px; }
+/* Pas encore de message : on va directement à la zone de saisie */
+.fil:has(> .fil__vide) { display: none; }
