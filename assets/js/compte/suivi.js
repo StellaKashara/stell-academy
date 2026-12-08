@@ -158,3 +158,24 @@ export function documentAttestation({ prenom, nom, session, numero }) {
 }
 
 export const libelleFormule = (a) => FORMULES[a?.formule]?.nom || "Membre";
+
+// --- Virement ------------------------------------------------------------------------------------
+/**
+ * Communication structurée belge (+++123/4567/89012+++) propre à une inscription ou une adhésion :
+ * 10 chiffres tirés de l’identifiant, puis 2 chiffres de contrôle (reste de la division par 97, 97 si 0).
+ */
+export function communicationStructuree(id) {
+  const hex = String(id).replace(/[^0-9a-f]/gi, "") || "0";
+  let n = 0n;
+  for (const c of hex) n = (n * 16n + BigInt(parseInt(c, 16))) % 10000000000n;
+  const base = n.toString().padStart(10, "0");
+  const controle = Number(n % 97n) || 97;
+  const chiffres = base + String(controle).padStart(2, "0");
+  return `+++${chiffres.slice(0, 3)}/${chiffres.slice(3, 7)}/${chiffres.slice(7)}+++`;
+}
+export function communicationValide(texte) {
+  const c = String(texte).replace(/\D/g, "");
+  if (c.length !== 12) return false;
+  const reste = Number(BigInt(c.slice(0, 10)) % 97n) || 97;
+  return reste === Number(c.slice(10));
+}

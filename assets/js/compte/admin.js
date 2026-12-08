@@ -1,6 +1,7 @@
 // Espace admin : vue d’ensemble, sessions (inscrits, paiements, modification), adhésions, comptes,
 // personnes ayant accepté d’être recontactées. Réservé à l’administratrice (vérifié par la base).
 import { estConfigure } from "./config.js";
+import { communicationStructuree } from "./suivi.js";
 import { PROFILS, FORMULES, libelleDate, libellePrix, libelleDomaine, nomCourt } from "./logique.js";
 import { POINTS, NIVEAUX } from "./bien-etre.js";
 import {
@@ -208,7 +209,7 @@ function ligneInscrit(i) {
   return h("tr", {},
     h("td", {}, h("strong", {}, nomCompte(c)), h("br"), h("span", { class: "note" }, libelleProfil(c))),
     h("td", {}, c?.email ? h("a", { href: `mailto:${c.email}` }, c.email) : "—", c?.telephone ? [h("br"), h("a", { href: `tel:${c.telephone.replace(/\s/g, "")}` }, c.telephone)] : null),
-    h("td", {}, libellePrix(Number(i.montant))),
+    h("td", {}, libellePrix(Number(i.montant)), Number(i.montant) > 0 ? [h("br"), h("span", { class: "note" }, communicationStructuree(i.id))] : null),
     h("td", {}, select),
     h("td", {}, present),
     h("td", {}, annuler));

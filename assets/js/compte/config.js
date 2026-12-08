@@ -12,3 +12,14 @@ export const SUPABASE_CLE_PUBLIQUE = "sb_publishable_ANxdwuXlQmKJXlAxbUnj_g_YFl8
 export const SUPABASE_JS = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
 
 export const estConfigure = () => Boolean(SUPABASE_URL && SUPABASE_CLE_PUBLIQUE);
+
+// Paiement par virement (compte professionnel BNP Paribas Fortis, réservé le 08/12/2026).
+// Rien ne s’affiche tant que « actif » vaut false : à activer quand la banque confirme l’ouverture du compte,
+// avec le nom EXACT du titulaire (la banque du payeur vérifie que le nom correspond à l’IBAN).
+export const VIREMENT = {
+  actif: false,
+  iban: "BE82 0020 4566 8968",
+  bic: "GEBABEBB",
+  beneficiaire: "",
+};
+export const virementPret = () => Boolean(VIREMENT.actif && VIREMENT.iban && VIREMENT.beneficiaire);

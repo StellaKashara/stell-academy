@@ -55,3 +55,14 @@ test("attestation : seulement après la session et si la présence est notée", 
   const doc = documentAttestation({ prenom: "Eve", nom: "Exemple", session: sessions.passee, numero: "ABC" });
   assert.ok(doc.blocs.some((b) => /Eve Exemple/.test(b.texte || "")));
 });
+
+import { communicationStructuree, communicationValide } from "../assets/js/compte/suivi.js";
+test("communication structurée : format belge et chiffres de contrôle", () => {
+  const c = communicationStructuree("3f2a9c1e-7b44-4d2a-9e10-55aa0c1b2d3e");
+  assert.match(c, /^\+\+\+\d{3}\/\d{4}\/\d{5}\+\+\+$/);
+  assert.ok(communicationValide(c));
+  assert.equal(c, communicationStructuree("3f2a9c1e-7b44-4d2a-9e10-55aa0c1b2d3e"));
+  assert.notEqual(c, communicationStructuree("3f2a9c1e-7b44-4d2a-9e10-55aa0c1b2d3f"));
+  assert.ok(communicationValide("+++090/9337/55493+++"));
+  assert.ok(!communicationValide("+++090/9337/55494+++"));
+});

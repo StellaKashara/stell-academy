@@ -1746,3 +1746,8 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 .carte-membre .note { color: #E8DCCB; }
 .espace__agenda { align-items: baseline; }
 .carte-membre .bouton--plein { background: #F6F0E6; color: #2E211A; border-color: #F6F0E6; }
+.virement { margin-top: 14px; padding: 14px 16px; border: 1px solid var(--texte); background: var(--surface); text-align: left; }
+.virement .espace__profil { display: block; margin: 8px 0; }
+.virement .espace__profil dt { margin-top: 10px; font-size: 13px; }
+.virement .espace__profil dd { margin: 2px 0 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.virement__valeur { white-space: nowrap; font-weight: 600; }

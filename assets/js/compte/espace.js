@@ -1,5 +1,5 @@
 // Espace membre : connexion par lien e-mail, profil, inscriptions aux sessions, adhésion.
-import { estConfigure } from "./config.js";
+import { estConfigure, VIREMENT, virementPret } from "./config.js";
 import {
   PROFILS, FORMULES, libelleDate, prixPour, libellePrix, libellePlaces, peutAnnuler, estPassee,
   emailValide, erreurMotDePasse, erreursProfil, messageErreur, trierInscriptions,
@@ -7,7 +7,7 @@ import {
 } from "./logique.js";
 import { serviceSupabase, serviceDemo } from "./service.js";
 import { segmenterLiens, erreurMessage, debutQuestion, horodatage } from "./messages-logique.js";
-import { aFaire, fichierIcs, lienGoogleAgenda, attestationDisponible, documentAttestation, AVANTAGES, libelleFormule } from "./suivi.js";
+import { communicationStructuree, aFaire, fichierIcs, lienGoogleAgenda, attestationDisponible, documentAttestation, AVANTAGES, libelleFormule } from "./suivi.js";
 import { creerPDF } from "../../outils/commun/pdf.js";
 import { contratsRenoncables, erreursDeclaration, texteAccuse, jourEnLettres, horodatageLettres } from "./retractation.js";
 import { pointPour, confirmationDue, batterieDuJour, niveauAide, NIVEAUX, CONSEIL_BAS, AIDE, OUTILS_BATTERIE } from "./bien-etre.js";
@@ -372,6 +372,8 @@ function texteAdhesion(a) {
   return `${f.nom} · ${prix}`;
 }
 
+const montantAdhesion = (a) => { const f = FORMULES[a.formule]; return f ? (a.rythme === "mensuel" ? f.mensuel : f.annuel) : 0; };
+
 function blocAdhesion(adhesion, rafraichir) {
   if (adhesion && adhesion.statut === "active") {
     const date = (d) => new Date(`${d}T12:00:00`).toLocaleDateString("fr-BE", { day: "numeric", month: "long", year: "numeric" });
@@ -397,7 +399,10 @@ function blocAdhesion(adhesion, rafraichir) {
     return h("div", { class: "espace__carte espace__carte--douce" },
       h("p", { class: "statut" }, "Demande reçue"),
       h("p", {}, h("strong", {}, texteAdhesion(adhesion))),
-      h("p", { class: "texte-2" }, "Nous vous envoyons par e-mail les informations de paiement. Votre adhésion est activée dès réception, et vos tarifs membre s’appliquent alors automatiquement."));
+      virementPret() && adhesion.paiement === "a_payer" && adhesion.id
+        ? [h("p", { class: "texte-2" }, "Votre adhésion est activée dès réception du paiement, et vos tarifs membre s’appliquent alors automatiquement."),
+          blocVirement(montantAdhesion(adhesion), adhesion.id)]
+        : h("p", { class: "texte-2" }, "Nous vous envoyons par e-mail les informations de paiement. Votre adhésion est activée dès réception, et vos tarifs membre s’appliquent alors automatiquement."));
   }
   const form = h("form", { class: "formulaire adhesion-choix" },
     h("fieldset", {},
@@ -1000,6 +1005,25 @@ function blocAFaire(liste) {
     h("ul", {}, liste.map((x) => h("li", {}, h("a", { href: x.ancre }, x.texte)))));
 }
 
+/** Les informations de virement, avec un bouton « Copier » pour chacune (affichées seulement quand le compte est actif). */
+function blocVirement(montant, id) {
+  if (!virementPret() || !(Number(montant) > 0)) return null;
+  const copier = (valeur) => h("button", { class: "bouton-lien", type: "button", onclick: async (ev) => {
+    try { await navigator.clipboard.writeText(valeur); ev.currentTarget.textContent = "Copié ✓"; } catch { /* sans presse-papiers */ }
+  } }, "Copier");
+  const ligne = (cle, valeur, aCopier = valeur) => [h("dt", {}, cle), h("dd", {}, h("span", { class: "virement__valeur" }, valeur), " ", copier(aCopier))];
+  const comm = communicationStructuree(id);
+  return h("div", { class: "virement" },
+    h("p", { class: "surtitre" }, "Paiement par virement"),
+    h("dl", { class: "espace__profil" },
+      ligne("Bénéficiaire", VIREMENT.beneficiaire),
+      ligne("IBAN", VIREMENT.iban, VIREMENT.iban.replace(/\s/g, "")),
+      VIREMENT.bic ? ligne("BIC", VIREMENT.bic) : null,
+      ligne("Montant", libellePrix(Number(montant)), String(Number(montant)).replace(".", ",")),
+      ligne("Communication", comm)),
+    h("p", { class: "note" }, "Indiquez bien la communication : elle nous permet de reconnaître votre paiement."));
+}
+
 async function afficherTableau() {
   const [sessions, places, inscriptions, adhesion, simulations, ressources, point, batteries, retractations] = await Promise.all([
     service.sessions(), service.placesRestantes(), service.mesInscriptions(), service.monAdhesion(),
@@ -1042,7 +1066,9 @@ async function afficherTableau() {
             h("h2", {}, "Votre place est ", h("em", {}, "réservée.")),
             h("p", { class: "texte-2" }, `« ${cible.titre} » · ${libelleDate(cible)}.`),
             Number(ligne.montant) > 0
-              ? h("p", { class: "texte-2" }, `Montant : ${libellePrix(Number(ligne.montant))}. Nous vous envoyons par e-mail les informations de paiement par virement.`)
+              ? (virementPret()
+                ? blocVirement(ligne.montant, ligne.id)
+                : h("p", { class: "texte-2" }, `Montant : ${libellePrix(Number(ligne.montant))}. Nous vous envoyons par e-mail les informations de paiement par virement.`))
               : h("p", { class: "texte-2" }, "Cette session est gratuite pour vous."),
             cible.debut ? null : h("p", { class: "texte-2" }, "Séance individuelle : nous vous contactons pour fixer l’heure ensemble."),
             profilCourant?.telephone ? null : demandeTelephone(),
@@ -1113,6 +1139,7 @@ async function afficherTableau() {
         h("div", { class: "espace__ligne-droite" },
           h("p", { class: i.paiement === "a_payer" && i.statut !== "annulee" ? "statut statut--attente" : "statut" }, libellePaiement(i)),
           i.statut === "inscrite" && !passee ? boutonsAgenda(s) : null,
+          i.statut === "inscrite" && i.paiement === "a_payer" ? blocVirement(i.montant, i.id) : null,
           attestationDisponible(i, s) ? boutonAttestation(i, s) : null,
           annulable ? h("button", { class: "bouton-lien", type: "button", onclick: () => { confirmerAnnulation.hidden = false; } }, "Annuler") : null,
           confirmerAnnulation));
