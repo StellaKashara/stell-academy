@@ -448,9 +448,13 @@ function libellePaiement(i) {
 
 function blocOutils() {
   const slugs = outilsPour(profilCourant.profil, outilsVisibles, profilCourant.domaine);
+  const modeles = $("#cartes-outils-modeles")?.content;
+  const cartes = modeles ? slugs.map((slug) => modeles.querySelector(`[data-slug="${slug}"]`)?.cloneNode(true)).filter(Boolean) : [];
   return h("div", {},
-    h("ul", { class: "raccourcis" }, slugs.map((slug) =>
-      h("li", {}, h("a", { href: lienSite(`outils/${slug}/`) }, nomSigne(outilsVisibles[slug]))))),
+    cartes.length
+      ? h("ul", { class: "cartes-outils cartes-outils--espace" }, cartes)
+      : h("ul", { class: "raccourcis" }, slugs.map((slug) =>
+        h("li", {}, h("a", { href: lienSite(`outils/${slug}/`) }, nomSigne(outilsVisibles[slug]))))),
     h("p", {}, h("a", { class: "lien-fleche", href: lienSite("outils/") }, "Voir tous les simulateurs et outils")));
 }
 

@@ -25,6 +25,7 @@ Dans les contenus :
     {{outils-lies:3}}     -> outils liés au pôle 3 (rien si aucun outil publié)
     {{avertissement-outil}} -> avertissement pédagogique standard des outils
     {{illustration:slug}} -> illustration d'un outil (_source/illustrations.py)
+    {{cartes-outils-modeles}} -> cartes d’outils allégées (cachées), recopiées par Mon espace
     {{outils-visibles}}   -> liste JSON des outils visibles {slug: nom} (liens entre outils)
     {{menu-permis}}       -> lien de menu « Permis de conduire » (seulement si la rubrique est visible)
     {{permis-donnees}}    -> données de la rubrique Permis (référentiel + questions PUBLIABLES uniquement)
@@ -321,6 +322,15 @@ def carte_outil(o, categories, categorie_filtre=None):
         <p class="carte-outil__accroche">{e(o["accroche"])}</p>
         <p>{e(o["description"])}</p>
         <p class="carte-outil__meta">{e(o["acces"])} · {e(o["niveau"])} · {e(", ".join(o["publics"]))}</p>
+      </li>'''
+
+
+def carte_outil_courte(o, categories):
+    """Carte d’outil allégée (Mon espace) : rubrique, illustration, nom et accroche."""
+    return f'''<li class="carte-outil carte-outil--courte" data-slug="{o["slug"]}">
+        <p class="carte-outil__cat">{e(categories[o["categorie"]])}</p>
+        <div class="carte-outil__tete">{illustration(o["slug"])}<h3><a href="{{{{racine}}}}outils/{o["slug"]}/">{nom_signe(o)}</a></h3></div>
+        <p class="carte-outil__accroche">{e(o["accroche"])}</p>
       </li>'''
 
 
@@ -739,6 +749,10 @@ def construire_page(gabarit, page):
     html = re.sub(r"\{\{illustration:([a-z-]+)\}\}", lambda m: illustration(m.group(1)), html)
     html = re.sub(r"\{\{outil-resultats:([a-z-]+)\}\}", outil_resultats, html)
     html = html.replace("{{outil-appel}}", OUTIL_APPEL)
+    if "{{cartes-outils-modeles}}" in html:
+        donnees_o, visibles_o = registre_outils()
+        cartes = "".join(carte_outil_courte(o, donnees_o["categories"]) for o in visibles_o)
+        html = html.replace("{{cartes-outils-modeles}}", f'<template id="cartes-outils-modeles"><ul>{cartes}</ul></template>')
     if "{{outils-visibles}}" in html:
         visibles = {o["slug"]: o["nom"] for o in registre_outils()[1]}
         html = html.replace("{{outils-visibles}}", f'<script type="application/json" id="outils-visibles">{json.dumps(visibles, ensure_ascii=False)}</script>')

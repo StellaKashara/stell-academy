@@ -1770,3 +1770,19 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 .espace__replie[open] > summary { margin-bottom: 16px; }
 /* Pas encore de message : on va directement à la zone de saisie */
 .fil:has(> .fil__vide) { display: none; }
+/* Mon espace : « Mes outils » en cartes, comme dans les rubriques, mais plus compactes */
+.cartes-outils--espace { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; }
+.cartes-outils--espace .carte-outil { padding: 18px 16px; }
+.cartes-outils--espace .carte-outil__tete { flex-direction: column; align-items: flex-start; gap: 6px; }
+.cartes-outils--espace .carte-outil__tete h3 { font-size: 26px; }
+.cartes-outils--espace .carte-outil__cat { font-size: 10px; }
+.cartes-outils--espace .carte-outil__accroche { font-size: 14px; margin: 4px 0 0; }
+@media (max-width: 640px) {
+  .cartes-outils--espace { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .cartes-outils--espace .carte-outil { padding: 14px 12px; }
+  .cartes-outils--espace .carte-outil__cat { display: none; }
+  .cartes-outils--espace .carte-outil__tete h3 { font-size: 22px; }
+  .cartes-outils--espace .illustration-outil svg { width: 64px; height: auto; }
+}
+.cartes-outils--espace .illustration-outil { width: auto; height: auto; flex: none; }
+@media (max-width: 640px) { .cartes-outils--espace .illustration-outil svg { width: 60px; } }
