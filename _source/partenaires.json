@@ -118,6 +118,11 @@
     ],
     "presentation": "Le service d’aide à la réussite d’ICC Liège, qui accompagne les élèves et les étudiants dans leur parcours scolaire.",
     "logo": "dar-icc-liege.png",
-    "liens": []
+    "liens": [
+      {
+        "texte": "Suivre sur Instagram",
+        "url": "https://www.instagram.com/dar_icc_liege/"
+      }
+    ]
   }
 ]
