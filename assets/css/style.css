@@ -1731,3 +1731,18 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 .espace__point-details[open] > summary { margin-bottom: 16px; }
 .espace__telephone { margin-top: 14px; }
 .batterie__accords { margin-top: 18px; }
+/* Mon espace : à faire, agenda, carte de membre */
+.espace__a-faire { margin-bottom: 18px; }
+.espace__a-faire ul { margin: 8px 0 0; padding-left: 1.1em; display: flex; flex-direction: column; gap: 6px; }
+.espace__a-faire a { color: var(--texte); }
+.espace__agenda { display: flex; flex-wrap: wrap; gap: 4px 14px; justify-content: flex-end; }
+.carte-membre { background: var(--fond-sombre); color: #F6F0E6; padding: 26px 24px; border-radius: 14px; max-width: 460px; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+.carte-membre p { margin: 0; }
+.carte-membre__marque { font-size: 11px; letter-spacing: 2.4px; text-transform: uppercase; color: #D9B9A0; }
+.carte-membre__nom { font-family: var(--police-titre, "Bodoni Moda", Georgia, serif); font-size: 28px; margin-top: 14px !important; }
+.carte-membre__formule { font-style: italic; color: #D9B9A0; margin-top: 4px !important; }
+.carte-membre__dates { font-size: 14px; margin-top: 10px !important; opacity: .9; }
+.carte-membre__avantages { margin: 14px 0 12px; padding-left: 1.1em; font-size: 14px; display: flex; flex-direction: column; gap: 4px; }
+.carte-membre .note { color: #E8DCCB; }
+.espace__agenda { align-items: baseline; }
+.carte-membre .bouton--plein { background: #F6F0E6; color: #2E211A; border-color: #F6F0E6; }

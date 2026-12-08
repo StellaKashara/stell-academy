@@ -201,11 +201,16 @@ function ligneInscrit(i) {
       annuler.textContent = "Confirmer l’annulation ?";
     }
   });
+  const present = h("label", { class: "case case--petite" }, h("input", {
+    type: "checkbox", checked: i.present === true,
+    onchange: (ev) => agir(ev.target, () => service.majInscription(i.id, { present: ev.target.checked })),
+  }), h("span", {}, "Présent·e"));
   return h("tr", {},
     h("td", {}, h("strong", {}, nomCompte(c)), h("br"), h("span", { class: "note" }, libelleProfil(c))),
     h("td", {}, c?.email ? h("a", { href: `mailto:${c.email}` }, c.email) : "—", c?.telephone ? [h("br"), h("a", { href: `tel:${c.telephone.replace(/\s/g, "")}` }, c.telephone)] : null),
     h("td", {}, libellePrix(Number(i.montant))),
     h("td", {}, select),
+    h("td", {}, present),
     h("td", {}, annuler));
 }
 
@@ -233,7 +238,7 @@ function carteSessionAdmin(s) {
         s.prix_membre != null ? ` · membres ${libellePrix(s.prix_membre)}` : "", s.prix_etudiant != null ? ` · étudiants ${libellePrix(s.prix_etudiant)}` : ""),
       inscrits.length
         ? h("div", { class: "tableau-defile" }, h("table", { class: "tableau tableau--compact admin__table" },
-          h("thead", {}, h("tr", {}, ["Personne", "Contact", "Montant", "Paiement", ""].map((t) => h("th", { scope: "col" }, t)))),
+          h("thead", {}, h("tr", {}, ["Personne", "Contact", "Montant", "Paiement", "Présence", ""].map((t) => h("th", { scope: "col" }, t)))),
           h("tbody", {}, inscrits.map(ligneInscrit))))
         : h("p", { class: "note" }, "Aucun inscrit pour l’instant."),
       h("div", { class: "espace__actions" },

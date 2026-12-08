@@ -215,3 +215,8 @@ set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-000
 select public.noter_accuse_envoye((select id from public.retractations order by recue_le limit 1));
 select count(*) filter (where accuse_envoye_le is not null) as accuses_notes from public.retractations;
 reset role;
+-- Présence : seule l’administratrice peut la noter
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000e';
+update public.inscriptions set present = true;
+select count(*) filter (where present) as presences_par_la_personne_elle_meme from public.inscriptions;
+reset role;

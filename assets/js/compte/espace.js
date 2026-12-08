@@ -7,6 +7,8 @@ import {
 } from "./logique.js";
 import { serviceSupabase, serviceDemo } from "./service.js";
 import { segmenterLiens, erreurMessage, debutQuestion, horodatage } from "./messages-logique.js";
+import { aFaire, fichierIcs, lienGoogleAgenda, attestationDisponible, documentAttestation, AVANTAGES, libelleFormule } from "./suivi.js";
+import { creerPDF } from "../../outils/commun/pdf.js";
 import { contratsRenoncables, erreursDeclaration, texteAccuse, jourEnLettres, horodatageLettres } from "./retractation.js";
 import { pointPour, confirmationDue, batterieDuJour, niveauAide, NIVEAUX, CONSEIL_BAS, AIDE, OUTILS_BATTERIE } from "./bien-etre.js";
 
@@ -372,11 +374,24 @@ function texteAdhesion(a) {
 
 function blocAdhesion(adhesion, rafraichir) {
   if (adhesion && adhesion.statut === "active") {
-    const fin = adhesion.fin ? new Date(adhesion.fin).toLocaleDateString("fr-BE", { day: "numeric", month: "long", year: "numeric" }) : null;
-    return h("div", { class: "espace__carte espace__carte--douce" },
-      h("p", { class: "statut statut--ok" }, "Adhésion active"),
-      h("p", {}, h("strong", {}, texteAdhesion(adhesion)), fin ? ` · jusqu’au ${fin}` : ""),
-      h("p", { class: "note" }, "Vos tarifs membre s’appliquent automatiquement à vos inscriptions."));
+    const date = (d) => new Date(`${d}T12:00:00`).toLocaleDateString("fr-BE", { day: "numeric", month: "long", year: "numeric" });
+    const joursRestants = adhesion.fin ? Math.round((Date.parse(`${adhesion.fin}T12:00:00`) - Date.now()) / 86400000) : null;
+    const bientotFini = joursRestants !== null && joursRestants <= 30;
+    return h("div", { class: "carte-membre" },
+      h("p", { class: "carte-membre__marque" }, "Stell’\u00a0A-cademy · Le Cercle"),
+      h("p", { class: "carte-membre__nom" }, `${profilCourant.prenom} ${profilCourant.nom}`),
+      h("p", { class: "carte-membre__formule" }, libelleFormule(adhesion), " · ", adhesion.rythme === "mensuel" ? "au mois" : "à l’année"),
+      h("p", { class: "carte-membre__dates" },
+        adhesion.debut ? `Depuis le ${date(adhesion.debut)}` : "Adhésion active",
+        adhesion.fin ? ` · jusqu’au ${date(adhesion.fin)}` : ""),
+      h("ul", { class: "carte-membre__avantages" }, (AVANTAGES[adhesion.formule] || []).map((t) => h("li", {}, t))),
+      h("p", { class: "note" }, "Vos tarifs membre s’appliquent automatiquement à vos inscriptions."),
+      bientotFini ? h("div", { class: "espace__actions" },
+        h("button", { class: "bouton bouton--plein", type: "button", onclick: () => {
+          brouillon = { texte: `Bonjour, je souhaite renouveler mon adhésion (${libelleFormule(adhesion)}). Merci !`, outil: null, simulation: null };
+          dessinerMessages();
+          $("#messages")?.scrollIntoView({ behavior: "smooth", block: "start" });
+        } }, "Renouveler mon adhésion")) : null);
   }
   if (adhesion && adhesion.statut === "demandee") {
     return h("div", { class: "espace__carte espace__carte--douce" },
@@ -941,6 +956,50 @@ function demandeTelephone() {
   return zone;
 }
 
+// --- Fichiers à emporter (agenda, attestation) -------------------------------------------------
+const surIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+function telechargerFichier(contenu, nomFichier, type) {
+  const fichier = new Blob([contenu], { type });
+  const url = URL.createObjectURL(fichier);
+  setTimeout(() => URL.revokeObjectURL(url), 120000);
+  if (surIOS()) {
+    const f = typeof File === "function" ? new File([fichier], nomFichier, { type }) : null;
+    if (type === "application/pdf" && f && navigator.canShare && navigator.canShare({ files: [f] })) {
+      navigator.share({ files: [f], title: nomFichier }).catch(() => {});
+      return;
+    }
+    if (type === "text/calendar") { window.location.href = `data:text/calendar;charset=utf-8,${encodeURIComponent(contenu)}`; return; }
+    if (window.open(url, "_blank")) return;
+  }
+  const a = Object.assign(document.createElement("a"), { href: url, download: nomFichier, rel: "noopener" });
+  document.body.appendChild(a); a.click(); a.remove();
+}
+const nomFichierSur = (t) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
+
+function boutonsAgenda(s) {
+  const lien = window.location.href.split("#")[0].split("?")[0];
+  return h("div", { class: "espace__agenda" },
+    h("button", { class: "bouton-lien", type: "button", onclick: () => telechargerFichier(fichierIcs(s, { lien }), `stell-${nomFichierSur(s.titre)}.ics`, "text/calendar") }, "Ajouter à mon agenda"),
+    h("a", { class: "bouton-lien", href: lienGoogleAgenda(s, { lien }), target: "_blank", rel: "noopener" }, "Google Agenda"));
+}
+
+function boutonAttestation(i, s) {
+  return h("button", {
+    class: "bouton bouton--trait", type: "button",
+    onclick: () => {
+      const octets = creerPDF(documentAttestation({ prenom: profilCourant.prenom, nom: profilCourant.nom, session: s, numero: `STELL-${s.date.replace(/-/g, "")}-${String(i.id).slice(0, 8).toUpperCase()}` }));
+      telechargerFichier(octets, `attestation-${nomFichierSur(s.titre)}.pdf`, "application/pdf");
+    },
+  }, "Mon attestation (PDF)");
+}
+
+function blocAFaire(liste) {
+  if (!liste.length) return null;
+  return h("div", { class: "espace__carte espace__a-faire" },
+    h("p", { class: "surtitre" }, "À faire"),
+    h("ul", {}, liste.map((x) => h("li", {}, h("a", { href: x.ancre }, x.texte)))));
+}
+
 async function afficherTableau() {
   const [sessions, places, inscriptions, adhesion, simulations, ressources, point, batteries, retractations] = await Promise.all([
     service.sessions(), service.placesRestantes(), service.mesInscriptions(), service.monAdhesion(),
@@ -1053,6 +1112,8 @@ async function afficherTableau() {
           h("p", { class: "note" }, `${libelleDate(s)} · ${s.lieu || "lieu communiqué bientôt"}`)),
         h("div", { class: "espace__ligne-droite" },
           h("p", { class: i.paiement === "a_payer" && i.statut !== "annulee" ? "statut statut--attente" : "statut" }, libellePaiement(i)),
+          i.statut === "inscrite" && !passee ? boutonsAgenda(s) : null,
+          attestationDisponible(i, s) ? boutonAttestation(i, s) : null,
           annulable ? h("button", { class: "bouton-lien", type: "button", onclick: () => { confirmerAnnulation.hidden = false; } }, "Annuler") : null,
           confirmerAnnulation));
     })));
@@ -1100,6 +1161,10 @@ async function afficherTableau() {
     h("dt", {}, "Actualités"), h("dd", {}, p.newsletter ? "Oui" : "Non")));
 
   await chargerMessages();
+  $("[data-a-faire]").replaceChildren(...[blocAFaire(aFaire({
+    inscriptions, sessions: parId, adhesion,
+    nonLus: messagesCourants.filter((m) => m.de_admin && !m.lu).length,
+  }))].filter(Boolean));
   if (questionEnAttente) {
     const q = questionEnAttente;
     questionEnAttente = null;
