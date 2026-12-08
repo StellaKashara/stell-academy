@@ -75,6 +75,11 @@ let profilCourant = null;
 // --- Affichage des états -------------------------------------------------------------------------
 function montrer(etat) {
   $$("[data-etat]").forEach((bloc) => { bloc.hidden = bloc.dataset.etat !== etat; });
+  document.documentElement.classList.toggle("espace-connecte", etat === "tableau");
+}
+// Sur tablette et ordinateur, certaines parties repliées sur téléphone s’ouvrent d’emblée.
+if (window.matchMedia && !window.matchMedia("(max-width: 640px)").matches) {
+  $$("[data-ouvert-hors-telephone]").forEach((d) => { d.open = true; });
 }
 
 function erreurs(form, liste) {
