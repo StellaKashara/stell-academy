@@ -1730,3 +1730,4 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 .espace__point-details > summary { cursor: pointer; font-weight: 700; color: var(--lien); text-decoration: underline; text-underline-offset: 3px; }
 .espace__point-details[open] > summary { margin-bottom: 16px; }
 .espace__telephone { margin-top: 14px; }
+.batterie__accords { margin-top: 18px; }

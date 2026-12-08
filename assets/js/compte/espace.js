@@ -696,26 +696,43 @@ function blocBatterie(historique, rafraichir) {
   const p = profilCourant;
   if (!p.accord_batterie) {
     if (plusTard.lire("batterie")) return null;
+    // D’abord les batteries, ensuite seulement les accords (souhait de la fondatrice, 08/12/2026).
+    let choisi = null;
     const erreur = h("p", { class: "formulaire__erreur", role: "alert", hidden: true });
-    const form = h("form", { class: "formulaire" },
-      h("p", { class: "texte-2" }, "Chaque jour, si vous le souhaitez, indiquez votre niveau d’énergie en un geste. Vous suivez votre courbe, et nous vous proposons de l’aide quand ça ne va pas."),
+    const boutons = Object.entries(NIVEAUX).map(([n, info]) => h("button", {
+      class: `batterie__bouton batterie__bouton--${n}`, type: "button", "aria-pressed": "false",
+      onclick: () => {
+        choisi = Number(n);
+        boutons.forEach((b) => b.setAttribute("aria-pressed", String(b === boutons[Number(n) - 1])));
+        erreur.hidden = true;
+      },
+    }, h("span", { class: "batterie__icone", "aria-hidden": "true" }, h("span", { style: `width:${n * 20}%` })), info.libelle));
+    const form = h("form", { class: "formulaire batterie__accords" },
       h("label", { class: "case" }, h("input", { type: "checkbox", name: "accord" }),
         h("span", {}, "J’accepte que mon niveau d’énergie soit enregistré dans mon compte. Je peux l’effacer à tout moment.")),
       h("label", { class: "case" }, h("input", { type: "checkbox", name: "partage" }),
         h("span", {}, "J’accepte que Stell’ A-cademy voie mon niveau pour me proposer de l’aide (facultatif).")),
       h("div", { class: "espace__actions" },
-        h("button", { class: "bouton bouton--trait", type: "submit" }, "Activer ma batterie"),
+        h("button", { class: "bouton bouton--trait", type: "submit" }, "Enregistrer mon niveau"),
         h("button", { class: "bouton-lien", type: "button", onclick: () => { plusTard.noter("batterie"); rafraichir(); } }, "Non merci")),
       erreur);
     form.addEventListener("submit", async (evenement) => {
       evenement.preventDefault();
-      if (!form.accord.checked) { erreur.textContent = "Cochez la première case pour activer votre batterie."; erreur.hidden = false; return; }
+      const dire = (t) => { erreur.textContent = t; erreur.hidden = false; };
+      if (!choisi) return dire("Touchez d’abord la batterie qui vous ressemble aujourd’hui.");
+      if (!form.accord.checked) return dire("Cochez la première case pour garder votre niveau.");
       const accords = { accord_batterie: new Date().toISOString(), partage_batterie: form.partage.checked };
-      await service.majAccords(accords);
-      profilCourant = { ...profilCourant, ...accords };
-      await rafraichir();
+      try {
+        await service.majAccords(accords);
+        profilCourant = { ...profilCourant, ...accords };
+        await service.enregistrerBatterie(choisi);
+        await rafraichir();
+      } catch (e) { dire(messageErreur(e)); }
     });
-    return h("div", { class: "espace__carte batterie" }, h("h3", {}, "Ma batterie"), form);
+    return h("div", { class: "espace__carte batterie" }, h("h3", {}, "Ma batterie"),
+      h("p", { class: "texte-2" }, "Comment est votre batterie aujourd’hui ? Un geste suffit : vous suivez votre courbe, et nous vous proposons de l’aide quand ça ne va pas."),
+      h("div", { class: "batterie__choix", role: "group", "aria-label": "Votre niveau d’énergie aujourd’hui" }, boutons),
+      form);
   }
   const aujourdhui = batterieDuJour(historique);
   const choisir = h("div", { class: "batterie__choix", role: "group", "aria-label": "Votre niveau d’énergie aujourd’hui" },
