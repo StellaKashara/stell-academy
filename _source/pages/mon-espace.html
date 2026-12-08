@@ -110,7 +110,7 @@ menu: mon-espace
             <input type="text" name="metier" maxlength="120" autocomplete="organization-title">
             <span class="champ__erreur" data-erreur="metier" hidden></span>
           </label>
-          <label class="champ">Téléphone <span class="champ__aide">(facultatif, pour vous joindre le jour J)</span>
+          <label class="champ" data-champ-telephone>Téléphone <span class="champ__aide">(facultatif, pour vous joindre le jour J)</span>
             <input type="tel" name="telephone" autocomplete="tel" maxlength="30">
             <span class="champ__erreur" data-erreur="telephone" hidden></span>
           </label>
@@ -163,8 +163,11 @@ menu: mon-espace
         </nav>
         <section class="espace__section" aria-labelledby="titre-point" id="point">
           <h2 id="titre-point">Comment <em>allez-vous&nbsp;?</em></h2>
-          <div data-point></div>
-          <div data-batterie></div>
+          <details class="espace__point-details">
+            <summary>Envie de faire le point&nbsp;? Touchez ici.</summary>
+            <div data-point></div>
+            <div data-batterie></div>
+          </details>
         </section>
         <section class="espace__section" aria-labelledby="titre-simulations" id="simulations">
           <h2 id="titre-simulations">Mes <em>simulations.</em></h2>

@@ -292,6 +292,7 @@ function afficherProfil(modification = false) {
   form.prenom.value = p.prenom || "";
   form.nom.value = p.nom || "";
   form.telephone.value = p.telephone || "";
+  $("[data-champ-telephone]").hidden = !modification && !p.telephone;
   form.newsletter.checked = Boolean(p.newsletter);
   form.accord.checked = modification;
   $$("input[name=profil]", form).forEach((r) => { r.checked = r.value === p.profil; });
@@ -898,6 +899,31 @@ async function blocRenoncer(inscriptions, adhesion, parId, retractations) {
   return zone;
 }
 
+/** Après une inscription : propose (sans obliger) de laisser un numéro pour être joint le jour J. */
+function demandeTelephone() {
+  const champ = h("input", { type: "tel", name: "telephone", autocomplete: "tel", maxlength: "30" });
+  const zone = h("form", { class: "formulaire espace__telephone", novalidate: true },
+    h("label", { class: "champ" }, "Un numéro pour vous joindre le jour J ? ", h("span", { class: "champ__aide" }, "(facultatif)"), champ),
+    h("div", { class: "formulaire__pied" }, h("button", { class: "bouton bouton--trait", type: "submit" }, "Enregistrer mon numéro")));
+  zone.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    const numero = champ.value.trim();
+    if (!numero) return;
+    const p = profilCourant;
+    try {
+      await service.enregistrerProfil({
+        prenom: p.prenom, nom: p.nom, profil: p.profil, domaine: p.domaine || null, metier: p.metier || null,
+        telephone: numero.slice(0, 30), newsletter: Boolean(p.newsletter),
+      });
+      profilCourant = { ...p, telephone: numero.slice(0, 30) };
+      zone.replaceChildren(h("p", { class: "note" }, "Merci, votre numéro est enregistré (modifiable dans « Mon profil »)."));
+    } catch (e) {
+      zone.append(h("p", { class: "formulaire__erreur", role: "alert" }, messageErreur(e)));
+    }
+  });
+  return zone;
+}
+
 async function afficherTableau() {
   const [sessions, places, inscriptions, adhesion, simulations, ressources, point, batteries, retractations] = await Promise.all([
     service.sessions(), service.placesRestantes(), service.mesInscriptions(), service.monAdhesion(),
@@ -943,6 +969,7 @@ async function afficherTableau() {
               ? h("p", { class: "texte-2" }, `Montant : ${libellePrix(Number(ligne.montant))}. Nous vous envoyons par e-mail les informations de paiement par virement.`)
               : h("p", { class: "texte-2" }, "Cette session est gratuite pour vous."),
             cible.debut ? null : h("p", { class: "texte-2" }, "Séance individuelle : nous vous contactons pour fixer l’heure ensemble."),
+            profilCourant?.telephone ? null : demandeTelephone(),
             h("p", { class: "note" }, "Vous pouvez changer d’avis pendant 14 jours : bouton « Renoncer au contrat ici », plus bas dans votre espace."),
             service.demo ? h("p", { class: "note" }, "Démonstration : aucun e-mail n’est envoyé.") : null));
           $("[data-confirmation] .espace__carte--succes").focus();
