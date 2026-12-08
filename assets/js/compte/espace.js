@@ -494,6 +494,8 @@ function dessinerMessages() {
   const badge = $("[data-badge-messages]");
   badge.hidden = !nonLus;
   badge.textContent = nonLus ? `${nonLus} nouveau${nonLus > 1 ? "x" : ""}` : "";
+  const raccourci = $("[data-badge-raccourci]");
+  if (raccourci) { raccourci.hidden = !nonLus; raccourci.textContent = nonLus ? String(nonLus) : ""; }
 }
 
 /** Ouvre la messagerie avec une question préparée (outil, simulation). */
@@ -1043,6 +1045,7 @@ async function afficherTableau() {
   // Adhésion et profil
   $("[data-adhesion]").replaceChildren(blocAdhesion(adhesion, rafraichir));
   const p = profilCourant;
+  $("[data-profil-court]").textContent = [PROFILS[p.profil], libelleDomaine(p.profil, p.domaine), p.metier].filter(Boolean).join(" · ");
   $("[data-resume-profil]").replaceChildren(h("dl", { class: "espace__profil" },
     h("dt", {}, "Nom"), h("dd", {}, `${p.prenom} ${p.nom}`),
     h("dt", {}, "Profil"), h("dd", {}, PROFILS[p.profil] || "—"),

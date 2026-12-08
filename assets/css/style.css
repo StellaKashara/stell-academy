@@ -1718,3 +1718,12 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 .renoncer__form .espace__profil { display: block; }
 .renoncer__form .espace__profil dt { margin-top: 6px; }
 .renoncer__form .espace__profil dd { margin: 2px 0 0; overflow-wrap: anywhere; }
+/* Mon espace : raccourcis sous le profil */
+.espace__raccourcis { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 6px; }
+.espace__raccourcis a { display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border: 1px solid var(--texte); color: var(--texte); text-decoration: none; font-size: 14px; font-weight: 600; }
+.espace__raccourcis a:hover, .espace__raccourcis a:focus-visible { background: var(--texte); color: var(--fond); }
+#simulations, #inscriptions, #permis, #messages, #renoncer, #profil { scroll-margin-top: 90px; }
+.espace__profil-court { margin: 4px 0 0; color: var(--texte-2); }
+.espace__profil-details { margin-top: 12px; }
+.espace__profil-details > summary { cursor: pointer; font-weight: 700; color: var(--lien); text-decoration: underline; text-underline-offset: 3px; }
+.espace__profil-details[open] > summary { margin-bottom: 14px; }
