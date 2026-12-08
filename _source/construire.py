@@ -44,6 +44,7 @@ from illustrations import illustration
 import permis_pages
 from choisir import pictogramme_quiz  # chemin ajouté par permis_pages
 import html as html_mod
+import hashlib
 import json
 import pathlib
 import re
@@ -323,6 +324,25 @@ def carte_outil(o, categories, categorie_filtre=None):
         <p>{e(o["description"])}</p>
         <p class="carte-outil__meta">{e(o["acces"])} · {e(o["niveau"])} · {e(", ".join(o["publics"]))}</p>
       </li>'''
+
+
+_VERSIONS = {}
+
+
+def versionner_fichiers(html):
+    """Ajoute « ?v=… » (empreinte du contenu) aux feuilles de style et scripts du site :
+    après une mise à jour, les navigateurs chargent tout de suite la nouvelle version au lieu de leur copie gardée."""
+    racine = SOURCE.parent
+
+    def remplacer(m):
+        attr, debut, chemin = m.group(1), m.group(2), m.group(3)
+        if chemin not in _VERSIONS:
+            fichier = racine / chemin
+            _VERSIONS[chemin] = hashlib.sha256(fichier.read_bytes()).hexdigest()[:10] if fichier.is_file() else ""
+        v = _VERSIONS[chemin]
+        return f'{attr}="{debut}{chemin}?v={v}"' if v else m.group(0)
+
+    return re.sub(r'(href|src)="((?:\./|(?:\.\./)*))(assets/[^"?#]+\.(?:css|js))"', remplacer, html)
 
 
 def carte_outil_courte(o, categories):
@@ -882,6 +902,8 @@ def main():
         chemin, html = construire_page(gabarit, page)
         if apercu:
             html = vers_apercu(html, est_accueil=(chemin == ""))
+        if not apercu:
+            html = versionner_fichiers(html)
         cible = sortie / chemin / "index.html" if chemin else sortie / "index.html"
         cible.parent.mkdir(parents=True, exist_ok=True)
         cible.write_text(html, encoding="utf-8")
