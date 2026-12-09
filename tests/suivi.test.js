@@ -74,3 +74,14 @@ test("initiales de l’avatar", () => {
   assert.equal(initiales("Jean-Marc", ""), "JM");
   assert.equal(initiales("", ""), "?");
 });
+
+import { creerCertificat } from "../assets/js/compte/certificat.js";
+test("certificat : PDF paysage avec le nom et la session", () => {
+  const octets = creerCertificat({ prenom: "Élodie", nom: "Exemple", session: sessions.passee, numero: "STELL-X" });
+  const texte = String.fromCharCode(...octets);
+  assert.ok(texte.startsWith("%PDF-1.4"));
+  assert.match(texte, /MediaBox \[0 0 841\.89 595\.28\]/);
+  assert.match(texte, /\(\xC9lodie Exemple\)/);
+  assert.match(texte, /Atelier pass/);
+  assert.match(texte, /startxref\n\d+\n%%EOF/);
+});

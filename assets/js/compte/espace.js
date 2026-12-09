@@ -7,8 +7,8 @@ import {
 } from "./logique.js";
 import { serviceSupabase, serviceDemo } from "./service.js";
 import { segmenterLiens, erreurMessage, debutQuestion, horodatage } from "./messages-logique.js";
-import { communicationStructuree, aFaire, fichierIcs, lienGoogleAgenda, attestationDisponible, documentAttestation, AVANTAGES, libelleFormule } from "./suivi.js";
-import { creerPDF } from "../../outils/commun/pdf.js";
+import { communicationStructuree, aFaire, fichierIcs, lienGoogleAgenda, attestationDisponible, AVANTAGES, libelleFormule } from "./suivi.js";
+import { creerCertificat } from "./certificat.js";
 import { contratsRenoncables, erreursDeclaration, texteAccuse, jourEnLettres, horodatageLettres } from "./retractation.js";
 import { pointPour, confirmationDue, batterieDuJour, niveauAide, NIVEAUX, CONSEIL_BAS, AIDE, OUTILS_BATTERIE } from "./bien-etre.js";
 
@@ -1001,10 +1001,10 @@ function boutonAttestation(i, s) {
   return h("button", {
     class: "bouton bouton--trait", type: "button",
     onclick: () => {
-      const octets = creerPDF(documentAttestation({ prenom: profilCourant.prenom, nom: profilCourant.nom, session: s, numero: `STELL-${s.date.replace(/-/g, "")}-${String(i.id).slice(0, 8).toUpperCase()}` }));
-      telechargerFichier(octets, `attestation-${nomFichierSur(s.titre)}.pdf`, "application/pdf");
+      const octets = creerCertificat({ prenom: profilCourant.prenom, nom: profilCourant.nom, session: s, numero: `STELL-${s.date.replace(/-/g, "")}-${String(i.id).slice(0, 8).toUpperCase()}` });
+      telechargerFichier(octets, `certificat-${nomFichierSur(s.titre)}.pdf`, "application/pdf");
     },
-  }, "Mon attestation (PDF)");
+  }, "Mon certificat (PDF)");
 }
 
 const avatarInitiales = (p, classe = "") => h("span", { class: `avatar-initiales ${classe}`.trim(), "aria-hidden": "true" }, initiales(p?.prenom, p?.nom));
