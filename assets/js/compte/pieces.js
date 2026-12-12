@@ -12,6 +12,10 @@ const NB = " ";
 let moisChoisi = null;
 let rechercheEnCours = "";
 let detailOuvert = false;
+let nbVisibles = 2;
+let filtreCategorie = null;
+let filtreCompte = null;
+const reinitialiserDetail = () => { detailOuvert = false; nbVisibles = 2; filtreCategorie = null; filtreCompte = null; };
 
 const surIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 
@@ -221,7 +225,7 @@ export function blocPieces(o) {
       bouton.disabled = true; bouton.textContent = "Envoi…";
       try {
         await service.ajouterPiece(fichierPret, lignePiece(v), nomOriginal, miniaturePrete);
-        moisChoisi = moisDe(v.jour); rechercheEnCours = ""; detailOuvert = false;
+        moisChoisi = moisDe(v.jour); rechercheEnCours = ""; reinitialiserDetail();
         await rafraichir();
         // Après le rafraîchissement, la section est reconstruite : message dans le nouveau bloc.
         const zone = document.querySelector("[data-pieces-succes]");
@@ -242,7 +246,7 @@ export function blocPieces(o) {
     const zone = h("div", { class: "pieces__contenu", "aria-live": "polite" });
     const boutons = groupes.map((g) => h("button", {
       class: "pieces__puce", type: "button", "data-mois": g.mois, "aria-pressed": "false",
-      onclick: () => { moisChoisi = g.mois; detailOuvert = false; rechercheEnCours = ""; champ.value = ""; dessiner(); },
+      onclick: () => { moisChoisi = g.mois; reinitialiserDetail(); rechercheEnCours = ""; champ.value = ""; dessiner(); },
     }, moisCourt(g.mois), g.envoye || !acces.suivi ? null : h("span", { class: "pieces__puce-point", title: "À envoyer" })));
     const champ = h("input", { type: "search", value: rechercheEnCours, autocomplete: "off", placeholder: "Fournisseur, note, montant…" });
     champ.addEventListener("input", () => { rechercheEnCours = champ.value; dessiner(); });
@@ -253,11 +257,12 @@ export function blocPieces(o) {
       if (q) {
         const trouvees = chercherPieces(pieces, q);
         const r = resumePieces(trouvees);
-        zone.replaceChildren(
+        zone.replaceChildren(...[
           h("p", { class: "pieces__resultats" }, trouvees.length
             ? `${r.nb}${NB}résultat${r.nb > 1 ? "s" : ""} · ${montantEuros(r.total)}`
             : "Aucune pièce ne correspond à cette recherche."),
-          trouvees.length ? h("ul", { class: "espace__liste pieces__liste" }, trouvees.map((p) => lignePieceUI(p, true))) : null);
+          trouvees.length ? h("ul", { class: "espace__liste pieces__liste" }, trouvees.map((p) => lignePieceUI(p, true))) : null,
+        ].filter(Boolean));
         return;
       }
       const g = groupes.find((x) => x.mois === moisChoisi);
@@ -298,11 +303,37 @@ export function blocPieces(o) {
     zoneFichier.append(preparer);
     // Fermé par défaut : une ligne de résumé ; « Voir le détail » ouvre la répartition et la liste des pièces.
     const idDetail = `pieces-detail-${g.mois}`;
-    const detail = h("div", { class: "pieces__detail", id: idDetail, hidden: !detailOuvert },
-      h("p", { class: "note" }, `Compte pro ${montantEuros(r.pro)} · Compte privé ${montantEuros(r.prive)}`),
-      h("ul", { class: "pieces__categories", "aria-label": "Total par catégorie" },
-        r.categories.map((c) => h("li", {}, `${c.libelle.replace(/\s*\(.*\)$/, "")} ${montantEuros(c.total)}`))),
-      h("ul", { class: "espace__liste pieces__liste" }, g.pieces.map((p) => lignePieceUI(p, false))));
+    // Filtres (catégorie, compte) et liste courte : 2 tickets, puis « Voir 10 de plus ».
+    const court = (t) => String(t).replace(/\s*\(.*\)$/, "");
+    const filtre = (texte, actif, action) => h("button", { class: "pieces__filtre", type: "button", "aria-pressed": String(actif), onclick: action }, texte);
+    const zoneFiltres = h("div", { class: "pieces__filtres" });
+    const zoneListe = h("div", {});
+    const detail = h("div", { class: "pieces__detail", id: idDetail, hidden: !detailOuvert }, zoneFiltres, zoneListe);
+    function dessinerDetail() {
+      const choisir = (cat, compte) => () => { filtreCategorie = cat; filtreCompte = compte; nbVisibles = 2; dessinerDetail(); };
+      zoneFiltres.replaceChildren(
+        h("div", { class: "pieces__filtres-ligne", role: "group", "aria-label": "Filtrer par compte" },
+          filtre("Tous", !filtreCategorie && !filtreCompte, choisir(null, null)),
+          r.pro ? filtre(`Compte pro ${montantEuros(r.pro)}`, filtreCompte === "pro", choisir(filtreCategorie, filtreCompte === "pro" ? null : "pro")) : null,
+          r.prive ? filtre(`Compte privé ${montantEuros(r.prive)}`, filtreCompte === "prive", choisir(filtreCategorie, filtreCompte === "prive" ? null : "prive")) : null),
+        h("div", { class: "pieces__filtres-ligne", role: "group", "aria-label": "Filtrer par catégorie" },
+          r.categories.map((c) => filtre(`${court(c.libelle)} ${montantEuros(c.total)}`, filtreCategorie === c.categorie,
+            choisir(filtreCategorie === c.categorie ? null : c.categorie, filtreCompte)))));
+      const liste = g.pieces.filter((p) => (!filtreCategorie || p.categorie === filtreCategorie) && (!filtreCompte || p.compte === filtreCompte));
+      const visibles = liste.slice(0, nbVisibles);
+      const restants = liste.length - visibles.length;
+      const filtre_actif = filtreCategorie || filtreCompte;
+      zoneListe.replaceChildren(...[
+        filtre_actif ? h("p", { class: "note" }, `${liste.length}${NB}pièce${liste.length > 1 ? "s" : ""} · ${montantEuros(resumePieces(liste).total)}`) : null,
+        liste.length ? h("ul", { class: "espace__liste pieces__liste" }, visibles.map((p) => lignePieceUI(p, false)))
+          : h("p", { class: "note" }, "Aucune pièce avec ce filtre."),
+        restants > 0 || nbVisibles > 2 ? h("div", { class: "espace__actions pieces__plus" },
+          restants > 0 ? h("button", { class: "bouton bouton--trait bouton--petit", type: "button", onclick: () => { nbVisibles += 10; dessinerDetail(); } },
+            `Voir ${Math.min(10, restants)} de plus (${restants} restante${restants > 1 ? "s" : ""})`) : null,
+          nbVisibles > 2 ? h("button", { class: "bouton-lien", type: "button", onclick: () => { nbVisibles = 2; dessinerDetail(); } }, "Réduire") : null) : null,
+      ].filter(Boolean));
+    }
+    dessinerDetail();
     const basculer = h("button", { class: "bouton bouton--trait bouton--petit", type: "button", "aria-expanded": String(detailOuvert), "aria-controls": idDetail },
       detailOuvert ? "Masquer" : "Voir le détail");
     basculer.addEventListener("click", () => {
@@ -360,21 +391,24 @@ export function blocPieces(o) {
 
     const titre = p.fournisseur || String(CATEGORIES[p.categorie] || "Pièce").replace(/\s*\(.*\)$/, "");
     const pdf = p.type_fichier === "application/pdf";
-    const vignette = h("button", { class: `pieces__mini${pdf ? " pieces__mini--pdf" : ""}`, type: "button", "aria-label": `Voir le ${pdf ? "PDF" : "ticket"} : ${titre}`, onclick: () => voir.click() },
+    const vignette = h("button", { class: `pieces__mini${pdf ? " pieces__mini--pdf" : ""}`, type: "button", "aria-label": `Voir le ${pdf ? "PDF" : "ticket"} : ${titre}`, onclick: () => { actions.hidden = false; ouvrir.setAttribute("aria-expanded", "true"); voir.click(); } },
       !pdf && miniatureValide(p.miniature) ? h("img", { src: p.miniature, alt: "" }) : h("span", { "aria-hidden": "true" }, pdf ? "PDF" : "Photo"));
     const jourCourt = avecMois ? libelleJour(p.jour) : libelleJour(p.jour).replace(/ \d{4}$/, "");
-    const details = [jourCourt, p.fournisseur ? String(CATEGORIES[p.categorie] || "").replace(/\s*\(.*\)$/, "") : null,
-      p.compte === "prive" ? "compte privé" : "compte pro", p.envoye_le ? "envoyée" : null].filter(Boolean).join(" · ");
-    return h("li", { class: "pieces__ligne" },
-      vignette,
-      h("div", { class: "pieces__texte" },
-        h("p", { class: "pieces__titre" }, titre),
-        h("p", { class: "note" }, details),
-        p.note ? h("p", { class: "note pieces__note" }, p.note) : null),
-      h("div", { class: "pieces__droite" },
-        h("p", { class: "pieces__montant" }, montantEuros(p.montant)),
-        h("div", { class: "pieces__actions" }, voir, modifier, supprimer)),
-      zoneVue, zoneAction);
+    const details = [jourCourt, p.envoye_le ? "envoyée" : null].filter(Boolean).join(" · ");
+    const infos = [p.fournisseur ? String(CATEGORIES[p.categorie] || "").replace(/\s*\(.*\)$/, "") : null,
+      p.compte === "prive" ? "compte privé" : "compte pro"].filter(Boolean).join(" · ");
+    // Ligne fine : « Voir », « Modifier » et « Supprimer » n’apparaissent qu’en touchant le ticket.
+    const actions = h("div", { class: "pieces__actions", hidden: true },
+      h("span", { class: "note pieces__infos" }, infos, p.note ? ` · « ${p.note} »` : ""), voir, modifier, supprimer);
+    const ouvrir = h("button", { class: "pieces__ouvrir", type: "button", "aria-expanded": "false" },
+      h("span", { class: "pieces__titre" }, titre),
+      h("span", { class: "pieces__date" }, details),
+      h("span", { class: "pieces__montant" }, montantEuros(p.montant)));
+    ouvrir.addEventListener("click", () => {
+      actions.hidden = !actions.hidden;
+      ouvrir.setAttribute("aria-expanded", String(!actions.hidden));
+    });
+    return h("li", { class: "pieces__ligne" }, vignette, ouvrir, actions, zoneVue, zoneAction);
   }
 
   function formulaireModif(p) {
