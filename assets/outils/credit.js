@@ -1,6 +1,7 @@
 // Interface « Stell’ Credit ». Simulation pédagogique ; rien n'est enregistré ni envoyé.
 import { calculer, FORMULES, VERSION_MOTEUR, MAX_CREDITS } from "./moteurs/credit.js";
 import { num, pct, lireNombre, listeDynamique, afficherErreurs, chiffre, chiffres, tableau, messages, blocCalcul, brancherPDF, euros, pourcent, esc, remplirChamps, confirmerEffacement } from "./commun/ui.js";
+import { brancherMonnaie } from "./commun/monnaie.js";
 
 const form = document.getElementById("form");
 const res = document.getElementById("res");
@@ -98,5 +99,6 @@ form.addEventListener("change", recalculer);
 form.addEventListener("submit", (ev) => ev.preventDefault());
 document.getElementById("exemple").addEventListener("click", exemple);
 document.getElementById("effacer").addEventListener("click", () => { if (!confirmerEffacement()) return; credits.remplir([{}]); remplirChamps(form, { revenus: "", charges: "", part: "" }); recalculer(); });
+brancherMonnaie({ outil: "credit", form: document.getElementById("form"), zone: document.querySelector(".outil"), onChange: recalculer });
 brancherPDF(document.getElementById("pdf"), "Stell’ Credit", VERSION_MOTEUR);
 exemple();

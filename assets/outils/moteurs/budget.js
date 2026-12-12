@@ -24,7 +24,7 @@ export const FORMULES = {
   "BU-01": { nom: "Solde prévu", formule: "Solde = revenus − dépenses prévues", explication: "Ce qui reste (ou manque) une fois toutes les dépenses prévues payées." },
   "BU-02": { nom: "Écart", formule: "Écart = réalisé − prévu", explication: "Positif : vous avez dépensé plus que prévu. Négatif : moins que prévu." },
   "BU-03": { nom: "Méthode 50/30/20", formule: "Cible = revenus × part (50 % / 30 % / 20 %)", explication: "Une règle simple de répartition : besoins, envies, épargne. Les parts sont modifiables." },
-  "BU-04": { nom: "Base zéro", formule: "Reste à affecter = revenus − montants affectés", explication: "Chaque euro reçoit une affectation : le reste à affecter doit arriver à zéro." },
+  "BU-04": { nom: "Base zéro", formule: "Reste à affecter = revenus − montants affectés", explication: "Chaque somme reçoit une affectation : le reste à affecter doit arriver à zéro." },
   "BU-05": { nom: "Conversion de période", formule: "Montant annuel = montant × périodes par an", explication: "52 semaines ou 12 mois par an. Une semaine vaut donc 52 ÷ 12 ≈ 4,33 semaines par mois." },
 };
 

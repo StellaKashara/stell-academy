@@ -2,6 +2,7 @@
 import { calculer, FORMULES, VERSION_MOTEUR, MAX_OBJECTIFS, FREQUENCES } from "./moteurs/saving.js";
 import { lireNombre, listeDynamique, afficherErreurs, chiffre, chiffres, tableau, messages, blocCalcul, brancherPDF, euros, nombre, pourcent, esc, confirmerEffacement } from "./commun/ui.js";
 import { graphiqueDroites } from "./commun/graphique.js";
+import { brancherMonnaie } from "./commun/monnaie.js";
 
 const form = document.getElementById("form");
 const res = document.getElementById("res");
@@ -65,7 +66,7 @@ function recalculer() {
     chiffre("Effort mensuel total", euros(o.effortMensuelTotal), "tous objectifs, ramené au mois"),
     chiffre("Total versé", euros(p.totalVerse), esc(p.nom)),
     chiffre("Intérêts (hypothétiques)", euros(p.interets), esc(p.nom), p.interets < 0 ? "chiffre--negatif" : ""),
-    chiffre("En euros d’aujourd’hui", euros(p.valeurReelle), `inflation supposée ${pourcent(p.inflation)}`),
+    chiffre("En valeur d’aujourd’hui", euros(p.valeurReelle), `inflation supposée ${pourcent(p.inflation)}`),
   ]));
   h.push(messages(r.warnings));
   h.push(tableau(["Priorité · objectif", "Cible", "Versement", "Capital final", "Atteint ?"],
@@ -103,5 +104,6 @@ form.addEventListener("change", recalculer);
 form.addEventListener("submit", (ev) => ev.preventDefault());
 document.getElementById("exemple").addEventListener("click", exemple);
 document.getElementById("effacer").addEventListener("click", () => { if (!confirmerEffacement()) return; objectifs.remplir([{}]); recalculer(); });
+brancherMonnaie({ outil: "saving", form: document.getElementById("form"), zone: document.querySelector(".outil"), onChange: recalculer });
 brancherPDF(document.getElementById("pdf"), "Stell’ Saving", VERSION_MOTEUR);
 exemple();

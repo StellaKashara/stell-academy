@@ -1,7 +1,7 @@
 # Simulateurs & Outils — documentation technique
 
 ## Principes
-- Chaque outil calcule **dans le navigateur** : aucun compte, aucun stockage, aucun envoi réseau.
+- Chaque outil calcule **dans le navigateur** : aucun compte, aucun envoi réseau, aucun montant stocké. Seule exception : la monnaie choisie dans les simulateurs de budget (un code de trois lettres) est gardée sur l’appareil.
 - Le **moteur** (`assets/outils/moteurs/<outil>.js`) est un module pur et déterministe, sans lien avec l’interface ni avec une IA. Il renvoie `{ ok, engineVersion, output, assumptions, formulaIds, warnings, etapes }` ou `{ ok: false, erreurs }`.
 - L’**interface** (`assets/outils/<outil>.js`) lit le formulaire, appelle le moteur et affiche les résultats, les formules, les hypothèses et les limites.
 - Modules communs : `assets/outils/commun/format.js` (formats belges, lecture des saisies), `assets/outils/commun/ui.js` (listes répétables, erreurs, chiffres clés, tableaux, barres, bloc « Comment c’est calculé », PDF) et `assets/outils/commun/graphique.js` (graphiques SVG aux couleurs de la charte, toujours accompagnés d’un tableau équivalent).
@@ -22,3 +22,9 @@ Un outil sensible (fiscalité, social…) ne passe jamais en `test` ou `publie` 
 
 ## Tests
 `npm test` lance les tests Node, sans dépendance externe. GitHub Actions les relance à chaque envoi et vérifie que les pages générées sont à jour.
+
+## Choix de la monnaie (vie quotidienne)
+- `assets/outils/commun/monnaie.js` : menu « Monnaie » ajouté en tête du formulaire par `brancherMonnaie({ outil, form, zone, onChange })`, avant le premier calcul.
+- Concernés : Budget, Saving, Credit, Dettes, Partage (aucune règle belge). Immo, Auto Finance et les outils fiscaux/sociaux restent en euros. Déménagement n’a pas de montant.
+- Aucune conversion : la personne saisit ses montants dans sa monnaie. `euros()` affiche la monnaie choisie (euro par défaut) ; les « € » écrits dans la zone de l’outil (unités, messages des moteurs) sont remplacés à l’affichage.
+- Un choix par simulateur, gardé sur l’appareil (`localStorage`, clé `stell-monnaie:<outil>`, effacée si l’euro est choisi). Dans le PDF, un symbole absent de la police (₹, ₦…) est remplacé par le code de la monnaie.

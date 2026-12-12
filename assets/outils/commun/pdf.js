@@ -1,6 +1,8 @@
 // Stell’ A-cademy — création d'un vrai fichier PDF dans le navigateur, sans bibliothèque ni envoi.
 // Police standard Helvetica (encodage WinAnsi : accents français, €, guillemets). Format A4, pagination automatique.
 
+import { monnaieActive } from "./format.js";
+
 const A4 = { l: 595.28, h: 841.89 };
 const MARGE = 50;
 
@@ -24,6 +26,7 @@ export function versWinAnsi(texte) {
     else if (code === 0x0A || code === 0x09) s += " ";
     else if (code >= 32 && code < 127) s += c;
     else if (code >= 0xA0 && code <= 0xFF) s += c;
+    else if (/\p{Sc}/u.test(c)) s += monnaieActive(); // symbole absent de la police (₹, ₦…) : code de la monnaie
     else s += "?";
   }
   return s;

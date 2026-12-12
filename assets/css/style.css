@@ -1794,3 +1794,9 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 .espace__profil-court { display: flex; align-items: center; gap: 14px; }
 .carte-membre__haut { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .admin__conversation-nom { display: flex; align-items: center; }
+
+/* Choix de la monnaie (simulateurs de budget) */
+.monnaie { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; margin: 4px 0 20px; padding: 16px; background: var(--fond); border: 1px solid var(--filet-clair); }
+.monnaie select, .monnaie input { width: 100%; min-width: 0; }
+.monnaie__aide { margin: 0; font-size: 13px; }
+@media (max-width: 640px) { .monnaie { padding: 12px; } }

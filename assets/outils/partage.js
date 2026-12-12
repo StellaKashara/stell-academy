@@ -1,6 +1,7 @@
 // Stell’ A-cademy — interface « Stell’ Partage ». Rien n'est enregistré ni envoyé.
 import { calculer, FORMULES, VERSION_MOTEUR, MAX_PERSONNES, MODES } from "./moteurs/partage.js";
 import { listeDynamique, afficherErreurs, chiffre, chiffres, tableau, brancherPDF, euros, pourcent, esc, confirmerEffacement } from "./commun/ui.js";
+import { brancherMonnaie } from "./commun/monnaie.js";
 
 const form = document.getElementById("form");
 const res = document.getElementById("res");
@@ -82,6 +83,7 @@ form.addEventListener("change", recalculer);
 form.addEventListener("submit", (e) => e.preventDefault());
 document.getElementById("exemple").addEventListener("click", () => { ecrire(EXEMPLE); recalculer(); });
 document.getElementById("effacer").addEventListener("click", () => { if (!confirmerEffacement()) return; ecrire({ mode: "egal", personnes: [{}, {}] }); recalculer(); });
+brancherMonnaie({ outil: "partage", form: document.getElementById("form"), zone: document.querySelector(".outil"), onChange: recalculer });
 brancherPDF(document.getElementById("pdf"), "Stell’ Partage", VERSION_MOTEUR);
 ecrire(EXEMPLE);
 recalculer();

@@ -1,6 +1,7 @@
 // Stell’ A-cademy — interface « Stell’ Dettes ». Rien n'est enregistré ni envoyé.
 import { calculer, FORMULES, VERSION_MOTEUR, MAX_DETTES, METHODES } from "./moteurs/dettes.js";
 import { val, listeDynamique, afficherErreurs, chiffre, chiffres, tableau, messages, brancherPDF, euros, nombre, esc, confirmerEffacement } from "./commun/ui.js";
+import { brancherMonnaie } from "./commun/monnaie.js";
 
 const form = document.getElementById("form");
 const res = document.getElementById("res");
@@ -100,6 +101,7 @@ form.addEventListener("change", recalculer);
 form.addEventListener("submit", (e) => e.preventDefault());
 document.getElementById("exemple").addEventListener("click", () => { ecrire(EXEMPLE); recalculer(); });
 document.getElementById("effacer").addEventListener("click", () => { if (!confirmerEffacement()) return; ecrire({ budget: "", methode: "avalanche", dettes: [] }); recalculer(); });
+brancherMonnaie({ outil: "dettes", form: document.getElementById("form"), zone: document.querySelector(".outil"), onChange: recalculer });
 brancherPDF(document.getElementById("pdf"), "Stell’ Dettes", VERSION_MOTEUR);
 ecrire(EXEMPLE);
 recalculer();

@@ -14,7 +14,7 @@ export const FORMULES = {
   "SA-01": { nom: "Taux par période", formule: "i = (1 + r)^(1/m) − 1", explication: "Le rendement annuel r est converti en taux par période (m périodes par an), en taux effectif." },
   "SA-02": { nom: "Capital final", formule: "VF = P(1+i)^n + A × ((1+i)^n − 1) ÷ i", explication: "Capital initial P et versements A en fin de période pendant n périodes. Si i = 0 : VF = P + n × A." },
   "SA-03": { nom: "Effort d'épargne", formule: "A = (C − P(1+i)^n) × i ÷ ((1+i)^n − 1)", explication: "Versement nécessaire pour atteindre le montant cible C. Si i = 0 : A = (C − P) ÷ n." },
-  "SA-04": { nom: "Pouvoir d'achat futur", formule: "Valeur réelle = VF ÷ (1 + inflation)^années", explication: "Ce que le capital final représente en euros d'aujourd'hui, selon l'inflation supposée." },
+  "SA-04": { nom: "Pouvoir d'achat futur", formule: "Valeur réelle = VF ÷ (1 + inflation)^années", explication: "Ce que le capital final représente en valeur d'aujourd'hui, selon l'inflation supposée." },
   "SA-05": { nom: "Réserve de sécurité", formule: "Cible = dépenses mensuelles × nombre de mois", explication: "Montant d'une réserve couvrant le nombre de mois de dépenses choisi." },
 };
 

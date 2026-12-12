@@ -1,6 +1,7 @@
 // Interface « Stell’ Budget ». Saisie manuelle uniquement ; rien n'est enregistré ni envoyé.
 import { calculer, FORMULES, VERSION_MOTEUR, MAX_LIGNES, TYPES, PERIODES } from "./moteurs/budget.js";
 import { val, lireNombre, listeDynamique, afficherErreurs, chiffre, chiffres, tableau, messages, barres, blocCalcul, brancherPDF, euros, pourcent, esc, remplirChamps, confirmerEffacement } from "./commun/ui.js";
+import { brancherMonnaie } from "./commun/monnaie.js";
 
 const form = document.getElementById("form");
 const res = document.getElementById("res");
@@ -17,7 +18,7 @@ const MODELES = {
 const AIDES = {
   classique: "Revenus moins dépenses prévues : on voit ce qui reste.",
   "503020": "Chaque dépense est classée en besoin, envie ou épargne, et comparée à sa part cible.",
-  basezero: "Affectez chaque euro : le reste à affecter doit tomber à zéro.",
+  basezero: "Donnez une affectation à chaque somme : le reste à affecter doit tomber à zéro.",
   enveloppes: "Chaque catégorie est une enveloppe : comparez le réalisé au montant prévu.",
 };
 
@@ -123,5 +124,6 @@ document.getElementById("effacer").addEventListener("click", () => {
   if (!confirmerEffacement()) return;
   revenus.remplir([{}]); depenses.remplir([{}]); remplirChamps(form, { objectifEpargne: "" }); recalculer();
 });
+brancherMonnaie({ outil: "budget", form: document.getElementById("form"), zone: document.querySelector(".outil"), onChange: recalculer });
 brancherPDF(document.getElementById("pdf"), "Stell’ Budget", VERSION_MOTEUR);
 exemple();
