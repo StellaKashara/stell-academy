@@ -9,6 +9,7 @@ import {
   STATUT_PAIEMENT, STATUT_ADHESION, STATUT_DEMANDE, SORTE_DEMANDE, libelleRemplissage,
 } from "./admin-logique.js";
 import { adminSupabase, adminDemo } from "./admin-service.js";
+import { enregistrer } from "./pieces.js";
 import { parMois, libelleMois, montantEuros, fichiersDuMois, creerZip, nomArchive, libelleTaille, moisDe } from "./pieces-logique.js";
 import { segmenterLiens, erreurMessage, regrouperConversations, texteRendezVous, horodatage, appliquerModele, insererModele } from "./messages-logique.js";
 
@@ -507,12 +508,7 @@ function panneauAdhesions() {
 
 
 // --- Tickets et factures des clients du suivi administratif ------------------------------------------
-function enregistrerZip(octets, nom) {
-  const url = URL.createObjectURL(new Blob([octets], { type: "application/zip" }));
-  const a = h("a", { href: url, download: nom });
-  document.body.append(a); a.click(); a.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 120000);
-}
+const enregistrerZip = (octets, nom) => enregistrer(octets, nom, "application/zip", (t) => erreur(/enregistré|téléchargé/i.test(t) ? "" : t));
 
 function panneauSuivis() {
   if (donnees.suivis == null) {

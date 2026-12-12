@@ -4,6 +4,7 @@ import {
   CATEGORIES, COMPTES, accesPieces, erreurFichier, erreursPiece, lignePiece, parMois, libelleMois, libelleJour,
   montantEuros, libelleTaille, dimensionsReduites, fichiersDuMois, creerZip, nomArchive, aujourdhuiIso, TAILLE_MAX,
 } from "./pieces-logique.js";
+import { enregistrerFichier } from "../../outils/commun/ui.js";
 
 const NB = " ";
 const surIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
@@ -40,7 +41,10 @@ export async function reduirePhoto(fichier) {
 }
 
 /** Enregistre un fichier déjà prêt (à appeler directement dans un clic, pour Safari). */
-function enregistrer(octets, nom, type) {
+export function enregistrer(octets, nom, type, message = () => {}) {
+  let dansApercu = true;
+  try { dansApercu = window.self !== window.top; } catch { dansApercu = true; }
+  if (dansApercu) { enregistrerFichier(nom, octets, type, message); return; }
   const fichier = typeof File === "function" ? new File([octets], nom, { type }) : null;
   if (surIOS() && fichier && navigator.canShare && navigator.canShare({ files: [fichier] })) {
     navigator.share({ files: [fichier], title: nom }).catch(() => {});
@@ -217,6 +221,7 @@ export function blocPieces(o) {
       ? (g.envoye ? "Envoyé au comptable" : g.nbEnvoyees ? `${g.nbEnvoyees} sur ${g.pieces.length} envoyées` : "Pas encore envoyé")
       : null;
     const zoneFichier = h("div", { class: "espace__actions" });
+    const avis = h("span", { class: "note", role: "status" }, "Photos, PDF et tableau récapitulatif (Excel).");
     const preparer = h("button", { class: "bouton bouton--trait bouton--petit", type: "button" }, "Préparer le fichier du mois (.zip)");
     preparer.addEventListener("click", async () => {
       preparer.disabled = true; preparer.textContent = "Préparation…";
@@ -226,9 +231,9 @@ export function blocPieces(o) {
         const zip = creerZip(fichiers);
         const nom = nomArchive(g.mois, [profil?.prenom, profil?.nom].filter(Boolean).join(" "));
         zoneFichier.replaceChildren(
-          h("button", { class: "bouton bouton--plein bouton--petit", type: "button", onclick: () => enregistrer(zip, nom, "application/zip") },
+          h("button", { class: "bouton bouton--plein bouton--petit", type: "button", onclick: () => enregistrer(zip, nom, "application/zip", (t) => { avis.textContent = t; }) },
             `Télécharger le fichier (${libelleTaille(zip.length)})`),
-          h("span", { class: "note" }, "Photos, PDF et tableau récapitulatif (Excel)."));
+          avis);
       } catch (e) {
         preparer.disabled = false; preparer.textContent = "Préparer le fichier du mois (.zip)";
         zoneFichier.append(h("p", { class: "formulaire__erreur", role: "alert" }, texteErreur(e, messageErreur)));
