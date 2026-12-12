@@ -60,18 +60,18 @@ export function lireMontant(texte) {
 
 /**
  * Où en est l’accès de la personne.
- * suivi : { debut, fin } ou null ; adhesion : la dernière adhésion ou null ; fin : fin_acces_pieces (si connue).
+ * suivi : { debut, fin } ou null ; adhesion : la dernière adhésion ou null ; profil : « independant », « salarie »…
+ * Espace réservé aux indépendants : suivi administratif, ou adhésion Professionnel avec le profil indépendant.
  * @returns {{ etat: 'actif'|'lecture'|'aucun', suivi: boolean, peutAjouter: boolean, effacementLe: string|null }}
  */
-export function accesPieces({ suivi = null, adhesion = null, aujourdhui = aujourdhuiIso() } = {}) {
+export function accesPieces({ suivi = null, adhesion = null, profil = "independant", aujourdhui = aujourdhuiIso() } = {}) {
+  const formulePro = !!adhesion && adhesion.formule === "professionnel" && profil === "independant";
   const suiviEnCours = !!suivi && suivi.debut <= aujourdhui && (!suivi.fin || suivi.fin >= aujourdhui);
-  const pro = !!adhesion && adhesion.statut === "active" && ["professionnel", "entreprise"].includes(adhesion.formule)
-    && (!adhesion.fin || adhesion.fin >= aujourdhui);
+  const pro = formulePro && adhesion.statut === "active" && (!adhesion.fin || adhesion.fin >= aujourdhui);
   if (suiviEnCours || pro) return { etat: "actif", suivi: suiviEnCours, peutAjouter: true, effacementLe: null };
   const fins = [];
   if (suivi?.fin && suivi.fin < aujourdhui) fins.push(suivi.fin);
-  if (adhesion && ["professionnel", "entreprise"].includes(adhesion.formule) && adhesion.fin && adhesion.fin < aujourdhui
-      && adhesion.debut) fins.push(adhesion.fin);
+  if (formulePro && adhesion.fin && adhesion.fin < aujourdhui && adhesion.debut) fins.push(adhesion.fin);
   if (!fins.length) return { etat: "aucun", suivi: false, peutAjouter: false, effacementLe: null };
   const fin = fins.sort().at(-1);
   const effacement = ajouterMois(fin, 3);

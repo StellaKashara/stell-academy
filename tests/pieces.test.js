@@ -14,7 +14,9 @@ test("accès : suivi en cours, adhésion Pro, lecture seule pendant 3 mois, puis
   const pro = accesPieces({ adhesion: { formule: "professionnel", statut: "active", debut: "2026-01-01", fin: "2027-01-01" }, aujourdhui: J });
   assert.equal(pro.etat, "actif");
   assert.equal(pro.suivi, false);
-  assert.equal(accesPieces({ adhesion: { formule: "entreprise", statut: "active", debut: "2026-01-01", fin: null }, aujourdhui: J }).etat, "actif");
+  assert.equal(accesPieces({ adhesion: { formule: "entreprise", statut: "active", debut: "2026-01-01", fin: null }, aujourdhui: J }).etat, "aucun", "formule Entreprise : non");
+  assert.equal(accesPieces({ adhesion: { formule: "professionnel", statut: "active", debut: "2026-01-01", fin: null }, profil: "salarie", aujourdhui: J }).etat, "aucun", "Pro mais salarié : non");
+  assert.equal(accesPieces({ suivi: { debut: "2026-11-01", fin: null }, profil: "particulier", aujourdhui: J }).etat, "actif", "le suivi décide seul");
   assert.equal(accesPieces({ adhesion: { formule: "etudiant", statut: "active", debut: "2026-01-01", fin: null }, aujourdhui: J }).etat, "aucun");
   assert.equal(accesPieces({ adhesion: { formule: "professionnel", statut: "demandee" }, aujourdhui: J }).etat, "aucun");
   const lecture = accesPieces({ suivi: { debut: "2026-01-01", fin: "2026-11-30" }, aujourdhui: J });

@@ -2,7 +2,8 @@
 -- Ne contient aucun secret. Peut être rejoué sans risque.
 --
 -- Décisions de la fondatrice (12/12/2026) :
---   - accès : clients du suivi administratif (pôle 3) et membres Professionnel ou Entreprise ;
+--   - accès : clients du suivi administratif (pôle 3) et membres Professionnel avec le profil « indépendant »
+--     (décision du 12/12/2026 : espace réservé aux indépendants, pas à la formule Entreprise) ;
 --   - photos (réduites dans le navigateur) et PDF, rangés dans un espace de stockage privé ;
 --   - l’administratrice voit seulement les pièces des clients du suivi (pour envoyer le fichier du mois au comptable) ;
 --   - après la fin du suivi ou de l’adhésion : 3 mois pour tout télécharger (lecture seule), puis effacement.
@@ -36,9 +37,9 @@ $$;
 
 create or replace function public.membre_pro(personne uuid)
 returns boolean language sql stable security definer set search_path = public as $$
-  select exists (select 1 from public.adhesions
-    where utilisateur = personne and statut = 'active' and formule in ('professionnel', 'entreprise')
-      and (fin is null or fin >= current_date));
+  select exists (select 1 from public.adhesions a join public.profils p on p.id = a.utilisateur
+    where a.utilisateur = personne and a.statut = 'active' and a.formule = 'professionnel'
+      and p.profil = 'independant' and (a.fin is null or a.fin >= current_date));
 $$;
 
 /** Peut ajouter des pièces (suivi en cours ou adhésion Pro active). */
@@ -55,7 +56,7 @@ returns date language sql stable security definer set search_path = public as $$
       select fin as f from public.suivis where utilisateur = personne and fin is not null
       union all
       select coalesce(fin, cree_le::date) from public.adhesions
-        where utilisateur = personne and formule in ('professionnel', 'entreprise') and statut in ('active', 'expiree', 'annulee')
+        where utilisateur = personne and formule = 'professionnel' and statut in ('active', 'expiree', 'annulee')
           and (debut is not null or statut = 'active')
     ) t) end;
 $$;

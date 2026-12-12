@@ -77,7 +77,7 @@ const texteErreur = (e, messageErreur) => {
  */
 export function blocPieces(o) {
   const { service, h, messageErreur, profil, adhesion, suivi, pieces, rafraichir } = o;
-  const acces = accesPieces({ suivi, adhesion });
+  const acces = accesPieces({ suivi, adhesion, profil: profil?.profil });
   if (acces.etat === "aucun") {
     if (profil?.profil !== "independant") return null;
     return h("div", { class: "espace__carte espace__carte--douce pieces__offre" },

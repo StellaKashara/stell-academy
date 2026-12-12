@@ -21,7 +21,7 @@ Il ne contient **aucun secret**.
   Si l’e-mail ne part pas, la rétractation reste enregistrée et l’espace admin indique « accusé PAS envoyé ».
 - `pieces.sql` : « Mes tickets et factures » (décision du 12/12/2026) — table `suivis` (clients du suivi administratif,
   gérés dans l’onglet « Tickets » de l’admin, avec l’e-mail du comptable), table `pieces` et espace de stockage privé
-  `pieces` (fichiers rangés dans `<compte>/<mois>/`). Accès : suivi en cours ou adhésion Professionnel/Entreprise active ;
+  `pieces` (fichiers rangés dans `<compte>/<mois>/`). Accès (indépendants uniquement) : suivi en cours, ou adhésion Professionnel active avec le profil « indépendant » ;
   lecture seule pendant 3 mois après la fin, puis effacement par l’admin (« À effacer »). L’admin ne voit que les pièces
   des clients du suivi. À coller une fois après `retractation.sql` (peut être rejoué).
 - `tests/verifier.sh` : rejoue tout sur un PostgreSQL local jetable et vérifie les accès

@@ -289,3 +289,10 @@ select public.effacer_pieces_expirees('00000000-0000-0000-0000-0000000000a9') as
 select 'ERREUR ATTENDUE (effacer un compte encore actif) :' as test;
 select public.effacer_pieces_expirees('00000000-0000-0000-0000-0000000000f1');
 reset role;
+-- Réservé aux indépendants : un salarié membre Pro ou une formule Entreprise n’ont pas accès
+insert into auth.users (id, email) values ('00000000-0000-0000-0000-0000000000b7', 'salarie@x'), ('00000000-0000-0000-0000-0000000000b8', 'entreprise@x');
+insert into public.profils (id, prenom, nom, profil) values ('00000000-0000-0000-0000-0000000000b7', 'Sam', 'Salarié', 'salarie'), ('00000000-0000-0000-0000-0000000000b8', 'Eva', 'Entreprise', 'independant');
+insert into public.adhesions (utilisateur, formule, statut, debut, fin) values ('00000000-0000-0000-0000-0000000000b7', 'professionnel', 'active', current_date - 5, current_date + 360), ('00000000-0000-0000-0000-0000000000b8', 'entreprise', 'active', current_date - 5, current_date + 360);
+select public.peut_ranger_pieces('00000000-0000-0000-0000-0000000000b7') as salarie_pro_attendu_f,
+       public.peut_ranger_pieces('00000000-0000-0000-0000-0000000000b8') as entreprise_attendu_f,
+       public.peut_ranger_pieces('00000000-0000-0000-0000-0000000000f1') as independant_pro_attendu_t;
