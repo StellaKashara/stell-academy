@@ -67,8 +67,10 @@ const texteErreur = (e, messageErreur) => {
   if (code) return MESSAGES[code];
   if (/maximum allowed size|Payload too large|413/i.test(t)) return "Ce fichier est trop lourd (10 Mo au maximum).";
   if (/mime type|not supported/i.test(t)) return "Ce type de fichier n’est pas accepté : photo ou PDF uniquement.";
-  if (/row-level security|violates/i.test(t)) return "Votre espace tickets n’est pas (ou plus) ouvert pour l’ajout. Écrivez-nous si c’est une erreur.";
-  return messageErreur(e);
+  if (/row-level security|violates/i.test(t)) return `Votre espace tickets n’est pas (ou plus) ouvert pour l’ajout. Écrivez-nous si c’est une erreur. (Détail : ${t.slice(0, 160)})`;
+  if (/bucket not found/i.test(t)) return "L’espace de stockage des tickets n’est pas encore installé dans Supabase (fichier pieces.sql).";
+  // Erreur inconnue : le détail technique aide à trouver la cause (il ne contient aucune donnée personnelle).
+  return `${messageErreur(e)} (Détail : ${t.slice(0, 160) || "inconnu"})`;
 };
 
 /**
