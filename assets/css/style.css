@@ -1876,3 +1876,7 @@ li.pieces__ligne > .pieces__vue, li.pieces__ligne > .pieces__zone-action { grid-
   .pieces__actions { justify-content: flex-start; margin-top: 0; }
   .pieces__montant { text-align: left; }
 }
+.pieces__resume-tete .pieces__chiffres { margin: 0; font-size: 16px; }
+.pieces__resume-tete .pieces__chiffres strong { font-size: 18px; }
+.pieces__detail { display: flex; flex-direction: column; gap: 8px; border-top: 1px solid var(--filet-clair); padding-top: 12px; margin-top: 4px; }
+.pieces__detail[hidden] { display: none; }

@@ -11,6 +11,7 @@ const NB = " ";
 // Mois affiché et recherche en cours : gardés quand la section est reconstruite (après un ajout, par exemple).
 let moisChoisi = null;
 let rechercheEnCours = "";
+let detailOuvert = false;
 
 const surIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 
@@ -220,7 +221,7 @@ export function blocPieces(o) {
       bouton.disabled = true; bouton.textContent = "Envoi…";
       try {
         await service.ajouterPiece(fichierPret, lignePiece(v), nomOriginal, miniaturePrete);
-        moisChoisi = moisDe(v.jour); rechercheEnCours = "";
+        moisChoisi = moisDe(v.jour); rechercheEnCours = ""; detailOuvert = false;
         await rafraichir();
         // Après le rafraîchissement, la section est reconstruite : message dans le nouveau bloc.
         const zone = document.querySelector("[data-pieces-succes]");
@@ -241,7 +242,7 @@ export function blocPieces(o) {
     const zone = h("div", { class: "pieces__contenu", "aria-live": "polite" });
     const boutons = groupes.map((g) => h("button", {
       class: "pieces__puce", type: "button", "data-mois": g.mois, "aria-pressed": "false",
-      onclick: () => { moisChoisi = g.mois; rechercheEnCours = ""; champ.value = ""; dessiner(); },
+      onclick: () => { moisChoisi = g.mois; detailOuvert = false; rechercheEnCours = ""; champ.value = ""; dessiner(); },
     }, moisCourt(g.mois), g.envoye || !acces.suivi ? null : h("span", { class: "pieces__puce-point", title: "À envoyer" })));
     const champ = h("input", { type: "search", value: rechercheEnCours, autocomplete: "off", placeholder: "Fournisseur, note, montant…" });
     champ.addEventListener("input", () => { rechercheEnCours = champ.value; dessiner(); });
@@ -260,7 +261,7 @@ export function blocPieces(o) {
         return;
       }
       const g = groupes.find((x) => x.mois === moisChoisi);
-      zone.replaceChildren(resumeMois(g), h("ul", { class: "espace__liste pieces__liste" }, g.pieces.map((p) => lignePieceUI(p, false))));
+      zone.replaceChildren(resumeMois(g));
     }
     dessiner();
     return h("div", { class: "pieces__vue-mois" },
@@ -295,16 +296,29 @@ export function blocPieces(o) {
       }
     });
     zoneFichier.append(preparer);
-    return h("div", { class: "pieces__resume" },
-      h("div", { class: "pieces__resume-tete" },
-        h("h3", {}, libelleMois(g.mois)),
-        etat ? h("span", { class: `statut${g.envoye ? "" : " statut--attente"}` }, etat) : null),
-      h("p", { class: "pieces__chiffres" },
-        h("strong", {}, montantEuros(r.total)), ` · ${r.nb}${NB}pièce${r.nb > 1 ? "s" : ""}`),
+    // Fermé par défaut : une ligne de résumé ; « Voir le détail » ouvre la répartition et la liste des pièces.
+    const idDetail = `pieces-detail-${g.mois}`;
+    const detail = h("div", { class: "pieces__detail", id: idDetail, hidden: !detailOuvert },
       h("p", { class: "note" }, `Compte pro ${montantEuros(r.pro)} · Compte privé ${montantEuros(r.prive)}`),
       h("ul", { class: "pieces__categories", "aria-label": "Total par catégorie" },
         r.categories.map((c) => h("li", {}, `${c.libelle.replace(/\s*\(.*\)$/, "")} ${montantEuros(c.total)}`))),
-      zoneFichier);
+      h("ul", { class: "espace__liste pieces__liste" }, g.pieces.map((p) => lignePieceUI(p, false))));
+    const basculer = h("button", { class: "bouton bouton--trait bouton--petit", type: "button", "aria-expanded": String(detailOuvert), "aria-controls": idDetail },
+      detailOuvert ? "Masquer" : "Voir le détail");
+    basculer.addEventListener("click", () => {
+      detailOuvert = !detailOuvert;
+      detail.hidden = !detailOuvert;
+      basculer.setAttribute("aria-expanded", String(detailOuvert));
+      basculer.textContent = detailOuvert ? "Masquer" : "Voir le détail";
+    });
+    zoneFichier.prepend(basculer);
+    return h("div", { class: "pieces__resume" },
+      h("div", { class: "pieces__resume-tete" },
+        h("h3", {}, libelleMois(g.mois)),
+        h("p", { class: "pieces__chiffres" }, `${r.nb}${NB}pièce${r.nb > 1 ? "s" : ""} · `, h("strong", {}, montantEuros(r.total))),
+        etat ? h("span", { class: `statut${g.envoye ? "" : " statut--attente"}` }, etat) : null),
+      zoneFichier,
+      detail);
   }
 
   // --- Une pièce --------------------------------------------------------------------------------
