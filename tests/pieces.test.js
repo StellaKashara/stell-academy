@@ -127,3 +127,22 @@ test("photo réduite, libellés", () => {
   assert.equal(libelleTaille(1.25 * 1024 * 1024), "1,3 Mo");
   assert.equal(Object.keys(CATEGORIES).length, 14);
 });
+
+test("résumé du mois, recherche, mois court, miniature", async () => {
+  const { resumePieces, chercherPieces, moisCourt, miniatureValide } = await import("../assets/js/compte/pieces-logique.js");
+  const r = resumePieces(PIECES);
+  assert.equal(r.nb, 3);
+  assert.equal(r.total, 358.4);
+  assert.equal(r.pro, 345.9);
+  assert.equal(r.prive, 12.5);
+  assert.deepEqual(r.categories.map((c) => [c.categorie, c.total]), [["facture-vente", 300], ["carburant", 45.9], ["repas", 12.5]]);
+  assert.deepEqual(chercherPieces(PIECES, "station").map((p) => p.id), [1]);
+  assert.deepEqual(chercherPieces(PIECES, "energie").map((p) => p.id), [1], "sans accent");
+  assert.deepEqual(chercherPieces(PIECES, "dupont").map((p) => p.id), [2], "dans la note");
+  assert.deepEqual(chercherPieces(PIECES, "carburant 45,90").map((p) => p.id), [1], "catégorie et montant");
+  assert.deepEqual(chercherPieces(PIECES, "").map((p) => p.id), [1, 2, 3]);
+  assert.equal(moisCourt("2026-12"), "Déc. 2026");
+  assert.equal(miniatureValide("data:image/jpeg;base64,AAAA"), true);
+  assert.equal(miniatureValide("javascript:alert(1)"), false);
+  assert.equal(miniatureValide("data:image/jpeg;base64," + "A".repeat(30000)), false);
+});

@@ -96,6 +96,9 @@ create table if not exists public.pieces (
   check (chemin like utilisateur::text || '/%')
 );
 create index if not exists pieces_utilisateur_jour on public.pieces (utilisateur, jour desc);
+-- Petite image du ticket (120 px, quelques ko) affichée dans la liste, sans télécharger la photo entière.
+alter table public.pieces add column if not exists miniature text
+  check (miniature is null or (char_length(miniature) <= 30000 and miniature ~ '^data:image/jpeg;base64,[A-Za-z0-9+/=]+$'));
 
 alter table public.pieces enable row level security;
 drop policy if exists "pièces : voir les siennes" on public.pieces;

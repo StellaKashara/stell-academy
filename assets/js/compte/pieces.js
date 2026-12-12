@@ -3,13 +3,19 @@
 import {
   CATEGORIES, COMPTES, accesPieces, erreurFichier, erreursPiece, lignePiece, parMois, libelleMois, libelleJour,
   montantEuros, libelleTaille, dimensionsReduites, fichiersDuMois, creerZip, nomArchive, aujourdhuiIso, TAILLE_MAX,
+  moisDe, moisCourt, resumePieces, chercherPieces, miniatureValide, TAILLE_MINIATURE,
 } from "./pieces-logique.js";
 import { enregistrerFichier } from "../../outils/commun/ui.js";
 
 const NB = " ";
+// Mois affiché et recherche en cours : gardés quand la section est reconstruite (après un ajout, par exemple).
+let moisChoisi = null;
+let rechercheEnCours = "";
+
 const surIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 
-/** Réduit une photo (JPEG, côté le plus long 1 800 px). Renvoie un Blob, ou le fichier tel quel s’il ne peut pas être lu. */
+/** Réduit une photo (JPEG, côté le plus long 1 800 px) et crée sa miniature (120 px).
+ *  Renvoie { blob, miniature } ; le fichier tel quel (sans miniature) s’il ne peut pas être lu. */
 export async function reduirePhoto(fichier) {
   let source = null;
   try {
@@ -24,7 +30,7 @@ export async function reduirePhoto(fichier) {
     });
   }
   if (!source) {
-    if (["image/jpeg", "image/png", "image/webp"].includes(fichier.type) && fichier.size <= TAILLE_MAX) return fichier;
+    if (["image/jpeg", "image/png", "image/webp"].includes(fichier.type) && fichier.size <= TAILLE_MAX) return { blob: fichier, miniature: null };
     throw new Error("photo_illisible");
   }
   const { l, h } = dimensionsReduites(source.width, source.height);
@@ -34,10 +40,19 @@ export async function reduirePhoto(fichier) {
   ctx.fillStyle = "#fff";
   ctx.fillRect(0, 0, l, h);
   ctx.drawImage(source, 0, 0, l, h);
+  let miniature = null;
+  try {
+    const m = dimensionsReduites(source.width, source.height, TAILLE_MINIATURE);
+    const petite = document.createElement("canvas");
+    petite.width = m.l; petite.height = m.h;
+    petite.getContext("2d").drawImage(toile, 0, 0, m.l, m.h);
+    const url = petite.toDataURL("image/jpeg", 0.6);
+    miniature = miniatureValide(url) ? url : null;
+  } catch { miniature = null; }
   if (source.close) source.close();
   const blob = await new Promise((ok) => toile.toBlob(ok, "image/jpeg", 0.8));
   if (!blob) throw new Error("photo_illisible");
-  return blob;
+  return { blob, miniature };
 }
 
 /** Enregistre un fichier déjà prêt (à appeler directement dans un clic, pour Safari). */
@@ -106,7 +121,7 @@ export function blocPieces(o) {
   if (!groupes.length) {
     racine.append(h("p", { class: "note" }, "Aucune pièce pour le moment."));
   } else {
-    racine.append(h("div", { class: "pieces__mois" }, groupes.map((g, i) => blocMois(g, i === 0))));
+    racine.append(vueParMois(groupes));
   }
   racine.append(h("p", { class: "note" }, "Cet espace vous aide à rassembler vos pièces ; il ne remplace pas l’archivage légal. Gardez vos originaux ou une copie chez votre comptable."));
   return racine;
@@ -117,6 +132,7 @@ export function blocPieces(o) {
     const erreur = h("p", { class: "formulaire__erreur", role: "alert", hidden: true });
     const apercu = h("div", { class: "pieces__apercu", hidden: true });
     let fichierPret = null; // Blob réduit ou PDF
+    let miniaturePrete = null;
     let nomOriginal = "";
 
     const champFichier = h("input", { type: "file", name: "fichier", accept: "image/*,application/pdf", class: "visuellement-cache", id: "piece-fichier" });
@@ -165,7 +181,7 @@ export function blocPieces(o) {
 
     champFichier.addEventListener("change", async () => {
       const f = champFichier.files?.[0];
-      fichierPret = null;
+      fichierPret = null; miniaturePrete = null;
       apercu.replaceChildren(); apercu.hidden = true;
       const pb = erreurFichier(f);
       if (pb) { montrerErreurs({ fichier: pb }); return; }
@@ -173,7 +189,8 @@ export function blocPieces(o) {
       nomOriginal = f.name || "";
       choisir.textContent = "Préparation…";
       try {
-        fichierPret = f.type === "application/pdf" ? f : await reduirePhoto(f);
+        if (f.type === "application/pdf") fichierPret = f;
+        else ({ blob: fichierPret, miniature: miniaturePrete } = await reduirePhoto(f));
         if (fichierPret.size > TAILLE_MAX) throw new Error("Payload too large");
         apercu.hidden = false;
         if (f.type === "application/pdf") {
@@ -202,11 +219,12 @@ export function blocPieces(o) {
       const bouton = form.querySelector('button[type="submit"]');
       bouton.disabled = true; bouton.textContent = "Envoi…";
       try {
-        await service.ajouterPiece(fichierPret, lignePiece(v), nomOriginal);
+        await service.ajouterPiece(fichierPret, lignePiece(v), nomOriginal, miniaturePrete);
+        moisChoisi = moisDe(v.jour); rechercheEnCours = "";
         await rafraichir();
         // Après le rafraîchissement, la section est reconstruite : message dans le nouveau bloc.
         const zone = document.querySelector("[data-pieces-succes]");
-        if (zone) { zone.textContent = `Pièce rangée dans ${libelleMois(v.jour.slice(0, 7))}.`; zone.hidden = false; }
+        if (zone) { zone.textContent = `Pièce rangée dans ${libelleMois(v.jour.slice(0, 7)).toLowerCase()}.`; zone.hidden = false; }
       } catch (err2) {
         erreur.textContent = texteErreur(err2, messageErreur); erreur.hidden = false;
         bouton.disabled = false; bouton.textContent = "Ranger cette pièce";
@@ -217,8 +235,43 @@ export function blocPieces(o) {
     return h("div", { class: "pieces__ajout" }, h("div", { class: "espace__actions" }, ouvrir), succes, form);
   }
 
-  // --- Un mois ----------------------------------------------------------------------------------
-  function blocMois(g, ouvert) {
+  // --- Un mois à la fois : boutons de mois, recherche, résumé, liste compacte ---------------------
+  function vueParMois(groupes) {
+    if (!groupes.some((g) => g.mois === moisChoisi)) moisChoisi = groupes[0].mois;
+    const zone = h("div", { class: "pieces__contenu", "aria-live": "polite" });
+    const boutons = groupes.map((g) => h("button", {
+      class: "pieces__puce", type: "button", "data-mois": g.mois, "aria-pressed": "false",
+      onclick: () => { moisChoisi = g.mois; rechercheEnCours = ""; champ.value = ""; dessiner(); },
+    }, moisCourt(g.mois), g.envoye || !acces.suivi ? null : h("span", { class: "pieces__puce-point", title: "À envoyer" })));
+    const champ = h("input", { type: "search", value: rechercheEnCours, autocomplete: "off", placeholder: "Fournisseur, note, montant…" });
+    champ.addEventListener("input", () => { rechercheEnCours = champ.value; dessiner(); });
+
+    function dessiner() {
+      const q = rechercheEnCours.trim();
+      for (const b of boutons) b.setAttribute("aria-pressed", String(!q && b.dataset.mois === moisChoisi));
+      if (q) {
+        const trouvees = chercherPieces(pieces, q);
+        const r = resumePieces(trouvees);
+        zone.replaceChildren(
+          h("p", { class: "pieces__resultats" }, trouvees.length
+            ? `${r.nb}${NB}résultat${r.nb > 1 ? "s" : ""} · ${montantEuros(r.total)}`
+            : "Aucune pièce ne correspond à cette recherche."),
+          trouvees.length ? h("ul", { class: "espace__liste pieces__liste" }, trouvees.map((p) => lignePieceUI(p, true))) : null);
+        return;
+      }
+      const g = groupes.find((x) => x.mois === moisChoisi);
+      zone.replaceChildren(resumeMois(g), h("ul", { class: "espace__liste pieces__liste" }, g.pieces.map((p) => lignePieceUI(p, false))));
+    }
+    dessiner();
+    return h("div", { class: "pieces__vue-mois" },
+      h("div", { class: "pieces__barre" },
+        h("div", { class: "pieces__puces", role: "group", "aria-label": "Choisir le mois" }, boutons),
+        h("label", { class: "champ pieces__recherche" }, "Rechercher dans tous les mois", champ)),
+      zone);
+  }
+
+  function resumeMois(g) {
+    const r = resumePieces(g.pieces);
     const etat = acces.suivi
       ? (g.envoye ? "Envoyé au comptable" : g.nbEnvoyees ? `${g.nbEnvoyees} sur ${g.pieces.length} envoyées` : "Pas encore envoyé")
       : null;
@@ -228,10 +281,10 @@ export function blocPieces(o) {
     preparer.addEventListener("click", async () => {
       preparer.disabled = true; preparer.textContent = "Préparation…";
       try {
-        const fichiers = await fichiersDuMois(g.pieces, async (p) => new Uint8Array(await (await service.fichierPiece(p)).arrayBuffer()),
-          { nom: [profil?.prenom, profil?.nom].filter(Boolean).join(" ") });
+        const nomPersonne = [profil?.prenom, profil?.nom].filter(Boolean).join(" ");
+        const fichiers = await fichiersDuMois(g.pieces, async (p) => new Uint8Array(await (await service.fichierPiece(p)).arrayBuffer()), { nom: nomPersonne });
         const zip = creerZip(fichiers);
-        const nom = nomArchive(g.mois, [profil?.prenom, profil?.nom].filter(Boolean).join(" "));
+        const nom = nomArchive(g.mois, nomPersonne);
         zoneFichier.replaceChildren(
           h("button", { class: "bouton bouton--plein bouton--petit", type: "button", onclick: () => enregistrer(zip, nom, "application/zip", (t) => { avis.textContent = t; }) },
             `Télécharger le fichier (${libelleTaille(zip.length)})`),
@@ -242,18 +295,20 @@ export function blocPieces(o) {
       }
     });
     zoneFichier.append(preparer);
-
-    return h("details", { class: "pieces__groupe", open: ouvert },
-      h("summary", {},
-        h("span", { class: "pieces__mois-nom" }, libelleMois(g.mois)),
-        h("span", { class: "pieces__mois-infos" }, `${g.pieces.length}${NB}pièce${g.pieces.length > 1 ? "s" : ""} · ${montantEuros(g.total)}`),
+    return h("div", { class: "pieces__resume" },
+      h("div", { class: "pieces__resume-tete" },
+        h("h3", {}, libelleMois(g.mois)),
         etat ? h("span", { class: `statut${g.envoye ? "" : " statut--attente"}` }, etat) : null),
-      zoneFichier,
-      h("ul", { class: "espace__liste pieces__liste" }, g.pieces.map(lignePieceUI)));
+      h("p", { class: "pieces__chiffres" },
+        h("strong", {}, montantEuros(r.total)), ` · ${r.nb}${NB}pièce${r.nb > 1 ? "s" : ""}`),
+      h("p", { class: "note" }, `Compte pro ${montantEuros(r.pro)} · Compte privé ${montantEuros(r.prive)}`),
+      h("ul", { class: "pieces__categories", "aria-label": "Total par catégorie" },
+        r.categories.map((c) => h("li", {}, `${c.libelle.replace(/\s*\(.*\)$/, "")} ${montantEuros(c.total)}`))),
+      zoneFichier);
   }
 
   // --- Une pièce --------------------------------------------------------------------------------
-  function lignePieceUI(p) {
+  function lignePieceUI(p, avecMois = false) {
     const modifiable = acces.peutAjouter && !p.envoye_le;
     const zoneVue = h("div", { class: "pieces__vue", hidden: true });
     const zoneAction = h("div", { class: "pieces__zone-action" });
@@ -289,16 +344,22 @@ export function blocPieces(o) {
 
     const modifier = modifiable ? h("button", { class: "bouton-lien", type: "button", onclick: () => zoneAction.replaceChildren(formulaireModif(p)) }, "Modifier") : null;
 
-    const titre = p.fournisseur || CATEGORIES[p.categorie] || "Pièce";
-    return h("li", { class: "espace__ligne pieces__ligne" },
-      h("div", {},
-        h("p", { class: "statut" }, libelleJour(p.jour), p.envoye_le ? " · envoyée" : ""),
-        h("h3", {}, titre),
-        h("p", { class: "note" }, [p.fournisseur ? CATEGORIES[p.categorie] : null, COMPTES[p.compte], p.type_fichier === "application/pdf" ? "PDF" : "photo"].filter(Boolean).join(" · ")),
+    const titre = p.fournisseur || String(CATEGORIES[p.categorie] || "Pièce").replace(/\s*\(.*\)$/, "");
+    const pdf = p.type_fichier === "application/pdf";
+    const vignette = h("button", { class: `pieces__mini${pdf ? " pieces__mini--pdf" : ""}`, type: "button", "aria-label": `Voir le ${pdf ? "PDF" : "ticket"} : ${titre}`, onclick: () => voir.click() },
+      !pdf && miniatureValide(p.miniature) ? h("img", { src: p.miniature, alt: "" }) : h("span", { "aria-hidden": "true" }, pdf ? "PDF" : "Photo"));
+    const jourCourt = avecMois ? libelleJour(p.jour) : libelleJour(p.jour).replace(/ \d{4}$/, "");
+    const details = [jourCourt, p.fournisseur ? String(CATEGORIES[p.categorie] || "").replace(/\s*\(.*\)$/, "") : null,
+      p.compte === "prive" ? "compte privé" : "compte pro", p.envoye_le ? "envoyée" : null].filter(Boolean).join(" · ");
+    return h("li", { class: "pieces__ligne" },
+      vignette,
+      h("div", { class: "pieces__texte" },
+        h("p", { class: "pieces__titre" }, titre),
+        h("p", { class: "note" }, details),
         p.note ? h("p", { class: "note pieces__note" }, p.note) : null),
-      h("div", { class: "espace__ligne-droite" },
+      h("div", { class: "pieces__droite" },
         h("p", { class: "pieces__montant" }, montantEuros(p.montant)),
-        h("div", { class: "espace__actions" }, voir, modifier, supprimer)),
+        h("div", { class: "pieces__actions" }, voir, modifier, supprimer)),
       zoneVue, zoneAction);
   }
 

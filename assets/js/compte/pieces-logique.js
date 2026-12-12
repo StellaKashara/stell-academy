@@ -264,3 +264,39 @@ export function libelleTaille(octets) {
   if (octets >= 1024 * 1024) return `${(octets / 1024 / 1024).toFixed(1).replace(".", ",")}${NB}Mo`;
   return `${Math.max(1, Math.round(octets / 1024))}${NB}ko`;
 }
+
+/** Résumé d’un ensemble de pièces : nombre, total, part pro/privé, totaux par catégorie (du plus grand au plus petit). */
+export function resumePieces(pieces) {
+  const somme = (liste) => arrondi(liste.reduce((s, p) => s + Number(p.montant || 0), 0));
+  const parCat = new Map();
+  for (const p of pieces) parCat.set(p.categorie, (parCat.get(p.categorie) || 0) + Number(p.montant || 0));
+  return {
+    nb: pieces.length,
+    total: somme(pieces),
+    pro: somme(pieces.filter((p) => p.compte === "pro")),
+    prive: somme(pieces.filter((p) => p.compte === "prive")),
+    categories: [...parCat].map(([categorie, total]) => ({ categorie, libelle: CATEGORIES[categorie] || categorie, total: arrondi(total) }))
+      .sort((a, b) => b.total - a.total || a.libelle.localeCompare(b.libelle, "fr")),
+  };
+}
+
+/** Recherche dans le fournisseur, la note, la catégorie et le montant (sans tenir compte des accents ni des majuscules). */
+export function chercherPieces(pieces, texte) {
+  const mots = sansAccents(texte).toLowerCase().split(/\s+/).filter(Boolean);
+  if (!mots.length) return [...pieces];
+  return pieces.filter((p) => {
+    const botte = sansAccents([p.fournisseur, p.note, CATEGORIES[p.categorie], COMPTES[p.compte], Number(p.montant || 0).toFixed(2).replace(".", ","), p.jour].join(" ")).toLowerCase();
+    return mots.every((m) => botte.includes(m));
+  }).sort((a, b) => String(b.jour).localeCompare(String(a.jour)));
+}
+
+/** « 2026-12 » → « Déc. 2026 » (court, pour les boutons de mois). */
+export function moisCourt(mois) {
+  const COURTS = ["Janv.", "Févr.", "Mars", "Avr.", "Mai", "Juin", "Juil.", "Août", "Sept.", "Oct.", "Nov.", "Déc."];
+  const m = /^(\d{4})-(\d{2})$/.exec(mois || "");
+  return m ? `${COURTS[Number(m[2]) - 1]} ${m[1]}` : String(mois || "");
+}
+
+/** Une miniature valide : image JPEG en data URL, 30 000 caractères au plus. */
+export const miniatureValide = (m) => typeof m === "string" && m.length <= 30000 && /^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(m);
+export const TAILLE_MINIATURE = 120;

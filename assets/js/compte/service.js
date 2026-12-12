@@ -186,16 +186,21 @@ export async function serviceSupabase() {
       try { return verifier(await sb.from("pieces").select("*").order("jour", { ascending: false }).limit(3000)); } catch { return []; }
     },
     /** Range une pièce : le fichier dans l’espace privé, puis sa fiche (le fichier est retiré si la fiche est refusée). */
-    async ajouterPiece(fichier, infos, nomFichier = "") {
+    async ajouterPiece(fichier, infos, nomFichier = "", miniature = null) {
       const u = await this.utilisateur();
       const id = crypto.randomUUID();
       const type = fichier.type || "image/jpeg";
       const chemin = cheminPiece(u.id, id, type, infos.jour);
       verifier(await sb.storage.from("pieces").upload(chemin, fichier, { contentType: type, upsert: false }));
+      const ligne = { id, chemin, nom_fichier: String(nomFichier).slice(0, 200) || null, type_fichier: type, taille: fichier.size, ...infos };
       try {
-        return verifier(await sb.from("pieces").insert({
-          id, chemin, nom_fichier: String(nomFichier).slice(0, 200) || null, type_fichier: type, taille: fichier.size, ...infos,
-        }).select().single());
+        try {
+          return verifier(await sb.from("pieces").insert({ ...ligne, ...(miniature ? { miniature } : {}) }).select().single());
+        } catch (e) {
+          // Base pas encore mise à jour (colonne « miniature » absente) : on range la pièce sans miniature.
+          if (miniature && /miniature/i.test(String(e?.message))) return verifier(await sb.from("pieces").insert(ligne).select().single());
+          throw e;
+        }
       } catch (e) {
         await sb.storage.from("pieces").remove([chemin]);
         throw e;
@@ -384,12 +389,12 @@ export function serviceDemo(sessionsPage = [], { racine = "../" } = {}) {
       return e.profil?.profil === "independant" ? { debut: "2026-01-01", fin: null } : null;
     },
     async mesPieces() { return etat().pieces || []; },
-    async ajouterPiece(fichier, infos, nomFichier = "") {
+    async ajouterPiece(fichier, infos, nomFichier = "", miniature = null) {
       await pause();
       const id = `demo-piece-${Date.now()}`;
       const type = fichier.type || "image/jpeg";
       fichiersDemo.set(id, fichier);
-      const ligne = { id, chemin: cheminPiece("demo", id, type, infos.jour), nom_fichier: nomFichier, type_fichier: type, taille: fichier.size, ...infos, cree_le: new Date().toISOString(), envoye_le: null };
+      const ligne = { id, chemin: cheminPiece("demo", id, type, infos.jour), nom_fichier: nomFichier, type_fichier: type, taille: fichier.size, ...infos, miniature, cree_le: new Date().toISOString(), envoye_le: null };
       maj((x) => { x.pieces = [ligne, ...(x.pieces || [])]; });
       return ligne;
     },
