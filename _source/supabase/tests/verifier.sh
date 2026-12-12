@@ -15,6 +15,6 @@ $P -v ON_ERROR_STOP=1 -f "$ICI/../admin.sql" 2>&1 | grep -v NOTICE || true
 $P -v ON_ERROR_STOP=1 -f "$ICI/../retractation.sql" 2>&1 | grep -v NOTICE || true
 $P -v ON_ERROR_STOP=1 -f "$ICI/../espace-membre.sql" 2>&1 | grep -v NOTICE || true
 $P -v ON_ERROR_STOP=1 -f "$ICI/../pieces.sql" 2>&1 | grep -v NOTICE || true
-$P -c "grant select, insert, update, delete on all tables in schema public to anon, authenticated;"
+# Pas de « grant … on all tables » ici : comme dans Supabase, chaque fichier doit donner lui-même ses droits (oubli repéré le 12/12/2026 sur pieces).
 $P -v ON_ERROR_STOP=1 -f "$ICI/../sessions.sql"
 $P -f "$ICI/test.sql"

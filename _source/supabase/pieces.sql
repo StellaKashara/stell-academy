@@ -143,6 +143,11 @@ $$;
 drop trigger if exists limiter_pieces on public.pieces;
 create trigger limiter_pieces before insert on public.pieces for each row execute function public.limiter_pieces();
 
+-- Droits sur les tables (les règles d’accès ci-dessus décident ensuite ligne par ligne).
+grant select, insert, update, delete on public.suivis to authenticated;
+grant select, insert, update, delete on public.pieces to authenticated;
+revoke all on public.suivis, public.pieces from anon;
+
 -- 4. Actions de l’administratrice ---------------------------------------------------------------
 /** Marque comme envoyées au comptable toutes les pièces d’un mois (« 2026-12 ») d’un client du suivi. */
 create or replace function public.marquer_pieces_envoyees(personne uuid, mois text, envoye boolean default true)
@@ -209,6 +214,11 @@ grant execute on function public.pieces_a_effacer() to authenticated;
 grant execute on function public.fichiers_pieces_a_effacer() to authenticated;
 grant execute on function public.effacer_pieces_expirees(uuid) to authenticated;
 grant execute on function public.peut_ranger_pieces(uuid) to authenticated;
+-- Fonctions appelées par les règles d’accès : la personne connectée doit pouvoir les exécuter.
+grant execute on function public.suivi_actif(uuid) to authenticated;
+grant execute on function public.membre_pro(uuid) to authenticated;
+grant execute on function public.peut_voir_pieces(uuid) to authenticated;
+grant execute on function public.suivi_visible(uuid) to authenticated;
 grant execute on function public.fin_acces_pieces(uuid) to authenticated;
 
 /** Dossier de stockage que l’administratrice peut lire et vider : client du suivi, ou compte arrivé au terme des 3 mois
