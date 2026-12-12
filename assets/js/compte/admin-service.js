@@ -41,7 +41,34 @@ export async function adminSupabase() {
         sb.from("reponses_types").select("*").order("ordre").order("titre").then(verifier).catch(() => []),
         sb.from("retractations").select("*").order("recue_le", { ascending: false }).then(verifier).catch(() => []),
       ]);
-      return { comptes, sessions: sessions.map(normaliser), inscriptions, adhesions, points, batteries, demandes, messages, reponsesTypes, retractations };
+      // Tickets et factures (pieces.sql) : seulement les clients du suivi ; tableau vide si le fichier n’est pas encore installé.
+      const [suivis, pieces, aEffacer] = await Promise.all([
+        sb.from("suivis").select("*").then(verifier).catch(() => null),
+        sb.from("pieces").select("*").order("jour", { ascending: false }).limit(5000).then(verifier).catch(() => []),
+        sb.rpc("pieces_a_effacer").then(verifier).catch(() => []),
+      ]);
+      return { comptes, sessions: sessions.map(normaliser), inscriptions, adhesions, points, batteries, demandes, messages, reponsesTypes, retractations, suivis, pieces, aEffacer };
+    },
+    async activerSuivi(utilisateur, debut) {
+      verifier(await sb.from("suivis").upsert({ utilisateur, debut, fin: null, modifie_le: new Date().toISOString() }));
+    },
+    async arreterSuivi(utilisateur, fin) {
+      verifier(await sb.from("suivis").update({ fin, modifie_le: new Date().toISOString() }).eq("utilisateur", utilisateur));
+    },
+    async majSuivi(utilisateur, champs) {
+      verifier(await sb.from("suivis").update({ ...champs, modifie_le: new Date().toISOString() }).eq("utilisateur", utilisateur));
+    },
+    async fichierPiece(piece) { return verifier(await sb.storage.from("pieces").download(piece.chemin)); },
+    async marquerEnvoye(utilisateur, mois, envoye = true) {
+      return verifier(await sb.rpc("marquer_pieces_envoyees", { personne: utilisateur, mois, envoye }));
+    },
+    /** Efface les fichiers arrivés au terme des 3 mois (et ceux des comptes supprimés), puis leurs fiches. */
+    async menagePieces(comptes) {
+      const chemins = verifier(await sb.rpc("fichiers_pieces_a_effacer")) || [];
+      const liste = chemins.map((c) => (typeof c === "string" ? c : c.fichiers_pieces_a_effacer));
+      for (let i = 0; i < liste.length; i += 100) verifier(await sb.storage.from("pieces").remove(liste.slice(i, i + 100)));
+      for (const u of comptes) verifier(await sb.rpc("effacer_pieces_expirees", { personne: u }));
+      return liste.length;
     },
     async majInscription(id, champs) { verifier(await sb.from("inscriptions").update(champs).eq("id", id)); },
     async majDemande(id, champs) { verifier(await sb.from("demandes").update(champs).eq("id", id)); },
@@ -132,13 +159,36 @@ export function adminDemo(sessionsPage = []) {
     { id: "r4", titre: "Aide sur un outil", ordre: 40, texte: "Bonjour {prenom},\n\nMerci pour votre question sur l’outil. Voici comment procéder :\n\n\nSi vous bloquez à une étape, dites-moi laquelle et je vous guide.\nStell’ A-cademy" },
     { id: "r5", titre: "Question qui demande un rendez-vous", ordre: 50, texte: "Bonjour {prenom},\n\nMerci pour votre question. Elle dépend de votre situation personnelle : pour vous répondre correctement, il faut la regarder en détail, ce qui n’est pas possible par message.\n\nJe vous propose de commencer par une consultation découverte gratuite de 30 minutes. Si une analyse plus poussée est utile ensuite, elle se fait lors d’un rendez-vous payant, dont le tarif vous est communiqué à l’avance.\n\nÀ très vite,\nStell’ A-cademy" },
   ];
+  let suivis = [{ utilisateur: "a2", debut: jours(60).slice(0, 10), fin: null, modifie_le: jours(60) }];
+  const moisPasse = new Date(); moisPasse.setDate(1); moisPasse.setMonth(moisPasse.getMonth() - 1);
+  const jourDe = (d, j) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(j).padStart(2, "0")}`;
+  const maintenant = new Date();
+  let pieces = [
+    ["pc1", jourDe(maintenant, 2), 52.3, "carburant", "pro", "Station Total", "image/jpeg", null],
+    ["pc2", jourDe(maintenant, 5), 18.9, "fournitures", "pro", "Papeterie du Centre", "application/pdf", null],
+    ["pc3", jourDe(moisPasse, 12), 39.0, "telephone-internet", "pro", "Proximus", "application/pdf", jours(3)],
+    ["pc4", jourDe(moisPasse, 20), 650, "facture-vente", "pro", "Client : Atelier Lumière", "application/pdf", jours(3)],
+    ["pc5", jourDe(moisPasse, 26), 24.5, "repas", "prive", "Brasserie", "image/jpeg", null],
+  ].map(([id, jour, montant, categorie, compte, fournisseur, type_fichier, envoye_le]) => ({
+    id, utilisateur: "a2", chemin: `a2/${jour.slice(0, 7)}/${id}`, jour, montant, categorie, compte, fournisseur, type_fichier, taille: 120000, note: null, cree_le: jours(1), envoye_le,
+  }));
+  const aEffacer = [];
   const pause = () => new Promise((r) => setTimeout(r, 200));
   return {
     demo: true,
+    async activerSuivi(utilisateur, debut) { await pause(); const avant = suivis.find((x) => x.utilisateur === utilisateur); suivis = [...suivis.filter((x) => x.utilisateur !== utilisateur), { ...avant, utilisateur, debut, fin: null }]; },
+    async arreterSuivi(utilisateur, fin) { await pause(); suivis = suivis.map((x) => (x.utilisateur === utilisateur ? { ...x, fin } : x)); },
+    async majSuivi(utilisateur, champs) { await pause(); suivis = suivis.map((x) => (x.utilisateur === utilisateur ? { ...x, ...champs } : x)); },
+    async fichierPiece(piece) { return new Blob([`Démonstration : pièce « ${piece.fournisseur} » du ${piece.jour}.`], { type: "text/plain" }); },
+    async marquerEnvoye(utilisateur, mois, envoye = true) {
+      await pause();
+      pieces = pieces.map((x) => (x.utilisateur === utilisateur && x.jour.slice(0, 7) === mois ? { ...x, envoye_le: envoye ? new Date().toISOString() : null } : x));
+    },
+    async menagePieces() { await pause(); return 0; },
     async utilisateur() { return { id: "admin-demo", email: "contact@stellacademy.com" }; },
     async estAdmin() { return true; },
     async tout() {
-      return { comptes, sessions: [...sessions], inscriptions: [...inscriptions], adhesions: [...adhesions], points, batteries, demandes: [...demandes], messages: [...messages], reponsesTypes: [...reponsesTypes].sort((a, b) => a.ordre - b.ordre), retractations: [...retractations] };
+      return { comptes, sessions: [...sessions], inscriptions: [...inscriptions], adhesions: [...adhesions], points, batteries, demandes: [...demandes], messages: [...messages], reponsesTypes: [...reponsesTypes].sort((a, b) => a.ordre - b.ordre), retractations: [...retractations], suivis: [...suivis], pieces: [...pieces], aEffacer };
     },
     async majInscription(id, champs) { await pause(); inscriptions = inscriptions.map((i) => (i.id === id ? { ...i, ...champs } : i)); },
     async repondre(utilisateur, texte) {

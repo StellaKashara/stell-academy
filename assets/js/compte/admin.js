@@ -9,6 +9,7 @@ import {
   STATUT_PAIEMENT, STATUT_ADHESION, STATUT_DEMANDE, SORTE_DEMANDE, libelleRemplissage,
 } from "./admin-logique.js";
 import { adminSupabase, adminDemo } from "./admin-service.js";
+import { parMois, libelleMois, montantEuros, fichiersDuMois, creerZip, nomArchive, libelleTaille, moisDe } from "./pieces-logique.js";
 import { segmenterLiens, erreurMessage, regrouperConversations, texteRendezVous, horodatage, appliquerModele, insererModele } from "./messages-logique.js";
 
 const $ = (sel, racine = document) => racine.querySelector(sel);
@@ -504,6 +505,117 @@ function panneauAdhesions() {
   ];
 }
 
+
+// --- Tickets et factures des clients du suivi administratif ------------------------------------------
+function enregistrerZip(octets, nom) {
+  const url = URL.createObjectURL(new Blob([octets], { type: "application/zip" }));
+  const a = h("a", { href: url, download: nom });
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 120000);
+}
+
+function panneauSuivis() {
+  if (donnees.suivis == null) {
+    return [h("p", { class: "note" }, "Cette rubrique fonctionnera dès que le fichier pieces.sql sera installé dans Supabase.")];
+  }
+  const parId = comptesParId();
+  const jour = aujourdhui();
+  const enCours = donnees.suivis.filter((x) => x.debut <= jour && (!x.fin || x.fin >= jour));
+  const termines = donnees.suivis.filter((x) => x.fin && x.fin < jour);
+  const piecesDe = (u) => donnees.pieces.filter((p) => p.utilisateur === u);
+
+  const blocMoisAdmin = (x, g) => {
+    const u = x.utilisateur;
+    const c = parId[u];
+    const nomPersonne = nomCompte(c);
+    const zone = h("div", { class: "espace__actions" });
+    const preparer = h("button", { class: "bouton bouton--trait bouton--petit", type: "button" }, "Préparer le fichier (.zip)");
+    preparer.addEventListener("click", async () => {
+      preparer.disabled = true; preparer.textContent = "Préparation…";
+      try {
+        const fichiers = await fichiersDuMois(g.pieces, async (p) => new Uint8Array(await (await service.fichierPiece(p)).arrayBuffer()), { nom: nomPersonne });
+        const zip = creerZip(fichiers);
+        const nom = nomArchive(g.mois, nomPersonne);
+        preparer.replaceWith(h("button", { class: "bouton bouton--plein bouton--petit", type: "button", onclick: () => enregistrerZip(zip, nom) }, `Télécharger (${libelleTaille(zip.length)})`));
+      } catch (e) {
+        console.error(e);
+        preparer.disabled = false; preparer.textContent = "Préparer le fichier (.zip)";
+        erreur("Le fichier n’a pas pu être préparé. Vérifiez votre connexion et réessayez.");
+      }
+    });
+    zone.append(preparer,
+      g.envoye
+        ? h("button", { class: "bouton-lien", type: "button", onclick: (ev) => agir(ev.target, () => service.marquerEnvoye(u, g.mois, false)) }, "Annuler « envoyé »")
+        : h("button", { class: "bouton bouton--trait bouton--petit", type: "button", onclick: (ev) => agir(ev.target, () => service.marquerEnvoye(u, g.mois, true)) }, "Marquer comme envoyé au comptable"),
+      h("a", { class: "bouton-lien", href: `mailto:${encodeURIComponent(x.comptable_email || "")}?subject=${encodeURIComponent(`Tickets et factures ${libelleMois(g.mois)} — ${nomPersonne}`)}&body=${encodeURIComponent(`Bonjour,\n\nVous trouverez en pièce jointe les tickets et factures de ${libelleMois(g.mois).toLowerCase()} de ${nomPersonne} (${g.pieces.length} pièce${g.pieces.length > 1 ? "s" : ""}, ${montantEuros(g.total)}), avec le tableau récapitulatif.\n\nBien à vous,\nStell’ A-cademy`)}` }, "Préparer l’e-mail au comptable"));
+    return h("li", { class: "espace__ligne admin__mois" },
+      h("div", {},
+        h("p", { class: "statut" }, g.envoye ? "Envoyé au comptable" : g.nbEnvoyees ? `${g.nbEnvoyees} sur ${g.pieces.length} envoyées` : h("span", { class: "pastille pastille--en-attente" }, "à envoyer")),
+        h("h4", {}, libelleMois(g.mois)),
+        h("p", { class: "note" }, `${g.pieces.length}${NB}pièce${g.pieces.length > 1 ? "s" : ""} · ${montantEuros(g.total)}`)),
+      zone);
+  };
+
+  const carteClient = (x, termine = false) => {
+    const c = parId[x.utilisateur];
+    const groupes = parMois(piecesDe(x.utilisateur));
+    const arreter = h("button", { class: "bouton-lien", type: "button" }, "Arrêter le suivi");
+    arreter.addEventListener("click", () => {
+      if (arreter.dataset.confirmer) agir(arreter, () => service.arreterSuivi(x.utilisateur, jour));
+      else { arreter.dataset.confirmer = "1"; arreter.textContent = "Confirmer : arrêter aujourd’hui ?"; }
+    });
+    const champComptable = h("input", { type: "email", value: x.comptable_email || "", placeholder: "adresse du comptable", "aria-label": `E-mail du comptable de ${nomCompte(c)}`, maxlength: "200" });
+    const enregistrerComptable = h("button", { class: "bouton-lien", type: "button", onclick: (ev) => {
+      const v = champComptable.value.trim();
+      if (v && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { erreur("Cette adresse e-mail ne semble pas correcte."); return; }
+      agir(ev.target, () => service.majSuivi(x.utilisateur, { comptable_email: v || null }));
+    } }, "Enregistrer");
+    return h("article", { class: "espace__carte admin__suivi" },
+      h("p", { class: "surtitre" }, termine ? `Suivi terminé le ${dateCourte(x.fin)}` : `Suivi depuis le ${dateCourte(x.debut)}`),
+      h("h3", {}, nomCompte(c)),
+      c?.email ? h("p", {}, h("a", { href: `mailto:${c.email}` }, c.email)) : null,
+      termine ? null : h("label", { class: "champ admin__comptable" }, "Comptable (pour préparer l’e-mail)", h("span", { class: "espace__actions" }, champComptable, enregistrerComptable)),
+      groupes.length
+        ? h("ul", { class: "espace__liste" }, groupes.map((g) => blocMoisAdmin(x, g)))
+        : h("p", { class: "note" }, "Aucune pièce déposée pour l’instant."),
+      termine ? h("p", { class: "note" }, "La personne peut encore télécharger ses pièces pendant 3 mois après la fin du suivi.") : h("div", { class: "espace__actions" }, arreter));
+  };
+
+  // Ajouter un client : comptes sans suivi en cours (indépendants d’abord)
+  const dejaSuivis = new Set(enCours.map((x) => x.utilisateur));
+  const candidats = donnees.comptes.filter((c) => c.prenom && !dejaSuivis.has(c.id))
+    .sort((a, b) => Number(b.profil === "independant") - Number(a.profil === "independant") || nomCompte(a).localeCompare(nomCompte(b), "fr"));
+  const choix = h("select", {}, h("option", { value: "" }, "Choisissez un compte…"),
+    candidats.map((c) => h("option", { value: c.id }, `${nomCompte(c)} · ${libelleProfil(c)}`)));
+  const debut = h("input", { type: "date", value: jour });
+  const ajouter = h("button", { class: "bouton bouton--plein", type: "button", onclick: (ev) => {
+    if (!choix.value) { erreur("Choisissez d’abord le compte à ajouter."); return; }
+    agir(ev.target, () => service.activerSuivi(choix.value, debut.value || jour));
+  } }, "Activer le suivi");
+
+  const menage = (donnees.aEffacer || []).length
+    ? h("section", { class: "admin__bloc" }, h("h2", {}, "À effacer ", h("em", {}, "(3 mois passés).")),
+      h("p", { class: "note" }, "Ces personnes n’ont plus d’accès depuis plus de 3 mois : leurs tickets et factures doivent être effacés, comme annoncé."),
+      h("ul", {}, donnees.aEffacer.map((x) => h("li", {}, `${[x.prenom, x.nom].filter(Boolean).join(" ") || "Compte"} · ${x.nb} pièce${x.nb > 1 ? "s" : ""} · accès terminé le ${dateCourte(x.fin_acces)}`))),
+      h("div", { class: "espace__actions" }, h("button", { class: "bouton bouton--trait", type: "button", onclick: (ev) => agir(ev.target, () => service.menagePieces(donnees.aEffacer.map((x) => x.utilisateur))) }, "Tout effacer définitivement")))
+    : null;
+
+  return [
+    h("p", { class: "note" }, "Ici, seulement les clients du suivi administratif (pôle 3). Les membres Professionnel rangent leurs pièces eux-mêmes : vous ne les voyez pas."),
+    h("section", { class: "admin__bloc" }, h("h2", {}, "Clients ", h("em", {}, "du suivi.")),
+      enCours.length ? h("div", { class: "admin__cartes admin__cartes--larges" }, enCours.map((x) => carteClient(x))) : h("p", { class: "note" }, "Aucun client du suivi pour l’instant.")),
+    h("section", { class: "admin__bloc" }, h("h2", {}, "Ajouter ", h("em", {}, "un client.")),
+      h("p", { class: "note" }, "La personne doit d’abord avoir créé son compte. Dès l’activation, la rubrique « Mes tickets et factures » apparaît dans son espace."),
+      h("div", { class: "admin__ajout-suivi" },
+        h("label", { class: "champ" }, "Compte", choix),
+        h("label", { class: "champ" }, "Début du suivi", debut),
+        h("div", { class: "espace__actions" }, ajouter))),
+    termines.length ? h("section", { class: "admin__bloc" }, h("h2", {}, "Suivis ", h("em", {}, "terminés.")),
+      h("div", { class: "admin__cartes admin__cartes--larges" }, termines.map((x) => carteClient(x, true)))) : null,
+    menage,
+  ];
+}
+
 // --- Comptes ---------------------------------------------------------------------------------------
 const COLONNES_CSV = [
   { titre: "Prénom", valeur: (c) => c.prenom }, { titre: "Nom", valeur: (c) => c.nom }, { titre: "E-mail", valeur: (c) => c.email },
@@ -558,7 +670,7 @@ function panneauBienEtre() {
 }
 
 // --- Onglets et chargement -------------------------------------------------------------------------
-const PANNEAUX = { apercu: panneauApercu, messages: panneauMessages, demandes: panneauDemandes, sessions: panneauSessions, adhesions: panneauAdhesions, comptes: panneauComptes, "bien-etre": panneauBienEtre };
+const PANNEAUX = { apercu: panneauApercu, messages: panneauMessages, demandes: panneauDemandes, sessions: panneauSessions, adhesions: panneauAdhesions, suivis: panneauSuivis, comptes: panneauComptes, "bien-etre": panneauBienEtre };
 
 function ongletActif() { return $("input[name=onglet]:checked")?.value || "apercu"; }
 
@@ -586,6 +698,10 @@ function majBadges() {
   $("[data-badge=demandes]").textContent = nouvelles ? `(${nouvelles})` : "";
   const nonLus = (donnees.messages || []).filter((m) => !m.de_admin && !m.lu).length;
   $("[data-badge=messages]").textContent = nonLus ? `(${nonLus})` : "";
+  // Mois déjà terminés dont les pièces ne sont pas encore envoyées au comptable
+  const moisCourant = aujourdhui().slice(0, 7);
+  const aEnvoyer = new Set((donnees.pieces || []).filter((p) => !p.envoye_le && moisDe(p.jour) < moisCourant).map((p) => `${p.utilisateur}/${moisDe(p.jour)}`)).size;
+  $("[data-badge=suivis]").textContent = aEnvoyer ? `(${aEnvoyer})` : "";
 }
 
 async function charger() {

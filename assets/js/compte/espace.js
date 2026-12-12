@@ -10,6 +10,7 @@ import { segmenterLiens, erreurMessage, debutQuestion, horodatage } from "./mess
 import { communicationStructuree, aFaire, fichierIcs, lienGoogleAgenda, attestationDisponible, AVANTAGES, libelleFormule } from "./suivi.js";
 import { creerCertificat } from "./certificat.js";
 import { contratsRenoncables, erreursDeclaration, texteAccuse, jourEnLettres, horodatageLettres } from "./retractation.js";
+import { blocPieces } from "./pieces.js";
 import { pointPour, confirmationDue, batterieDuJour, niveauAide, NIVEAUX, CONSEIL_BAS, AIDE, OUTILS_BATTERIE } from "./bien-etre.js";
 
 const $ = (sel, racine = document) => racine.querySelector(sel);
@@ -1036,11 +1037,12 @@ function blocVirement(montant, id) {
 }
 
 async function afficherTableau() {
-  const [sessions, places, inscriptions, adhesion, simulations, ressources, point, batteries, retractations] = await Promise.all([
+  const [sessions, places, inscriptions, adhesion, simulations, ressources, point, batteries, retractations, suivi, pieces] = await Promise.all([
     service.sessions(), service.placesRestantes(), service.mesInscriptions(), service.monAdhesion(),
     service.mesSimulations().catch(() => []), service.ressources().catch(() => []),
     service.monPoint().catch(() => null), service.mesBatteries().catch(() => []),
     service.mesRetractations().catch(() => []),
+    service.monSuivi().catch(() => null), service.mesPieces().catch(() => []),
   ]);
   const parId = Object.fromEntries(sessions.map((s) => [s.id, s]));
   const membre = adhesion?.statut === "active";
@@ -1111,6 +1113,12 @@ async function afficherTableau() {
   const estEtudiant = profilCourant.profil === "etudiant";
   $("[data-section-droits]").hidden = !estEtudiant;
   $("[data-droits]").replaceChildren(...(estEtudiant ? [blocDroits()].filter(Boolean) : []));
+
+  // Mes tickets et factures (suivi administratif ou adhésion Pro ; une invitation pour les autres indépendants)
+  const zonePieces = blocPieces({ service, h, messageErreur, profil: profilCourant, adhesion, suivi, pieces, rafraichir });
+  $("[data-section-pieces]").hidden = !zonePieces;
+  $("[data-raccourci-pieces]").hidden = !zonePieces || !zonePieces.classList.contains("pieces");
+  $("[data-pieces]").replaceChildren(...(zonePieces ? [zonePieces] : []));
 
   // Outils, simulations, Permis, ressources (gratuits, pour tout le monde)
   $("[data-mes-outils]").replaceChildren(blocOutils());

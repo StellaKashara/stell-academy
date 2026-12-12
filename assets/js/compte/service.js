@@ -2,6 +2,7 @@
 // (aperçu privé, rien n’est envoyé ni enregistré ailleurs que dans l’onglet).
 import { SUPABASE_URL, SUPABASE_CLE_PUBLIQUE, SUPABASE_JS, estConfigure } from "./config.js";
 import { prixPour } from "./logique.js";
+import { cheminPiece } from "./pieces-logique.js";
 
 let promesseClient = null;
 
@@ -132,6 +133,11 @@ export async function serviceSupabase() {
       verifier(await sb.from("profils").update({ ...accords, modifie_le: new Date().toISOString() }).eq("id", u.id));
     },
     async supprimerCompte() {
+      // Les fichiers des tickets et factures d’abord (la suppression du compte efface les fiches, pas les fichiers).
+      try {
+        const chemins = (await this.mesPieces()).map((p) => p.chemin);
+        for (let i = 0; i < chemins.length; i += 100) await sb.storage.from("pieces").remove(chemins.slice(i, i + 100));
+      } catch { /* l’administratrice fait le ménage des fichiers restants */ }
       verifier(await sb.rpc("supprimer_mon_compte"));
       await sb.auth.signOut();
     },
@@ -172,6 +178,36 @@ export async function serviceSupabase() {
       if (error || !data?.envoye_le) throw error || new Error("envoi_impossible");
       return data;
     },
+    // « Mes tickets et factures »
+    async monSuivi() {
+      try { return verifier(await sb.from("suivis").select("debut, fin").maybeSingle()); } catch { return null; }
+    },
+    async mesPieces() {
+      try { return verifier(await sb.from("pieces").select("*").order("jour", { ascending: false }).limit(3000)); } catch { return []; }
+    },
+    /** Range une pièce : le fichier dans l’espace privé, puis sa fiche (le fichier est retiré si la fiche est refusée). */
+    async ajouterPiece(fichier, infos, nomFichier = "") {
+      const u = await this.utilisateur();
+      const id = crypto.randomUUID();
+      const type = fichier.type || "image/jpeg";
+      const chemin = cheminPiece(u.id, id, type, infos.jour);
+      verifier(await sb.storage.from("pieces").upload(chemin, fichier, { contentType: type, upsert: false }));
+      try {
+        return verifier(await sb.from("pieces").insert({
+          id, chemin, nom_fichier: String(nomFichier).slice(0, 200) || null, type_fichier: type, taille: fichier.size, ...infos,
+        }).select().single());
+      } catch (e) {
+        await sb.storage.from("pieces").remove([chemin]);
+        throw e;
+      }
+    },
+    async modifierPiece(id, infos) { return verifier(await sb.from("pieces").update(infos).eq("id", id).select().single()); },
+    async supprimerPiece(piece) {
+      verifier(await sb.storage.from("pieces").remove([piece.chemin]));
+      verifier(await sb.from("pieces").delete().eq("id", piece.id));
+    },
+    /** Le fichier d’une pièce (Blob). */
+    async fichierPiece(piece) { return verifier(await sb.storage.from("pieces").download(piece.chemin)); },
     async nbDemandesNouvelles() {
       const { count, error } = await sb.from("demandes").select("id", { count: "exact", head: true }).eq("statut", "nouvelle");
       return error ? 0 : count || 0;
@@ -196,6 +232,7 @@ export function serviceDemo(sessionsPage = [], { racine = "../" } = {}) {
   const erreur = (code) => Object.assign(new Error(code), { message: code });
   const rappels = [];
   const ecouteurs = [];
+  const fichiersDemo = new Map();
   const occupees = { "2027-02-06-p6-premiers-pas": 9, "2027-02-07-p2-brunch": 18, "2027-02-06-p1-etudes": 7 };
 
   return {
@@ -340,6 +377,35 @@ export function serviceDemo(sessionsPage = [], { racine = "../" } = {}) {
         else x.adhesion = { ...x.adhesion, statut: "annulee" };
       });
       return ligne;
+    },
+    // « Mes tickets et factures » (démonstration : les fichiers restent en mémoire, le temps de la visite)
+    async monSuivi() {
+      const e = etat();
+      return e.profil?.profil === "independant" ? { debut: "2026-01-01", fin: null } : null;
+    },
+    async mesPieces() { return etat().pieces || []; },
+    async ajouterPiece(fichier, infos, nomFichier = "") {
+      await pause();
+      const id = `demo-piece-${Date.now()}`;
+      const type = fichier.type || "image/jpeg";
+      fichiersDemo.set(id, fichier);
+      const ligne = { id, chemin: cheminPiece("demo", id, type, infos.jour), nom_fichier: nomFichier, type_fichier: type, taille: fichier.size, ...infos, cree_le: new Date().toISOString(), envoye_le: null };
+      maj((x) => { x.pieces = [ligne, ...(x.pieces || [])]; });
+      return ligne;
+    },
+    async modifierPiece(id, infos) {
+      await pause();
+      maj((x) => { x.pieces = (x.pieces || []).map((p) => (p.id === id ? { ...p, ...infos } : p)); });
+    },
+    async supprimerPiece(piece) {
+      await pause();
+      fichiersDemo.delete(piece.id);
+      maj((x) => { x.pieces = (x.pieces || []).filter((p) => p.id !== piece.id); });
+    },
+    async fichierPiece(piece) {
+      const f = fichiersDemo.get(piece.id);
+      if (f) return f;
+      return new Blob([`Démonstration : le fichier « ${piece.nom_fichier || piece.id} » n’est plus en mémoire (page rechargée).`], { type: "text/plain" });
     },
     async envoyerAccuse(id) {
       await pause();

@@ -146,7 +146,7 @@ menu: mon-espace
             <div class="espace__suppression">
               <button class="bouton-lien" type="button" data-supprimer>Supprimer mon compte</button>
               <div data-confirmer-suppression hidden>
-                <p class="texte-2"><strong>Supprimer définitivement votre compte&nbsp;?</strong> Votre profil, vos inscriptions et votre adhésion seront effacés. Cette action ne peut pas être annulée.</p>
+                <p class="texte-2"><strong>Supprimer définitivement votre compte&nbsp;?</strong> Votre profil, vos inscriptions, votre adhésion et vos tickets et factures seront effacés (téléchargez-les avant si besoin). Cette action ne peut pas être annulée.</p>
                 <div class="espace__actions">
                   <button class="bouton bouton--plein bouton--danger" type="button" data-supprimer-oui>Oui, supprimer mon compte</button>
                   <button class="bouton bouton--trait" type="button" data-supprimer-non>Non, garder mon compte</button>
@@ -157,6 +157,7 @@ menu: mon-espace
         </section>
         <div data-a-faire></div>
         <nav class="espace__raccourcis" aria-label="Aller directement à">
+          <a href="#pieces" data-raccourci-pieces hidden>Tickets</a>
           <a href="#simulations">Simulations</a>
           <a href="#inscriptions">Inscriptions</a>
           <a href="#permis">Permis</a>
@@ -169,6 +170,10 @@ menu: mon-espace
             <div data-point></div>
             <div data-batterie></div>
           </details>
+        </section>
+        <section class="espace__section" aria-labelledby="titre-pieces" id="pieces" data-section-pieces hidden>
+          <h2 id="titre-pieces">Mes tickets <em>et factures.</em></h2>
+          <div data-pieces></div>
         </section>
         <section class="espace__section" aria-labelledby="titre-simulations" id="simulations">
           <h2 id="titre-simulations">Mes <em>simulations.</em></h2>

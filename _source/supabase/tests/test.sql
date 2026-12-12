@@ -220,3 +220,72 @@ set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-000
 update public.inscriptions set present = true;
 select count(*) filter (where present) as presences_par_la_personne_elle_meme from public.inscriptions;
 reset role;
+-- ===== Mes tickets et factures (pieces.sql) =====
+insert into auth.users (id, email) values ('00000000-0000-0000-0000-0000000000f1', 'pro@x'), ('00000000-0000-0000-0000-0000000000a9', 'suivi@x');
+insert into public.profils (id, prenom, nom, profil) values ('00000000-0000-0000-0000-0000000000f1', 'Fanny', 'Pro', 'independant'), ('00000000-0000-0000-0000-0000000000a9', 'Gaby', 'Suivi', 'independant');
+insert into public.adhesions (utilisateur, formule, statut, debut, fin) values ('00000000-0000-0000-0000-0000000000f1', 'professionnel', 'active', current_date - 10, current_date + 355);
+-- L’administratrice active le suivi de Gaby
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';
+insert into public.suivis (utilisateur, debut) values ('00000000-0000-0000-0000-0000000000a9', current_date - 30);
+reset role;
+-- Sans suivi ni adhésion Pro : refusé
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+select 'ERREUR ATTENDUE (pièce sans accès) :' as test;
+insert into public.pieces (chemin, type_fichier, taille, jour, montant, categorie, compte) values ('00000000-0000-0000-0000-00000000000a/1.jpg', 'image/jpeg', 1000, current_date, 12.5, 'repas', 'pro');
+select 'ERREUR ATTENDUE (fichier sans accès) :' as test;
+insert into storage.objects (bucket_id, name) values ('pieces', '00000000-0000-0000-0000-00000000000a/1.jpg');
+reset role;
+-- Gaby (suivi) et Fanny (Pro) ajoutent chacune une pièce
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000a9';
+insert into storage.objects (bucket_id, name) values ('pieces', '00000000-0000-0000-0000-0000000000a9/p1.jpg');
+insert into public.pieces (chemin, type_fichier, taille, jour, montant, categorie, compte, fournisseur) values ('00000000-0000-0000-0000-0000000000a9/p1.jpg', 'image/jpeg', 120000, current_date, 45.9, 'carburant', 'pro', 'Station');
+select 'ERREUR ATTENDUE (chemin d’un autre compte) :' as test;
+insert into public.pieces (chemin, type_fichier, taille, jour, montant, categorie, compte) values ('00000000-0000-0000-0000-0000000000f1/x.jpg', 'image/jpeg', 1000, current_date, 1, 'autre', 'pro');
+select count(*) as pieces_vues_par_gaby from public.pieces;
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000f1';
+insert into storage.objects (bucket_id, name) values ('pieces', '00000000-0000-0000-0000-0000000000f1/p2.pdf');
+insert into public.pieces (chemin, type_fichier, taille, jour, montant, categorie, compte) values ('00000000-0000-0000-0000-0000000000f1/p2.pdf', 'application/pdf', 50000, current_date, 300, 'facture-vente', 'pro');
+select count(*) as pieces_vues_par_fanny from public.pieces;
+reset role;
+-- L’administratrice : seulement les pièces et fichiers du client du suivi
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';
+select count(*) as pieces_vues_par_admin_attendu_1 from public.pieces;
+select count(*) as fichiers_vus_par_admin_attendu_1 from storage.objects where bucket_id = 'pieces';
+select public.marquer_pieces_envoyees('00000000-0000-0000-0000-0000000000a9', to_char(current_date, 'YYYY-MM')) as pieces_marquees;
+select 'ERREUR ATTENDUE (marquer les pièces d’un membre Pro) :' as test;
+select public.marquer_pieces_envoyees('00000000-0000-0000-0000-0000000000f1', to_char(current_date, 'YYYY-MM'));
+reset role;
+-- Gaby ne peut plus modifier une pièce envoyée, ni la marquer elle-même
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000a9';
+select 'ERREUR ATTENDUE (pièce déjà envoyée) :' as test;
+update public.pieces set montant = 1;
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000f1';
+select 'ERREUR ATTENDUE (marquer soi-même envoyé) :' as test;
+update public.pieces set envoye_le = now();
+update public.pieces set note = 'ok' returning note as note_modifiee_par_fanny;
+select 'ERREUR ATTENDUE (lire les fichiers d’un autre) :' as test;
+select count(*) as fichiers_autres_attendu_0 from storage.objects where name like '00000000-0000-0000-0000-0000000000a9/%';
+reset role;
+-- Fin du suivi il y a un mois : lecture seule
+update public.suivis set fin = current_date - 30 where utilisateur = '00000000-0000-0000-0000-0000000000a9';
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000a9';
+select count(*) as gaby_voit_encore_attendu_1 from public.pieces;
+select public.fin_acces_pieces('00000000-0000-0000-0000-0000000000a9') = current_date - 30 as fin_acces_correcte;
+select 'ERREUR ATTENDUE (ajout après la fin du suivi) :' as test;
+insert into public.pieces (chemin, type_fichier, taille, jour, montant, categorie, compte) values ('00000000-0000-0000-0000-0000000000a9/p3.jpg', 'image/jpeg', 1000, current_date, 1, 'autre', 'pro');
+reset role;
+-- Plus de 3 mois après : invisible, à effacer par l’administratrice
+update public.suivis set debut = current_date - 200, fin = current_date - 100 where utilisateur = '00000000-0000-0000-0000-0000000000a9';
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000a9';
+select count(*) as gaby_voit_attendu_0 from public.pieces;
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';
+select prenom, nb from public.pieces_a_effacer();
+select * from public.fichiers_pieces_a_effacer();
+delete from storage.objects where name = '00000000-0000-0000-0000-0000000000a9/p1.jpg' returning name as fichier_efface_par_admin;
+select public.effacer_pieces_expirees('00000000-0000-0000-0000-0000000000a9') as fiches_effacees;
+select 'ERREUR ATTENDUE (effacer un compte encore actif) :' as test;
+select public.effacer_pieces_expirees('00000000-0000-0000-0000-0000000000f1');
+reset role;

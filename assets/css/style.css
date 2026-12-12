@@ -1800,3 +1800,41 @@ input[type="range"] { width: 100%; accent-color: var(--lien); }
 .monnaie select, .monnaie input { width: 100%; min-width: 0; }
 .monnaie__aide { margin: 0; font-size: 13px; }
 @media (max-width: 640px) { .monnaie { padding: 12px; } }
+
+/* Mes tickets et factures (Mon espace) */
+.pieces { display: flex; flex-direction: column; gap: 18px; }
+.pieces__formulaire { background: var(--surface); border: 1px solid var(--filet-clair); padding: clamp(16px, 3vw, 28px); display: flex; flex-direction: column; gap: 18px; }
+.pieces__grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 18px 24px; }
+.pieces__fichier { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; }
+.pieces__choisir { cursor: pointer; }
+#piece-fichier:focus-visible + .pieces__choisir { outline: 3px solid var(--lien); outline-offset: 3px; }
+.pieces__apercu { display: flex; align-items: center; gap: 12px; }
+.pieces__miniature { width: 72px; height: 72px; object-fit: cover; border: 1px solid var(--filet-clair); }
+.pieces__pdf { margin: 0; font-size: 14px; }
+.pieces__etiquette { display: inline-block; padding: 2px 8px; font-size: 11px; font-weight: 700; letter-spacing: .1em; background: var(--texte); color: var(--fond); }
+.pieces__compte { border: 0; padding: 0; margin: 0; }
+.pieces__compte legend { padding: 0; margin-bottom: 8px; }
+.pieces__mois { display: flex; flex-direction: column; gap: 10px; }
+.pieces__groupe { border: 1px solid var(--filet-clair); background: var(--surface); padding: 0 clamp(14px, 3vw, 24px); }
+.pieces__groupe > summary { cursor: pointer; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding: 16px 0; list-style-position: outside; }
+.pieces__groupe[open] > summary { border-bottom: 1px solid var(--filet-clair); margin-bottom: 14px; }
+.pieces__mois-nom { font-family: var(--police-titre); font-size: 22px; }
+.pieces__mois-infos { font-size: 14px; color: var(--texte-2); }
+.pieces__groupe > .espace__actions { margin-bottom: 4px; }
+.pieces__ligne { flex-wrap: wrap; }
+.pieces__ligne h3 { font-size: 17px; margin: 2px 0; font-family: var(--police-texte); font-weight: 700; }
+.pieces__note { font-style: italic; }
+.pieces__montant { margin: 0; font-weight: 700; font-size: 17px; text-align: right; }
+.pieces__vue, .pieces__zone-action { flex-basis: 100%; }
+.pieces__zone-action:empty { display: none; }
+.pieces__photo { display: block; max-width: min(100%, 480px); max-height: 70vh; height: auto; border: 1px solid var(--filet-clair); }
+.pieces__modif { background: var(--fond-alt); padding: 16px; display: flex; flex-direction: column; gap: 14px; }
+@media (max-width: 640px) {
+  .pieces__mois-nom { font-size: 19px; }
+  .pieces__montant { text-align: left; }
+}
+.admin__ajout-suivi { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto; gap: 16px 20px; align-items: end; max-width: 860px; }
+.admin__comptable input { flex: 1 1 220px; min-width: 0; }
+.admin__mois h4 { margin: 2px 0; font-size: 17px; }
+.admin__mois .espace__actions { gap: 8px 12px; }
+@media (max-width: 720px) { .admin__ajout-suivi { grid-template-columns: minmax(0, 1fr); } }
