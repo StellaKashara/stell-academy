@@ -8,9 +8,9 @@
 - Le logo officiel n’est pas encore fourni : le nom reste en texte, ne pas recréer de logo.
 - Git : Claude gère les branches, commits, fusions et envois. Travail sur `version-test`,
   aperçu privé (Artifact « Aperçu Stell’ A-cademy ») envoyé à la fondatrice, puis fusion dans `main`.
-- Préprod : le site GitHub Pages (branche `main`) sert de préproduction depuis le 11/11/2026 :
-  https://stellakashara.github.io/stell-academy/ — chaque fusion dans `main` le met à jour.
-  La mise en production (vrai nom de domaine / hébergement final) reste à décider avec la fondatrice.
+- Site en ligne sur https://stellacademy.com depuis le 13/12/2026 (GitHub Pages, branche `main`, fichier `CNAME`).
+  Zone DNS chez OVH : 4 entrées A vers 185.199.108-111.153 et `www` en CNAME vers stellakashara.github.io ;
+  ne jamais toucher aux entrées MX, SPF et ovhmo-selector (e-mail). Chaque fusion dans `main` met le site à jour.
 - Ne jamais ajouter au dépôt (public) le cahier des charges ou toute information interne.
 - Explications à la fondatrice : en français, simples, groupées, sans jargon (elle travaille sur iPad).
 - Nom : toujours « Stell’ A-cademy » (apostrophe courbe + espace insécable dans le HTML).
