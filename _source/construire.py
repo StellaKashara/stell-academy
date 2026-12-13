@@ -782,6 +782,9 @@ def construire_page(gabarit, page):
     html = re.sub(r"\{\{autres-poles:(\d)\}\}", autres_poles, html)
     if page.get("robots") == "noindex":
         html = html.replace("<meta name=\"description\"", "<meta name=\"robots\" content=\"noindex, nofollow\">\n<meta name=\"description\"", 1)
+    elif not MODE_APERCU:
+        # Adresse officielle de la page, pour les moteurs de recherche
+        html = html.replace("<meta name=\"description\"", f'<link rel="canonical" href="{adresse_publique(chemin)}">\n<meta name="description"', 1)
     html = html.replace("{{titre}}", page["titre"])
     html = html.replace("{{description}}", page["description"])
     menu = page.get("menu", "")
@@ -793,6 +796,24 @@ def construire_page(gabarit, page):
     html = html.replace("{{racine}}", racine)
     html = emplacements(html)
     return chemin, html
+
+
+SITE_PUBLIC = "https://stellacademy.com"
+
+
+def adresse_publique(chemin):
+    """Adresse complète d’une page sur le nom de domaine (« outils/budget » → https://stellacademy.com/outils/budget/)."""
+    return f"{SITE_PUBLIC}/{chemin}/" if chemin else f"{SITE_PUBLIC}/"
+
+
+def ecrire_plan_du_site(sortie, chemins):
+    """sitemap.xml (pages publiques) et robots.txt (l’espace admin reste hors des moteurs de recherche)."""
+    lignes = "".join(f"  <url><loc>{adresse_publique(c)}</loc></url>\n" for c in sorted(set(chemins)))
+    (sortie / "sitemap.xml").write_text(
+        f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{lignes}</urlset>\n', encoding="utf-8")
+    (sortie / "robots.txt").write_text(
+        f"User-agent: *\nDisallow: /admin/\n\nSitemap: {SITE_PUBLIC}/sitemap.xml\n", encoding="utf-8")
+    print("écrit sitemap.xml et robots.txt")
 
 
 def vers_apercu(html, est_accueil):
@@ -927,6 +948,8 @@ def main():
             construites.append(chemin)
             print("écrit", cible.relative_to(sortie))
     construire_index_recherche(sortie, construites, apercu is not None)
+    if not apercu:
+        ecrire_plan_du_site(sortie, construites)
 
 
 if __name__ == "__main__":
