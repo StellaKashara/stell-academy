@@ -704,7 +704,7 @@ def sessions_tableau(m):
         if a_confirmer:
             lignes.append(
                 "          <tr>\n"
-                '            <td class="tableau__date">Date à confirmer</td>\n'
+                f'            <td class="tableau__date">{date}<br><span class="note">{j.year} · date à confirmer</span></td>\n'
                 f'            <td><strong>{e(s["titre"])}</strong></td>\n'
                 f'            <td>{e(s["format"])}</td>\n'
                 f'            <td>{e(s["lieu"]) if s.get("lieu") else "À confirmer"}</td>\n'

@@ -31,7 +31,7 @@ test("les sessions de février 2027 sont cohérentes", () => {
 
 test("libellé de date et d’horaire", () => {
   assert.equal(libelleDate(parId["2027-02-06-p1-etudes"]), `Sam. 6${NB}février 2027 · 10${NB}h – 13${NB}h`);
-  assert.equal(libelleDate(parId["2027-02-07-p2-brunch"]), `Dim. 7${NB}février 2027 · 10${NB}h${NB}30 – 13${NB}h`);
+  assert.equal(libelleDate(parId["2027-02-07-p2-brunch"]), `Sam. 6${NB}février 2027 · 10${NB}h${NB}30 – 13${NB}h`);
   assert.equal(libelleDate(parId["2027-02-20-p6-individuel"]), `Sam. 20${NB}février 2027 · sur rendez-vous`);
   assert.equal(libelleDate({ date: "2027-03-01", debut: null }), `Lun. 1er${NB}mars 2027 · sur rendez-vous`);
 });

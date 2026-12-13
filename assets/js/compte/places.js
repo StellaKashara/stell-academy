@@ -20,7 +20,7 @@ function ligne(s, restantes, lienInscription, aConfirmer = false) {
   if (aConfirmer) {
     // Dates pas encore fixées : pas d’inscription, on propose d’être prévenu·e.
     return h("tr", {},
-      h("td", { class: "tableau__date" }, "Date à confirmer"),
+      h("td", { class: "tableau__date" }, d.jour, h("br"), h("span", { class: "note" }, `${String(s.date).slice(0, 4)} · date à confirmer`)),
       h("td", {}, h("strong", {}, s.titre)),
       h("td", {}, s.format),
       h("td", {}, s.lieu || "À confirmer"),
