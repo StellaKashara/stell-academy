@@ -1,5 +1,5 @@
 // Espace membre : connexion par lien e-mail, profil, inscriptions aux sessions, adhésion.
-import { estConfigure, VIREMENT, virementPret } from "./config.js";
+import { estConfigure, VIREMENT, virementPret, POLES_DATES_A_CONFIRMER } from "./config.js";
 import {
   initiales, PROFILS, FORMULES, libelleDate, prixPour, libellePrix, libellePlaces, peutAnnuler, estPassee,
   emailValide, erreurMotDePasse, erreursProfil, messageErreur, trierInscriptions,
@@ -1181,7 +1181,8 @@ async function afficherTableau() {
 
   // Prochaines sessions
   const inscrites = new Set(inscriptions.filter((i) => i.statut === "inscrite").map((i) => i.session_id));
-  const aVenir = sessions.filter((s) => !inscrites.has(s.id) && !estPassee(s) && s.id !== enAttente);
+  const aVenir = sessions.filter((s) => !inscrites.has(s.id) && !estPassee(s) && s.id !== enAttente
+    && !POLES_DATES_A_CONFIRMER.includes(Number(s.pole)));
   const zoneAVenir = $("[data-a-venir]");
   const montrerTout = zoneAVenir.dataset.tout === "1";
   const visibles = montrerTout ? aVenir : aVenir.slice(0, 4);

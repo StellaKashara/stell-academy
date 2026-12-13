@@ -23,3 +23,7 @@ export const VIREMENT = {
   beneficiaire: "",
 };
 export const virementPret = () => Boolean(VIREMENT.actif && VIREMENT.iban && VIREMENT.beneficiaire);
+
+/** Pôles dont les dates ne sont pas encore fixées (à garder identique à « poles_dates_a_confirmer » de _source/sessions.json) :
+ *  leurs sessions ne sont pas proposées à l’inscription dans Mon espace. */
+export const POLES_DATES_A_CONFIRMER = [2];

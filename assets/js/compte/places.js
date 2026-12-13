@@ -14,9 +14,20 @@ function h(balise, attributs = {}, ...enfants) {
   return el;
 }
 
-function ligne(s, restantes, lienInscription) {
+function ligne(s, restantes, lienInscription, aConfirmer = false) {
   const d = celluleDate(s);
   const p = cellulePrix(s);
+  if (aConfirmer) {
+    // Dates pas encore fixées : pas d’inscription, on propose d’être prévenu·e.
+    return h("tr", {},
+      h("td", { class: "tableau__date" }, "Date à confirmer"),
+      h("td", {}, h("strong", {}, s.titre)),
+      h("td", {}, s.format),
+      h("td", {}, s.lieu || "À confirmer"),
+      h("td", {}, p.prix, p.details ? [h("br"), h("span", { class: "note" }, p.details)] : null),
+      h("td", { class: "tableau__action" },
+        h("a", { href: lienInscription.contact }, "Être prévenu·e", h("span", { class: "visuellement-cache" }, ` de la date de « ${s.titre} »`), " →")));
+  }
   const complet = restantes != null && restantes <= 0;
   const action = complet
     ? h("a", { href: lienInscription.contact, "aria-disabled": "true" }, "Complet — nous écrire")
@@ -53,7 +64,8 @@ async function actualiser() {
         session: (id) => `${racine}mon-espace/${fin}?inscription=${encodeURIComponent(id)}`,
         contact: `${racine}contact/${fin}`,
       };
-      const lignes = toutes.filter((s) => s.pole === pole).map((s) => ligne(s, restantes[s.id], liens));
+      const aConfirmer = zone.dataset.datesAConfirmer === "1";
+      const lignes = toutes.filter((s) => s.pole === pole).map((s) => ligne(s, restantes[s.id], liens, aConfirmer));
       const corps = zone.querySelector("tbody");
       if (!corps) return;
       if (lignes.length) corps.replaceChildren(...lignes);

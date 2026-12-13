@@ -85,3 +85,10 @@ test("certificat : PDF paysage avec le nom et la session", () => {
   assert.match(texte, /Atelier pass/);
   assert.match(texte, /startxref\n\d+\n%%EOF/);
 });
+
+test("pôles à dates à confirmer : même liste dans config.js et sessions.json", async () => {
+  const { readFileSync } = await import("node:fs");
+  const { POLES_DATES_A_CONFIRMER } = await import("../assets/js/compte/config.js");
+  const donnees = JSON.parse(readFileSync(new URL("../_source/sessions.json", import.meta.url), "utf-8"));
+  assert.deepEqual([...POLES_DATES_A_CONFIRMER].sort(), [...(donnees.poles_dates_a_confirmer || [])].sort());
+});

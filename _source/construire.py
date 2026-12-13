@@ -665,6 +665,10 @@ def registre_sessions():
     return json.loads((SOURCE / "sessions.json").read_text(encoding="utf-8"))["sessions"]
 
 
+def poles_dates_a_confirmer():
+    return set(json.loads((SOURCE / "sessions.json").read_text(encoding="utf-8")).get("poles_dates_a_confirmer", []))
+
+
 def heure_fr(h):
     hh, mm = h.split(":")
     return f"{int(hh)}{NBSP}h" + (f"{NBSP}{mm}" if mm != "00" else "")
@@ -689,6 +693,7 @@ def sessions_tableau(m):
     import datetime
     pole = int(m.group(1))
     etiquette = "titre-rencontres" if pole == 2 else "titre-sessions"
+    a_confirmer = pole in poles_dates_a_confirmer()
     lignes = []
     for s in sorted((x for x in registre_sessions() if x["pole"] == pole), key=lambda x: x["date"]):
         j = datetime.date.fromisoformat(s["date"])
@@ -696,6 +701,18 @@ def sessions_tableau(m):
         jour = "1er" if j.day == 1 else str(j.day)
         lieu = e(s["lieu"]) if s.get("lieu") else "[[lieu de la rencontre]]"
         date = f"{JOURS_COURTS[j.weekday()]}{NBSP}{jour}{NBSP}{MOIS[j.month - 1]}"
+        if a_confirmer:
+            lignes.append(
+                "          <tr>\n"
+                '            <td class="tableau__date">Date à confirmer</td>\n'
+                f'            <td><strong>{e(s["titre"])}</strong></td>\n'
+                f'            <td>{e(s["format"])}</td>\n'
+                f'            <td>{e(s["lieu"]) if s.get("lieu") else "À confirmer"}</td>\n'
+                f"            <td>{prix_session(s)}</td>\n"
+                f'            <td class="tableau__action"><a href="{{{{racine}}}}contact/">Être prévenu·e<span class="visuellement-cache"> de la date de « {e(s["titre"])} »</span> →</a></td>\n'
+                "          </tr>"
+            )
+            continue
         lignes.append(
             "          <tr>\n"
             f'            <td class="tableau__date">{date}<br><span class="note">{j.year} · {horaire}</span></td>\n'
@@ -710,12 +727,15 @@ def sessions_tableau(m):
         return '<p class="note">Les prochaines dates seront annoncées ici.</p>'
     theme = "Rencontre" if pole == 2 else "Thème"
     return (
-        f'<div class="tableau-defile" tabindex="0" role="region" aria-labelledby="{etiquette}" data-sessions-pole="{pole}" data-racine="{{{{racine}}}}" data-apercu="{{{{mode-apercu}}}}">\n'
+        f'<div class="tableau-defile" tabindex="0" role="region" aria-labelledby="{etiquette}" data-sessions-pole="{pole}"{' data-dates-a-confirmer="1"' if a_confirmer else ''} data-racine="{{{{racine}}}}" data-apercu="{{{{mode-apercu}}}}">\n'
         '      <table class="tableau tableau--sessions">\n'
         "        <thead>\n"
         f'          <tr><th scope="col">Date</th><th scope="col">{theme}</th><th scope="col">Format</th><th scope="col">Lieu</th><th scope="col">Prix</th><th scope="col"><span class="visuellement-cache">Inscription</span></th></tr>\n'
         "        </thead>\n        <tbody>\n" + "\n".join(lignes) + "\n        </tbody>\n      </table>\n    </div>\n"
-        '    <p class="note sessions__note">Prix TVA comprise. L’inscription se fait avec un compte gratuit, créé en une minute avec votre e-mail.</p>\n'
+        + ('    <p class="note sessions__note">Prix sans TVA (régime de la franchise). Les dates seront annoncées ici : écrivez-nous pour être prévenu·e dès qu’elles sont fixées.</p>\n'
+           if a_confirmer else
+           '    <p class="note sessions__note">Prix sans TVA (régime de la franchise). L’inscription se fait avec un compte gratuit, créé en une minute avec votre e-mail.</p>\n')
+        +
         '    <script type="module" src="{{racine}}assets/js/compte/places.js"></script>'
     )
 
