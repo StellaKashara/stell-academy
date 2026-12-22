@@ -16,7 +16,7 @@
 <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="./assets/fonts/bodoni-moda-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="./assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./assets/css/style.css?v=8f4bdc49d8">
+<link rel="stylesheet" href="./assets/css/style.css?v=74e9f3f80f">
 <script>document.documentElement.classList.add("js");</script>
 <script src="./assets/js/site.js?v=1614660206" defer></script>
 </head>
@@ -52,7 +52,8 @@
 </header>
 
 <main id="contenu">
-<section class="sombre hero" aria-labelledby="titre-accueil">
+<section class="sombre hero hero--anime" aria-labelledby="titre-accueil" data-fond-anime data-style="lueurs" data-apercu="">
+  <div class="hero__fond" aria-hidden="true"></div>
   <div class="conteneur hero__grille">
     <div class="hero__texte">
       <h1 id="titre-accueil">Une académie,<br><em>six pôles</em><br>pour avancer.</h1>
@@ -71,6 +72,8 @@
     </div>
   </div>
 </section>
+
+<script type="module" src="./assets/js/fond-accueil.js?v=00a7b7f7cd"></script>
 
 <section class="bloc" id="poles" aria-labelledby="titre-poles">
   <div class="conteneur">
