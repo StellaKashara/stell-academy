@@ -1920,26 +1920,3 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
   .cartes-outils--espace .illustration-outil svg { width: 44px; }
   .cartes-outils--espace .carte-outil__accroche { font-size: 12px; }
 }
-
-/* Accueil : fond animé du haut de page (lent, discret, immobile si « réduire les animations ») */
-.hero--anime { position: relative; overflow: hidden; isolation: isolate; }
-.hero--anime > .conteneur { position: relative; z-index: 1; }
-.hero__fond { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
-.lueur { position: absolute; border-radius: 50%; opacity: .85; will-change: transform; animation: lueur-derive var(--duree, 32s) ease-in-out infinite alternate; }
-.lueur--1 { width: 60vmax; height: 60vmax; left: -18vmax; top: -22vmax; background: radial-gradient(closest-side, rgba(217, 185, 160, .34), transparent); --duree: 34s; }
-.lueur--2 { width: 48vmax; height: 48vmax; right: -14vmax; top: 4vmax; background: radial-gradient(closest-side, rgba(168, 120, 84, .32), transparent); --duree: 41s; animation-delay: -12s; }
-.lueur--3 { width: 42vmax; height: 42vmax; left: 30%; bottom: -26vmax; background: radial-gradient(closest-side, rgba(232, 201, 177, .22), transparent); --duree: 29s; animation-delay: -6s; }
-.lueur--4 { width: 30vmax; height: 30vmax; left: 8%; bottom: -6vmax; background: radial-gradient(closest-side, rgba(107, 74, 54, .4), transparent); --duree: 37s; animation-delay: -20s; }
-@keyframes lueur-derive {
-  0% { transform: translate3d(0, 0, 0) scale(1); }
-  50% { transform: translate3d(6vmax, 4vmax, 0) scale(1.12); }
-  100% { transform: translate3d(-4vmax, 7vmax, 0) scale(.94); }
-}
-.lignes { position: absolute; inset: 0; width: 100%; height: 100%; }
-.ligne { fill: none; stroke: #E8C9B1; stroke-width: 1.2; vector-effect: non-scaling-stroke; will-change: transform; animation: ligne-glisse var(--duree, 40s) linear infinite; animation-direction: var(--sens, normal); }
-@keyframes ligne-glisse { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
-.poussiere { position: absolute; inset: 0; width: 100%; height: 100%; }
-.choix-fond { position: absolute; z-index: 2; right: 16px; bottom: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 8px 10px; background: rgba(15, 10, 7, .78); border: 1px solid rgba(232, 201, 177, .35); font-size: 13px; color: var(--creme); }
-.choix-fond button { font: inherit; padding: 5px 10px; background: transparent; color: var(--creme); border: 1px solid rgba(232, 201, 177, .45); cursor: pointer; }
-.choix-fond button[aria-pressed="true"] { background: #E8C9B1; color: #2E211A; border-color: #E8C9B1; }
-@media (prefers-reduced-motion: reduce) { .lueur, .ligne { animation: none; } }
