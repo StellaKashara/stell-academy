@@ -538,7 +538,7 @@ OUTIL_APPEL = '''<section class="sombre appel" aria-labelledby="titre-appel">
       <p>Faisons le point ensemble lors d’une consultation découverte gratuite.</p>
     </div>
     <div class="actions">
-      <a class="bouton bouton--nude" href="{{racine}}consultation-decouverte/">Réserver une consultation</a>
+      <a class="bouton bouton--nude" href="{{racine}}consultation-decouverte/">Prendre un rendez-vous</a>
       <a class="bouton bouton--trait" href="{{racine}}outils/">Voir tous les outils</a>
     </div>
   </div>
