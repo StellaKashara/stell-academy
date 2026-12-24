@@ -1088,7 +1088,23 @@ function blocVirement(montant, id) {
     h("p", { class: "note" }, "Indiquez bien la communication : elle nous permet de reconnaître votre paiement."));
 }
 
+/** Retour au simulateur : la personne venait d’un outil payant et s’est connectée pour payer. */
+function retourVersOutil() {
+  try {
+    const brut = localStorage.getItem("stell-retour-outil");
+    if (!brut) return false;
+    localStorage.removeItem("stell-retour-outil");
+    const { url, ts } = JSON.parse(brut);
+    if (typeof url !== "string" || !/^\/[a-z0-9/._-]*outils\/[a-z0-9-]+\/(index\.html)?$/.test(url) || Date.now() - ts > 2 * 60 * 60 * 1000) return false;
+    window.location.href = url;
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 async function afficherTableau() {
+  if (retourVersOutil()) return;
   const [sessions, places, inscriptions, adhesion, simulations, ressources, point, batteries, retractations, suivi, pieces] = await Promise.all([
     service.sessions(), service.placesRestantes(), service.mesInscriptions(), service.monAdhesion(),
     service.mesSimulations().catch(() => []), service.ressources().catch(() => []),

@@ -313,6 +313,36 @@ def nom_signe_ligne(o):
     return f'<span class="marque-outil marque-outil--ligne">Stell’</span> {e(court)}'
 
 
+_PRIX_OUTILS = None
+
+def prix_outil(slug):
+    """Prix d’un simulateur, lu dans assets/js/outils-offres.js (source unique de la grille) ; None si inconnu."""
+    global _PRIX_OUTILS
+    if _PRIX_OUTILS is None:
+        texte = (pathlib.Path(__file__).resolve().parent.parent / "assets/js/outils-offres.js").read_text(encoding="utf-8")
+        niveaux = {n: float(p) for n, p in re.findall(r'(\w+): \{ nom: "[^"]*", prix: ([\d.]+) \}', texte)}
+        bloc = texte[texte.index("OUTILS_PAR_NIVEAU"):texte.index("export const PASS")]
+        _PRIX_OUTILS = {}
+        for n, liste in re.findall(r'(\w+): \[([^\]]*)\]', bloc):
+            for s in re.findall(r'"([a-z0-9-]+)"', liste):
+                _PRIX_OUTILS[s] = niveaux[n]
+    return _PRIX_OUTILS.get(slug)
+
+
+def acces_outil(o):
+    """« Gratuit » ou « Aperçu gratuit · 4,99 € » selon la grille des simulateurs payants."""
+    prix = prix_outil(o["slug"])
+    if not prix:
+        return o["acces"]
+    return f"Aperçu gratuit · {prix:.2f}".replace(".", ",") + f"{NBSP}€"
+
+
+def note_acces(o):
+    if prix_outil(o["slug"]):
+        return "Saisie et résultat principal gratuits · détail complet payant · calcul sur votre appareil."
+    return "Gratuit · sans compte · calcul sur votre appareil, rien n’est envoyé ni enregistré."
+
+
 def carte_outil(o, categories, categorie_filtre=None):
     badge = {"test": '<span class="badge-test">Version de test</span>',
              "revue": '<span class="badge-test badge-test--revue">En relecture · aperçu privé</span>'}.get(o["statut"], "")
@@ -322,7 +352,7 @@ def carte_outil(o, categories, categorie_filtre=None):
         <div class="carte-outil__tete">{illustration(o["slug"])}<h3><a href="{{{{racine}}}}outils/{o["slug"]}/">{nom_signe(o)}</a></h3></div>
         <p class="carte-outil__accroche">{e(o["accroche"])}</p>
         <p>{e(o["description"])}</p>
-        <p class="carte-outil__meta">{e(o["acces"])} · {e(o["niveau"])} · {e(", ".join(o["publics"]))}</p>
+        <p class="carte-outil__meta">{e(acces_outil(o))} · {e(o["niveau"])} · {e(", ".join(o["publics"]))}</p>
       </li>'''
 
 
@@ -414,7 +444,7 @@ def outils_lies(m):
   <div class="conteneur">
     <div class="tete">
       <h2 id="titre-outils-lies">Outils <em>liés.</em></h2>
-      <p>Des simulateurs gratuits et pédagogiques pour avancer par vous-même.</p>
+      <p>Des simulateurs pédagogiques pour avancer par vous-même : essai et résultat principal gratuits.</p>
     </div>
     <ul class="cartes-outils">
       {cartes}
@@ -427,7 +457,7 @@ def outils_choisis(m):
     """{{outils-choisis:slug1,slug2 beige|phrase d’intro facultative}} : sélection d'outils (dans cet ordre) pour une page de pôle."""
     slugs, beige = m.group(1).split(","), bool(m.group(2))
     morceaux = (m.group(3) or "").split("|")
-    intro = morceaux[0].strip() or "Des outils gratuits et pédagogiques pour avancer par vous-même, à votre rythme."
+    intro = morceaux[0].strip() or "Des outils pédagogiques pour avancer par vous-même, à votre rythme : essai et résultat principal gratuits."
     titre = (morceaux[1].strip() if len(morceaux) > 1 else "") or "Outils <em>liés.</em>"
     ident = "titre-outils-" + re.sub(r"[^a-z]+", "-", html_mod.unescape(re.sub(r"<[^>]+>", "", titre)).lower()
         .translate(str.maketrans("éèêàâîôûç", "eeeaaiouc"))).strip("-")
@@ -501,7 +531,7 @@ def outil_hero(m):
       </div>
       <div class="empile">
         <p class="chapeau">{e(o.get("chapeau", o["description"]))}</p>
-        <p class="note">Gratuit · sans compte · calcul sur votre appareil, rien n’est envoyé ni enregistré.</p>
+        <p class="note">{note_acces(o)}</p>
       </div>
     </div>
   </div>
@@ -764,7 +794,9 @@ def construire_page(gabarit, page):
         nom_outil = e(outil_par_slug(slug_outil)[0]["nom"])
         contenu += (f'\n<div hidden data-sauvegarde data-outil="{slug_outil}" data-nom="{nom_outil}" '
                     'data-racine="{{racine}}" data-apercu="{{mode-apercu}}"></div>\n'
-                    '<script type="module" src="{{racine}}assets/js/compte/sauvegarde.js"></script>')
+                    '<script type="module" src="{{racine}}assets/js/compte/sauvegarde.js"></script>\n'
+                    '<script type="module" src="{{racine}}assets/js/compte/acces-outils.js"></script>')
+
     html = html.replace("{{contenu}}", contenu)
     if "{{permis-donnees}}" in html:
         html = html.replace("{{permis-donnees}}", permis_donnees(None))

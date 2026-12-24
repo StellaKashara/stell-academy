@@ -25,13 +25,27 @@ const ADHESIONS: Record<string, { nom: string; mensuel: number | null; annuel: n
   professionnel: { nom: "Membre Professionnel", mensuel: 15, annuel: 150 },
   entreprise: { nom: "Membre Entreprise", mensuel: null, annuel: 450 },
 };
+// Offres des simulateurs : identiques à assets/js/outils-offres.js (vérifié par tests/offres-outils.test.js).
+const PRIX_NIVEAUX: Record<string, number> = { petit: 2.99, essentiel: 4.99, avance: 9.99, fiscal: 9.99, document: 29.99 };
+const OUTILS_PAR_NIVEAU: Record<string, string[]> = {
+  petit: ["partage", "exam", "decision", "methods", "pitch", "mon-reseau", "prompt", "niveau-ia",
+    "maturite-numerique", "entrepreneur", "business-check", "diagnostic", "finance-lab", "accounting-lab"],
+  essentiel: ["budget", "saving", "pricing", "freelance", "break-even", "start", "formation", "learning", "temps-gagne",
+    "contacts", "swot", "canvas", "action", "templates", "demenagement", "locaux", "maintenance", "contrats", "dettes",
+    "amortissement"],
+  avance: ["cash-flow", "credit", "invest", "leasing", "project", "market", "quote", "launch", "immo"],
+  fiscal: ["tva", "tax", "salary", "social", "dividend", "expenses", "hiring", "auto-finance", "status", "calendar"],
+  document: ["business-plan"],
+};
+const prixOutil = (slug: string) => {
+  const n = Object.keys(OUTILS_PAR_NIVEAU).find((k) => OUTILS_PAR_NIVEAU[k].includes(slug));
+  return n ? PRIX_NIVEAUX[n] : null;
+};
 const OFFRES: Record<string, { nom: string; prix: number; reserve?: string }> = {
-  rapport: { nom: "Rapport détaillé d’un simulateur", prix: 2.99 },
-  pass7: { nom: "Pass 7 jours, tous les simulateurs", prix: 6.99 },
-  "business-plan": { nom: "Business Plan complet (Word et PDF)", prix: 14.99 },
-  mensuel: { nom: "Accès 1 mois, tous les simulateurs", prix: 9.99 },
-  annuel: { nom: "Accès 12 mois, tous les simulateurs", prix: 79.99 },
-  etudiant: { nom: "Accès 1 mois étudiant, tous les simulateurs", prix: 4.99, reserve: "etudiant" },
+  pass7: { nom: "Pass 7 jours, tous les simulateurs", prix: 14.99 },
+  mensuel: { nom: "Accès 1 mois, tous les simulateurs", prix: 19.99 },
+  annuel: { nom: "Accès 12 mois, tous les simulateurs", prix: 149.99 },
+  etudiant: { nom: "Accès 1 mois étudiant, tous les simulateurs", prix: 7.99, reserve: "etudiant" },
 };
 const RENONCIATION = "En payant, vous demandez l’accès immédiat au contenu numérique et reconnaissez perdre votre droit de rétractation dès qu’il vous est fourni.";
 
@@ -79,15 +93,24 @@ Deno.serve(async (req) => {
       libelle = `${t.nom}, ${a.rythme === "mensuel" ? "1 mois" : "12 mois"}`;
       montant = prix; reference = a.id;
     } else if (demande.objet === "offre_outil") {
-      const o = OFFRES[demande.offre || ""];
-      if (!o) return json({ erreur: "offre_inconnue" }, 400);
-      if (demande.offre === "rapport" && !/^[a-z0-9-]{2,40}$/.test(demande.outil || "")) return json({ erreur: "outil_inconnu" }, 400);
-      if (o.reserve) {
-        const [p] = await base(`profils?id=eq.${utilisateur.id}&select=profil`);
-        if (!p || p.profil !== o.reserve) return json({ erreur: "reserve_etudiants" }, 403);
+      // L’outil d’où vient la personne (pour revenir dessus après le paiement), et l’offre choisie.
+      const slug = String(demande.outil || "");
+      if (!/^[a-z0-9-]{2,40}$/.test(slug) || prixOutil(slug) === null) return json({ erreur: "outil_inconnu" }, 400);
+      outil = slug;
+      if (demande.offre === "outil") {
+        const prix = prixOutil(slug)!;
+        if (!(prix > 0)) return json({ erreur: "rien_a_payer" }, 400);
+        libelle = `Accès 30 jours au simulateur ${slug}`;
+        montant = prix; offre = "outil";
+      } else {
+        const o = OFFRES[demande.offre || ""];
+        if (!o) return json({ erreur: "offre_inconnue" }, 400);
+        if (o.reserve) {
+          const [p] = await base(`profils?id=eq.${utilisateur.id}&select=profil`);
+          if (!p || p.profil !== o.reserve) return json({ erreur: "reserve_etudiants" }, 403);
+        }
+        libelle = o.nom; montant = o.prix; offre = demande.offre!;
       }
-      libelle = demande.offre === "rapport" ? `${o.nom} (${demande.outil})` : o.nom;
-      montant = o.prix; offre = demande.offre!; outil = demande.offre === "rapport" ? demande.outil! : null;
     } else {
       return json({ erreur: "demande_invalide" }, 400);
     }
@@ -111,8 +134,8 @@ Deno.serve(async (req) => {
     client_reference_id: utilisateur.id,
     locale: "fr",
     "metadata[paiement]": idPaiement,
-    success_url: `${site}/mon-espace/?paiement=ok`,
-    cancel_url: `${site}/mon-espace/?paiement=annule`,
+    success_url: demande.objet === "offre_outil" ? `${site}/outils/${outil}/?paiement=ok` : `${site}/mon-espace/?paiement=ok`,
+    cancel_url: demande.objet === "offre_outil" ? `${site}/outils/${outil}/?paiement=annule` : `${site}/mon-espace/?paiement=annule`,
   });
   if (demande.objet === "offre_outil") f.set("custom_text[submit][message]", RENONCIATION);
   const r = await fetch("https://api.stripe.com/v1/checkout/sessions", {

@@ -13,7 +13,7 @@ create table if not exists public.paiements (
   utilisateur uuid not null references auth.users (id) on delete cascade,
   objet text not null check (objet in ('inscription', 'adhesion', 'offre_outil')),
   reference uuid,                      -- inscription ou adhésion concernée
-  offre text,                          -- pour une offre des simulateurs (voir _source/offres-outils.json)
+  offre text,                          -- pour une offre des simulateurs (voir assets/js/outils-offres.js)
   outil text,                          -- pour un rapport : l’outil concerné
   libelle text not null,
   montant numeric(8, 2) not null check (montant > 0),
@@ -56,7 +56,7 @@ returns boolean language sql stable security definer set search_path = public as
   select exists (
     select 1 from public.acces_outils
     where utilisateur = auth.uid() and fin > now() and (portee = 'tous' or portee = outil_id)
-  );
+  ) or public.est_admin();  -- l’administratrice voit tous les outils en entier
 $$;
 revoke all on function public.a_acces_outil(text) from public, anon;
 grant execute on function public.a_acces_outil(text) to authenticated;

@@ -95,6 +95,8 @@ Le montant est TOUJOURS calculé côté serveur (base ou tarifs de la fonction) 
    apparaît dans Mon espace), puis essai complet avec les cartes de test Stripe (ex. 4242 4242 4242 4242) et Bancontact test.
 7. Quand tout est bon : refaire les étapes 4 et 5 en **mode réel** (`sk_live_…` et nouveau `whsec_…`).
 
-Offres des simulateurs (`_source/offres-outils.json`, prix validés le 24/12/2026) : la base et les fonctions sont prêtes
-(`objet: "offre_outil"`), l’affichage dans les simulateurs reste à faire quand les « plus » payants seront définis.
+Offres des simulateurs (grille choisie le 24/12/2026 : `assets/js/outils-offres.js`, recopiée dans `creer-paiement`
+et `stripe-webhook`, vérifiée par `tests/offres-outils.test.js`) : « aperçu gratuit, puis paiement » géré par
+`assets/js/compte/acces-outils.js` (`objet: "offre_outil"`, offre `outil` pour un seul simulateur pendant 30 jours,
+ou `pass7`, `mensuel`, `annuel`, `etudiant`). Après une modification de la grille, recoller les deux fonctions.
 Paiements uniques, sans renouvellement automatique (comme les adhésions).

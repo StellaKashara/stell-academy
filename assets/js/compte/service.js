@@ -191,6 +191,10 @@ export async function serviceSupabase() {
       if (!data?.url) throw new Error(data?.erreur || "paiement_impossible");
       return data.url;
     },
+    /** L’accès payant à ce simulateur est-il ouvert (achat de l’outil ou pass en cours) ? */
+    async accesOutil(slug) {
+      try { return Boolean(verifier(await sb.rpc("a_acces_outil", { outil_id: slug }))); } catch { return false; }
+    },
     // « Mes tickets et factures »
     async monSuivi() {
       try { return verifier(await sb.from("suivis").select("debut, fin").maybeSingle()); } catch { return null; }
@@ -429,6 +433,7 @@ export function serviceDemo(sessionsPage = [], { racine = "../" } = {}) {
       await pause();
       throw erreur("demo_paiement");
     },
+    async accesOutil() { return false; },
     async envoyerAccuse(id) {
       await pause();
       const envoye_le = new Date().toISOString();

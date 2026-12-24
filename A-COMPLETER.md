@@ -9,11 +9,11 @@ Il n’en reste qu’un (rubrique Permis). Envoyez les informations : elles sero
 - [x] (mode test, 24/12/2026) Coller la clé secrète Stripe et le secret du webhook dans Supabase (Edge Functions > Secrets) : voir `_source/supabase/LISEZMOI.md`, section « Paiement en ligne ». Ne jamais les envoyer par message ni les mettre dans le dépôt.
 - [x] Paiement test réussi par carte (24/12/2026).
 - [x] Mode réel : clé sk_live et webhook réel posés dans Supabase ; bouton « Payer en ligne » ouvert à tous (24/12/2026).
-- [x] Prix des offres des Simulateurs validés le 24/12/2026, en euros : 2,99 €, 6,99 €, 14,99 €, 9,99 €, 79,99 € et 4,99 € (voir `_source/offres-outils.json`). Adaptation par pays plus tard.
+- [x] Grille des Simulateurs choisie le 24/12/2026 (grille haute) : par outil 2,99 € à 9,99 € (Business Plan 29,99 €), pass 7 jours 14,99 €, 1 mois 19,99 €, 12 mois 149,99 €, étudiant 7,99 € (voir `assets/js/outils-offres.js`). Bien-être gratuit. Adaptation par pays plus tard.
 - [ ] Virement : nom exact du titulaire du compte Fortis (tel qu’écrit par la banque), pour activer le paiement par virement.
 
 ## 2. Simulateurs payants : ce qui est inclus
-- [ ] Préciser les « plus » payants. La sauvegarde des simulations et le PDF simple sont aujourd’hui gratuits avec un compte : ils le restent sauf décision contraire.
+- [x] Aperçu gratuit (saisie + résultat principal), puis paiement pour le détail, le PDF, l’impression et la sauvegarde (24/12/2026).
 
 ## 3. Agendas
 - [ ] Pôle 2 : dates des rencontres réseau de février 2027 (affichées « date à confirmer »).

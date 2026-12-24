@@ -11,11 +11,11 @@
 // Événements : checkout.session.completed, checkout.session.async_payment_succeeded,
 //              checkout.session.async_payment_failed, checkout.session.expired
 
-// Durée et portée des offres des simulateurs (identiques à _source/offres-outils.json).
+// Durée et portée des offres des simulateurs (identiques à assets/js/outils-offres.js).
+// « outil » : un seul simulateur (celui noté dans le paiement) ; les autres : tous les simulateurs.
 const OFFRES: Record<string, { jours: number; portee: string }> = {
-  rapport: { jours: 30, portee: "outil" },
+  outil: { jours: 30, portee: "outil" },
   pass7: { jours: 7, portee: "tous" },
-  "business-plan": { jours: 30, portee: "business-plan" },
   mensuel: { jours: 31, portee: "tous" },
   annuel: { jours: 366, portee: "tous" },
   etudiant: { jours: 31, portee: "tous" },
