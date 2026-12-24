@@ -16,7 +16,7 @@
 <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="./assets/fonts/bodoni-moda-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="./assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./assets/css/style.css?v=c231089b86">
+<link rel="stylesheet" href="./assets/css/style.css?v=ed12ae1073">
 <script>document.documentElement.classList.add("js");</script>
 <script src="./assets/js/site.js?v=1614660206" defer></script>
 </head>
@@ -52,7 +52,15 @@
 </header>
 
 <main id="contenu">
-<section class="sombre hero" aria-labelledby="titre-accueil">
+<section class="sombre hero hero--diaporama" aria-labelledby="titre-accueil">
+  <div class="diaporama" aria-hidden="true">
+    <img src="./images/pole-4-project-facility.webp" alt="" decoding="async" class="actif" fetchpriority="high">
+    <img src="./images/pole-3-comptabilite.webp" alt="" decoding="async" loading="lazy">
+    <img src="./images/pole-2-reseautage-conference.webp" alt="" decoding="async" loading="lazy">
+    <img src="./images/pole-5-image-creativite.webp" alt="" decoding="async" loading="lazy">
+    <img src="./images/pole-6-digitalisation-ia.webp" alt="" decoding="async" loading="lazy">
+    <img src="./images/pole-1-formation-coaching.webp" alt="" decoding="async" loading="lazy">
+  </div>
   <div class="conteneur hero__grille">
     <div class="hero__texte">
       <h1 id="titre-accueil">Une académie,<br><em>six pôles</em><br>pour avancer.</h1>
@@ -62,12 +70,6 @@
         <a class="bouton bouton--trait" href="./consultation-decouverte/">Réserver une consultation découverte</a>
       </div>
       <p class="note">Consultation découverte de 30 minutes, gratuite, en visio ou au lieu de rendez-vous.</p>
-    </div>
-    <div class="mosaique mosaique--quatre">
-      <div class="photo "><img src="./images/pole-4-project-facility.webp" alt="Une gestionnaire en tailleur, tablette en main, parcourt des bureaux aménagés." width="1619" height="971" loading="eager" decoding="async"></div>
-      <div class="photo "><img src="./images/pole-3-comptabilite.webp" alt="Calculatrice, tableaux chiffrés, graphiques et carnet posés sur un bureau, à côté d’un ordinateur portable." width="1619" height="971" loading="eager" decoding="async"></div>
-      <div class="photo "><img src="./images/pole-6-digitalisation-ia.webp" alt="Un intervenant présente des outils d’intelligence artificielle et de réseaux sociaux sur un grand écran, devant une équipe en réunion." width="1672" height="941" loading="eager" decoding="async"></div>
-      <div class="photo "><img src="./images/pole-1-formation-coaching.webp" alt="Une formatrice accompagne deux étudiants qui prennent des notes autour d’une table de travail." width="1619" height="971" loading="eager" decoding="async"></div>
     </div>
   </div>
 </section>
@@ -248,6 +250,8 @@
     </div>
   </div>
 </section>
+
+<script src="./assets/js/diaporama.js?v=0dccc03e11" defer></script>
 </main>
 
 <footer class="pied">

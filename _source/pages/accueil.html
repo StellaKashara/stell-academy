@@ -3,7 +3,15 @@ titre: Stell’ A-cademy — Accompagnement, formation et solutions pratiques e
 description: Stell’ A-cademy réunit six pôles d’accompagnement, de formation, de mise en relation et de solutions pratiques pour les particuliers, étudiants, indépendants et organisations en Belgique.
 menu: accueil
 ---
-<section class="sombre hero" aria-labelledby="titre-accueil">
+<section class="sombre hero hero--diaporama" aria-labelledby="titre-accueil">
+  <div class="diaporama" aria-hidden="true">
+    <img src="{{racine}}images/pole-4-project-facility.webp" alt="" decoding="async" class="actif" fetchpriority="high">
+    <img src="{{racine}}images/pole-3-comptabilite.webp" alt="" decoding="async" loading="lazy">
+    <img src="{{racine}}images/pole-2-reseautage-conference.webp" alt="" decoding="async" loading="lazy">
+    <img src="{{racine}}images/pole-5-image-creativite.webp" alt="" decoding="async" loading="lazy">
+    <img src="{{racine}}images/pole-6-digitalisation-ia.webp" alt="" decoding="async" loading="lazy">
+    <img src="{{racine}}images/pole-1-formation-coaching.webp" alt="" decoding="async" loading="lazy">
+  </div>
   <div class="conteneur hero__grille">
     <div class="hero__texte">
       <h1 id="titre-accueil">Une académie,<br><em>six pôles</em><br>pour avancer.</h1>
@@ -13,12 +21,6 @@ menu: accueil
         <a class="bouton bouton--trait" href="{{racine}}consultation-decouverte/">Réserver une consultation découverte</a>
       </div>
       <p class="note">Consultation découverte de 30 minutes, gratuite, en visio ou au lieu de rendez-vous.</p>
-    </div>
-    <div class="mosaique mosaique--quatre">
-      {{photo:16 hero}}
-      {{photo:15 hero}}
-      {{photo:20 hero}}
-      {{photo:13 hero}}
     </div>
   </div>
 </section>
@@ -199,3 +201,5 @@ menu: accueil
     </div>
   </div>
 </section>
+
+<script src="{{racine}}assets/js/diaporama.js" defer></script>
