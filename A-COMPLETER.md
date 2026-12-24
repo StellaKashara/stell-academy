@@ -5,10 +5,10 @@ Il n’en reste qu’un (rubrique Permis). Envoyez les informations : elles sero
 
 ## 1. Paiement en ligne (Stripe)
 - [x] Compte Stripe créé, Bancontact activé (24/12/2026).
-- [ ] Terminer l’activation du compte Stripe (numéro BCE, pièce d’identité, IBAN BNP Paribas Fortis).
+- [x] Compte Stripe activé en mode production (24/12/2026).
 - [x] (mode test, 24/12/2026) Coller la clé secrète Stripe et le secret du webhook dans Supabase (Edge Functions > Secrets) : voir `_source/supabase/LISEZMOI.md`, section « Paiement en ligne ». Ne jamais les envoyer par message ni les mettre dans le dépôt.
 - [x] Paiement test réussi par carte (24/12/2026).
-- [ ] Passer en mode réel : clé sk_live, nouveau webhook réel et son secret, puis afficher le bouton à tous (STRIPE.actif).
+- [x] Mode réel : clé sk_live et webhook réel posés dans Supabase ; bouton « Payer en ligne » ouvert à tous (24/12/2026).
 - [x] Prix des offres des Simulateurs validés le 24/12/2026, en euros : 2,99 €, 6,99 €, 14,99 €, 9,99 €, 79,99 € et 4,99 € (voir `_source/offres-outils.json`). Adaptation par pays plus tard.
 - [ ] Virement : nom exact du titulaire du compte Fortis (tel qu’écrit par la banque), pour activer le paiement par virement.
 

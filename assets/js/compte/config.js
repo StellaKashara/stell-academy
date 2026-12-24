@@ -31,5 +31,5 @@ export const POLES_DATES_A_CONFIRMER = [2];
 // Paiement en ligne par Stripe (Bancontact et carte), via les fonctions Supabase « creer-paiement » et « stripe-webhook ».
 // Rien ne s’affiche tant que « actif » vaut false : à passer à true quand les secrets Stripe sont posés dans Supabase
 // et que le paiement a été testé en mode test (voir _source/supabase/LISEZMOI.md, « Paiement en ligne »).
-export const STRIPE = { actif: false };
+export const STRIPE = { actif: true };
 export const paiementEnLignePret = () => Boolean(STRIPE.actif);
