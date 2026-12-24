@@ -327,7 +327,9 @@ legend.visuellement-cache { top: 0; left: 0; }
 .hero__grille--bas { align-items: end; }
 .hero__texte { display: flex; flex-direction: column; gap: 26px; }
 .hero--page .hero__grille { margin-top: 48px; }
-.hero h1.grand { font-size: clamp(52px, 7vw, 104px); line-height: 0.98; }
+/* Titres des pages du menu : 2 lignes au plus, une seule pour les titres courts (demande de la fondatrice, 24/12/2026) */
+.hero h1.grand { font-size: clamp(44px, 4.4vw, 58px); line-height: 1.04; }
+.hero h1#titre-consultation { font-size: clamp(40px, 4.2vw, 58px); line-height: 1.05; }
 
 /* ---------- Photos ---------- */
 
@@ -606,7 +608,7 @@ legend.visuellement-cache { top: 0; left: 0; }
   padding-bottom: var(--espace-bloc);
 }
 .contact__aside { flex: 1 1 340px; display: flex; flex-direction: column; gap: 28px; }
-.contact__aside h1 { font-size: clamp(48px, 5.6vw, 80px); line-height: 1; }
+.contact__aside h1 { font-size: clamp(40px, 3.6vw, 52px); line-height: 1.05; } /* 2 lignes au plus (24/12/2026) */
 .contact__aside .photo { min-height: 300px; }
 .contact__principal { flex: 999 1 520px; min-width: 0; }
 
