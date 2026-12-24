@@ -101,8 +101,8 @@ Deno.serve(async (req) => {
   const idPaiement = crypto.randomUUID();
   const f = new URLSearchParams({
     mode: "payment",
-    "payment_method_types[0]": "bancontact",
-    "payment_method_types[1]": "card",
+    "allowed_payment_method_types[0]": "bancontact",
+    "allowed_payment_method_types[1]": "card",
     "line_items[0][quantity]": "1",
     "line_items[0][price_data][currency]": "eur",
     "line_items[0][price_data][unit_amount]": String(Math.round(montant * 100)),
