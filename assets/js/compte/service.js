@@ -181,7 +181,14 @@ export async function serviceSupabase() {
     /** Paiement en ligne : demande une page de paiement Stripe (le montant est calculé côté serveur). */
     async payerEnLigne(objet, id, extra = {}) {
       const { data, error } = await sb.functions.invoke("creer-paiement", { body: { objet, id, ...extra } });
-      if (error || !data?.url) throw error || new Error(data?.erreur || "paiement_impossible");
+      if (error) {
+        // Lit le code renvoyé par la fonction (« stripe_refus », « connexion_requise »…), sinon le statut HTTP.
+        let code = "";
+        try { code = (await error.context.clone().json())?.erreur || ""; } catch { /* réponse sans JSON */ }
+        if (!code && error.context?.status) code = `paiement_http_${error.context.status}`;
+        throw new Error(code || "paiement_reseau");
+      }
+      if (!data?.url) throw new Error(data?.erreur || "paiement_impossible");
       return data.url;
     },
     // « Mes tickets et factures »

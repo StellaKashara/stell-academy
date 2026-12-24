@@ -123,6 +123,10 @@ const MESSAGES = {
   reserve_etudiants: "Cette offre est réservée aux comptes « étudiant ».",
   stripe_refus: "La page de paiement n’a pas pu s’ouvrir. Réessayez dans un instant.",
   paiement_impossible: "La page de paiement n’a pas pu s’ouvrir. Réessayez dans un instant.",
+  connexion_requise: "Votre connexion a expiré : déconnectez-vous puis reconnectez-vous, et réessayez.",
+  base_indisponible: "La page de paiement n’a pas pu s’ouvrir. Réessayez dans un instant.",
+  paiement_http_: "La page de paiement n’a pas pu s’ouvrir. Réessayez dans un instant.",
+  paiement_reseau: "La page de paiement n’a pas pu s’ouvrir (connexion). Réessayez dans un instant.",
 };
 
 // Messages renvoyés par le service de connexion (en anglais), traduits simplement.

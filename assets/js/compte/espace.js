@@ -1046,7 +1046,8 @@ function boutonPayer(objet, id, montant) {
     try {
       window.location.href = await service.payerEnLigne(objet, id);
     } catch (e) {
-      message.textContent = messageErreur(e);
+      const code = String(e?.message || "").match(/^[a-z_0-9]+$/)?.[0];
+      message.textContent = messageErreur(e) + (code ? ` (code : ${code})` : "");
       message.hidden = false;
       bouton.disabled = false;
       bouton.textContent = `Payer ${libellePrix(Number(montant))} en ligne`;
