@@ -7,7 +7,7 @@ Il n’en reste qu’un (rubrique Permis). Envoyez les informations : elles sero
 - [ ] Créer le compte Stripe (nom de la fondatrice, numéro BCE, pièce d’identité, IBAN BNP Paribas Fortis) et activer Bancontact.
 - [ ] Coller la clé secrète Stripe et le secret du webhook dans Supabase (Edge Functions > Secrets) : voir `_source/supabase/LISEZMOI.md`, section « Paiement en ligne ». Ne jamais les envoyer par message ni les mettre dans le dépôt.
 - [ ] Tester en mode test (sans vrai argent), puis passer en mode réel.
-- [x] Prix des offres des Simulateurs validés le 24/12/2026 (voir `_source/offres-outils.json`).
+- [x] Prix des offres des Simulateurs validés le 24/12/2026, en euros : 2,99 €, 6,99 €, 14,99 €, 9,99 €, 79,99 € et 4,99 € (voir `_source/offres-outils.json`). Adaptation par pays plus tard.
 - [ ] Virement : nom exact du titulaire du compte Fortis (tel qu’écrit par la banque), pour activer le paiement par virement.
 
 ## 2. Simulateurs payants : ce qui est inclus

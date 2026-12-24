@@ -26,12 +26,12 @@ const ADHESIONS: Record<string, { nom: string; mensuel: number | null; annuel: n
   entreprise: { nom: "Membre Entreprise", mensuel: null, annuel: 450 },
 };
 const OFFRES: Record<string, { nom: string; prix: number; reserve?: string }> = {
-  rapport: { nom: "Rapport détaillé d’un simulateur", prix: 2.90 },
-  pass7: { nom: "Pass 7 jours, tous les simulateurs", prix: 6.90 },
-  "business-plan": { nom: "Business Plan complet (Word et PDF)", prix: 14.90 },
-  mensuel: { nom: "Accès 1 mois, tous les simulateurs", prix: 9.90 },
-  annuel: { nom: "Accès 12 mois, tous les simulateurs", prix: 79.00 },
-  etudiant: { nom: "Accès 1 mois étudiant, tous les simulateurs", prix: 4.90, reserve: "etudiant" },
+  rapport: { nom: "Rapport détaillé d’un simulateur", prix: 2.99 },
+  pass7: { nom: "Pass 7 jours, tous les simulateurs", prix: 6.99 },
+  "business-plan": { nom: "Business Plan complet (Word et PDF)", prix: 14.99 },
+  mensuel: { nom: "Accès 1 mois, tous les simulateurs", prix: 9.99 },
+  annuel: { nom: "Accès 12 mois, tous les simulateurs", prix: 79.99 },
+  etudiant: { nom: "Accès 1 mois étudiant, tous les simulateurs", prix: 4.99, reserve: "etudiant" },
 };
 const RENONCIATION = "En payant, vous demandez l’accès immédiat au contenu numérique et reconnaissez perdre votre droit de rétractation dès qu’il vous est fourni.";
 
