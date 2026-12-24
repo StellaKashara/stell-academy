@@ -1,5 +1,5 @@
 // Espace membre : connexion par lien e-mail, profil, inscriptions aux sessions, adhésion.
-import { estConfigure, VIREMENT, virementPret, POLES_DATES_A_CONFIRMER, paiementEnLignePret } from "./config.js";
+import { estConfigure, VIREMENT, virementPret, POLES_DATES_A_CONFIRMER, paiementEnLignePret as stripeActif } from "./config.js";
 import {
   initiales, PROFILS, FORMULES, libelleDate, prixPour, libellePrix, libellePlaces, peutAnnuler, estPassee,
   emailValide, erreurMotDePasse, erreursProfil, messageErreur, trierInscriptions,
@@ -1017,6 +1017,23 @@ function blocAFaire(liste) {
     h("p", { class: "surtitre" }, "À faire"),
     h("ul", {}, liste.map((x) => h("li", {}, h("a", { href: x.ancre }, x.texte)))));
 }
+
+// Mode essai du paiement : tant que Stripe n’est pas activé pour tous, le bouton n’apparaît que sur l’appareil
+// où l’on a ouvert une page avec « ?stripe-test=1 » dans l’adresse (« ?stripe-test=0 » pour l’enlever).
+// Gardé ici (fichier versionné par la construction) pour ne pas dépendre d’un config.js resté en cache.
+const CLE_ESSAI_STRIPE = "stell-stripe-test";
+function essaiStripe() {
+  try {
+    const p = new URLSearchParams(location.search).get("stripe-test");
+    if (p === "1") localStorage.setItem(CLE_ESSAI_STRIPE, "1");
+    if (p === "0") localStorage.removeItem(CLE_ESSAI_STRIPE);
+    return localStorage.getItem(CLE_ESSAI_STRIPE) === "1";
+  } catch {
+    return false;
+  }
+}
+essaiStripe();
+const paiementEnLignePret = () => stripeActif() || essaiStripe();
 
 /** Bouton « Payer en ligne » (Bancontact ou carte) : ouvre la page de paiement Stripe. Caché tant que Stripe n’est pas activé. */
 function boutonPayer(objet, id, montant) {
