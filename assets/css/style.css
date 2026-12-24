@@ -1942,7 +1942,8 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
 .prix-bandeau { background: var(--fond-alt); border-bottom: 1px solid var(--filet-clair); }
 .prix-bandeau__inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; padding-block: 14px; font-size: 15px; }
 .prix-bandeau__inner p { margin: 0; }
-.prix-flou { filter: blur(6px); pointer-events: none; user-select: none; }
+.prix-flou { filter: blur(14px); opacity: 0.45; pointer-events: none; user-select: none; }
+@media print { .prix-flou { visibility: hidden; } }
 .prix-verrou { margin: 14px 0; padding: 16px; border: 1px solid var(--filet-clair); background: var(--surface); display: flex; flex-direction: column; gap: 10px; align-items: flex-start; box-shadow: 0 8px 22px rgba(46, 33, 26, 0.12); }
 .prix-dialogue { max-width: 520px; width: calc(100% - 32px); max-height: calc(100% - 32px); overflow: auto; border: 1px solid var(--filet-clair); padding: 24px; background: var(--surface); color: var(--texte); }
 .prix-dialogue::backdrop { background: rgba(46, 33, 26, 0.55); }

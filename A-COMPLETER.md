@@ -13,7 +13,7 @@ Il n’en reste qu’un (rubrique Permis). Envoyez les informations : elles sero
 - [ ] Virement : nom exact du titulaire du compte Fortis (tel qu’écrit par la banque), pour activer le paiement par virement.
 
 ## 2. Simulateurs payants : ce qui est inclus
-- [x] Aperçu gratuit (saisie + résultat principal), puis paiement pour le détail, le PDF, l’impression et la sauvegarde (24/12/2026).
+- [x] Saisie gratuite, puis paiement pour voir les résultats, le PDF, l’impression et la sauvegarde (24/12/2026 : aucun résultat visible avant paiement).
 
 ## 3. Agendas
 - [ ] Pôle 2 : dates des rencontres réseau de février 2027 (affichées « date à confirmer »).

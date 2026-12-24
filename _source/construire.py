@@ -330,16 +330,16 @@ def prix_outil(slug):
 
 
 def acces_outil(o):
-    """« Gratuit » ou « Aperçu gratuit · 4,99 € » selon la grille des simulateurs payants."""
+    """« Gratuit » ou « Résultats 4,99 € » selon la grille des simulateurs payants."""
     prix = prix_outil(o["slug"])
     if not prix:
         return o["acces"]
-    return f"Aperçu gratuit · {prix:.2f}".replace(".", ",") + f"{NBSP}€"
+    return f"Résultats {prix:.2f}".replace(".", ",") + f"{NBSP}€"
 
 
 def note_acces(o):
     if prix_outil(o["slug"]):
-        return "Saisie et résultat principal gratuits · détail complet payant · calcul sur votre appareil."
+        return "Saisie gratuite · résultats payants · calcul sur votre appareil."
     return "Gratuit · sans compte · calcul sur votre appareil, rien n’est envoyé ni enregistré."
 
 
@@ -444,7 +444,7 @@ def outils_lies(m):
   <div class="conteneur">
     <div class="tete">
       <h2 id="titre-outils-lies">Outils <em>liés.</em></h2>
-      <p>Des simulateurs pédagogiques pour avancer par vous-même : essai et résultat principal gratuits.</p>
+      <p>Des simulateurs pédagogiques pour avancer par vous-même : saisie gratuite, résultats inclus dans le pass.</p>
     </div>
     <ul class="cartes-outils">
       {cartes}
@@ -457,7 +457,7 @@ def outils_choisis(m):
     """{{outils-choisis:slug1,slug2 beige|phrase d’intro facultative}} : sélection d'outils (dans cet ordre) pour une page de pôle."""
     slugs, beige = m.group(1).split(","), bool(m.group(2))
     morceaux = (m.group(3) or "").split("|")
-    intro = morceaux[0].strip() or "Des outils pédagogiques pour avancer par vous-même, à votre rythme : essai et résultat principal gratuits."
+    intro = morceaux[0].strip() or "Des outils pédagogiques pour avancer par vous-même, à votre rythme."
     titre = (morceaux[1].strip() if len(morceaux) > 1 else "") or "Outils <em>liés.</em>"
     ident = "titre-outils-" + re.sub(r"[^a-z]+", "-", html_mod.unescape(re.sub(r"<[^>]+>", "", titre)).lower()
         .translate(str.maketrans("éèêàâîôûç", "eeeaaiouc"))).strip("-")

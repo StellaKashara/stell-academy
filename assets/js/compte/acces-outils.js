@@ -1,7 +1,7 @@
 // Simulateurs payants : « aperçu gratuit, puis paiement » (décision de la fondatrice du 24/12/2026).
 // Les prix des cartes et la note du haut de page sont écrits par la construction (_source/construire.py).
-// - Page d’un outil payant : la saisie et le résultat principal restent gratuits ; le reste des résultats,
-//   le PDF, l’impression et la sauvegarde s’ouvrent avec un accès payant (cet outil 30 jours, ou un pass).
+// - Page d’un outil payant : la saisie reste gratuite ; les résultats, le PDF, l’impression et la sauvegarde
+//   s’ouvrent avec un accès payant (cet outil 30 jours, ou un pass).
 // Les calculs restent faits sur l’appareil ; l’accès est vérifié dans la base (fonction a_acces_outil).
 import { estConfigure } from "./config.js";
 import { messageErreur } from "./logique.js";
@@ -70,7 +70,7 @@ async function pageOutil() {
   if (ouvert) {
     hero?.after(el(`<section class="prix-bandeau"><div class="conteneur prix-bandeau__inner">
       <p><strong>${retourPaiement === "ok" ? "Merci, votre paiement est confirmé." : "Accès complet ouvert."}</strong>
-      <span class="note">Résultats détaillés, PDF, impression et sauvegarde disponibles.</span></p></div></section>`));
+      <span class="note">Résultats, PDF, impression et sauvegarde disponibles.</span></p></div></section>`));
     return;
   }
   verrouiller(service, prix, connecte, retourPaiement);
@@ -92,8 +92,8 @@ function verrouiller(service, prix, connecte, retourPaiement) {
   // La fenêtre de choix de l’offre
   const offres = [{ id: "outil", nom: "Ce simulateur", detail: `accès ${JOURS_OUTIL} jours`, prix }, ...PASS];
   const dialogue = el(`<dialog class="prix-dialogue" aria-labelledby="prix-titre">
-      <h2 id="prix-titre">Voir vos résultats <em>complets.</em></h2>
-      <p>Détail des calculs, graphiques, scénarios, explications, PDF, impression et sauvegarde.</p>
+      <h2 id="prix-titre">Voir vos <em>résultats.</em></h2>
+      <p>Chiffres, graphiques, scénarios, explications, PDF, impression et sauvegarde.</p>
       <fieldset class="prix-offres"><legend class="visuellement-cache">Choisissez votre accès</legend>
         ${offres.map((o, i) => `<label class="prix-offre"><input type="radio" name="prix-offre" value="${o.id}"${i === 0 ? " checked" : ""}>
           <span><strong>${o.nom}</strong><br><span class="note">${o.detail}</span></span><strong>${euros(o.prix)}</strong></label>`).join("")}
@@ -145,20 +145,19 @@ function verrouiller(service, prix, connecte, retourPaiement) {
   verrouBoutons();
   setTimeout(verrouBoutons, 1500); // le bouton « Enregistrer » est ajouté un peu après le chargement
 
-  // Résultats : le premier bloc reste lisible (le résultat principal), le reste est flouté.
+  // Résultats : entièrement masqués tant que l’accès n’est pas payé (décision de la fondatrice du 24/12/2026).
   const zone = zoneResultats();
   if (!zone) return;
-  const verrou = el(`<div class="prix-verrou sans-impression"><p><strong>Votre résultat principal est affiché.</strong> Le détail complet (calculs, graphiques, scénarios, explications, PDF) est disponible pour ${euros(prix)}, ou inclus dans le pass.</p>
-      <button class="bouton bouton--plein" type="button">Voir mes résultats complets · ${euros(prix)}</button></div>`);
+  const verrou = el(`<div class="prix-verrou sans-impression"><p><strong>Vos résultats sont prêts.</strong> Pour les voir (chiffres, graphiques, scénarios, explications), les télécharger en PDF ou les enregistrer : ${euros(prix)} pour ce simulateur, ou inclus dans le pass.</p>
+      <button class="bouton bouton--plein" type="button">Voir mes résultats · ${euros(prix)}</button></div>`);
   verrou.querySelector("button").addEventListener("click", () => dialogue.showModal());
   const appliquer = () => {
     const enfants = [...zone.children].filter((x) => x !== verrou);
-    const premier = enfants[0];
-    const plusieursChiffres = premier?.matches(".chiffres") && premier.children.length > 1;
-    if (!premier || (enfants.length < 2 && !plusieursChiffres)) { verrou.remove(); return; }
-    enfants.forEach((x, i) => { x.classList.toggle("prix-flou", i > 0); x.toggleAttribute("inert", i > 0); });
-    if (premier.matches(".chiffres")) [...premier.children].forEach((x, i) => x.classList.toggle("prix-flou", i > 0));
-    if (premier.nextSibling !== verrou) premier.after(verrou);
+    // Seul le message d’attente (« Les résultats s’affichent ici… ») reste lisible.
+    const attente = enfants.length === 1 && enfants[0].matches("p.note");
+    if (!enfants.length || attente) { verrou.remove(); return; }
+    enfants.forEach((x) => { x.classList.add("prix-flou"); x.setAttribute("inert", ""); x.setAttribute("aria-hidden", "true"); });
+    if (zone.firstElementChild !== verrou) zone.prepend(verrou);
   };
   const surveillance = new MutationObserver(() => { surveillance.disconnect(); appliquer(); surveillance.observe(zone, { childList: true }); });
   appliquer();
