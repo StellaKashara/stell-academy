@@ -34,7 +34,7 @@
   --creme: #F6F0E6;      /* fond principal */
   --blanc-chaud: #FFFDF9;
   --filet-clair: #E2D6C4;
-  --filet-sombre: #4A372B;
+  --filet-sombre: #66503F;
 
   /* Textes secondaires */
   --texte-2: #4A362A;
@@ -48,7 +48,7 @@
   --fond: var(--creme);           /* fond de page */
   --fond-alt: var(--beige);       /* sections alternées */
   --surface: var(--blanc-chaud);  /* cartes, formulaires */
-  --fond-sombre: var(--espresso); /* en-tête, pied de page, bandeaux sombres */
+  --fond-sombre: #4E3A2F;     /* en-tête, pied de page, bandeaux sombres (brun adouci, choix du 24/12/2026) */
   --texte: var(--espresso);       /* texte principal */
   --lien: var(--marron);          /* liens, surtitres */
   --erreur: #8A2E1E;
@@ -74,7 +74,7 @@
     --fond: #1A130F;
     --fond-alt: #241A14;
     --surface: #221812;
-    --fond-sombre: #0F0A07;
+    --fond-sombre: #2C211A;
     --texte: #F3EADF;
     --lien: #D9B9A0;
     --texte-2: #E3D5C6;
@@ -1297,7 +1297,7 @@ svg.permis-panneau-img { max-width: 120px; }
 @media print { .nouveaute { break-inside: avoid; } }
 
 /* ---------- Pôles de l'accueil : texte en blanc sur fond brun ---------- */
-.panneau[id^="panneau-"] { background: #4A3328; color: #FFFFFF; }
+.panneau[id^="panneau-"] { background: #624839; color: #FFFFFF; }
 .panneau[id^="panneau-"] .panneau__texte,
 .panneau[id^="panneau-"] .panneau__texte h3,
 .panneau[id^="panneau-"] .panneau__texte p,
