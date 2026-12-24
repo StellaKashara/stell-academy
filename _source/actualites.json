@@ -2,6 +2,112 @@
   "nos_nouvelles": [],
   "semaines": [
     {
+      "semaine": "2026-12-21",
+      "articles": [
+        {
+          "pole": 1,
+          "titre": "Enseignement pour adultes : la réforme franchit une nouvelle étape",
+          "resume": "Le gouvernement de la Fédération Wallonie-Bruxelles a adopté en deuxième lecture un projet de décret qui réforme l’enseignement pour adultes. Il prévoit des formations plus courtes, la reconnaissance des compétences acquises au travail et un rapprochement avec les entreprises, notamment pour les métiers en pénurie.",
+          "date": "2026-12-18",
+          "source": "21 News",
+          "url": "https://www.21news.be/la-meilleure-securite-ce-sont-les-competences-glatigny-reforme-lenseignement-pour-adultes/"
+        },
+        {
+          "pole": 2,
+          "titre": "Brussels Business Brunch : sept réseaux d’entrepreneurs s’associent",
+          "resume": "Sept organisations bruxelloises d’entrepreneurs, dont Beci, Unizo Brussel et Voka Brussels Metropolitan, organisent ensemble la quatrième édition du Brussels Business Brunch, le 15 janvier 2027 à The Merode. Au programme : des rencontres rapides puis un brunch de réseautage, avec cette année un accent sur les liens entre grandes entreprises, PME et indépendants.",
+          "date": "2026-12-21",
+          "source": "Beci",
+          "url": "https://www.beci.be/en/event/brussels-business-brunch-1553/register"
+        },
+        {
+          "pole": 3,
+          "titre": "Fin d’année : les dernières échéances des indépendants",
+          "resume": "Le quatrième versement anticipé sur les revenus 2026 doit arriver au SPF Finances au plus tard le 21 décembre. Les cotisations sociales du quatrième trimestre sont à payer au plus tard le 31 décembre, tout comme la pension libre complémentaire (PLCI) pour qu’elle compte sur les revenus 2026.",
+          "date": "2026-12-21",
+          "source": "Finances Indépendants (calendrier fiscal et social)",
+          "url": "https://finances-independants.be/fr/calendrier-fiscal-social"
+        },
+        {
+          "pole": 4,
+          "titre": "Services techniques aux bâtiments : Mourik reprend Jansen Smart Solutions",
+          "resume": "Le groupe néerlandais Mourik a repris les activités de Jansen Smart Solutions, filiale du groupe limbourgeois Jansen en difficulté. Avec deux reprises précédentes au sein du même groupe, 110 emplois sont préservés ; l’entreprise reprend son ancien nom, SUMI.",
+          "date": "2026-12-18",
+          "source": "La DH (dépêche Belga)",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/18/jansen-smart-solutions-rachete-par-le-groupe-neerlandais-mourik-ACNX25QN6VBCNGMWPLLFU4IDYE/"
+        },
+        {
+          "pole": 5,
+          "titre": "LinkedIn lance des pages entreprise payantes « Plus » et « Pro »",
+          "resume": "LinkedIn ajoute deux nouveaux niveaux de pages entreprise payantes, Plus et Pro, au-dessus de l’offre Essentials. Une nouvelle section, « Meet the Leaders », met en avant les dirigeants de l’entreprise et les résultats de leurs publications.",
+          "date": "2026-12-18",
+          "source": "Stellar Media Marketing (États-Unis)",
+          "url": "https://www.stellarmediamarketing.com/post/stellar-weekly-digest-december-18-2026"
+        },
+        {
+          "pole": 6,
+          "titre": "IA en Belgique : les dix dates qui ont marqué 2026",
+          "resume": "Un bilan publié le 16 décembre retrace l’année de l’IA vue de Belgique, de l’AI Act aux nouveaux assistants. Il relève notamment que l’assistant Muse de Meta est disponible en Belgique depuis le 7 décembre, dans une version allégée.",
+          "date": "2026-12-16",
+          "source": "Xavier Degraux",
+          "url": "https://www.xavierdegraux.be/ia-2026-10-dates/"
+        }
+      ]
+    },
+    {
+      "semaine": "2026-12-14",
+      "articles": [
+        {
+          "pole": 1,
+          "titre": "Forem Tourisme : un « Essai-métiers » du 14 au 22 décembre",
+          "resume": "Le Centre de compétence Forem Tourisme organise du 14 au 22 décembre un « Essai-métiers » : l’occasion de découvrir concrètement les métiers du tourisme avant de choisir une formation ou une reconversion.",
+          "date": "2026-12-14",
+          "source": "Forem Tourisme",
+          "url": "https://www.formation-tourisme.be/"
+        },
+        {
+          "pole": 2,
+          "titre": "Wallonie : les clubs d’affaires de Walhardent se retrouvent cette semaine",
+          "resume": "Walhardent, la fédération wallonne des clubs d’affaires, annonce plusieurs rencontres : un petit-déjeuner de réseautage du club Made In Local le 8 décembre au Val Saint-Lambert à Seraing, puis un atelier « Pitch&Plug » le 10 décembre à Liège.",
+          "date": "2026-12-10",
+          "source": "Walhardent",
+          "url": "https://www.walhardent.be/evenements/categorie/reseautage-networking/"
+        },
+        {
+          "pole": 3,
+          "titre": "Versements anticipés : une cinquième période pour les revenus 2026",
+          "resume": "Pour les revenus 2026, une cinquième période de versement anticipé est ouverte du 22 décembre 2026 au 22 février 2027. Un versement reçu au plus tard le 21 décembre donne une bonification de 1,5 % ; après, elle passe à 1 %. Les indépendants en personne physique ne paient plus de majoration s’ils ne font pas de versements anticipés, mais les dirigeants d’entreprise restent concernés.",
+          "date": "2026-12-21",
+          "source": "Blog de l’OECCBB (conseil des experts-comptables)",
+          "url": "https://blog.oeccbb.be/fr/article/5e-versement-anticipe-pour-2026-ce-qui-change-pour-les-independants-et-dirigeants-dentreprise/33128"
+        },
+        {
+          "pole": 4,
+          "titre": "Tournai : un cycle de formation au facility management",
+          "resume": "Un cycle consacré au facility management et à la gestion des services généraux se tient à Tournai les 7 et 14 décembre. Au programme notamment : les logiciels de gestion des bâtiments (IWMS) et l’usage de l’IA dans la gestion des bâtiments.",
+          "date": "2026-12-14",
+          "source": "MonASBL.be",
+          "url": "https://www.monasbl.be/agenda/outils/le-facility-management-et-la-gestion-optimale-des-services-generaux?mini=2026-11"
+        },
+        {
+          "pole": 5,
+          "titre": "LinkedIn : le gras et un aperçu avant publication arrivent",
+          "resume": "LinkedIn ajoute la mise en forme du texte à son éditeur, à commencer par le gras, ainsi qu’un aperçu montrant comment le post apparaîtra dans le fil. Certains comptes en disposent déjà ; les autres doivent suivre dans les prochaines semaines.",
+          "date": "2026-12-10",
+          "source": "Blog du Modérateur (France)",
+          "url": "https://www.blogdumoderateur.com/linkedin-gras-mise-en-forme-texte-editeur/"
+        },
+        {
+          "pole": 6,
+          "titre": "AI Act : de nouvelles interdictions, mais pas encore d’autorité belge",
+          "resume": "Depuis le 2 décembre, l’Union européenne interdit les applications d’IA qui « déshabillent » une personne réelle sans son consentement. La Belgique n’a pas encore désigné l’autorité chargée d’appliquer le règlement : l’IBPT est pressenti, mais le projet de loi doit encore être voté à la Chambre.",
+          "date": "2026-12-02",
+          "source": "L’Avenir",
+          "url": "https://www.lavenir.net/actu/belgique/2026/12/02/applis-qui-deshabillent-interdites-des-ce-mercredi-mais-la-belgique-na-pas-encore-de-gendarme-QX7LUAGANNAB5DS6DZDNNTYOX4/"
+        }
+      ]
+    },
+    {
       "semaine": "2026-12-07",
       "articles": [
         {
@@ -104,112 +210,6 @@
           "date": "2026-11-25",
           "source": "La Libre (d’après Statbel)",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/11/25/plus-dun-belge-sur-deux-utilise-lintelligence-artificielle-FJFVS4HR7BEKRM7OXBZM7EVF7E/"
-        }
-      ]
-    },
-    {
-      "semaine": "2026-11-23",
-      "articles": [
-        {
-          "pole": 1,
-          "titre": "Bruxelles Formation lance une formation d’administrateur systèmes et réseaux",
-          "resume": "L’opérateur public bruxellois de formation professionnelle met en avant une nouvelle formation pour devenir administrateur ou administratrice systèmes et réseaux, un métier recherché. Les conditions d’accès et les inscriptions sont détaillées sur son site.",
-          "date": "2026-11-18",
-          "source": "Bruxelles Formation",
-          "url": "https://www.bruxellesformation.brussels/"
-        },
-        {
-          "pole": 2,
-          "titre": "Réseau Entreprendre Bruxelles : networking de Noël le 24 novembre",
-          "resume": "Le Réseau Entreprendre Bruxelles, qui réunit des chefs d’entreprise pour soutenir les créateurs, organise un networking de Noël le 24 novembre de 18 h à 21 h. Une séance de speed-coaching suit le 3 décembre.",
-          "date": "2026-11-23",
-          "source": "Réseau Entreprendre Bruxelles",
-          "url": "https://reseauentreprendrebruxelles.org/events/"
-        },
-        {
-          "pole": 3,
-          "titre": "Cotisation annuelle des sociétés : l’avis arrive en novembre",
-          "resume": "Les indépendants en société reçoivent en novembre l’avis d’échéance de la cotisation annuelle à charge des sociétés pour 2026. L’UCM demande que le barème réduit pour les petites sociétés soit maintenu.",
-          "date": "2026-11-23",
-          "source": "UCM",
-          "url": "https://www.ucm.be/actualites/cotisation-charge-des-societes-2026"
-        },
-        {
-          "pole": 4,
-          "titre": "Facility management : une chaire pour faire évoluer le métier",
-          "resume": "En France, le syndicat des professionnels du facility management (SYPEMI) soutient une chaire « Innovation, Numérique et Immobilier » avec la Fondation Université Gustave Eiffel, pour préparer l’avenir des métiers du secteur. L’information est reprise dans la revue de presse de la semaine du 16 novembre de Facilities.fr.",
-          "date": "2026-11-16",
-          "source": "Facilities.fr (France)",
-          "url": "https://facilities.fr/"
-        },
-        {
-          "pole": 5,
-          "titre": "LinkedIn : les publications à plusieurs ouvertes à tous",
-          "resume": "LinkedIn permet désormais à chacun de publier un même post avec jusqu’à cinq membres ou pages d’entreprise. Une bonne façon pour une petite entreprise de gagner en visibilité avec ses partenaires.",
-          "date": "2026-11-20",
-          "source": "Influent (récapitulatif LinkedIn de novembre)",
-          "url": "https://influent.co/blog/linkedin-updates-november-2026"
-        },
-        {
-          "pole": 6,
-          "titre": "Wallonie : de nouvelles règles pour les centres de données",
-          "resume": "Le gouvernement wallon a fixé le 12 novembre de nouvelles règles pour l’installation des centres de données, très liés à l’essor de l’IA. Sauf exception, les projets d’au moins 25 MW devront conclure au préalable un partenariat avec la Région, pour ne pas pénaliser les entreprises wallonnes.",
-          "date": "2026-11-12",
-          "source": "21News",
-          "url": "https://www.21news.be/intelligence-artificielle-la-wallonie-refuse-que-les-data-centers-penalisent-ses-entreprises/"
-        }
-      ]
-    },
-    {
-      "semaine": "2026-11-16",
-      "articles": [
-        {
-          "pole": 1,
-          "titre": "Bruxelles : une formation gratuite pour les 16-30 ans",
-          "resume": "YouthStart propose à Bruxelles un parcours gratuit pour les jeunes de 16 à 30 ans sans emploi ni formation, pour reprendre confiance et construire un projet. Les séances ont lieu les 16, 18, 20, 23, 25, 27 et 30 novembre, puis le 2 décembre.",
-          "date": "2026-11-16",
-          "source": "YouthStart Belgique",
-          "url": "https://youthstart.be/fr/evenement/bruxelles94/"
-        },
-        {
-          "pole": 2,
-          "titre": "L’UCM fête 100 ans de liens entre indépendants",
-          "resume": "L’Union des classes moyennes a marqué son centenaire par une soirée de réseautage au Cinéma Palace, à Bruxelles, le 5 novembre. Une belle occasion de rappeler l’importance du réseau pour les indépendants et les PME.",
-          "date": "2026-11-05",
-          "source": "UCM",
-          "url": "https://www.ucm.be/formations/soiree-dautomne-100-ans-de-liens"
-        },
-        {
-          "pole": 5,
-          "titre": "Instagram : de nouvelles statistiques pour les comptes professionnels",
-          "resume": "Instagram déploie un nouveau tableau de bord de statistiques pour les créateurs et les entreprises, organisé en quatre onglets : accueil, performance, contenus et audience. Il devient plus simple de voir quelles publications fonctionnent.",
-          "date": "2026-11-16",
-          "source": "SocialBee (récapitulatif Instagram)",
-          "url": "https://socialbee.com/blog/instagram-updates-news-features/"
-        },
-        {
-          "pole": 6,
-          "titre": "Liège accueille les premiers Awards de l’IA",
-          "resume": "Digital Wallonia organise le 17 novembre, au Palais des Congrès de Liège, la première édition des Awards de l’IA. Des projets wallons sont récompensés dans cinq catégories, avec parmi les finalistes Infrabel, Alteo Group et le CHU UCL Namur.",
-          "date": "2026-11-17",
-          "source": "Digital Wallonia",
-          "url": "https://www.digitalwallonia.be/fr/publications/awards-ia-digital-wallonia/"
-        },
-        {
-          "pole": 3,
-          "titre": "Rappel : la facture électronique est obligatoire entre entreprises",
-          "resume": "Depuis le 1er janvier 2026, les entreprises belges assujetties à la TVA doivent s’envoyer leurs factures sous forme électronique structurée, via le réseau Peppol. Indépendants : vérifiez que votre outil de facturation est prêt. hub.brussels fait le point sur ce qu’il faut mettre en place.",
-          "date": "2026-11-16",
-          "source": "hub.brussels",
-          "url": "http://info.hub.brussels/blog/la-facturation-numerique-devient-obligatoire-etes-vous-prete"
-        },
-        {
-          "pole": 4,
-          "titre": "Gestion de projets : un webinaire gratuit sur l’IA et la durabilité",
-          "resume": "La section belge du Project Management Institute (PMI Belgium) organise le 25 novembre, de 18 h à 19 h, un webinaire gratuit intitulé « Twin Transformation ». Il montre comment l’intelligence artificielle et la durabilité changent la façon de mener les projets.",
-          "date": "2026-11-16",
-          "source": "PMI Belgium Chapter",
-          "url": "https://pmi-belgium.be/calendar"
         }
       ]
     }
