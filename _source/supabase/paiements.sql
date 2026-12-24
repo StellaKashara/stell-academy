@@ -45,6 +45,10 @@ create policy "accès outils : lire les siens" on public.acces_outils for select
 revoke all on public.paiements, public.acces_outils from anon;
 grant select on public.paiements, public.acces_outils to authenticated;
 grant all on public.paiements, public.acces_outils to service_role;
+-- Les fonctions de paiement (creer-paiement, stripe-webhook) lisent les inscriptions, adhésions, sessions et profils
+-- avec le rôle « service_role ». Ce projet n’accorde pas les tables automatiquement : on le fait ici.
+grant usage on schema public to service_role;
+grant select, insert, update, delete on all tables in schema public to service_role;
 
 -- 3. L’accès à un outil est-il ouvert pour la personne connectée ? ----------------
 create or replace function public.a_acces_outil(outil_id text)
