@@ -117,6 +117,12 @@ const MESSAGES = {
   nom_requis: "Indiquez votre nom.",
   envoi_impossible: "L’e-mail d’accusé de réception n’a pas pu partir.",
   limite_simulations: "Vous avez atteint 50 simulations enregistrées : supprimez-en une pour en ajouter une nouvelle.",
+  demo_paiement: "Démonstration : aucun paiement n’est fait ici. Sur le site, ce bouton ouvre la page de paiement sécurisée (Bancontact ou carte).",
+  paiement_non_configure: "Le paiement en ligne n’est pas encore ouvert. Vous pouvez payer par virement.",
+  rien_a_payer: "Il n’y a plus rien à payer pour cette ligne : rechargez la page.",
+  reserve_etudiants: "Cette offre est réservée aux comptes « étudiant ».",
+  stripe_refus: "La page de paiement n’a pas pu s’ouvrir. Réessayez dans un instant.",
+  paiement_impossible: "La page de paiement n’a pas pu s’ouvrir. Réessayez dans un instant.",
 };
 
 // Messages renvoyés par le service de connexion (en anglais), traduits simplement.

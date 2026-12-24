@@ -296,3 +296,39 @@ insert into public.adhesions (utilisateur, formule, statut, debut, fin) values (
 select public.peut_ranger_pieces('00000000-0000-0000-0000-0000000000b7') as salarie_pro_attendu_f,
        public.peut_ranger_pieces('00000000-0000-0000-0000-0000000000b8') as entreprise_attendu_f,
        public.peut_ranger_pieces('00000000-0000-0000-0000-0000000000f1') as independant_pro_attendu_t;
+-- Paiement en ligne (paiements.sql) ------------------------------------------------
+reset role;
+insert into auth.users (id, email) values ('00000000-0000-0000-0000-0000000000e1', 'payeur@x'), ('00000000-0000-0000-0000-0000000000e2', 'autre@x');
+insert into public.profils (id, prenom, nom, profil) values ('00000000-0000-0000-0000-0000000000e1', 'Paul', 'Payeur', 'independant'), ('00000000-0000-0000-0000-0000000000e2', 'Olga', 'Autre', 'etudiant');
+insert into public.inscriptions (id, session_id, utilisateur, montant) values ('00000000-0000-0000-0000-0000000000f9', '2027-02-06-p1-etudes', '00000000-0000-0000-0000-0000000000e1', 45);
+insert into public.adhesions (id, utilisateur, formule, rythme) values ('00000000-0000-0000-0000-0000000000fa', '00000000-0000-0000-0000-0000000000e1', 'professionnel', 'mensuel');
+insert into public.paiements (utilisateur, objet, reference, libelle, montant, stripe_session) values
+  ('00000000-0000-0000-0000-0000000000e1', 'inscription', '00000000-0000-0000-0000-0000000000f9', 'Atelier', 45, 'cs_test_1'),
+  ('00000000-0000-0000-0000-0000000000e1', 'adhesion', '00000000-0000-0000-0000-0000000000fa', 'Membre Pro', 15, 'cs_test_2');
+insert into public.paiements (utilisateur, objet, offre, libelle, montant, stripe_session) values
+  ('00000000-0000-0000-0000-0000000000e1', 'offre_outil', 'pass7', 'Pass 7 jours', 6.90, 'cs_test_3');
+-- Le navigateur ne peut pas confirmer un paiement
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000e1';
+select 'ERREUR ATTENDUE (confirmer depuis le navigateur) :' as test;
+select public.confirmer_paiement('cs_test_1');
+select public.a_acces_outil('budget') as acces_avant_attendu_f;
+reset role;
+set role service_role;
+select (public.confirmer_paiement('cs_test_1')).statut as inscription_payee;
+select (public.confirmer_paiement('cs_test_1')).statut as deuxieme_fois_sans_effet;
+select (public.confirmer_paiement('cs_test_2')).statut as adhesion_payee;
+select (public.confirmer_paiement('cs_test_3', 7, 'tous')).statut as pass_paye;
+reset role;
+select paiement as inscription_attendu_paye from public.inscriptions where id = '00000000-0000-0000-0000-0000000000f9';
+select statut, paiement, fin - debut between 27 and 30 as un_mois from public.adhesions where id = '00000000-0000-0000-0000-0000000000fa';
+select count(*) as acces_crees_attendu_1 from public.acces_outils where utilisateur = '00000000-0000-0000-0000-0000000000e1';
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000e1';
+select public.a_acces_outil('budget') as acces_apres_attendu_t;
+select count(*) as paiements_vus_par_paul_attendu_3 from public.paiements;
+reset role;
+set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000e2';
+select count(*) as paiements_vus_par_olga_attendu_0 from public.paiements;
+select public.a_acces_outil('budget') as acces_olga_attendu_f;
+select 'ERREUR ATTENDUE (créer un paiement depuis le navigateur) :' as test;
+insert into public.paiements (utilisateur, objet, libelle, montant) values ('00000000-0000-0000-0000-0000000000e2', 'offre_outil', 'x', 1);
+reset role;

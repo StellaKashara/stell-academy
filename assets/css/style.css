@@ -1935,3 +1935,5 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
   .cartes-outils--espace .illustration-outil svg { width: 44px; }
   .cartes-outils--espace .carte-outil__accroche { font-size: 12px; }
 }
+/* Paiement en ligne (Mon espace) */
+.paiement-en-ligne { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; margin: 8px 0; }

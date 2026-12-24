@@ -178,6 +178,12 @@ export async function serviceSupabase() {
       if (error || !data?.envoye_le) throw error || new Error("envoi_impossible");
       return data;
     },
+    /** Paiement en ligne : demande une page de paiement Stripe (le montant est calculé côté serveur). */
+    async payerEnLigne(objet, id, extra = {}) {
+      const { data, error } = await sb.functions.invoke("creer-paiement", { body: { objet, id, ...extra } });
+      if (error || !data?.url) throw error || new Error(data?.erreur || "paiement_impossible");
+      return data.url;
+    },
     // « Mes tickets et factures »
     async monSuivi() {
       try { return verifier(await sb.from("suivis").select("debut, fin").maybeSingle()); } catch { return null; }
@@ -411,6 +417,10 @@ export function serviceDemo(sessionsPage = [], { racine = "../" } = {}) {
       const f = fichiersDemo.get(piece.id);
       if (f) return f;
       return new Blob([`Démonstration : le fichier « ${piece.nom_fichier || piece.id} » n’est plus en mémoire (page rechargée).`], { type: "text/plain" });
+    },
+    async payerEnLigne() {
+      await pause();
+      throw erreur("demo_paiement");
     },
     async envoyerAccuse(id) {
       await pause();

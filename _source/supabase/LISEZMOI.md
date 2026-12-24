@@ -70,5 +70,31 @@ de réserver par le formulaire de contact. L’aperçu privé montre un mode dé
 - Prix : le plus avantageux entre tarif public, tarif membre (adhésion active) et tarif étudiant.
   La base fait foi (fonction `s_inscrire`) ; `assets/js/compte/logique.js` applique la même règle pour l’affichage.
 - Annulation en ligne jusqu’à la veille de la session.
-- Paiement : virement en attendant Stripe ; l’administratrice marque « payé » dans la base.
+- Paiement : en ligne par Stripe (Bancontact, carte) une fois activé, ou par virement ; l’administratrice peut toujours marquer « payé » à la main.
 - Suppression du compte : efface profil, inscriptions et adhésions (droit à l’effacement).
+
+## Paiement en ligne (Stripe) — mise en route, avec la fondatrice
+
+Fichiers : `paiements.sql` (tables `paiements` et `acces_outils`, fonctions `confirmer_paiement` et `a_acces_outil`),
+`fonctions/creer-paiement/index.ts`, `fonctions/stripe-webhook/index.ts`. Aucun secret dans le dépôt.
+Le montant est TOUJOURS calculé côté serveur (base ou tarifs de la fonction) ; seul le webhook signé par Stripe confirme un paiement.
+
+1. **Stripe** : créer le compte (nom de la fondatrice, BCE 1046.245.463, IBAN BNP Paribas Fortis), activer **Bancontact**
+   (Paramètres > Moyens de paiement). Rester d’abord en **mode test**.
+2. **Supabase > SQL Editor** : coller et exécuter `paiements.sql` (après `pieces.sql` ; peut être rejoué).
+3. **Supabase > Edge Functions > Deploy a new function > Via Editor** :
+   - `creer-paiement` : coller `fonctions/creer-paiement/index.ts`, « Verify JWT » **activé** (par défaut).
+   - `stripe-webhook` : coller `fonctions/stripe-webhook/index.ts`, « Verify JWT » **désactivé**.
+4. **Stripe > Développeurs > Webhooks > Ajouter un endpoint** :
+   adresse `https://fseqcgpfuzrvrwfsbhnb.supabase.co/functions/v1/stripe-webhook`, événements
+   `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `checkout.session.async_payment_failed`,
+   `checkout.session.expired`. Stripe affiche alors le « secret de signature » (`whsec_…`).
+5. **Supabase > Edge Functions > Secrets** (tapés par la fondatrice, jamais envoyés par message) :
+   `STRIPE_CLE_SECRETE` = clé secrète Stripe (`sk_test_…`), `STRIPE_SECRET_WEBHOOK` = `whsec_…`.
+6. Prévenir Claude : `STRIPE.actif` passe à `true` dans `assets/js/compte/config.js` (le bouton « Payer en ligne »
+   apparaît dans Mon espace), puis essai complet avec les cartes de test Stripe (ex. 4242 4242 4242 4242) et Bancontact test.
+7. Quand tout est bon : refaire les étapes 4 et 5 en **mode réel** (`sk_live_…` et nouveau `whsec_…`).
+
+Offres des simulateurs (`_source/offres-outils.json`, prix validés le 24/12/2026) : la base et les fonctions sont prêtes
+(`objet: "offre_outil"`), l’affichage dans les simulateurs reste à faire quand les « plus » payants seront définis.
+Paiements uniques, sans renouvellement automatique (comme les adhésions).

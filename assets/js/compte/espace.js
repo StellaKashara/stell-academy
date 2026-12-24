@@ -1,5 +1,5 @@
 // Espace membre : connexion par lien e-mail, profil, inscriptions aux sessions, adhésion.
-import { estConfigure, VIREMENT, virementPret, POLES_DATES_A_CONFIRMER } from "./config.js";
+import { estConfigure, VIREMENT, virementPret, POLES_DATES_A_CONFIRMER, paiementEnLignePret } from "./config.js";
 import {
   initiales, PROFILS, FORMULES, libelleDate, prixPour, libellePrix, libellePlaces, peutAnnuler, estPassee,
   emailValide, erreurMotDePasse, erreursProfil, messageErreur, trierInscriptions,
@@ -405,8 +405,9 @@ function blocAdhesion(adhesion, rafraichir) {
     return h("div", { class: "espace__carte espace__carte--douce" },
       h("p", { class: "statut" }, "Demande reçue"),
       h("p", {}, h("strong", {}, texteAdhesion(adhesion))),
-      virementPret() && adhesion.paiement === "a_payer" && adhesion.id
+      (virementPret() || paiementEnLignePret()) && adhesion.paiement === "a_payer" && adhesion.id
         ? [h("p", { class: "texte-2" }, "Votre adhésion est activée dès réception du paiement, et vos tarifs membre s’appliquent alors automatiquement."),
+          boutonPayer("adhesion", adhesion.id, montantAdhesion(adhesion)),
           blocVirement(montantAdhesion(adhesion), adhesion.id)]
         : h("p", { class: "texte-2" }, "Nous vous envoyons par e-mail les informations de paiement. Votre adhésion est activée dès réception, et vos tarifs membre s’appliquent alors automatiquement."));
   }
@@ -1017,6 +1018,39 @@ function blocAFaire(liste) {
     h("ul", {}, liste.map((x) => h("li", {}, h("a", { href: x.ancre }, x.texte)))));
 }
 
+/** Bouton « Payer en ligne » (Bancontact ou carte) : ouvre la page de paiement Stripe. Caché tant que Stripe n’est pas activé. */
+function boutonPayer(objet, id, montant) {
+  if (!paiementEnLignePret() || !id || !(Number(montant) > 0)) return null;
+  const message = h("p", { class: "formulaire__erreur", role: "alert", hidden: true });
+  const bouton = h("button", { class: "bouton bouton--plein", type: "button", onclick: async () => {
+    message.hidden = true;
+    bouton.disabled = true;
+    bouton.textContent = "Ouverture de la page de paiement…";
+    try {
+      window.location.href = await service.payerEnLigne(objet, id);
+    } catch (e) {
+      message.textContent = messageErreur(e);
+      message.hidden = false;
+      bouton.disabled = false;
+      bouton.textContent = `Payer ${libellePrix(Number(montant))} en ligne`;
+    }
+  } }, `Payer ${libellePrix(Number(montant))} en ligne`);
+  return h("div", { class: "paiement-en-ligne" },
+    bouton,
+    h("p", { class: "note" }, "Bancontact ou carte bancaire, sur la page sécurisée de notre prestataire de paiement."),
+    message);
+}
+
+/** Message au retour de la page de paiement (?paiement=ok ou ?paiement=annule). */
+function messageRetourPaiement() {
+  const etat = new URLSearchParams(window.location.search).get("paiement");
+  if (!etat) return null;
+  history.replaceState(null, "", window.location.pathname + window.location.hash);
+  return etat === "ok"
+    ? h("p", { class: "message message--ok", role: "status" }, "Merci, votre paiement est bien reçu. Sa confirmation apparaît ici dans quelques secondes : rechargez la page si besoin.")
+    : h("p", { class: "message", role: "status" }, "Le paiement a été annulé : rien n’a été débité. Vous pouvez réessayer quand vous voulez.");
+}
+
 /** Les informations de virement, avec un bouton « Copier » pour chacune (affichées seulement quand le compte est actif). */
 function blocVirement(montant, id) {
   if (!virementPret() || !(Number(montant) > 0)) return null;
@@ -1056,6 +1090,8 @@ async function afficherTableau() {
   // Confirmation d’une inscription demandée depuis un tableau de sessions
   const zone = $("[data-confirmation]");
   zone.replaceChildren();
+  const retourPaiement = messageRetourPaiement();
+  if (retourPaiement) zone.append(retourPaiement);
   const deja = inscriptions.find((i) => i.session_id === enAttente && i.statut === "inscrite");
   const cible = parId[enAttente];
   if (enAttente && deja) oublierAttente();
@@ -1079,8 +1115,8 @@ async function afficherTableau() {
             h("h2", {}, "Votre place est ", h("em", {}, "réservée.")),
             h("p", { class: "texte-2" }, `« ${cible.titre} » · ${libelleDate(cible)}.`),
             Number(ligne.montant) > 0
-              ? (virementPret()
-                ? blocVirement(ligne.montant, ligne.id)
+              ? (virementPret() || paiementEnLignePret()
+                ? [boutonPayer("inscription", ligne.id, ligne.montant), blocVirement(ligne.montant, ligne.id)]
                 : h("p", { class: "texte-2" }, `Montant : ${libellePrix(Number(ligne.montant))}. Nous vous envoyons par e-mail les informations de paiement par virement.`))
               : h("p", { class: "texte-2" }, "Cette session est gratuite pour vous."),
             cible.debut ? null : h("p", { class: "texte-2" }, "Séance individuelle : nous vous contactons pour fixer l’heure ensemble."),
@@ -1158,6 +1194,7 @@ async function afficherTableau() {
         h("div", { class: "espace__ligne-droite" },
           h("p", { class: i.paiement === "a_payer" && i.statut !== "annulee" ? "statut statut--attente" : "statut" }, libellePaiement(i)),
           i.statut === "inscrite" && !passee ? boutonsAgenda(s) : null,
+          i.statut === "inscrite" && i.paiement === "a_payer" ? boutonPayer("inscription", i.id, i.montant) : null,
           i.statut === "inscrite" && i.paiement === "a_payer" ? blocVirement(i.montant, i.id) : null,
           attestationDisponible(i, s) ? boutonAttestation(i, s) : null,
           annulable ? h("button", { class: "bouton-lien", type: "button", onclick: () => { confirmerAnnulation.hidden = false; } }, "Annuler") : null,

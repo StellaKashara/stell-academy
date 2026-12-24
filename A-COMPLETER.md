@@ -1,92 +1,36 @@
 # À compléter — site Stell’ A-cademy
 
-Sur le site, chaque emplacement à remplir apparaît en jaune : **[À COMPLÉTER : …]**.
-Envoyez simplement les informations ; elles seront intégrées puis le site sera reconstruit.
+État au 24/12/2026. Sur le site, un emplacement à remplir apparaît en jaune : **[À COMPLÉTER : …]**.
+Il n’en reste qu’un (rubrique Permis). Envoyez les informations : elles seront intégrées puis le site reconstruit.
 
-## 1. Coordonnées et informations légales
-(pied de page, page Contact, Mentions légales)
+## 1. Paiement en ligne (Stripe)
+- [ ] Créer le compte Stripe (nom de la fondatrice, numéro BCE, pièce d’identité, IBAN BNP Paribas Fortis) et activer Bancontact.
+- [ ] Coller la clé secrète Stripe et le secret du webhook dans Supabase (Edge Functions > Secrets) : voir `_source/supabase/LISEZMOI.md`, section « Paiement en ligne ». Ne jamais les envoyer par message ni les mettre dans le dépôt.
+- [ ] Tester en mode test (sans vrai argent), puis passer en mode réel.
+- [x] Prix des offres des Simulateurs validés le 24/12/2026 (voir `_source/offres-outils.json`).
+- [ ] Virement : nom exact du titulaire du compte Fortis (tel qu’écrit par la banque), pour activer le paiement par virement.
 
-- [ ] E-mail de contact professionnel
-- [ ] Numéro de téléphone
-- [ ] Ville (et adresse du lieu de rendez-vous, page Consultation découverte)
-- [ ] Adresse du siège
-- [ ] Nom légal et forme juridique
-- [ ] Nom de la responsable de la publication
-- [ ] Numéro d’entreprise (BCE)
-- [ ] Numéro de TVA (si assujettie) et mention « TVA comprise » ou « hors TVA » sur les tarifs
-- [ ] Lien Instagram (et LinkedIn si vous souhaitez l’afficher)
-- [ ] Délai de réponse annoncé après l’envoi d’un formulaire (ex. « 48 heures »)
+## 2. Simulateurs payants : ce qui est inclus
+- [ ] Préciser les « plus » payants. La sauvegarde des simulations et le PDF simple sont aujourd’hui gratuits avec un compte : ils le restent sauf décision contraire.
 
-## 2. Prix
-Seuls les prix déjà fournis sont affichés (pôle Image & Créativité : 129 €, 149 €, 149 €, 79 €, mini-site sur devis).
+## 3. Agendas
+- [ ] Pôle 2 : dates des rencontres réseau de février 2027 (affichées « date à confirmer »).
 
-- [ ] Pôle 1 Formation & Coaching : formations et ateliers, coaching (durée et prix, ou « sur devis »)
-- [ ] Étudiants-Profs : prix d’un cours et frais de mise en relation
-- [ ] Pôle 2 Réseautage : réseau, mise en relation, animation et partenariats
-- [ ] Pôle 3 Bras droit administratif : aide ponctuelle et suivi mensuel
-- [ ] Pôle 4 Project & Facility : gestion de projets, organisation interne, digitalisation (à l’unité / en pack)
-- [ ] Pôle 6 Innovation & IA : découverte, automatisation, innovation digitale
+## 4. Permis de conduire
+- [ ] Mention légale de la rubrique (en relecture chez le juriste) : seul emplacement jaune du site.
+- [ ] Questions : 724 publiées sur 1 000 prévues (chapitres à compléter : conduite responsable, documents, distances, conditions difficiles, transports en commun, comportement, accidents, position, manœuvres, autoroutes, priorités).
+- [ ] Règles des examens par région (nombre de questions, fautes permises) à vérifier sur les sites officiels : en attendant, les examens blancs sont présentés comme des entraînements.
+- [ ] Licences des images de panneaux (Wikimedia Commons) à confirmer.
+- [ ] Validation des questions par une personne agréée (dossiers de relecture prêts, hors dépôt).
 
-## 3. Agendas (dates, thèmes, lieux)
-- [ ] Pôle 1 : prochaines sessions de formation
-- [ ] Pôle 2 : prochaines rencontres réseau
-- [ ] Pôle 6 : prochains ateliers IA
-- [ ] Lien vers un agenda de réservation en ligne, si vous en utilisez un (page Consultation découverte)
+## 5. Plus tard
+- Néerlandais et anglais (après validation de la version française).
+- Autres catégories de permis que la B, synchronisation de la progression Permis entre appareils.
 
-## 4. Page « À propos »
-- [ ] Votre histoire : d’où vient l’idée, votre parcours
-- [ ] Le sens de la devise « Exception is you »
-- [ ] Trois valeurs, avec une phrase chacune
-
-## 5. Textes à relire
-Les descriptions courtes des offres de chaque pôle ont été rédigées à partir des intitulés existants : merci de les relire et de les corriger si besoin.
-Pages encore vides : Confidentialité, Conditions générales, Cookies.
-Aucun témoignage ni référence client n’est affiché : à fournir si vous le souhaitez.
-
-## 6. Photos
-✅ = photo déjà en place. Pour les autres, des blocs de couleur indiquent l’emplacement de chaque photo.
-Déposez les photos dans un dossier `images/` avec exactement ces noms : elles remplaceront automatiquement les blocs.
-Format WebP, moins de 300 Ko ; grandes photos 2400 × 1600 px, cartes en portrait 4:5.
-
-| N° | Fichier | Photo | Utilisée sur |
-|----|---------|-------|--------------|
-| 01 | `images/01-entrepreneure-bureau.webp` | ✅ Entrepreneure à son bureau | Accueil, Services phares |
-| 02 | `images/02-atelier-groupe.webp` | ✅ Atelier en petit groupe | Accueil, Pôle 1, Services phares |
-| 03 | `images/03-tete-a-tete-cafe.webp` | ✅ Tête-à-tête autour d’un café | Pôle 4, Consultation |
-| 04 | `images/04-mise-en-relation.webp` | ✅ Mise en relation | Accueil, Pôle 2 |
-| 05 | `images/05-flat-lay-communication.webp` | Vue du dessus : carnet, téléphone, nuancier | Pôle 5 |
-| 06 | `images/06-prise-de-parole.webp` | Prise de parole devant un petit public | (réserve) |
-| 07 | `images/07-mains-planning.webp` | ✅ Rendez-vous de travail autour de documents | Pôle 3, Services phares, Devis |
-| 08 | `images/08-ordinateur-strategie.webp` | Ordinateur et stratégie | Pôle 6 |
-| 09 | `images/09-ombres-plantes.webp` | Ombres et plantes sur mur beige | (réserve) |
-| 10 | `images/10-portrait-fondatrice.webp` | **Votre portrait** | À propos, Contact |
-| 11 | `images/11-texture-lin.webp` | Texture lin | (réserve) |
-| 12 | `images/12-details-bureau.webp` | Détails de bureau | Pôle 4 |
-
-Image de partage (aperçu sur les réseaux sociaux, 1200 × 630 px) : à prévoir avec les photos.
-
-## 7. Nos partenaires
-Pour chaque partenaire (accord pour le logo : confirmé) :
-- [ ] Nom
-- [ ] Logo (image PNG ou SVG, fond transparent si possible)
-- [ ] 2 ou 3 phrases sur ce qu’il fait
-- [ ] Lien de son site
-- [ ] Pôle(s) lié(s)
-
-Les partenaires sont enregistrés dans `_source/partenaires.json` et les logos dans `images/partenaires/`.
-
-## 7 bis. Actualités
+## 6. Actualités
 Mises à jour chaque lundi par Claude (validation avant publication) dans `_source/actualites.json`.
 Vos propres nouvelles (atelier, offre, événement) : envoyez-les, elles passent en tête de page.
 
-## 7 ter. Simulateurs & Outils
-- [ ] Stell’ Formation : grilles de tarifs réelles (séance, packs, remises) et calendrier, avant toute publication de l’outil (prêt, mais non publié).
-- [ ] Relecture des textes et guides des outils publiés en « Version de test ».
-
-## 8. Logo
-- [ ] Fichier du logo officiel (en attendant, le nom est écrit en texte et l’icône d’onglet est un simple aplat de couleur).
-
-## 9. Formulaires (contact, devis, consultation, questions sur un outil)
-Les formulaires enregistrent les demandes dans la base Supabase (table `demandes`) ; elles se lisent et se traitent
-dans l’espace admin, onglet « Demandes ». Installation : coller une fois `_source/supabase/admin.sql` dans le SQL Editor.
-- [ ] Plus tard (facultatif) : recevoir aussi un e-mail à chaque nouvelle demande.
+## Déjà fait (pour mémoire)
+Coordonnées et mentions légales, BCE et TVA (franchise), photos, partenaires, pages légales (confidentialité,
+conditions générales, cookies), À propos, prix des ateliers et des adhésions, comptes (Supabase), nom de domaine stellacademy.com.
