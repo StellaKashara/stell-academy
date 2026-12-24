@@ -857,7 +857,7 @@ def vers_apercu(html, est_accueil):
 # ---------- Index de la recherche du site (assets/recherche.json) ----------
 RUBRIQUES = [("poles/", "Nos 6 pôles"), ("outils/", "Simulateurs & outils"), ("permis/", "Permis de conduire"),
              ("actualites/", "Actualités"), ("services-phares/", "Services phares"), ("a-propos/", "À propos"),
-             ("contact/", "Contact"), ("consultation-decouverte/", "Consultation découverte"),
+             ("contact/", "Contact"), ("consultation-decouverte/", "Prendre rendez-vous"),
              ("demander-un-devis/", "Devis"), ("nos-partenaires/", "Partenaires")]
 
 
