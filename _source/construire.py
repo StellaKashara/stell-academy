@@ -329,12 +329,13 @@ def prix_outil(slug):
     return _PRIX_OUTILS.get(slug)
 
 
-def acces_outil(o):
-    """« Gratuit » ou « Résultats 4,99 € » selon la grille des simulateurs payants."""
+def pastille_prix(o):
+    """Prix bien visible sur la carte d’un outil : « 4,99 € · ou inclus dans le pass », ou « Gratuit »."""
     prix = prix_outil(o["slug"])
     if not prix:
-        return o["acces"]
-    return f"Résultats {prix:.2f}".replace(".", ",") + f"{NBSP}€"
+        return f'<p class="prix-pastille prix-pastille--gratuit">{e(o["acces"])}</p>'
+    montant = f"{prix:.2f}".replace(".", ",") + f"{NBSP}€"
+    return f'<p class="prix-pastille"><strong>{montant}</strong> · ou inclus dans le pass</p>'
 
 
 def note_acces(o):
@@ -352,7 +353,8 @@ def carte_outil(o, categories, categorie_filtre=None):
         <div class="carte-outil__tete">{illustration(o["slug"])}<h3><a href="{{{{racine}}}}outils/{o["slug"]}/">{nom_signe(o)}</a></h3></div>
         <p class="carte-outil__accroche">{e(o["accroche"])}</p>
         <p>{e(o["description"])}</p>
-        <p class="carte-outil__meta">{e(acces_outil(o))} · {e(o["niveau"])} · {e(", ".join(o["publics"]))}</p>
+        {pastille_prix(o)}
+        <p class="carte-outil__meta">{e(o["niveau"])} · {e(", ".join(o["publics"]))}</p>
       </li>'''
 
 

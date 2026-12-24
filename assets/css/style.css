@@ -1953,3 +1953,6 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
 .prix-offre input { accent-color: var(--texte); width: 18px; height: 18px; margin: 0; }
 .prix-offre--choisie { border: 2px solid var(--texte); padding: 11px 13px; }
 @media print { .prix-bandeau, .prix-verrou { display: none; } }
+.carte-outil .prix-pastille { align-self: flex-start; display: inline-block; margin: 4px 0 0; padding: 4px 12px; border-radius: 999px; background: var(--fond-alt); border: 1px solid var(--filet-clair); font-size: 13px; color: var(--texte); }
+.carte-outil .prix-pastille strong { font-size: 15px; }
+.carte-outil .prix-pastille--gratuit { background: transparent; font-weight: 700; }
