@@ -48,46 +48,48 @@ function reprendreSaisies() {
 async function pageOutil() {
   const prix = prixOutil(slug);
   if (!prix) return; // outil gratuit ou inconnu : rien ne change
-  const service = apercu || !estConfigure() ? serviceDemo([], { racine }) : await serviceSupabase();
   const params = new URLSearchParams(location.search);
   const retourPaiement = params.get("paiement");
+  reprendreSaisies(); // saisies d’avant la connexion ou le paiement
 
-  // Saisies d’avant la connexion ou le paiement : remises en place.
-  reprendreSaisies();
+  // Verrouillé d’abord, tout de suite : rien ne s’affiche tant que l’accès n’est pas confirmé par la base.
+  const etat = { service: null, connecte: false };
+  const verrou = verrouiller(etat, prix, retourPaiement);
+  if (!verrou) return;
 
-  const connecte = Boolean(await service.utilisateur().catch(() => null));
-  let ouvert = connecte && await service.accesOutil(slug);
-  // Retour de la page de paiement : la confirmation de Stripe peut prendre quelques secondes.
-  if (retourPaiement === "ok" && connecte && !ouvert) {
-    for (let i = 0; i < 10 && !ouvert; i++) {
-      await new Promise((r) => setTimeout(r, 2000));
-      ouvert = await service.accesOutil(slug);
+  let ouvert = false;
+  try {
+    etat.service = apercu || !estConfigure() ? serviceDemo([], { racine }) : await serviceSupabase();
+    etat.connecte = Boolean(await etat.service.utilisateur().catch(() => null));
+    verrou.majBouton();
+    ouvert = etat.connecte && await etat.service.accesOutil(slug);
+    // Retour de la page de paiement : la confirmation de Stripe peut prendre quelques secondes.
+    if (retourPaiement === "ok" && etat.connecte && !ouvert) {
+      for (let i = 0; i < 10 && !ouvert; i++) {
+        await new Promise((r) => setTimeout(r, 2000));
+        ouvert = await etat.service.accesOutil(slug);
+      }
     }
+  } catch {
+    ouvert = false; // en cas de souci de connexion, les résultats restent masqués
   }
   if (retourPaiement) history.replaceState(null, "", location.pathname + location.hash);
-
-  const hero = document.querySelector(".hero");
-  if (ouvert) {
-    hero?.after(el(`<section class="prix-bandeau"><div class="conteneur prix-bandeau__inner">
-      <p><strong>${retourPaiement === "ok" ? "Merci, votre paiement est confirmé." : "Accès complet ouvert."}</strong>
-      <span class="note">Résultats, PDF, impression et sauvegarde disponibles.</span></p></div></section>`));
-    return;
-  }
-  verrouiller(service, prix, connecte, retourPaiement);
+  if (ouvert) verrou.ouvrir(retourPaiement === "ok");
 }
 
-function verrouiller(service, prix, connecte, retourPaiement) {
+function verrouiller(etat, prix, retourPaiement) {
   // Rien à réserver sur cette page (ni résultats, ni PDF, ni impression) : elle reste entièrement libre.
   const aVerrouiller = zoneResultats() || document.querySelector(".outil__actions button, #pdf, #imprimer");
-  if (!aVerrouiller) return;
+  if (!aVerrouiller) return null;
   const nomNiveau = NIVEAUX[niveauDe(slug)]?.nom || "";
   const messageRetour = retourPaiement === "ok"
     ? `<p class="note" role="status"><strong>Paiement reçu.</strong> L’accès s’ouvre dans un instant : rechargez la page dans une minute. Si rien ne change, écrivez-nous.</p>`
     : retourPaiement === "annule" ? `<p class="note" role="status">Paiement annulé : rien n’a été débité.</p>` : "";
-  document.querySelector(".hero")?.after(el(`<section class="prix-bandeau"><div class="conteneur prix-bandeau__inner">
+  const bandeau = el(`<section class="prix-bandeau"><div class="conteneur prix-bandeau__inner">
       <p><strong>Ce simulateur : ${euros(prix)}</strong> <span class="note">${nomNiveau ? nomNiveau.toLowerCase() + " · " : ""}accès ${JOURS_OUTIL} jours, sans abonnement</span></p>
       <p class="note">ou ${PASS.filter((p) => !p.reserve).map((p) => `${p.nom} ${euros(p.prix)}`).join(" · ")}</p>
-      ${messageRetour}</div></section>`));
+      ${messageRetour}</div></section>`);
+  document.querySelector(".hero")?.after(bandeau);
 
   // La fenêtre de choix de l’offre
   const offres = [{ id: "outil", nom: "Ce simulateur", detail: `accès ${JOURS_OUTIL} jours`, prix }, ...PASS];
@@ -107,7 +109,7 @@ function verrouiller(service, prix, connecte, retourPaiement) {
   const erreur = dialogue.querySelector(".formulaire__erreur");
   const choisie = () => offres.find((o) => o.id === dialogue.querySelector("input[name=prix-offre]:checked")?.value) || offres[0];
   const majBouton = () => {
-    boutonPayer.textContent = connecte ? `Payer ${euros(choisie().prix)}` : "Se connecter pour payer";
+    boutonPayer.textContent = etat.connecte ? `Payer ${euros(choisie().prix)}` : "Se connecter pour payer";
     dialogue.querySelectorAll(".prix-offre").forEach((l) => l.classList.toggle("prix-offre--choisie", l.querySelector("input").checked));
   };
   dialogue.addEventListener("change", majBouton);
@@ -116,7 +118,7 @@ function verrouiller(service, prix, connecte, retourPaiement) {
   boutonPayer.addEventListener("click", async () => {
     erreur.hidden = true;
     garderSaisies();
-    if (!connecte) {
+    if (!etat.connecte) {
       try { localStorage.setItem(CLE_RETOUR, JSON.stringify({ url: location.pathname, ts: Date.now() })); } catch { /* sans stockage */ }
       location.href = `${racine}mon-espace/${apercu ? "index.html" : ""}`;
       return;
@@ -124,7 +126,7 @@ function verrouiller(service, prix, connecte, retourPaiement) {
     boutonPayer.disabled = true;
     boutonPayer.textContent = "Ouverture de la page de paiement…";
     try {
-      location.href = await service.payerEnLigne("offre_outil", null, { offre: choisie().id, outil: slug });
+      location.href = await etat.service.payerEnLigne("offre_outil", null, { offre: choisie().id, outil: slug });
     } catch (e) {
       const code = String(e?.message || "").match(/^[a-z_0-9]+$/)?.[0];
       erreur.textContent = messageErreur(e) + (code ? ` (code : ${code})` : "");
@@ -133,35 +135,57 @@ function verrouiller(service, prix, connecte, retourPaiement) {
       majBouton();
     }
   });
-  const ouvrir = (e) => { e?.preventDefault(); e?.stopImmediatePropagation(); dialogue.showModal(); };
+  const montrerDialogue = (e) => { e?.preventDefault(); e?.stopImmediatePropagation(); dialogue.showModal(); };
 
   // PDF, impression et sauvegarde : réservés à l’accès complet.
-  const verrouBoutons = () => document.querySelectorAll(".outil__actions button, #pdf, #imprimer, [data-sauvegarde-ui]").forEach((b) => {
-    if (b.dataset.prixVerrou || !/PDF|Imprimer|Enregistrer/i.test(b.textContent)) return;
-    b.dataset.prixVerrou = "1";
-    b.textContent = "🔒 " + b.textContent;
-    b.addEventListener("click", ouvrir, true);
-  });
+  let ouvert = false;
+  const verrouBoutons = () => {
+    if (ouvert) return;
+    document.querySelectorAll(".outil__actions button, #pdf, #imprimer, [data-sauvegarde-ui]").forEach((b) => {
+      if (b.dataset.prixVerrou || !/PDF|Imprimer|Enregistrer/i.test(b.textContent)) return;
+      b.dataset.prixVerrou = "1";
+      b.textContent = "🔒 " + b.textContent;
+      b.addEventListener("click", montrerDialogue, true);
+    });
+  };
   verrouBoutons();
   setTimeout(verrouBoutons, 1500); // le bouton « Enregistrer » est ajouté un peu après le chargement
 
   // Résultats : entièrement masqués tant que l’accès n’est pas payé (décision de la fondatrice du 24/12/2026).
   const zone = zoneResultats();
-  if (!zone) return;
-  const verrou = el(`<div class="prix-verrou sans-impression"><p><strong>Vos résultats sont prêts.</strong> Pour les voir (chiffres, graphiques, scénarios, explications), les télécharger en PDF ou les enregistrer : ${euros(prix)} pour ce simulateur, ou inclus dans le pass.</p>
+  const cache = el(`<div class="prix-verrou sans-impression"><p><strong>Vos résultats sont prêts.</strong> Pour les voir (chiffres, graphiques, scénarios, explications), les télécharger en PDF ou les enregistrer : ${euros(prix)} pour ce simulateur, ou inclus dans le pass.</p>
       <button class="bouton bouton--plein" type="button">Voir mes résultats · ${euros(prix)}</button></div>`);
-  verrou.querySelector("button").addEventListener("click", () => dialogue.showModal());
+  cache.querySelector("button").addEventListener("click", () => dialogue.showModal());
   const appliquer = () => {
-    const enfants = [...zone.children].filter((x) => x !== verrou);
+    const enfants = [...zone.children].filter((x) => x !== cache);
     // Seul le message d’attente (« Les résultats s’affichent ici… ») reste lisible.
     const attente = enfants.length === 1 && enfants[0].matches("p.note");
-    if (!enfants.length || attente) { verrou.remove(); return; }
+    if (!enfants.length || attente) { cache.remove(); return; }
     enfants.forEach((x) => { x.classList.add("prix-flou"); x.setAttribute("inert", ""); x.setAttribute("aria-hidden", "true"); });
-    if (zone.firstElementChild !== verrou) zone.prepend(verrou);
+    if (zone.firstElementChild !== cache) zone.prepend(cache);
   };
-  const surveillance = new MutationObserver(() => { surveillance.disconnect(); appliquer(); surveillance.observe(zone, { childList: true }); });
-  appliquer();
-  surveillance.observe(zone, { childList: true });
+  const surveillance = zone ? new MutationObserver(() => { surveillance.disconnect(); appliquer(); surveillance.observe(zone, { childList: true }); }) : null;
+  if (zone) { appliquer(); surveillance.observe(zone, { childList: true }); }
+
+  return {
+    majBouton,
+    /** Accès confirmé : tout redevient visible et utilisable. */
+    ouvrir(merci) {
+      ouvert = true;
+      surveillance?.disconnect();
+      cache.remove();
+      dialogue.remove();
+      zone?.querySelectorAll(".prix-flou").forEach((x) => { x.classList.remove("prix-flou"); x.removeAttribute("inert"); x.removeAttribute("aria-hidden"); });
+      document.querySelectorAll("[data-prix-verrou]").forEach((b) => {
+        b.removeEventListener("click", montrerDialogue, true);
+        b.textContent = b.textContent.replace(/^🔒 /, "");
+        delete b.dataset.prixVerrou;
+      });
+      bandeau.replaceWith(el(`<section class="prix-bandeau"><div class="conteneur prix-bandeau__inner">
+        <p><strong>${merci ? "Merci, votre paiement est confirmé." : "Accès complet ouvert."}</strong>
+        <span class="note">Résultats, PDF, impression et sauvegarde disponibles.</span></p></div></section>`));
+    },
+  };
 }
 
 // 3. Démarrage ----------------------------------------------------------------------------
