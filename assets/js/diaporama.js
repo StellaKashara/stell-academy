@@ -1,4 +1,4 @@
-// Accueil : les photos de l'arrière-plan se succèdent en fondu (sans zoom).
+// Accueil : les photos de l’arrière-plan se succèdent en fondu, avec un léger zoom (CSS).
 // Rien ne bouge si l'appareil demande de réduire les animations.
 (() => {
   const imgs = [...document.querySelectorAll(".diaporama img")];
