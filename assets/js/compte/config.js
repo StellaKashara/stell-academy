@@ -32,4 +32,17 @@ export const POLES_DATES_A_CONFIRMER = [2];
 // Rien ne s’affiche tant que « actif » vaut false : à passer à true quand les secrets Stripe sont posés dans Supabase
 // et que le paiement a été testé en mode test (voir _source/supabase/LISEZMOI.md, « Paiement en ligne »).
 export const STRIPE = { actif: false };
-export const paiementEnLignePret = () => Boolean(STRIPE.actif);
+// Mode essai : tant que « actif » vaut false, le bouton n’apparaît que sur l’appareil où l’on a ouvert
+// une page avec « ?stripe-test=1 » dans l’adresse (« ?stripe-test=0 » pour l’enlever). Les visiteurs ne le voient pas.
+const CLE_ESSAI_STRIPE = "stell-stripe-test";
+function essaiStripe() {
+  try {
+    const p = new URLSearchParams(location.search).get("stripe-test");
+    if (p === "1") localStorage.setItem(CLE_ESSAI_STRIPE, "1");
+    if (p === "0") localStorage.removeItem(CLE_ESSAI_STRIPE);
+    return localStorage.getItem(CLE_ESSAI_STRIPE) === "1";
+  } catch {
+    return false;
+  }
+}
+export const paiementEnLignePret = () => Boolean(STRIPE.actif) || essaiStripe();
