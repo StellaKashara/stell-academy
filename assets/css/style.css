@@ -1956,3 +1956,9 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
 .carte-outil .prix-pastille { align-self: flex-start; display: inline-block; margin: 4px 0 0; padding: 4px 12px; border-radius: 999px; background: var(--fond-alt); border: 1px solid var(--filet-clair); font-size: 13px; color: var(--texte); }
 .carte-outil .prix-pastille strong { font-size: 15px; }
 .carte-outil .prix-pastille--gratuit { background: transparent; font-weight: 700; }
+
+/* Téléphones : les photos s'affichent en entier, dans leur format d'origine, sans être recadrées. */
+@media (max-width: 700px) {
+  :is(main, .offre, .panneau, .contact__aside, .carte-pole) .photo { min-height: 0; aspect-ratio: auto; }
+  :is(main, .offre, .panneau, .contact__aside, .carte-pole) .photo img { position: static; height: auto; display: block; }
+}
