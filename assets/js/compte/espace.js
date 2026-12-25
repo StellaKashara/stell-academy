@@ -473,7 +473,7 @@ placerSectionsAGauche();
 const ONGLET_PAR_DEFAUT = "inscriptions";
 let ongletOuvert = ONGLET_PAR_DEFAUT;
 function sectionsOnglets() {
-  return [...document.querySelectorAll('[data-etat="tableau"] > .espace__section:not(.espace__section--premiere):not([data-a-gauche])')];
+  return [...document.querySelectorAll('[data-etat="tableau"] > .espace__section:not(.espace__section--premiere):not(.espace__section--toujours):not([data-a-gauche])')];
 }
 function ouvrirOnglet(cible, defiler = false) {
   const sections = sectionsOnglets();
@@ -550,20 +550,21 @@ function blocResume(inscriptions, parId, adhesion) {
 // Outils bien-être gratuits, proposés dans chaque espace (décision de la fondatrice du 25/12/2026).
 const OUTILS_BIEN_ETRE = ["meditation", "respiration", "vide-tete", "boussole", "trousse"];
 
-function blocOutils() {
+function blocBienEtre() {
   const bienEtre = OUTILS_BIEN_ETRE.filter((slug) => slug in outilsVisibles);
-  const slugs = outilsPour(profilCourant.profil, outilsVisibles, profilCourant.domaine).filter((slug) => !bienEtre.includes(slug));
   const modeles = $("#cartes-outils-modeles")?.content;
-  const carte = (slug) => modeles?.querySelector(`[data-slug="${slug}"]`)?.cloneNode(true);
-  const cartes = modeles ? slugs.map(carte).filter(Boolean) : [];
-  const cartesBienEtre = modeles ? bienEtre.map(carte).filter(Boolean) : [];
+  const cartes = modeles ? bienEtre.map((slug) => modeles.querySelector(`[data-slug="${slug}"]`)?.cloneNode(true)).filter(Boolean) : [];
+  return cartes.length
+    ? h("ul", { class: "cartes-outils cartes-outils--espace" }, cartes)
+    : h("ul", { class: "raccourcis" }, bienEtre.map((slug) => h("li", {}, h("a", { href: lienSite(`outils/${slug}/`) }, nomSigne(outilsVisibles[slug])))));
+}
+
+function blocOutils() {
+  const slugs = outilsPour(profilCourant.profil, outilsVisibles, profilCourant.domaine).filter((slug) => !OUTILS_BIEN_ETRE.includes(slug));
+  const modeles = $("#cartes-outils-modeles")?.content;
+  const cartes = modeles ? slugs.map((slug) => modeles.querySelector(`[data-slug="${slug}"]`)?.cloneNode(true)).filter(Boolean) : [];
   return h("div", {},
-    bienEtre.length ? h("div", { class: "espace__bien-etre" },
-      h("h3", {}, "Pour prendre soin de vous ", h("span", { class: "note" }, "· gratuit")),
-      cartesBienEtre.length
-        ? h("ul", { class: "cartes-outils cartes-outils--espace" }, cartesBienEtre)
-        : h("ul", { class: "raccourcis" }, bienEtre.map((slug) => h("li", {}, h("a", { href: lienSite(`outils/${slug}/`) }, nomSigne(outilsVisibles[slug])))))) : null,
-    slugs.length ? h("h3", {}, "Selon votre profil") : null,
+    h("p", { class: "texte-2" }, "Les simulateurs qui vous correspondent le plus, selon votre profil."),
     cartes.length
       ? h("ul", { class: "cartes-outils cartes-outils--espace" }, cartes)
       : h("ul", { class: "raccourcis" }, slugs.map((slug) =>
@@ -1297,6 +1298,7 @@ async function afficherTableau() {
 
   // Outils, simulations, Permis, ressources (gratuits, pour tout le monde)
   $("[data-mes-outils]").replaceChildren(blocOutils());
+  $("[data-bien-etre]")?.replaceChildren(blocBienEtre());
   $("[data-simulations]").replaceChildren(blocSimulations(simulations, rafraichir));
   blocPermis().then((bloc) => $("[data-permis]").replaceChildren(bloc));
   $("[data-ressources]").replaceChildren(blocRessources(ressources, inscriptions, parId));
