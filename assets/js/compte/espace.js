@@ -469,25 +469,19 @@ function placerSectionsAGauche() {
 placerSectionsAGauche();
 
 /** Téléphone et iPad à la verticale : le profil s’affiche en haut, juste sous « Bonjour », avant le résumé ;
- *  « À faire » passe sous « Pour prendre soin de vous ». */
+ */
 function placerProfil() {
   const profil = $("#profil");
   const resume = $("[data-resume]");
-  const aFaire = $("[data-a-faire]");
-  const bienEtre = $("#bien-etre");
   if (!profil || !resume) return;
   const repere = document.createComment("place d’origine du profil");
   profil.before(repere);
-  const repereAFaire = document.createComment("place d’origine de « À faire »");
-  aFaire?.before(repereAFaire);
   const etroit = window.matchMedia("(max-width: 900px)");
   const appliquer = () => {
     if (etroit.matches) {
       resume.before(profil); profil.classList.add("espace__profil-haut");
-      if (aFaire && bienEtre) bienEtre.after(aFaire);
     } else {
       repere.after(profil); profil.classList.remove("espace__profil-haut");
-      if (aFaire) repereAFaire.after(aFaire);
     }
   };
   appliquer();
@@ -596,7 +590,7 @@ function blocResume(inscriptions, parId, adhesion) {
   const adhesionTexte = adhesion?.statut === "active"
     ? `${libelleFormule(adhesion)}${adhesion.fin ? ` · jusqu’au ${new Date(adhesion.fin).toLocaleDateString("fr-BE", { day: "numeric", month: "long", year: "numeric" })}` : ""}`
     : adhesion?.statut === "demandee" ? "Demande en attente de paiement" : null;
-  const m = MEDITATIONS[indexDuJour()];
+  const nbAFaire = document.querySelectorAll("[data-a-faire] li").length;
   return [
     h("div", { class: "espace__resume-bloc" },
       h("p", { class: "surtitre" }, "En un coup d’œil"),
@@ -606,17 +600,14 @@ function blocResume(inscriptions, parId, adhesion) {
     h("nav", { class: "espace__resume-bloc", "aria-label": "Aller à une partie de mon espace" },
       h("p", { class: "surtitre" }, "Aller directement à"),
       h("ul", { class: "espace__resume-liens" },
-        [["Mes inscriptions", "#titre-inscriptions"], ["Prochaines sessions", "#titre-a-venir"], ["Mes simulations", "#titre-simulations"],
+        [[nbAFaire ? `À faire (${nbAFaire})` : "À faire", "#titre-a-faire"], ["Méditation du jour", "#titre-meditation-jour"],
+          ["Mes inscriptions", "#titre-inscriptions"], ["Prochaines sessions", "#titre-a-venir"], ["Mes simulations", "#titre-simulations"],
           ["Mes outils", "#titre-mes-outils"], ["Ma progression Permis", "#titre-permis"], ["Mes messages", "#titre-messages"],
           ["Mes ressources", "#titre-ressources"], ["Comment allez-vous\u00a0?", "#titre-point"],
           ...($("[data-raccourci-pieces]") && !$("[data-raccourci-pieces]").hidden ? [["Tickets et factures", "#titre-pieces"]] : []),
           ...($("[data-section-droits]") && !$("[data-section-droits]").hidden ? [["Mes droits d’étudiant/e", "#titre-droits"]] : []),
           ["Renoncer à un contrat", "#titre-renoncer"]]
           .map(([t, a]) => h("li", {}, lien(t, a))))),
-    m ? h("div", { class: "espace__resume-bloc espace__resume-meditation" },
-      h("p", { class: "surtitre" }, "Méditation du jour"),
-      h("p", { class: "espace__resume-theme" }, m.theme),
-      h("p", {}, h("a", { class: "lien-fleche", href: "#titre-meditation-jour" }, `« ${m.titre} »`))) : null,
     h("a", { class: "bouton bouton--trait", href: lienSite("consultation-decouverte/") }, "Prendre un rendez-vous"),
   ].filter(Boolean);
 }
@@ -1192,9 +1183,8 @@ function boutonAttestation(i, s) {
 const avatarInitiales = (p, classe = "") => h("span", { class: `avatar-initiales ${classe}`.trim(), "aria-hidden": "true" }, initiales(p?.prenom, p?.nom));
 
 function blocAFaire(liste) {
-  if (!liste.length) return null;
+  if (!liste.length) return h("p", { class: "texte-2" }, "Rien à faire pour le moment : tout est en ordre.");
   return h("div", { class: "espace__carte espace__a-faire" },
-    h("p", { class: "surtitre" }, "À faire"),
     h("ul", {}, liste.map((x) => h("li", {}, h("a", { href: x.ancre }, x.texte)))));
 }
 
