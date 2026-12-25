@@ -1,6 +1,7 @@
 // Stell’ A-cademy — « Méditation du jour » (textes à lire) dans Stell’ Méditation. Rien n’est enregistré ni envoyé.
 import { TEXTES, indexDuJour } from "./moteurs/meditations-du-jour.js";
 import { voixDisponible, lire, arreterVoix } from "./voix.js";
+import { texteMeditation } from "./audio.js";
 
 const carte = document.getElementById("texte-du-jour");
 const liste = document.getElementById("liste-textes");
@@ -53,7 +54,7 @@ function basculerLecture() {
   const t = texteCourant;
   if (!t) return;
   document.dispatchEvent(new CustomEvent("stell-voix", { detail: "texte" }));
-  lire([`${t.theme}. ${t.titre}.`, t.situation, "Un autre regard.", t.regard, "À retenir.", t.lecon], { fin: () => { enLecture = false; majBoutonLecture(); } });
+  lire([`${t.theme}. ${t.titre}.`, t.situation, "Un autre regard.", t.regard, "À retenir.", t.lecon], { texteAudio: texteMeditation(t), fin: () => { enLecture = false; majBoutonLecture(); } });
   enLecture = true;
   majBoutonLecture();
 }

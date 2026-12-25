@@ -1,6 +1,7 @@
 // Stell’ A-cademy — interface « Stell’ Méditation ». Rien n’est enregistré ni envoyé.
 import { THEMES, seance, etapeA, minutesSecondes } from "./moteurs/meditation.js";
 import { voixDisponible, lire, arreterVoix, listeVoix, voixChoisie, choisirVoix, quandVoixPretes } from "./voix.js";
+import { texteEtape } from "./audio.js";
 import { MELODIES, GROUPES, NATURES, contexte, cloche, volumeMelodie, volumeNature, jouerMelodie, jouerNature, toutArreter, sonEnCours } from "./meditation-sons.js";
 
 const form = document.getElementById("form");
@@ -55,14 +56,13 @@ const blocVoix = document.getElementById("bloc-voix");
 const choixVoix = document.getElementById("choix-voix");
 quandVoixPretes(() => {
   const liste = listeVoix();
-  if (!liste.length) return;
-  const actuelle = voixChoisie()?.name;
-  choixVoix.innerHTML = liste.map((v) => `<option value="${v.name.replace(/"/g, "&quot;")}"${v.name === actuelle ? " selected" : ""}>${v.name.replace(/</g, "&lt;")} (${v.lang})</option>`).join("");
+  const actuelle = voixChoisie();
+  choixVoix.innerHTML = liste.map((v) => `<option value="${v.id.replace(/"/g, "&quot;")}"${v.id === actuelle ? " selected" : ""}>${v.nom.replace(/</g, "&lt;")}</option>`).join("");
   blocVoix.hidden = false;
 });
 choixVoix.addEventListener("change", () => choisirVoix(choixVoix.value));
 document.getElementById("essayer-voix").addEventListener("click", () =>
-  lire(["Bonjour. Installez-vous confortablement, et laissez-vous guider."]));
+  { const e = seance("ancrage", 5).etapes[0]; lire([e.titre + ".", e.texte], { texteAudio: texteEtape(e) }); });
 document.getElementById("tester-cloche").addEventListener("click", () => { try { cloche(); } catch { /* sans son */ } });
 
 // Écran allumé pendant la séance (si l’appareil le permet)
@@ -120,7 +120,7 @@ function tic() {
     texte.textContent = e.etape.texte;
     if (form.querySelector("[name=voix]")?.checked) {
       document.dispatchEvent(new CustomEvent("stell-voix", { detail: "seance" }));
-      lire([e.etape.titre + ".", e.etape.texte], { vitesse: 0.92 });
+      lire([e.etape.titre + ".", e.etape.texte], { vitesse: 0.92, texteAudio: texteEtape(e.etape) });
     }
   }
 }
