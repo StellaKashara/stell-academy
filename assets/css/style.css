@@ -2020,9 +2020,9 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
 .espace__resume-meditation p:last-child { margin: 0; }
 .espace__section h2[id] { scroll-margin-top: 90px; }
 /* Sur téléphone, les raccourcis existent déjà en haut des sections : on n’affiche pas ce résumé. */
-@media (max-width: 600px) { .espace__resume { display: none !important; } }
+
 /* Ordinateur et iPad : les raccourcis sont dans la colonne de gauche ; ils restent en haut sur téléphone. */
-@media (min-width: 601px) { .espace__raccourcis { display: none; } }
+.espace__raccourcis { display: none; } /* remplacés par « Aller directement à » */
 /* La colonne de gauche contient aussi les prochaines sessions et l’adhésion : elle défile normalement. */
 .espace__intro { position: static; max-height: none; overflow: visible; }
 .espace__gauche { display: flex; flex-direction: column; gap: 8px; }
@@ -2047,3 +2047,10 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
 @media (prefers-reduced-motion: reduce) { .espace__apparition { animation: none; } }
 .espace--page > .espace__section.est-ouvert { border-top: 0; padding-top: 0; margin-top: 0; }
 .espace__retour { display: block; width: fit-content; margin: 0 auto 18px 0; text-align: left; }
+
+.espace--page > [data-a-gauche] { display: none; }
+/* Téléphone et iPad à la verticale : la partie ouverte prend tout l’écran, comme une nouvelle page. */
+@media (max-width: 900px) {
+  body.espace-en-page .espace__intro { display: none; }
+  .espace__resume-liens { grid-template-columns: 1fr 1fr; }
+}

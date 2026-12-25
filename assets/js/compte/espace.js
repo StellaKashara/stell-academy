@@ -468,13 +468,12 @@ function placerSectionsAGauche() {
 }
 placerSectionsAGauche();
 
-/** Ordinateur et iPad : l’accueil à droite montre le profil, « À faire », les outils bien-être et « Mes inscriptions ».
+/** Sur tous les écrans : l’accueil montre le profil, « À faire », les outils bien-être et « Mes inscriptions ».
  *  Un lien de « Aller directement à » ouvre la partie choisie comme une nouvelle page à droite (seule, avec « Retour »).
  *  Sur un écran étroit, toutes les parties restent affichées les unes sous les autres. */
 const ONGLET_PAR_DEFAUT = "inscriptions";
 let ongletOuvert = ONGLET_PAR_DEFAUT;
 let enPage = false;
-const ecranLarge = () => window.matchMedia("(min-width: 901px)").matches;
 function sectionsOnglets() {
   return [...document.querySelectorAll('[data-etat="tableau"] > .espace__section:not(.espace__section--premiere):not(.espace__section--toujours):not([data-a-gauche])')];
 }
@@ -494,6 +493,7 @@ function ouvrirOnglet(cible, { page = false, historique = false } = {}) {
   enPage = page;
   const tableau = $('[data-etat="tableau"]');
   tableau.classList.toggle("espace--page", page);
+  document.body.classList.toggle("espace-en-page", page); // téléphone : la page prend tout l’écran
   sections.forEach((sec) => sec.classList.toggle("est-ouvert", sec === section));
   if (page) {
     section.prepend(boutonRetour());
@@ -516,14 +516,8 @@ function brancherOnglets() {
   if (!tableau || tableau.dataset.onglets) return;
   tableau.dataset.onglets = "1";
   sectionsOnglets().forEach((sec) => { if (!sec.id) sec.id = sec.getAttribute("aria-labelledby").replace(/^titre-/, ""); });
-  const large = window.matchMedia("(min-width: 901px)");
-  const appliquer = () => {
-    tableau.classList.toggle("espace--onglets", large.matches);
-    if (large.matches) ouvrirOnglet(ongletOuvert, { page: enPage });
-    else { tableau.classList.remove("espace--page"); $("[data-retour-espace]")?.remove(); }
-  };
-  appliquer();
-  large.addEventListener?.("change", appliquer);
+  tableau.classList.add("espace--onglets");
+  ouvrirOnglet(ongletOuvert, { page: enPage });
   // Un lien vers « Prochaines sessions » ouvre la partie repliée.
   document.addEventListener("click", (e) => {
     const a = e.target.closest('a[href="#titre-a-venir"]');
@@ -533,18 +527,17 @@ function brancherOnglets() {
   // Tout lien interne vers une partie (raccourcis, « À faire », « Renoncer au contrat ici »…) l’ouvre comme une page.
   document.addEventListener("click", (e) => {
     const a = e.target.closest('a[href^="#"]');
-    if (!a || !large.matches) return;
+    if (!a) return;
     const id = a.getAttribute("href").slice(1);
     if (id && ouvrirOnglet(id, { page: true, historique: true })) e.preventDefault();
   });
   // Bouton « précédent » du navigateur : revient à la partie d’avant, ou à l’accueil de l’espace.
   window.addEventListener("popstate", (e) => {
-    if (!large.matches) return;
     if (e.state?.ongletEspace) ouvrirOnglet(e.state.ongletEspace, { page: true });
     else ouvrirOnglet(ONGLET_PAR_DEFAUT, { page: false });
   });
   const depuisAdresse = location.hash.slice(1);
-  if (depuisAdresse && large.matches && ouvrirOnglet(depuisAdresse, { page: true })) history.replaceState({ ongletEspace: ongletOuvert }, "", location.hash);
+  if (depuisAdresse && ouvrirOnglet(depuisAdresse, { page: true })) history.replaceState({ ongletEspace: ongletOuvert }, "", location.hash);
 }
 
 /** Colonne de gauche (ordinateur et iPad) : l’essentiel en un coup d’œil, des raccourcis et la méditation du jour. */
@@ -570,7 +563,7 @@ function blocResume(inscriptions, parId, adhesion) {
       h("ul", { class: "espace__resume-liens" },
         [["Mes inscriptions", "#titre-inscriptions"], ["Mes simulations", "#titre-simulations"],
           ["Mes outils", "#titre-mes-outils"], ["Ma progression Permis", "#titre-permis"], ["Mes messages", "#titre-messages"],
-          ["Mes ressources", "#titre-ressources"], ["Comment allez-vous ?", "#titre-point"],
+          ["Mes ressources", "#titre-ressources"], ["Comment allez-vous\u00a0?", "#titre-point"],
           ...($("[data-raccourci-pieces]") && !$("[data-raccourci-pieces]").hidden ? [["Tickets et factures", "#titre-pieces"]] : []),
           ...($("[data-section-droits]") && !$("[data-section-droits]").hidden ? [["Mes droits d’étudiant/e", "#titre-droits"]] : []),
           ["Renoncer à un contrat", "#titre-renoncer"]]
@@ -1476,7 +1469,7 @@ async function afficherTableau() {
   const resume = $("[data-resume]");
   if (resume) { resume.replaceChildren(...blocResume(inscriptions, parId, adhesion)); resume.hidden = false; }
   brancherOnglets();
-  if (ecranLarge()) ouvrirOnglet(ongletOuvert, { page: enPage });
+  ouvrirOnglet(ongletOuvert, { page: enPage });
 }
 
 // --- Aiguillage ------------------------------------------------------------------------------------
