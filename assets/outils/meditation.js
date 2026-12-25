@@ -20,7 +20,10 @@ let audio = null;
 function cloche() {
   if (!form.querySelector("[name=cloche]").checked) return;
   try {
+    // iPhone et iPad : jouer le son même quand le bouton « silencieux » est activé (Safari 17 et plus).
+    try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch { /* ancien Safari */ }
     audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+    if (audio.state === "suspended") audio.resume();
     const maintenant = audio.currentTime;
     [[528, 0.32], [1056, 0.12], [1584, 0.06]].forEach(([frequence, volume]) => {
       const o = audio.createOscillator();
@@ -105,6 +108,13 @@ bouton.addEventListener("click", () => {
   minuteur = setInterval(tic, 250);
 });
 form.addEventListener("submit", (e) => e.preventDefault());
+document.getElementById("tester-cloche").addEventListener("click", () => {
+  const caseCloche = form.querySelector("[name=cloche]");
+  const avant = caseCloche.checked;
+  caseCloche.checked = true;
+  cloche();
+  caseCloche.checked = avant;
+});
 // Retour sur l’onglet : on redemande que l’écran reste allumé.
 document.addEventListener("visibilitychange", () => { if (!document.hidden && minuteur) garderEcran(); });
 afficherRepos();
