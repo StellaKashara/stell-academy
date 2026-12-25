@@ -500,6 +500,12 @@ function brancherOnglets() {
   };
   appliquer();
   large.addEventListener?.("change", appliquer);
+  // Un lien vers « Prochaines sessions » ouvre la partie repliée.
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href="#titre-a-venir"]');
+    const repli = $("[data-repli-sessions]");
+    if (a && repli) repli.open = true;
+  });
   // Tout lien interne vers une partie (raccourcis, « À faire », « Renoncer au contrat ici »…) ouvre cette partie.
   document.addEventListener("click", (e) => {
     const a = e.target.closest('a[href^="#"]');
