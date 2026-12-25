@@ -6,6 +6,7 @@ import {
   outilsPour, resumePermis, choisirProgression, domainesPour, libelleDomaine, nomCourt,
 } from "./logique.js";
 import { serviceSupabase, serviceDemo } from "./service.js";
+import { TEXTES as MEDITATIONS, indexDuJour } from "../../outils/moteurs/meditations-du-jour.js";
 import { segmenterLiens, erreurMessage, debutQuestion, horodatage } from "./messages-logique.js";
 import { communicationStructuree, aFaire, fichierIcs, lienGoogleAgenda, attestationDisponible, AVANTAGES, libelleFormule } from "./suivi.js";
 import { creerCertificat } from "./certificat.js";
@@ -446,6 +447,40 @@ function libellePaiement(i) {
   if (i.paiement === "offert") return "Gratuit";
   if (i.paiement === "paye") return `Payé · ${libellePrix(Number(i.montant))}`;
   return `À régler · ${libellePrix(Number(i.montant))}`;
+}
+
+/** Colonne de gauche (ordinateur et iPad) : l’essentiel en un coup d’œil, des raccourcis et la méditation du jour. */
+function blocResume(inscriptions, parId, adhesion) {
+  const aVenir = inscriptions
+    .filter((i) => i.statut === "inscrite" && parId[i.session_id] && !estPassee(parId[i.session_id]))
+    .sort((a, b) => String(parId[a.session_id].jour).localeCompare(String(parId[b.session_id].jour)));
+  const prochaine = aVenir[0] && parId[aVenir[0].session_id];
+  const aRegler = inscriptions.filter((i) => i.statut === "inscrite" && i.paiement === "a_payer").length;
+  const ligne = (titre, ...contenu) => h("li", {}, h("span", { class: "espace__resume-titre" }, titre), h("span", {}, ...contenu));
+  const lien = (texte, ancre) => h("a", { href: ancre }, texte);
+  const adhesionTexte = adhesion?.statut === "active"
+    ? `${libelleFormule(adhesion)}${adhesion.fin ? ` · jusqu’au ${new Date(adhesion.fin).toLocaleDateString("fr-BE", { day: "numeric", month: "long", year: "numeric" })}` : ""}`
+    : adhesion?.statut === "demandee" ? "Demande en attente de paiement" : null;
+  const m = MEDITATIONS[indexDuJour()];
+  return [
+    h("div", { class: "espace__resume-bloc" },
+      h("p", { class: "surtitre" }, "En un coup d’œil"),
+      h("ul", { class: "espace__resume-liste" },
+        ligne("Prochaine séance", prochaine ? [`${libelleDate(prochaine)}`, h("br"), h("strong", {}, prochaine.titre)] : ["Aucune séance prévue · ", lien("voir les sessions", "#titre-a-venir")]),
+        aRegler ? ligne("À régler", lien(`${aRegler} inscription${aRegler > 1 ? "s" : ""} en attente de paiement`, "#titre-inscriptions")) : null,
+        ligne("Adhésion", adhesionTexte || ["Pas encore membre · ", lien("découvrir", "#titre-adhesion")]))),
+    h("nav", { class: "espace__resume-bloc", "aria-label": "Aller à une partie de mon espace" },
+      h("p", { class: "surtitre" }, "Aller directement à"),
+      h("ul", { class: "espace__resume-liens" },
+        [["Mes inscriptions", "#titre-inscriptions"], ["Prochaines sessions", "#titre-a-venir"], ["Mes simulations", "#titre-simulations"],
+          ["Mes outils", "#titre-mes-outils"], ["Ma progression Permis", "#titre-permis"], ["Mes messages", "#titre-messages"],
+          ["Mes ressources", "#titre-ressources"], ["Mon profil", "#titre-profil"]].map(([t, a]) => h("li", {}, lien(t, a))))),
+    m ? h("div", { class: "espace__resume-bloc espace__resume-meditation" },
+      h("p", { class: "surtitre" }, "Méditation du jour"),
+      h("p", { class: "espace__resume-theme" }, m.theme),
+      h("p", {}, h("a", { class: "lien-fleche", href: lienSite("outils/meditation/") + "#meditation-du-jour" }, `« ${m.titre} »`))) : null,
+    h("a", { class: "bouton bouton--trait", href: lienSite("consultation-decouverte/") }, "Prendre un rendez-vous"),
+  ].filter(Boolean);
 }
 
 // Outils bien-être gratuits, proposés dans chaque espace (décision de la fondatrice du 25/12/2026).
@@ -1132,6 +1167,8 @@ async function afficherTableau() {
   $("[data-titre]").innerHTML = "";
   $("[data-titre]").append("Bonjour ", h("em", {}, `${profilCourant.prenom}.`));
   $("[data-intro]").textContent = "Vos outils, vos simulations, votre progression au permis et vos inscriptions, au même endroit.";
+  const resume = $("[data-resume]");
+  if (resume) { resume.replaceChildren(...blocResume(inscriptions, parId, adhesion)); resume.hidden = false; }
 
   // Confirmation d’une inscription demandée depuis un tableau de sessions
   const zone = $("[data-confirmation]");

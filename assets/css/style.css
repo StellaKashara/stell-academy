@@ -2004,3 +2004,20 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
 .texte-du-jour__liste button[aria-current="true"] { font-weight: 700; }
 .texte-du-jour__by { margin-right: 0.3em; }
 .espace__bien-etre { margin-bottom: 24px; } .espace__bien-etre h3 .note { font-weight: 400; }
+
+/* Mon espace : colonne de gauche « en un coup d’œil » (ordinateur et iPad) */
+.espace__intro { max-height: calc(100vh - 48px); overflow-y: auto; scrollbar-width: thin; }
+@media (max-width: 900px) { .espace__intro { max-height: none; overflow: visible; } }
+.espace__resume { display: flex; flex-direction: column; gap: 16px; margin-top: 6px; align-items: flex-start; }
+.espace__resume[hidden] { display: none; }
+.espace__resume-bloc { width: 100%; padding: 18px 20px; background: var(--surface); border: 1px solid var(--filet-clair); }
+.espace__resume-bloc .surtitre { margin: 0 0 10px; }
+.espace__resume-liste, .espace__resume-liens { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.45; }
+.espace__resume-liste li { display: flex; flex-direction: column; gap: 2px; }
+.espace__resume-titre { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--texte-2); }
+.espace__resume-liens { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; }
+.espace__resume-theme { margin: 0 0 4px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; font-size: 14px; color: var(--lien); }
+.espace__resume-meditation p:last-child { margin: 0; }
+.espace__section h2[id] { scroll-margin-top: 90px; }
+/* Sur téléphone, les raccourcis existent déjà en haut des sections : on n’affiche pas ce résumé. */
+@media (max-width: 600px) { .espace__resume { display: none !important; } }
