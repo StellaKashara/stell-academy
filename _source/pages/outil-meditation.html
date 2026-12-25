@@ -1,6 +1,6 @@
 chemin: outils/meditation/
 titre: Stell’ Méditation — méditations guidées de 3 à 15 minutes — Stell’ A-cademy
-description: Méditations guidées gratuites de 3 à 15 minutes : ancrage par la respiration, scan corporel, gratitude, avant un examen ou simple silence, avec un fond sonore continu (pluie, vagues, nappe apaisante, souffle doux) et une cloche douce.
+description: Méditations guidées gratuites de 3 à 15 minutes : ancrage par la respiration, scan corporel, gratitude, avant un examen ou simple silence, avec des mélodies douces (piano, cordes, harpe, flûte, grands classiques), la pluie ou les vagues en fond et une cloche douce.
 menu: outils
 outil: meditation
 ---
@@ -27,19 +27,27 @@ outil: meditation
           </span>
         </fieldset>
         <div class="champ">
-          <label for="fond">Fond sonore continu</label>
-          <select id="fond" name="fond"></select>
+          <label for="melodie">Mélodie</label>
+          <select id="melodie" name="melodie"></select>
         </div>
         <div class="champ">
-          <label for="volume">Volume du fond sonore</label>
-          <input type="range" id="volume" name="volume" min="0" max="100" step="5" value="50">
+          <label for="volume-melodie">Volume de la mélodie</label>
+          <input type="range" id="volume-melodie" name="volume-melodie" min="0" max="100" step="5" value="60">
+        </div>
+        <div class="champ">
+          <label for="nature">Nature en fond léger</label>
+          <select id="nature" name="nature"></select>
+        </div>
+        <div class="champ">
+          <label for="volume-nature">Volume de la nature</label>
+          <input type="range" id="volume-nature" name="volume-nature" min="0" max="100" step="5" value="40">
         </div>
         <label class="choix"><input type="checkbox" name="cloche" checked><span>Cloche douce au début, entre les étapes et à la fin</span></label>
         <div class="actions">
-          <button type="button" class="bouton bouton--trait" id="essayer-fond">Écouter le fond sonore</button>
+          <button type="button" class="bouton bouton--trait" id="essayer-son">Écouter</button>
           <button type="button" class="bouton bouton--trait" id="tester-cloche">Écouter la cloche</button>
         </div>
-        <p class="note">Le fond sonore et le volume se changent aussi pendant la séance. Si vous n’entendez rien, montez le volume de l’appareil ; sur un iPhone ancien, désactivez aussi le mode silencieux. L’écran reste allumé pendant la séance quand l’appareil le permet.</p>
+        <p class="note">La mélodie, la nature et les volumes se changent aussi pendant la séance. Les mélodies sont jouées par votre appareil : piano, cordes, harpe, flûte, et de grands classiques libres de droits. Si vous n’entendez rien, montez le volume de l’appareil ; sur un iPhone ancien, désactivez aussi le mode silencieux. L’écran reste allumé pendant la séance quand l’appareil le permet.</p>
       </form>
       <div class="respiration meditation" id="meditation">
         <div class="meditation__cercle" id="cercle" aria-hidden="true"><span class="respiration__compte" id="temps"></span></div>

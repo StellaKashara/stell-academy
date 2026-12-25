@@ -68,3 +68,25 @@ test("méditations à lire : un texte différent chaque jour, premier texte le 2
   assert.ok(indexDuJour(new Date(2027, 5, 1)) < TEXTES.length);
   assert.ok(indexDuJour(new Date(2026, 0, 1)) >= 0);
 });
+
+import { MELODIES, midi, partition } from "../assets/outils/moteurs/melodies.js";
+
+test("mélodies : notes, partitions et tours jouables", () => {
+  assert.equal(midi("A4"), 69);
+  assert.equal(midi("F#5"), 78);
+  assert.equal(midi("C4"), 60);
+  assert.deepEqual(partition("C4:1 -:2"), [[60, 1], [null, 2]]);
+  for (const [id, m] of Object.entries(MELODIES)) {
+    if (!m.creer) continue;
+    const lecteur = m.creer(7);
+    for (let i = 0; i < 3; i++) {
+      const { evenements, duree } = lecteur.tour();
+      assert.ok(duree > 2 && evenements.length > 0, id);
+      for (const [instrument, note, debut, longueur, force] of evenements) {
+        assert.ok(["piano", "harpe", "cordes", "flute"].includes(instrument), `${id} : ${instrument}`);
+        assert.ok(note >= 36 && note <= 96, `${id} : note ${note}`);
+        assert.ok(debut >= 0 && debut < duree && longueur > 0 && force > 0 && force <= 1, id);
+      }
+    }
+  }
+});

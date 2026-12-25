@@ -1,6 +1,6 @@
 // Stell’ A-cademy — interface « Stell’ Méditation ». Rien n’est enregistré ni envoyé.
 import { THEMES, seance, etapeA, minutesSecondes } from "./moteurs/meditation.js";
-import { FONDS, contexte, cloche, volume, jouerFond, arreterFond, fondEnCours } from "./meditation-sons.js";
+import { MELODIES, NATURES, contexte, cloche, volumeMelodie, volumeNature, jouerMelodie, jouerNature, toutArreter, sonEnCours } from "./meditation-sons.js";
 
 const form = document.getElementById("form");
 const blocThemes = document.getElementById("themes");
@@ -16,23 +16,32 @@ const bouton = document.getElementById("demarrer");
 blocThemes.innerHTML = Object.entries(THEMES).map(([id, t], i) =>
   `<label class="choix"><input type="radio" name="theme" value="${id}"${i === 0 ? " checked" : ""}><span><strong>${t.nom}</strong><small>${t.resume}</small></span></label>`).join("");
 
-// Sons : cloche douce et fond sonore continu (voir meditation-sons.js)
-const choixFond = document.getElementById("fond");
-const curseurVolume = document.getElementById("volume");
-const boutonEssai = document.getElementById("essayer-fond");
-choixFond.innerHTML = Object.entries(FONDS).map(([id, nom]) => `<option value="${id}"${id === "pluie" ? " selected" : ""}>${nom}</option>`).join("");
+// Sons : mélodie, nature en fond léger, cloche douce (voir meditation-sons.js)
+const choixMelodie = document.getElementById("melodie");
+const choixNature = document.getElementById("nature");
+const volMelodie = document.getElementById("volume-melodie");
+const volNature = document.getElementById("volume-nature");
+const boutonEssai = document.getElementById("essayer-son");
+choixMelodie.innerHTML = Object.entries(MELODIES).map(([id, m]) => `<option value="${id}"${id === "piano" ? " selected" : ""}>${m.nom}</option>`).join("");
+choixNature.innerHTML = Object.entries(NATURES).map(([id, nom]) => `<option value="${id}">${nom}</option>`).join("");
 const sonner = () => { if (form.querySelector("[name=cloche]").checked) { try { cloche(); } catch { /* sans son */ } } };
-const majEssai = () => { boutonEssai.textContent = fondEnCours() && !minuteur ? "Arrêter l’écoute" : "Écouter le fond sonore"; };
-function appliquerVolume() { try { contexte(); volume(Number(curseurVolume.value) / 100); } catch { /* sans son */ } }
-curseurVolume.addEventListener("input", appliquerVolume);
-choixFond.addEventListener("change", () => {
-  if (minuteur || fondEnCours()) { appliquerVolume(); try { jouerFond(choixFond.value); } catch { /* sans son */ } }
+const majEssai = () => { boutonEssai.textContent = sonEnCours() && !minuteur ? "Arrêter l’écoute" : "Écouter"; };
+function appliquerVolumes() {
+  try { contexte(); volumeMelodie(Number(volMelodie.value) / 100); volumeNature(Number(volNature.value) / 100); } catch { /* sans son */ }
+}
+function lancerSons() {
+  appliquerVolumes();
+  try { jouerMelodie(choixMelodie.value); jouerNature(choixNature.value); } catch { /* sans son */ }
+}
+volMelodie.addEventListener("input", appliquerVolumes);
+volNature.addEventListener("input", appliquerVolumes);
+[choixMelodie, choixNature].forEach((c) => c.addEventListener("change", () => {
+  if (minuteur || sonEnCours()) lancerSons();
   majEssai();
-});
+}));
 boutonEssai.addEventListener("click", () => {
   if (minuteur) return;
-  appliquerVolume();
-  try { fondEnCours() ? arreterFond() : jouerFond(choixFond.value); } catch { /* sans son */ }
+  if (sonEnCours()) toutArreter(); else lancerSons();
   majEssai();
 });
 document.getElementById("tester-cloche").addEventListener("click", () => { try { cloche(); } catch { /* sans son */ } });
@@ -71,7 +80,7 @@ function arreter(fin = false) {
   bouton.textContent = "Commencer";
   form.querySelectorAll("input, select").forEach((i) => { i.disabled = false; });
   if (fin) sonner();
-  arreterFond();
+  toutArreter();
   majEssai();
   afficherRepos(fin);
 }
@@ -97,14 +106,14 @@ bouton.addEventListener("click", () => {
   const d = new FormData(form);
   s = seance(d.get("theme"), d.get("duree"));
   form.querySelectorAll("input, select").forEach((i) => { i.disabled = true; });
-  // la cloche, le fond sonore et le volume restent réglables pendant la séance
-  ["cloche", "fond", "volume"].forEach((n) => { form.querySelector(`[name=${n}]`).disabled = false; });
+  // la cloche, la mélodie, la nature et les volumes restent réglables pendant la séance
+  ["cloche", "melodie", "nature", "volume-melodie", "volume-nature"].forEach((n) => { form.querySelector(`[name=${n}]`).disabled = false; });
   bouton.textContent = "Arrêter";
   cercle.classList.add("meditation__cercle--actif");
   garderEcran();
-  appliquerVolume();
   sonner();
-  try { arreterFond(); jouerFond(choixFond.value); } catch { /* sans son */ }
+  toutArreter();
+  lancerSons();
   majEssai();
   debut = performance.now();
   tic();
