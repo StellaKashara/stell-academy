@@ -1,7 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { THEMES, DUREES, seance, etapeA, minutesSecondes } from "../assets/outils/moteurs/meditation.js";
-import { VERSETS } from "../assets/outils/moteurs/versets.js";
 
 test("méditation : chaque séance couvre toute la durée, sans trou ni chevauchement", () => {
   for (const theme of Object.keys(THEMES)) {
@@ -41,8 +40,4 @@ test("méditation : étape à chaque instant", () => {
   assert.equal(etapeA(s, 300).fini, true);
   assert.equal(minutesSecondes(245), "4:05");
   assert.equal(minutesSecondes(-2), "0:00");
-});
-
-test("versets : référence, thème et texte pour chacun", () => {
-  for (const v of VERSETS) assert.ok(v.reference && v.theme && v.texte.length > 10);
 });

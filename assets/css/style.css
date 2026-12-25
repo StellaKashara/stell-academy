@@ -1970,9 +1970,6 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
 @keyframes meditation-souffle { 0%, 100% { transform: scale(.82); } 50% { transform: scale(1); } }
 .meditation__cercle .respiration__compte { transform: none; font-size: 38px; }
 .meditation__texte { max-width: 46ch; margin: 0; font-size: 17px; line-height: 1.6; min-height: 3.2em; }
-.meditation__verset { max-width: 46ch; margin: 4px 0; padding: 14px 18px; border-left: 3px solid var(--lien); background: var(--fond-alt); text-align: left; font-family: var(--police-titre); font-size: 20px; line-height: 1.45; }
-.meditation__verset p { margin: 0 0 6px; }
-.meditation__verset cite { font-family: inherit; font-size: 13px; font-style: normal; opacity: .8; }
 .meditation__barre { width: min(100%, 320px); height: 4px; background: var(--fond-alt); border-radius: 2px; overflow: hidden; }
 .meditation__barre span { display: block; height: 100%; width: 0; background: var(--lien); transition: width .25s linear; }
 @media (prefers-reduced-motion: reduce) { .meditation__cercle--actif { animation: none; } }

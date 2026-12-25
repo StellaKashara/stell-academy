@@ -52,17 +52,6 @@ export const THEMES = {
       { titre: "Une intention", texte: "Choisissez une phrase simple pour vous accompagner, par exemple : « Je fais de mon mieux, une étape à la fois. »", poids: 1 },
     ],
   },
-  biblique: {
-    nom: "Méditation biblique",
-    resume: "Méditer un verset de la Bible, lentement, dans le silence.",
-    etapes: [
-      { titre: "Lire le verset", texte: "Lisez lentement le verset ci-dessous, une première fois, sans chercher à l’analyser.", poids: 2, verset: true },
-      { titre: "Un mot qui touche", texte: "Relisez-le. Arrêtez-vous sur le mot ou la phrase qui vous touche le plus aujourd’hui.", poids: 2, verset: true },
-      { titre: "Méditer", texte: "Répétez intérieurement ce mot, au rythme de la respiration. Laissez-le résonner dans votre journée et dans votre vie.", poids: 3, verset: true },
-      { titre: "Prier", texte: "Si vous le souhaitez, dites à Dieu, avec vos mots, ce que ce verset éveille en vous : un merci, une demande, une confiance.", poids: 2, verset: true },
-      { titre: "Demeurer en silence", texte: "Restez simplement en silence, dans la paix de ce moment.", poids: 1, verset: true },
-    ],
-  },
   silence: {
     nom: "Silence",
     resume: "Un simple minuteur, avec une cloche au début et à la fin.",
@@ -92,7 +81,7 @@ export function seance(theme, minutes) {
   let curseur = accueil;
   t.etapes.forEach((e, i) => {
     const fin = i === t.etapes.length - 1 ? accueil + milieu : curseur + Math.round((milieu * e.poids) / poidsTotal);
-    etapes.push({ titre: e.titre, texte: e.texte, verset: Boolean(e.verset), debut: curseur, fin });
+    etapes.push({ titre: e.titre, texte: e.texte, debut: curseur, fin });
     curseur = fin;
   });
   etapes.push({ ...RETOUR, debut: curseur, fin: total });
