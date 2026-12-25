@@ -2021,3 +2021,5 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
 .espace__section h2[id] { scroll-margin-top: 90px; }
 /* Sur téléphone, les raccourcis existent déjà en haut des sections : on n’affiche pas ce résumé. */
 @media (max-width: 600px) { .espace__resume { display: none !important; } }
+/* Ordinateur et iPad : les raccourcis sont dans la colonne de gauche ; ils restent en haut sur téléphone. */
+@media (min-width: 601px) { .espace__raccourcis { display: none; } }

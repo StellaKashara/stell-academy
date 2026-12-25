@@ -455,7 +455,6 @@ function blocResume(inscriptions, parId, adhesion) {
     .filter((i) => i.statut === "inscrite" && parId[i.session_id] && !estPassee(parId[i.session_id]))
     .sort((a, b) => String(parId[a.session_id].jour).localeCompare(String(parId[b.session_id].jour)));
   const prochaine = aVenir[0] && parId[aVenir[0].session_id];
-  const aRegler = inscriptions.filter((i) => i.statut === "inscrite" && i.paiement === "a_payer").length;
   const ligne = (titre, ...contenu) => h("li", {}, h("span", { class: "espace__resume-titre" }, titre), h("span", {}, ...contenu));
   const lien = (texte, ancre) => h("a", { href: ancre }, texte);
   const adhesionTexte = adhesion?.statut === "active"
@@ -467,14 +466,15 @@ function blocResume(inscriptions, parId, adhesion) {
       h("p", { class: "surtitre" }, "En un coup d’œil"),
       h("ul", { class: "espace__resume-liste" },
         ligne("Prochaine séance", prochaine ? [`${libelleDate(prochaine)}`, h("br"), h("strong", {}, prochaine.titre)] : ["Aucune séance prévue · ", lien("voir les sessions", "#titre-a-venir")]),
-        aRegler ? ligne("À régler", lien(`${aRegler} inscription${aRegler > 1 ? "s" : ""} en attente de paiement`, "#titre-inscriptions")) : null,
         ligne("Adhésion", adhesionTexte || ["Pas encore membre · ", lien("découvrir", "#titre-adhesion")]))),
     h("nav", { class: "espace__resume-bloc", "aria-label": "Aller à une partie de mon espace" },
       h("p", { class: "surtitre" }, "Aller directement à"),
       h("ul", { class: "espace__resume-liens" },
         [["Mes inscriptions", "#titre-inscriptions"], ["Prochaines sessions", "#titre-a-venir"], ["Mes simulations", "#titre-simulations"],
           ["Mes outils", "#titre-mes-outils"], ["Ma progression Permis", "#titre-permis"], ["Mes messages", "#titre-messages"],
-          ["Mes ressources", "#titre-ressources"], ["Mon profil", "#titre-profil"]].map(([t, a]) => h("li", {}, lien(t, a))))),
+          ["Mes ressources", "#titre-ressources"], ["Mon profil", "#titre-profil"],
+          ...($("[data-raccourci-pieces]") && !$("[data-raccourci-pieces]").hidden ? [["Tickets et factures", "#titre-pieces"]] : [])]
+          .map(([t, a]) => h("li", {}, lien(t, a))))),
     m ? h("div", { class: "espace__resume-bloc espace__resume-meditation" },
       h("p", { class: "surtitre" }, "Méditation du jour"),
       h("p", { class: "espace__resume-theme" }, m.theme),
@@ -663,19 +663,13 @@ async function blocPermis() {
 function blocRessources(liste, inscriptions, parId) {
   const ouvertes = liste.filter((r) => !r.session_id);
   const ateliers = liste.filter((r) => r.session_id);
-  const enAttenteSupports = inscriptions.filter((i) => i.statut === "inscrite" && !ateliers.some((r) => r.session_id === i.session_id));
   const ligne = (r) => h("li", { class: "espace__ligne" },
     h("div", {}, h("h3", {}, r.titre), r.description ? h("p", { class: "note" }, r.description) : null,
       r.session_id && parId[r.session_id] ? h("p", { class: "statut" }, `Support · ${parId[r.session_id].titre}`) : null),
     h("div", { class: "espace__ligne-droite" }, h("a", { class: "bouton bouton--trait", href: r.lien }, "Ouvrir")));
   return h("div", {},
     h("p", { class: "texte-2" }, "Fiches, modèles et supports des ateliers. Les supports d’un atelier sont ajoutés ici après la séance, pour les participants et les membres."),
-    ouvertes.length || ateliers.length ? h("ul", { class: "espace__liste" }, [...ateliers, ...ouvertes].map(ligne)) : null,
-    enAttenteSupports.length ? h("ul", { class: "espace__liste espace__liste--attente" }, enAttenteSupports.map((i) => {
-      const s = parId[i.session_id];
-      return s ? h("li", { class: "espace__ligne" }, h("div", {}, h("h3", {}, s.titre),
-        h("p", { class: "note" }, `Le support sera disponible ici après l’atelier (${libelleDate(s)}).`))) : null;
-    })) : null);
+    ouvertes.length || ateliers.length ? h("ul", { class: "espace__liste" }, [...ateliers, ...ouvertes].map(ligne)) : null);
 }
 
 // --- Comment allez-vous ? (point de situation + batterie) ---------------------------------------
@@ -1167,8 +1161,6 @@ async function afficherTableau() {
   $("[data-titre]").innerHTML = "";
   $("[data-titre]").append("Bonjour ", h("em", {}, `${profilCourant.prenom}.`));
   $("[data-intro]").textContent = "Vos outils, vos simulations, votre progression au permis et vos inscriptions, au même endroit.";
-  const resume = $("[data-resume]");
-  if (resume) { resume.replaceChildren(...blocResume(inscriptions, parId, adhesion)); resume.hidden = false; }
 
   // Confirmation d’une inscription demandée depuis un tableau de sessions
   const zone = $("[data-confirmation]");
@@ -1322,7 +1314,7 @@ async function afficherTableau() {
     zoneAVenir.append(h("button", {
       class: "bouton-lien espace__plus", type: "button",
       onclick: () => { zoneAVenir.dataset.tout = "1"; afficherTableau(); },
-    }, `Voir les ${aVenir.length - visibles.length} autres sessions`));
+    }, aVenir.length - visibles.length === 1 ? "Voir l’autre session" : `Voir les ${aVenir.length - visibles.length} autres sessions`));
   }
 
   // Adhésion et profil
@@ -1378,6 +1370,9 @@ async function afficherTableau() {
   }
 
   montrer("tableau");
+  // Colonne de gauche (ordinateur et iPad), en dernier : elle reprend l’état des parties ci-dessus.
+  const resume = $("[data-resume]");
+  if (resume) { resume.replaceChildren(...blocResume(inscriptions, parId, adhesion)); resume.hidden = false; }
 }
 
 // --- Aiguillage ------------------------------------------------------------------------------------
