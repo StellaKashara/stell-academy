@@ -18,13 +18,15 @@ function afficher(index, defiler = false) {
     : "Méditation choisie dans la liste";
   arreterLecture();
   texteCourant = t;
-  carte.innerHTML = `<p class="surtitre">${echapper(t.theme)}</p>
+  carte.innerHTML = `<div class="texte-du-jour__tete">
+      <p class="texte-du-jour__theme"><span class="visuellement-cache">Thème du jour : </span>${echapper(t.theme)}</p>
+      <p class="texte-du-jour__signature" aria-label="Signé Stell’">— Stell’</p>
+    </div>
     <h3 class="texte-du-jour__titre">${echapper(t.titre)}</h3>
     ${voix ? `<p class="texte-du-jour__ecoute"><button type="button" class="bouton bouton--trait" data-lire>▶ Écouter la méditation</button></p>` : ""}
     <p class="texte-du-jour__situation">${echapper(t.situation)}</p>
     <div class="texte-du-jour__regard"><h4>Un autre regard</h4><p>${echapper(t.regard)}</p></div>
     <div class="texte-du-jour__lecon"><h4>À retenir</h4><p>${echapper(t.lecon)}</p></div>
-    <p class="texte-du-jour__signature" aria-label="Signé Stell’">— Stell’</p>
     ${index === aujourdHui ? "" : `<p><button type="button" class="bouton-lien" data-retour>Revenir à la méditation du jour</button></p>`}`;
   carte.querySelector("[data-lire]")?.addEventListener("click", basculerLecture);
   carte.querySelector("[data-retour]")?.addEventListener("click", () => afficher(aujourdHui, true));
