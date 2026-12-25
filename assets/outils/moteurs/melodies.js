@@ -1,5 +1,6 @@
 // Stell’ A-cademy — mélodies de « Stell’ Méditation ». Module pur (aucun son ici) : il décrit les notes.
-// Improvisations lentes (gammes pentatoniques, toujours harmonieuses) et grands classiques du domaine public.
+// Improvisations lentes (gammes pentatoniques, toujours harmonieuses), ensembles de plusieurs instruments
+// et grands classiques du domaine public.
 // Un « tour » renvoie { evenements: [[instrument, noteMidi, debut (s), duree (s), force]], duree (s) } ; il se joue en boucle.
 
 const NOMS = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
@@ -110,6 +111,30 @@ const GREENSLEEVES = partition(`A4:1 C5:2 D5:1 E5:1.5 F5:0.5 E5:1 D5:2 B4:1 G4:1
   B4:2 G#4:1 E4:3 G5:3 G5:1.5 F#5:0.5 E5:1 D5:2 B4:1 G4:1.5 A4:0.5 B4:1
   C5:1.5 B4:0.5 A4:1 G#4:1.5 F#4:0.5 G#4:1 A4:3`);
 
+// ----- Ensembles : plusieurs instruments ensemble -----
+
+/** Improvisation en ensemble : accords tenus aux cordes, arpèges de harpe, quelques notes de piano ou de flûte. */
+function ensemble(soliste, graine) {
+  const r = hasard(graine);
+  return () => ({
+    tour() {
+      const accord = choisir(r, ACCORDS);
+      const evenements = accord.map((n) => ["cordes", n, 0, 7.5, 0.5]);
+      [accord[0] + 12, accord[1] + 12, accord[2] + 12, accord[1] + 24].forEach((n, i) => evenements.push(["harpe", n, 0.3 + i * 0.45, 1.6, 0.45]));
+      let t = 2.6;
+      for (let i = 0; i < 3; i++) {
+        if (r() > 0.2) evenements.push([soliste, choisir(r, PENTA) + (soliste === "flute" ? 12 : 0), t, soliste === "flute" ? 1.6 : 1.2, 0.6]);
+        t += 1.3 + r() * 0.7;
+      }
+      return { evenements, duree: 8 };
+    },
+  });
+}
+
+// Canon de Pachelbel en ensemble : basse aux cordes, arpèges de harpe sur chaque accord, première voix au piano.
+const CANON_ACCORDS = [["D4", "F#4", "A4"], ["A3", "C#4", "E4"], ["B3", "D4", "F#4"], ["F#3", "A3", "C#4"], ["G3", "B3", "D4"], ["D4", "F#4", "A4"], ["G3", "B3", "D4"], ["A3", "C#4", "E4"]];
+const CANON_ARPEGES = partition(Array(3).fill(CANON_ACCORDS.map(([a, b, c]) => `${a}:0.5 ${b}:0.5 ${c}:0.5 ${b}:0.5`).join(" ")).join(" "));
+
 /** Mélodies proposées (dans l’ordre du menu). */
 export const MELODIES = {
   aucune: { nom: "Aucune" },
@@ -117,9 +142,21 @@ export const MELODIES = {
   harpe: { nom: "Harpe (arpèges)", creer: (g) => improvisation("harpe", g)() },
   cordes: { nom: "Cordes (accords tenus)", creer: (g) => improvisation("cordes", g)() },
   flute: { nom: "Flûte (mélodie lente)", creer: (g) => improvisation("flute", g)() },
+  ensemble: { nom: "Ensemble doux (cordes, harpe, piano)", creer: (g) => ensemble("piano", g)() },
+  ensembleFlute: { nom: "Ensemble aérien (cordes, harpe, flûte)", creer: (g) => ensemble("flute", g)() },
   gymnopedie: { nom: "Gymnopédie n° 1 · Satie (piano)", creer: morceau(66, [["piano", GYMNO_ACC, 0.45], ["piano", GYMNO_ACC2, 0.35], ["piano", GYMNO_ACC3, 0.3], ["piano", GYMNO_MEL, 0.7]]) },
   canon: { nom: "Canon · Pachelbel (cordes)", creer: morceau(50, [["cordes", CANON_BASSE, 0.6], ["cordes", CANON_ACC, 0.45], ["cordes", CANON_V1, 0.6]]) },
+  canonEnsemble: { nom: "Canon · Pachelbel (cordes, harpe et piano)", creer: morceau(50, [["cordes", CANON_BASSE, 0.55], ["harpe", CANON_ARPEGES, 0.35], ["piano", CANON_V1, 0.6]]) },
+  gymnoFlute: { nom: "Gymnopédie n° 1 · Satie (piano et flûte)", creer: morceau(66, [["piano", GYMNO_ACC, 0.45], ["piano", GYMNO_ACC2, 0.35], ["piano", GYMNO_ACC3, 0.3], ["flute", GYMNO_MEL, 0.6]]) },
   elise: { nom: "Lettre à Élise · Beethoven (piano)", creer: morceau(60, [["piano", ELISE, 0.65]]) },
   brahms: { nom: "Berceuse · Brahms (harpe)", creer: morceau(76, [["harpe", BRAHMS, 0.7]]) },
+  brahmsEnsemble: { nom: "Berceuse · Brahms (harpe et flûte)", creer: morceau(76, [["harpe", BRAHMS, 0.55], ["flute", BRAHMS.map(([n, d]) => [n === null ? null : n + 12, d]), 0.35]]) },
   greensleeves: { nom: "Greensleeves · air traditionnel (flûte)", creer: morceau(84, [["flute", GREENSLEEVES, 0.65]]) },
 };
+
+/** Rangement du menu. */
+export const GROUPES = [
+  ["Un instrument", ["piano", "harpe", "cordes", "flute"]],
+  ["Plusieurs instruments", ["ensemble", "ensembleFlute", "canonEnsemble", "gymnoFlute", "brahmsEnsemble"]],
+  ["Grands classiques", ["gymnopedie", "canon", "elise", "brahms", "greensleeves"]],
+];

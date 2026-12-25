@@ -1,7 +1,7 @@
 // Stell’ A-cademy — sons de « Stell’ Méditation », fabriqués par le navigateur (Web Audio).
 // Aucun fichier son, aucun envoi : cloche douce, mélodies (piano, cordes, harpe, flûte ; improvisations
-// et grands classiques du domaine public) et fond de nature léger (pluie, vagues).
-import { MELODIES } from "./moteurs/melodies.js";
+// et grands classiques du domaine public) et bruits de fond légers (oiseaux, forêt, ruisseau, pluie, vagues, ville…).
+import { MELODIES, GROUPES } from "./moteurs/melodies.js";
 
 let ctx = null;
 let sortieMelodie = null;
@@ -10,8 +10,21 @@ let reverb = null;
 let lecteur = null; // mélodie en cours
 let nature = null;  // fond de nature en cours
 
-export { MELODIES };
-export const NATURES = { aucune: "Aucune", pluie: "Pluie douce", vagues: "Vagues" };
+export { MELODIES, GROUPES };
+export const NATURES = {
+  aucune: "Aucun",
+  oiseaux: "Oiseaux",
+  foret: "Forêt (oiseaux et brise)",
+  ruisseau: "Ruisseau",
+  pluie: "Pluie douce",
+  orage: "Orage lointain",
+  vagues: "Vagues",
+  vent: "Vent léger",
+  grillons: "Nuit d’été (grillons)",
+  feu: "Feu de cheminée",
+  carillon: "Carillon à vent",
+  ville: "Ville au loin",
+};
 
 /** Contexte audio, créé au premier geste de la personne (obligatoire sur téléphone). */
 export function contexte() {
@@ -212,44 +225,182 @@ function filtre(a, type, frequence) {
   return f;
 }
 
+/** Un chant d’oiseau : quelques notes sifflées, qui montent et descendent rapidement. */
+function chant(a, sortie, t) {
+  const base = 2200 + Math.random() * 2200;
+  const notes = 2 + Math.floor(Math.random() * 5);
+  const style = Math.random();
+  let debut = t;
+  for (let i = 0; i < notes; i++) {
+    const o = a.createOscillator();
+    const g = a.createGain();
+    const duree = 0.05 + Math.random() * 0.12;
+    const f = base * (0.85 + Math.random() * 0.35);
+    o.type = "sine";
+    o.frequency.setValueAtTime(f, debut);
+    if (style < 0.4) o.frequency.exponentialRampToValueAtTime(f * 1.5, debut + duree);       // note qui monte
+    else if (style < 0.75) o.frequency.exponentialRampToValueAtTime(f * 0.7, debut + duree); // note qui descend
+    else { o.frequency.linearRampToValueAtTime(f * 1.25, debut + duree / 2); o.frequency.linearRampToValueAtTime(f, debut + duree); } // trille
+    g.gain.setValueAtTime(0.0001, debut);
+    g.gain.exponentialRampToValueAtTime(0.05 + Math.random() * 0.04, debut + 0.01);
+    g.gain.exponentialRampToValueAtTime(0.0001, debut + duree);
+    o.connect(g).connect(sortie);
+    o.start(debut);
+    o.stop(debut + duree + 0.02);
+    debut += duree + 0.03 + Math.random() * 0.08;
+  }
+}
+
+/** Oiseaux : des chants espacés au hasard, à gauche et à droite, avec un peu d’écho. */
+function oiseaux(a, sortie) {
+  const gauche = a.createStereoPanner ? a.createStereoPanner() : null;
+  const droite = a.createStereoPanner ? a.createStereoPanner() : null;
+  if (gauche) { gauche.pan.value = -0.6; droite.pan.value = 0.6; gauche.connect(sortie); droite.connect(sortie); }
+  const echo = a.createDelay();
+  const retour = a.createGain();
+  echo.delayTime.value = 0.18;
+  retour.gain.value = 0.25;
+  echo.connect(retour).connect(sortie);
+  let prochain = a.currentTime + 0.5;
+  const minuteur = setInterval(() => {
+    while (prochain < a.currentTime + 2) {
+      const cote = Math.random() < 0.5 ? gauche : droite;
+      const vers = cote || sortie;
+      chant(a, vers, prochain);
+      if (Math.random() < 0.5) chant(a, echo, prochain + 0.02);
+      prochain += 0.8 + Math.random() * 3.5;
+    }
+  }, 400);
+  return () => clearInterval(minuteur);
+}
+
+/** Événements ponctuels au hasard (chants, crépitements, tintements…), arrêtés avec la fonction renvoyée. */
+function auHasard(a, ecart, jouer) {
+  let prochain = a.currentTime + 0.3;
+  const minuteur = setInterval(() => {
+    while (prochain < a.currentTime + 2) { jouer(prochain); prochain += ecart(); }
+  }, 300);
+  return () => clearInterval(minuteur);
+}
+/** Bruit filtré en continu, éventuellement avec une ondulation lente du volume. */
+function nappeDeBruit(a, sortie, sources, { couleur = "rose", type = "lowpass", frequence = 1000, volume = 0.2, ondulation = 0, vitesse = 0.1, q = 0.7 }) {
+  const s = bruit(a, couleur);
+  const f = filtre(a, type, frequence);
+  f.Q.value = q;
+  const g = a.createGain();
+  g.gain.value = volume;
+  if (ondulation) {
+    const o = a.createOscillator();
+    const amp = a.createGain();
+    o.frequency.value = vitesse;
+    amp.gain.value = ondulation;
+    o.connect(amp).connect(g.gain);
+    sources.push(o);
+  }
+  s.connect(f).connect(g).connect(sortie);
+  sources.push(s);
+}
+/** Petit son bref (tintement, crépitement, grillon…). */
+function bip(a, sortie, t, { frequence, duree, volume, type = "sine", glisse = 1 }) {
+  const o = a.createOscillator();
+  const g = a.createGain();
+  o.type = type;
+  o.frequency.setValueAtTime(frequence, t);
+  if (glisse !== 1) o.frequency.exponentialRampToValueAtTime(frequence * glisse, t + duree);
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(volume, t + Math.min(0.01, duree / 4));
+  g.gain.exponentialRampToValueAtTime(0.0001, t + duree);
+  o.connect(g).connect(sortie);
+  o.start(t);
+  o.stop(t + duree + 0.02);
+}
+
+const AMBIANCES = {
+  oiseaux: (a, sortie, sources, extras) => { extras.push(oiseaux(a, sortie)); },
+  foret: (a, sortie, sources, extras) => {
+    extras.push(oiseaux(a, sortie));
+    nappeDeBruit(a, sortie, sources, { type: "bandpass", frequence: 900, volume: 0.08, ondulation: 0.05, vitesse: 0.06 });
+  },
+  ruisseau: (a, sortie, sources, extras) => {
+    nappeDeBruit(a, sortie, sources, { type: "bandpass", frequence: 1600, volume: 0.16, q: 0.6 });
+    extras.push(auHasard(a, () => 0.05 + Math.random() * 0.25, (t) =>
+      bip(a, sortie, t, { frequence: 500 + Math.random() * 900, duree: 0.05 + Math.random() * 0.05, volume: 0.02, glisse: 1.6 })));
+  },
+  pluie: (a, sortie, sources) => { nappeDeBruit(a, sortie, sources, { type: "highpass", frequence: 700, volume: 0.25 }); },
+  orage: (a, sortie, sources, extras) => {
+    nappeDeBruit(a, sortie, sources, { type: "highpass", frequence: 800, volume: 0.18 });
+    extras.push(auHasard(a, () => 14 + Math.random() * 20, (t) => { // grondement lointain, sourd et doux
+      const s = bruit(a, "brun");
+      const g = a.createGain();
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(0.5, t + 1.2);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + 6);
+      s.connect(filtre(a, "lowpass", 160)).connect(g).connect(sortie);
+      s.start(t);
+      s.stop(t + 6.1);
+    }));
+  },
+  vagues: (a, sortie, sources) => { nappeDeBruit(a, sortie, sources, { couleur: "brun", frequence: 500, volume: 0.3, ondulation: 0.25, vitesse: 0.08 }); },
+  vent: (a, sortie, sources) => { nappeDeBruit(a, sortie, sources, { type: "bandpass", frequence: 500, volume: 0.18, ondulation: 0.12, vitesse: 0.05, q: 1.2 }); },
+  grillons: (a, sortie, sources, extras) => {
+    extras.push(auHasard(a, () => 0.9 + Math.random() * 1.6, (t) => {
+      const f = 4300 + Math.random() * 500;
+      for (let i = 0; i < 3; i++) bip(a, sortie, t + i * 0.06, { frequence: f, duree: 0.035, volume: 0.025 });
+    }));
+  },
+  feu: (a, sortie, sources, extras) => {
+    nappeDeBruit(a, sortie, sources, { couleur: "brun", frequence: 300, volume: 0.25 });
+    extras.push(auHasard(a, () => 0.08 + Math.random() * 0.6, (t) =>
+      bip(a, sortie, t, { frequence: 1500 + Math.random() * 3000, duree: 0.01 + Math.random() * 0.02, volume: 0.03 + Math.random() * 0.04, type: "square" })));
+  },
+  carillon: (a, sortie, sources, extras) => {
+    const notes = [74, 76, 78, 81, 83, 86, 88]; // gamme pentatonique de ré, aiguë
+    extras.push(auHasard(a, () => 0.6 + Math.random() * 2.8, (t) => {
+      const f = 440 * Math.pow(2, (notes[Math.floor(Math.random() * notes.length)] - 69) / 12);
+      bip(a, sortie, t, { frequence: f, duree: 3.5, volume: 0.05 });
+      bip(a, sortie, t, { frequence: f * 2.76, duree: 1.5, volume: 0.012 });
+    }));
+    nappeDeBruit(a, sortie, sources, { type: "bandpass", frequence: 600, volume: 0.05, ondulation: 0.03, vitesse: 0.05 });
+  },
+  ville: (a, sortie, sources, extras) => { // rumeur lointaine de la circulation, très adoucie
+    nappeDeBruit(a, sortie, sources, { couleur: "brun", frequence: 260, volume: 0.35, ondulation: 0.1, vitesse: 0.03 });
+    nappeDeBruit(a, sortie, sources, { type: "bandpass", frequence: 700, volume: 0.04, q: 0.5 });
+    extras.push(auHasard(a, () => 9 + Math.random() * 14, (t) => { // une voiture qui passe au loin
+      const s = bruit(a, "brun");
+      const g = a.createGain();
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(0.3, t + 2.5);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + 5);
+      s.connect(filtre(a, "lowpass", 450)).connect(g).connect(sortie);
+      s.start(t);
+      s.stop(t + 5.1);
+    }));
+  },
+};
+
 let natureEnCours = null;
 export function jouerNature(id) {
   if (natureEnCours === id) return;
   arreterNature();
-  if (!["pluie", "vagues"].includes(id)) return;
+  if (!AMBIANCES[id]) return;
   const a = contexte();
   const fondu = a.createGain();
   fondu.gain.setValueAtTime(0.0001, a.currentTime);
   fondu.gain.exponentialRampToValueAtTime(1, a.currentTime + 2);
   fondu.connect(sortieNature);
   const sources = [];
-  if (id === "pluie") {
-    const s = bruit(a, "rose");
-    const g = a.createGain();
-    g.gain.value = 0.25;
-    s.connect(filtre(a, "highpass", 700)).connect(filtre(a, "lowpass", 5000)).connect(g).connect(fondu);
-    sources.push(s);
-  } else {
-    const s = bruit(a, "brun");
-    const passeBas = filtre(a, "lowpass", 500);
-    const g = a.createGain();
-    g.gain.value = 0.3;
-    const houle = a.createOscillator();
-    const amplitude = a.createGain();
-    houle.frequency.value = 0.08;
-    amplitude.gain.value = 0.25;
-    houle.connect(amplitude).connect(g.gain);
-    s.connect(passeBas).connect(g).connect(fondu);
-    sources.push(s, houle);
-  }
-  sources.forEach((s) => s.start());
+  const extras = [];
+  AMBIANCES[id](a, fondu, sources, extras);
+  sources.forEach((src) => src.start());
   nature = {
     arreter() {
       const t = a.currentTime;
+      extras.forEach((f) => f());
       fondu.gain.cancelScheduledValues(t);
       fondu.gain.setValueAtTime(Math.max(fondu.gain.value, 0.0001), t);
       fondu.gain.exponentialRampToValueAtTime(0.0001, t + 1.5);
-      sources.forEach((s) => { try { s.stop(t + 1.6); } catch { /* déjà arrêté */ } });
+      sources.forEach((src) => { try { src.stop(t + 1.6); } catch { /* déjà arrêté */ } });
+      setTimeout(() => fondu.disconnect(), 2500);
     },
   };
   natureEnCours = id;

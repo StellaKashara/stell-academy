@@ -1,6 +1,6 @@
 // Stell’ A-cademy — interface « Stell’ Méditation ». Rien n’est enregistré ni envoyé.
 import { THEMES, seance, etapeA, minutesSecondes } from "./moteurs/meditation.js";
-import { MELODIES, NATURES, contexte, cloche, volumeMelodie, volumeNature, jouerMelodie, jouerNature, toutArreter, sonEnCours } from "./meditation-sons.js";
+import { MELODIES, GROUPES, NATURES, contexte, cloche, volumeMelodie, volumeNature, jouerMelodie, jouerNature, toutArreter, sonEnCours } from "./meditation-sons.js";
 
 const form = document.getElementById("form");
 const blocThemes = document.getElementById("themes");
@@ -22,7 +22,8 @@ const choixNature = document.getElementById("nature");
 const volMelodie = document.getElementById("volume-melodie");
 const volNature = document.getElementById("volume-nature");
 const boutonEssai = document.getElementById("essayer-son");
-choixMelodie.innerHTML = Object.entries(MELODIES).map(([id, m]) => `<option value="${id}"${id === "piano" ? " selected" : ""}>${m.nom}</option>`).join("");
+choixMelodie.innerHTML = `<option value="aucune">Aucune</option>` + GROUPES.map(([groupe, ids]) =>
+  `<optgroup label="${groupe}">${ids.map((id) => `<option value="${id}"${id === "ensemble" ? " selected" : ""}>${MELODIES[id].nom}</option>`).join("")}</optgroup>`).join("");
 choixNature.innerHTML = Object.entries(NATURES).map(([id, nom]) => `<option value="${id}">${nom}</option>`).join("");
 const sonner = () => { if (form.querySelector("[name=cloche]").checked) { try { cloche(); } catch { /* sans son */ } } };
 const majEssai = () => { boutonEssai.textContent = sonEnCours() && !minuteur ? "Arrêter l’écoute" : "Écouter"; };

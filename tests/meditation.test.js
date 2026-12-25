@@ -90,3 +90,10 @@ test("mélodies : notes, partitions et tours jouables", () => {
     }
   }
 });
+
+import { GROUPES } from "../assets/outils/moteurs/melodies.js";
+test("mélodies : chaque mélodie est rangée une fois dans le menu", () => {
+  const ranges = GROUPES.flatMap(([, ids]) => ids);
+  assert.equal(new Set(ranges).size, ranges.length);
+  assert.deepEqual([...ranges].sort(), Object.keys(MELODIES).filter((id) => id !== "aucune").sort());
+});
