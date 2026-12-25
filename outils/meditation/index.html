@@ -16,7 +16,7 @@
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../../assets/fonts/bodoni-moda-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/style.css?v=5420f3aca6">
+<link rel="stylesheet" href="../../assets/css/style.css?v=4979642b35">
 <script>document.documentElement.classList.add("js");</script>
 <script src="../../assets/js/site.js?v=1614660206" defer></script>
 </head>
@@ -79,7 +79,7 @@
   <div class="conteneur">
     <p class="avertissement avertissement--doux" role="note"><strong>Outil de bien-être, pas un soin.</strong> Il ne remplace pas un professionnel de santé. Si vous n’allez pas bien, parlez-en à quelqu’un&nbsp;: Télé-Accueil au <a href="tel:107">107</a> (gratuit, anonyme, 24&nbsp;h/24), ou le <a href="tel:112">112</a> en cas de danger. Vos réponses restent sur votre appareil.</p>
     <noscript><p class="avertissement">Cette méditation guidée a besoin de JavaScript pour fonctionner.</p></noscript>
-    <div class="respiration-grille">
+    <div class="respiration-grille meditation-grille">
       <form class="outil__saisie" id="form" aria-labelledby="titre-saisie">
         <h2 id="titre-saisie" class="outil__titre">Ma séance</h2>
         <fieldset class="groupe">
@@ -118,6 +118,7 @@
         </div>
         <p class="note">La mélodie, la nature et les volumes se changent aussi pendant la séance. Les mélodies sont jouées par votre appareil : piano, cordes, harpe, flûte, et de grands classiques libres de droits. Si vous n’entendez rien, montez le volume de l’appareil ; sur un iPhone ancien, désactivez aussi le mode silencieux. L’écran reste allumé pendant la séance quand l’appareil le permet.</p>
       </form>
+      <div class="meditation-colonne">
       <div class="respiration meditation" id="meditation">
         <div class="meditation__cercle" id="cercle" aria-hidden="true"><span class="respiration__compte" id="temps"></span></div>
         <p class="surtitre" id="etape-num"></p>
@@ -126,20 +127,18 @@
         <div class="meditation__barre" aria-hidden="true"><span id="barre"></span></div>
         <button type="button" class="bouton bouton--plein" id="demarrer">Commencer</button>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="bloc" id="meditation-du-jour" aria-labelledby="titre-texte-jour">
-  <div class="conteneur">
-    <div class="tete"><div class="empile"><p class="surtitre">À lire</p><h2 id="titre-texte-jour">Méditation <em>du jour.</em></h2><p id="date-texte" class="note"></p></div></div>
-    <div class="texte-du-jour-grille">
-      <article class="texte-du-jour" id="texte-du-jour" aria-live="polite"></article>
-      <details class="details texte-du-jour__liste">
-        <summary>Tous les thèmes</summary>
-        <p class="note">Une nouvelle méditation chaque jour, sans répétition pendant un an. Vous pouvez aussi relire un thème qui vous parle.</p>
-        <ul id="liste-textes"></ul>
-      </details>
+      <section class="meditation-du-jour" id="meditation-du-jour" aria-labelledby="titre-texte-jour">
+        <p class="surtitre">À lire</p>
+        <h2 id="titre-texte-jour" class="outil__titre">Méditation <em>du jour.</em></h2>
+        <p id="date-texte" class="note"></p>
+        <article class="texte-du-jour" id="texte-du-jour" aria-live="polite"></article>
+        <details class="details texte-du-jour__liste">
+          <summary>Tous les thèmes</summary>
+          <p class="note">Une nouvelle méditation chaque jour, sans répétition pendant un an. Vous pouvez aussi relire un thème qui vous parle.</p>
+          <ul id="liste-textes"></ul>
+        </details>
+      </section>
+      </div>
     </div>
   </div>
 </section>
