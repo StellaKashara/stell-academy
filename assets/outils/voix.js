@@ -34,7 +34,11 @@ export function listeVoix() {
 }
 
 function choixMemorise() {
-  try { return localStorage.getItem(CLE) || "enreg:feminine"; } catch { return "enreg:feminine"; }
+  let choix = null;
+  try { choix = localStorage.getItem(CLE); } catch { /* sans stockage */ }
+  // Une voix enregistrée qui n’existe plus (ex. l’ancienne voix masculine) redevient la voix de Stell’ A-cademy.
+  if (!choix || (choix.startsWith("enreg:") && !VOIX_ENREGISTREES[choix.slice(6)])) return "enreg:feminine";
+  return choix;
 }
 export const voixChoisie = () => choixMemorise();
 const voixAppareilChoisie = () => {

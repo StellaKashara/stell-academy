@@ -100,14 +100,14 @@ test("mélodies : chaque mélodie est rangée une fois dans le menu", () => {
 
 import { existsSync } from "node:fs";
 import { AUDIO_DISPONIBLE } from "../assets/outils/moteurs/audio-manifeste.js";
-import { empreinte, texteMeditation } from "../assets/outils/audio.js";
+import { empreinte, texteMeditation, texteEtape } from "../assets/outils/audio.js";
 test("audio : chaque fichier annoncé existe, et l’empreinte est stable", () => {
   assert.equal(empreinte("Bonjour"), empreinte("Bonjour"));
   assert.notEqual(empreinte("Bonjour"), empreinte("Bonjour."));
   for (const [voix, ids] of Object.entries(AUDIO_DISPONIBLE)) {
     for (const id of ids) assert.ok(existsSync(new URL(`../assets/audio/meditation/${voix}/${id}.mp3`, import.meta.url)), `${voix}/${id}`);
   }
-  // la méditation du jour n° 1 a bien sa version audio dans les deux voix
-  const id = empreinte(texteMeditation(TEXTES[0]));
-  assert.ok(AUDIO_DISPONIBLE.feminine.includes(id) && AUDIO_DISPONIBLE.masculine.includes(id));
+  // les consignes des séances ont leur version audio ; la méditation du jour reste sans audio
+  assert.ok(AUDIO_DISPONIBLE.feminine.includes(empreinte(texteEtape(seance("scan", 5).etapes[1])));
+  assert.ok(!AUDIO_DISPONIBLE.feminine.includes(empreinte(texteMeditation(TEXTES[0]))));
 });

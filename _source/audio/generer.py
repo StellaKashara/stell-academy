@@ -2,7 +2,7 @@
 """Crée les fichiers audio de Stell’ Méditation avec des voix libres (Piper, licence CC BY 4.0).
 
 - Textes : consignes des séances guidées et méditations du jour (liste fournie par textes.mjs).
-- Voix : « feminine » = fr_FR-siwis-medium ; « masculine » = fr_FR-mls-medium, locuteur 0.
+- Voix : « feminine » = fr_FR-siwis-medium (la voix masculine a été retirée par la fondatrice le 25/12/2026).
 - Sortie : assets/audio/meditation/<voix>/<empreinte>.mp3 et assets/outils/moteurs/audio-manifeste.js.
   Seuls les textes nouveaux ou modifiés sont créés ; les fichiers qui ne servent plus sont supprimés.
 
@@ -23,7 +23,6 @@ MODELES = pathlib.Path.home() / ".cache/stell-voix"
 HF = "https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR"
 VOIX = {
     "feminine": {"modele": "siwis/medium/fr_FR-siwis-medium", "locuteur": None, "lenteur": "1.15"},
-    "masculine": {"modele": "mls/medium/fr_FR-mls-medium", "locuteur": "0", "lenteur": "1.12"},
 }
 
 
@@ -85,7 +84,7 @@ def main() -> int:
                 subprocess.run(commande, check=True, capture_output=True)
                 subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav), "-ac", "1", "-b:a", "40k", str(mp3)], check=True)
             print(f"{voix} {mp3.name}")
-        for ancien in dossier.glob("*.mp3"):
+        for ancien in dossier.glob("*.mp3"):  # fichiers qui ne servent plus
             if ancien.stem not in voulus:
                 ancien.unlink()
                 print(f"supprimé {voix}/{ancien.name}")
