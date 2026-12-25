@@ -468,17 +468,27 @@ function placerSectionsAGauche() {
 }
 placerSectionsAGauche();
 
-/** Téléphone et iPad à la verticale : le profil s’affiche en haut, juste sous « Bonjour », avant le résumé. */
+/** Téléphone et iPad à la verticale : le profil s’affiche en haut, juste sous « Bonjour », avant le résumé ;
+ *  « À faire » passe sous « Pour prendre soin de vous ». */
 function placerProfil() {
   const profil = $("#profil");
   const resume = $("[data-resume]");
+  const aFaire = $("[data-a-faire]");
+  const bienEtre = $("#bien-etre");
   if (!profil || !resume) return;
   const repere = document.createComment("place d’origine du profil");
   profil.before(repere);
+  const repereAFaire = document.createComment("place d’origine de « À faire »");
+  aFaire?.before(repereAFaire);
   const etroit = window.matchMedia("(max-width: 900px)");
   const appliquer = () => {
-    if (etroit.matches) { resume.before(profil); profil.classList.add("espace__profil-haut"); }
-    else { repere.after(profil); profil.classList.remove("espace__profil-haut"); }
+    if (etroit.matches) {
+      resume.before(profil); profil.classList.add("espace__profil-haut");
+      if (aFaire && bienEtre) bienEtre.after(aFaire);
+    } else {
+      repere.after(profil); profil.classList.remove("espace__profil-haut");
+      if (aFaire) repereAFaire.after(aFaire);
+    }
   };
   appliquer();
   etroit.addEventListener?.("change", appliquer);
@@ -578,7 +588,7 @@ function blocResume(inscriptions, parId, adhesion) {
     h("nav", { class: "espace__resume-bloc", "aria-label": "Aller à une partie de mon espace" },
       h("p", { class: "surtitre" }, "Aller directement à"),
       h("ul", { class: "espace__resume-liens" },
-        [["Mes inscriptions", "#titre-inscriptions"], ["Mes simulations", "#titre-simulations"],
+        [["Mes inscriptions", "#titre-inscriptions"], ["Prochaines sessions", "#titre-a-venir"], ["Mes simulations", "#titre-simulations"],
           ["Mes outils", "#titre-mes-outils"], ["Ma progression Permis", "#titre-permis"], ["Mes messages", "#titre-messages"],
           ["Mes ressources", "#titre-ressources"], ["Comment allez-vous\u00a0?", "#titre-point"],
           ...($("[data-raccourci-pieces]") && !$("[data-raccourci-pieces]").hidden ? [["Tickets et factures", "#titre-pieces"]] : []),
