@@ -2054,3 +2054,5 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
   body.espace-en-page .espace__intro { display: none; }
   .espace__resume-liens { grid-template-columns: 1fr 1fr; }
 }
+/* Profil en haut sur téléphone : sans le trait de séparation des parties */
+.espace__profil-haut { border-top: 0; padding-top: 0; margin-top: 4px; }

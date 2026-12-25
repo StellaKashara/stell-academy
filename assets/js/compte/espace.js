@@ -468,6 +468,23 @@ function placerSectionsAGauche() {
 }
 placerSectionsAGauche();
 
+/** Téléphone et iPad à la verticale : le profil s’affiche en haut, juste sous « Bonjour », avant le résumé. */
+function placerProfil() {
+  const profil = $("#profil");
+  const resume = $("[data-resume]");
+  if (!profil || !resume) return;
+  const repere = document.createComment("place d’origine du profil");
+  profil.before(repere);
+  const etroit = window.matchMedia("(max-width: 900px)");
+  const appliquer = () => {
+    if (etroit.matches) { resume.before(profil); profil.classList.add("espace__profil-haut"); }
+    else { repere.after(profil); profil.classList.remove("espace__profil-haut"); }
+  };
+  appliquer();
+  etroit.addEventListener?.("change", appliquer);
+}
+placerProfil();
+
 /** Sur tous les écrans : l’accueil montre le profil, « À faire », les outils bien-être et « Mes inscriptions ».
  *  Un lien de « Aller directement à » ouvre la partie choisie comme une nouvelle page à droite (seule, avec « Retour »).
  *  Sur un écran étroit, toutes les parties restent affichées les unes sous les autres. */
