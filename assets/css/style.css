@@ -2029,3 +2029,6 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
 .espace__gauche:empty { display: none; }
 .espace__gauche .espace__section { margin-top: 18px; }
 .espace__gauche .sessions-cartes, .espace__gauche [data-a-venir] ul { grid-template-columns: 1fr !important; }
+/* Ordinateur et iPad : une seule partie ouverte à droite (choisie dans « Aller directement à »). */
+.espace--onglets > .espace__section:not(.espace__section--premiere):not([data-a-gauche]):not(.est-ouvert) { display: none; }
+.espace__resume-liens a[aria-current] { font-weight: 700; text-decoration-thickness: 2px; }

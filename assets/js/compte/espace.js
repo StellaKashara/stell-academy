@@ -468,6 +468,49 @@ function placerSectionsAGauche() {
 }
 placerSectionsAGauche();
 
+/** Ordinateur et iPad : à droite, une seule partie à la fois (celle choisie dans « Aller directement à »),
+ *  sous le profil. Sur un écran étroit, toutes les parties restent affichées les unes sous les autres. */
+const ONGLET_PAR_DEFAUT = "inscriptions";
+let ongletOuvert = ONGLET_PAR_DEFAUT;
+function sectionsOnglets() {
+  return [...document.querySelectorAll('[data-etat="tableau"] > .espace__section:not(.espace__section--premiere):not([data-a-gauche])')];
+}
+function ouvrirOnglet(cible, defiler = false) {
+  const sections = sectionsOnglets();
+  const section = typeof cible === "string" ? sections.find((sec) => sec.id === cible || sec.querySelector(`#${CSS.escape(cible)}`)) : cible;
+  if (!section) return false;
+  ongletOuvert = section.id || section.getAttribute("aria-labelledby");
+  sections.forEach((sec) => sec.classList.toggle("est-ouvert", sec === section));
+  document.querySelectorAll(".espace__resume-liens a").forEach((a) => {
+    const cibleLien = a.getAttribute("href").slice(1);
+    a.toggleAttribute("aria-current", Boolean(section.id === cibleLien || section.querySelector(`#${CSS.escape(cibleLien)}`)));
+  });
+  if (defiler) $("[data-etat=\"tableau\"]")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  return true;
+}
+function brancherOnglets() {
+  const tableau = $('[data-etat="tableau"]');
+  if (!tableau || tableau.dataset.onglets) return;
+  tableau.dataset.onglets = "1";
+  sectionsOnglets().forEach((sec) => { if (!sec.id) sec.id = sec.getAttribute("aria-labelledby").replace(/^titre-/, ""); });
+  const large = window.matchMedia("(min-width: 901px)");
+  const appliquer = () => {
+    tableau.classList.toggle("espace--onglets", large.matches);
+    if (large.matches) ouvrirOnglet(ongletOuvert);
+  };
+  appliquer();
+  large.addEventListener?.("change", appliquer);
+  // Tout lien interne vers une partie (raccourcis, « À faire », « Renoncer au contrat ici »…) ouvre cette partie.
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a || !large.matches) return;
+    const id = a.getAttribute("href").slice(1);
+    if (id && ouvrirOnglet(id, true)) e.preventDefault();
+  });
+  const depuisAdresse = location.hash.slice(1);
+  if (depuisAdresse && large.matches) ouvrirOnglet(depuisAdresse);
+}
+
 /** Colonne de gauche (ordinateur et iPad) : l’essentiel en un coup d’œil, des raccourcis et la méditation du jour. */
 function blocResume(inscriptions, parId, adhesion) {
   const aVenir = inscriptions
@@ -489,10 +532,12 @@ function blocResume(inscriptions, parId, adhesion) {
     h("nav", { class: "espace__resume-bloc", "aria-label": "Aller à une partie de mon espace" },
       h("p", { class: "surtitre" }, "Aller directement à"),
       h("ul", { class: "espace__resume-liens" },
-        [["Mes inscriptions", "#titre-inscriptions"], ["Prochaines sessions", "#titre-a-venir"], ["Mes simulations", "#titre-simulations"],
+        [["Mes inscriptions", "#titre-inscriptions"], ["Mes simulations", "#titre-simulations"],
           ["Mes outils", "#titre-mes-outils"], ["Ma progression Permis", "#titre-permis"], ["Mes messages", "#titre-messages"],
-          ["Mes ressources", "#titre-ressources"], ["Mon profil", "#titre-profil"],
-          ...($("[data-raccourci-pieces]") && !$("[data-raccourci-pieces]").hidden ? [["Tickets et factures", "#titre-pieces"]] : [])]
+          ["Mes ressources", "#titre-ressources"], ["Comment allez-vous ?", "#titre-point"],
+          ...($("[data-raccourci-pieces]") && !$("[data-raccourci-pieces]").hidden ? [["Tickets et factures", "#titre-pieces"]] : []),
+          ...($("[data-section-droits]") && !$("[data-section-droits]").hidden ? [["Mes droits d’étudiant/e", "#titre-droits"]] : []),
+          ["Renoncer à un contrat", "#titre-renoncer"]]
           .map(([t, a]) => h("li", {}, lien(t, a))))),
     m ? h("div", { class: "espace__resume-bloc espace__resume-meditation" },
       h("p", { class: "surtitre" }, "Méditation du jour"),
@@ -1392,6 +1437,8 @@ async function afficherTableau() {
   // Colonne de gauche (ordinateur et iPad), en dernier : elle reprend l’état des parties ci-dessus.
   const resume = $("[data-resume]");
   if (resume) { resume.replaceChildren(...blocResume(inscriptions, parId, adhesion)); resume.hidden = false; }
+  brancherOnglets();
+  if (window.matchMedia("(min-width: 901px)").matches) ouvrirOnglet(ongletOuvert);
 }
 
 // --- Aiguillage ------------------------------------------------------------------------------------
