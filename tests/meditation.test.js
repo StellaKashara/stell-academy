@@ -108,6 +108,6 @@ test("audio : chaque fichier annoncé existe, et l’empreinte est stable", () =
     for (const id of ids) assert.ok(existsSync(new URL(`../assets/audio/meditation/${voix}/${id}.mp3`, import.meta.url)), `${voix}/${id}`);
   }
   // les consignes des séances ont leur version audio ; la méditation du jour reste sans audio
-  assert.ok(AUDIO_DISPONIBLE.feminine.includes(empreinte(texteEtape(seance("scan", 5).etapes[1])));
+  assert.ok(AUDIO_DISPONIBLE.feminine.includes(empreinte(texteEtape(seance("scan", 5).etapes[1]))));
   assert.ok(!AUDIO_DISPONIBLE.feminine.includes(empreinte(texteMeditation(TEXTES[0]))));
 });
