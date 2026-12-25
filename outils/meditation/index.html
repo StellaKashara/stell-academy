@@ -16,7 +16,7 @@
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../../assets/fonts/bodoni-moda-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/style.css?v=518a512efe">
+<link rel="stylesheet" href="../../assets/css/style.css?v=2afdb5675b">
 <script>document.documentElement.classList.add("js");</script>
 <script src="../../assets/js/site.js?v=1614660206" defer></script>
 </head>
@@ -122,6 +122,20 @@
   </div>
 </section>
 
+<section class="bloc" id="meditation-du-jour" aria-labelledby="titre-texte-jour">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">À lire</p><h2 id="titre-texte-jour">Méditation <em>du jour.</em></h2><p id="date-texte" class="note"></p></div></div>
+    <div class="texte-du-jour-grille">
+      <article class="texte-du-jour" id="texte-du-jour" aria-live="polite"></article>
+      <details class="details texte-du-jour__liste">
+        <summary>Tous les thèmes</summary>
+        <p class="note">Une nouvelle méditation chaque jour, sans répétition pendant un an. Vous pouvez aussi relire un thème qui vous parle.</p>
+        <ul id="liste-textes"></ul>
+      </details>
+    </div>
+  </div>
+</section>
+
 <section class="bloc beige guide" aria-labelledby="titre-guide">
   <div class="conteneur">
     <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Méditer, <em>simplement.</em></h2></div></div>
@@ -132,6 +146,7 @@
 </section>
 
 <script type="module" src="../../assets/outils/meditation.js?v=37af883703"></script>
+<script type="module" src="../../assets/outils/meditation-texte.js?v=887fd0e333"></script>
 <div hidden data-sauvegarde data-outil="meditation" data-nom="Stell’ Méditation" data-racine="../../" data-apercu=""></div>
 <script type="module" src="../../assets/js/compte/sauvegarde.js?v=e3e29a0e0b"></script>
 <script type="module" src="../../assets/js/compte/acces-outils.js?v=0d76a574d3"></script>

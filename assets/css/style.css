@@ -1975,3 +1975,17 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
 @media (prefers-reduced-motion: reduce) { .meditation__cercle--actif { animation: none; } }
 .meditation-themes .choix span { flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; text-align: left; }
 .meditation-themes .choix small { font-size: 14px; line-height: 1.4; opacity: .85; }
+/* Méditation du jour (textes à lire) */
+.texte-du-jour-grille { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+@media (max-width: 860px) { .texte-du-jour-grille { grid-template-columns: 1fr; } }
+.texte-du-jour { max-width: 68ch; padding: clamp(20px, 3vw, 36px); background: var(--surface); border: 1px solid var(--filet-clair); scroll-margin-top: 90px; }
+.texte-du-jour__titre { font-family: var(--police-titre); font-size: clamp(28px, 3vw, 38px); margin: 6px 0 14px; }
+.texte-du-jour__situation { font-style: italic; }
+.texte-du-jour h4 { font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; margin: 20px 0 6px; }
+.texte-du-jour p { line-height: 1.7; }
+.texte-du-jour__lecon { margin-top: 20px; padding: 14px 18px; border-left: 3px solid var(--lien); background: var(--fond-alt); }
+.texte-du-jour__lecon h4 { margin-top: 0; }
+.texte-du-jour__lecon p { margin: 0; font-weight: 600; }
+.texte-du-jour__liste ul { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-direction: column; gap: 6px; max-height: 60vh; overflow: auto; }
+.texte-du-jour__liste button { text-align: left; }
+.texte-du-jour__liste button[aria-current="true"] { font-weight: 700; }

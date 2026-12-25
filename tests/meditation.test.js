@@ -41,3 +41,30 @@ test("méditation : étape à chaque instant", () => {
   assert.equal(minutesSecondes(245), "4:05");
   assert.equal(minutesSecondes(-2), "0:00");
 });
+
+import { TEXTES, indexDuJour, numeroDuJour, OBJECTIF } from "../assets/outils/moteurs/meditations-du-jour.js";
+
+test("méditations à lire : textes complets, titres et thèmes uniques", () => {
+  assert.ok(TEXTES.length >= 60 && TEXTES.length <= OBJECTIF);
+  for (const t of TEXTES) {
+    for (const champ of ["theme", "titre", "situation", "regard", "lecon"]) assert.ok(t[champ] && t[champ].length > 5, `${t.titre} : ${champ}`);
+    const mots = `${t.situation} ${t.regard} ${t.lecon}`.split(/\s+/).length;
+    assert.ok(mots >= 90 && mots <= 320, `${t.titre} : ${mots} mots`);
+  }
+  assert.equal(new Set(TEXTES.map((t) => t.titre)).size, TEXTES.length, "titre en double");
+  assert.equal(new Set(TEXTES.map((t) => t.theme)).size, TEXTES.length, "thème en double");
+});
+
+test("méditations à lire : un texte différent chaque jour, premier texte le 25 décembre 2026", () => {
+  assert.equal(numeroDuJour(new Date(2026, 11, 25, 23, 30)), 0);
+  assert.equal(indexDuJour(new Date(2026, 11, 25)), 0);
+  assert.equal(indexDuJour(new Date(2026, 11, 26)), 1);
+  // 365 jours différents quand les 365 textes existent
+  const vus = new Set();
+  for (let j = 0; j < 365; j++) vus.add(indexDuJour(new Date(2026, 11, 25 + j), 365));
+  assert.equal(vus.size, 365);
+  assert.equal(indexDuJour(new Date(2027, 11, 25), 365), 0);
+  // en attendant les 365 textes, toujours un texte valide
+  assert.ok(indexDuJour(new Date(2027, 5, 1)) < TEXTES.length);
+  assert.ok(indexDuJour(new Date(2026, 0, 1)) >= 0);
+});
