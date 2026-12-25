@@ -1,5 +1,6 @@
 // Stell’ A-cademy — « Méditation du jour » (textes à lire) dans Stell’ Méditation. Rien n’est enregistré ni envoyé.
 import { TEXTES, indexDuJour } from "./moteurs/meditations-du-jour.js";
+import { voixDisponible, lire, arreterVoix } from "./voix.js";
 
 const carte = document.getElementById("texte-du-jour");
 const liste = document.getElementById("liste-textes");
@@ -31,16 +32,10 @@ function afficher(index, defiler = false) {
   if (defiler) carte.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
-// Lecture à voix haute, avec la voix française de l’appareil (aucun envoi : synthèse vocale du navigateur).
-const voix = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
+// Lecture à voix haute (voir voix.js).
+const voix = voixDisponible;
 let texteCourant = null;
 let enLecture = false;
-function choisirVoix() {
-  const toutes = speechSynthesis.getVoices().filter((v) => /^fr/i.test(v.lang));
-  const preferees = ["fr-BE", "fr-FR", "fr-CA", "fr-CH"];
-  return toutes.find((v) => /premium|enhanced|natural|neural/i.test(v.name) && preferees.includes(v.lang))
-    || preferees.map((l) => toutes.find((v) => v.lang === l)).find(Boolean) || toutes[0] || null;
-}
 function majBoutonLecture() {
   const b = carte.querySelector("[data-lire]");
   if (b) b.textContent = enLecture ? "■ Arrêter la lecture" : "▶ Écouter la méditation";
@@ -48,30 +43,20 @@ function majBoutonLecture() {
 function arreterLecture() {
   if (!voix) return;
   enLecture = false;
-  speechSynthesis.cancel();
+  arreterVoix();
   majBoutonLecture();
 }
 function basculerLecture() {
   if (enLecture) { arreterLecture(); return; }
   const t = texteCourant;
   if (!t) return;
-  speechSynthesis.cancel();
-  const morceaux = [`${t.theme}. ${t.titre}.`, t.situation, "Un autre regard.", t.regard, "À retenir.", t.lecon]
-    .map((m) => m.replace(/(\p{L})\/(\p{L}+)/gu, "$1")); // « seul/e » est lu « seul »
-  const v = choisirVoix();
-  morceaux.forEach((m, i) => {
-    const u = new SpeechSynthesisUtterance(m);
-    u.lang = v?.lang || "fr-FR";
-    if (v) u.voice = v;
-    u.rate = 0.9; // un peu plus lent : rythme de méditation
-    u.pitch = 1;
-    if (i === morceaux.length - 1) u.onend = () => { enLecture = false; majBoutonLecture(); };
-    speechSynthesis.speak(u);
-  });
+  document.dispatchEvent(new CustomEvent("stell-voix", { detail: "texte" }));
+  lire([`${t.theme}. ${t.titre}.`, t.situation, "Un autre regard.", t.regard, "À retenir.", t.lecon], { fin: () => { enLecture = false; majBoutonLecture(); } });
   enLecture = true;
   majBoutonLecture();
 }
-if (voix) speechSynthesis.getVoices(); // charge la liste des voix
+// Une seule voix à la fois : si la séance guidée se met à parler, la lecture du texte s’arrête.
+document.addEventListener("stell-voix", (e) => { if (e.detail !== "texte" && enLecture) { enLecture = false; majBoutonLecture(); } });
 document.addEventListener("visibilitychange", () => { if (document.hidden) arreterLecture(); });
 window.addEventListener("pagehide", arreterLecture);
 

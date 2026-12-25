@@ -1,5 +1,6 @@
 // Stell’ A-cademy — interface « Stell’ Méditation ». Rien n’est enregistré ni envoyé.
 import { THEMES, seance, etapeA, minutesSecondes } from "./moteurs/meditation.js";
+import { voixDisponible, lire, arreterVoix } from "./voix.js";
 import { MELODIES, GROUPES, NATURES, contexte, cloche, volumeMelodie, volumeNature, jouerMelodie, jouerNature, toutArreter, sonEnCours } from "./meditation-sons.js";
 
 const form = document.getElementById("form");
@@ -45,6 +46,10 @@ boutonEssai.addEventListener("click", () => {
   if (sonEnCours()) toutArreter(); else lancerSons();
   majEssai();
 });
+// Lecture des consignes : masquée si l’appareil n’a pas de voix ; coupée tout de suite si on la décoche.
+const caseVoix = form.querySelector("[name=voix]");
+if (!voixDisponible) caseVoix.closest("label").style.display = "none";
+caseVoix.addEventListener("change", () => { if (!caseVoix.checked) arreterVoix(); });
 document.getElementById("tester-cloche").addEventListener("click", () => { try { cloche(); } catch { /* sans son */ } });
 
 // Écran allumé pendant la séance (si l’appareil le permet)
@@ -82,6 +87,7 @@ function arreter(fin = false) {
   form.querySelectorAll("input, select").forEach((i) => { i.disabled = false; });
   if (fin) sonner();
   toutArreter();
+  arreterVoix();
   majEssai();
   afficherRepos(fin);
 }
@@ -99,6 +105,10 @@ function tic() {
     numero.textContent = total > 1 ? `Étape ${e.index + 1} sur ${total}` : "";
     titre.textContent = e.etape.titre;
     texte.textContent = e.etape.texte;
+    if (form.querySelector("[name=voix]")?.checked) {
+      document.dispatchEvent(new CustomEvent("stell-voix", { detail: "seance" }));
+      lire([e.etape.titre + ".", e.etape.texte], { vitesse: 0.85 });
+    }
   }
 }
 
@@ -108,7 +118,7 @@ bouton.addEventListener("click", () => {
   s = seance(d.get("theme"), d.get("duree"));
   form.querySelectorAll("input, select").forEach((i) => { i.disabled = true; });
   // la cloche, la mélodie, la nature et les volumes restent réglables pendant la séance
-  ["cloche", "melodie", "nature", "volume-melodie", "volume-nature"].forEach((n) => { form.querySelector(`[name=${n}]`).disabled = false; });
+  ["cloche", "voix", "melodie", "nature", "volume-melodie", "volume-nature"].forEach((n) => { form.querySelector(`[name=${n}]`).disabled = false; });
   bouton.textContent = "Arrêter";
   cercle.classList.add("meditation__cercle--actif");
   garderEcran();
