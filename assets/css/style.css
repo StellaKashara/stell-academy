@@ -2003,3 +2003,4 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
 .texte-du-jour__liste button { text-align: left; }
 .texte-du-jour__liste button[aria-current="true"] { font-weight: 700; }
 .texte-du-jour__by { margin-right: 0.3em; }
+.espace__bien-etre { margin-bottom: 24px; } .espace__bien-etre h3 .note { font-weight: 400; }

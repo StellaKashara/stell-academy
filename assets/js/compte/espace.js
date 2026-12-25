@@ -448,11 +448,23 @@ function libellePaiement(i) {
   return `À régler · ${libellePrix(Number(i.montant))}`;
 }
 
+// Outils bien-être gratuits, proposés dans chaque espace (décision de la fondatrice du 25/12/2026).
+const OUTILS_BIEN_ETRE = ["meditation", "respiration", "vide-tete", "boussole", "trousse"];
+
 function blocOutils() {
-  const slugs = outilsPour(profilCourant.profil, outilsVisibles, profilCourant.domaine);
+  const bienEtre = OUTILS_BIEN_ETRE.filter((slug) => slug in outilsVisibles);
+  const slugs = outilsPour(profilCourant.profil, outilsVisibles, profilCourant.domaine).filter((slug) => !bienEtre.includes(slug));
   const modeles = $("#cartes-outils-modeles")?.content;
-  const cartes = modeles ? slugs.map((slug) => modeles.querySelector(`[data-slug="${slug}"]`)?.cloneNode(true)).filter(Boolean) : [];
+  const carte = (slug) => modeles?.querySelector(`[data-slug="${slug}"]`)?.cloneNode(true);
+  const cartes = modeles ? slugs.map(carte).filter(Boolean) : [];
+  const cartesBienEtre = modeles ? bienEtre.map(carte).filter(Boolean) : [];
   return h("div", {},
+    bienEtre.length ? h("div", { class: "espace__bien-etre" },
+      h("h3", {}, "Pour prendre soin de vous ", h("span", { class: "note" }, "· gratuit")),
+      cartesBienEtre.length
+        ? h("ul", { class: "cartes-outils cartes-outils--espace" }, cartesBienEtre)
+        : h("ul", { class: "raccourcis" }, bienEtre.map((slug) => h("li", {}, h("a", { href: lienSite(`outils/${slug}/`) }, nomSigne(outilsVisibles[slug])))))) : null,
+    slugs.length ? h("h3", {}, "Selon votre profil") : null,
     cartes.length
       ? h("ul", { class: "cartes-outils cartes-outils--espace" }, cartes)
       : h("ul", { class: "raccourcis" }, slugs.map((slug) =>
