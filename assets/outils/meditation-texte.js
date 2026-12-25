@@ -20,7 +20,7 @@ function afficher(index, defiler = false) {
   texteCourant = t;
   carte.innerHTML = `<div class="texte-du-jour__tete">
       <p class="texte-du-jour__theme"><span class="visuellement-cache">Thème du jour : </span>${echapper(t.theme)}</p>
-      <p class="texte-du-jour__signature">By Stella K.</p>
+      <p class="texte-du-jour__signature">by Stella K.</p>
     </div>
     <h3 class="texte-du-jour__titre">${echapper(t.titre)}</h3>
     ${voix ? `<p class="texte-du-jour__ecoute"><button type="button" class="bouton bouton--trait" data-lire>▶ Écouter la méditation</button></p>` : ""}
