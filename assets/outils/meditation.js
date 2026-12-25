@@ -1,6 +1,6 @@
 // Stell’ A-cademy — interface « Stell’ Méditation ». Rien n’est enregistré ni envoyé.
 import { THEMES, seance, etapeA, minutesSecondes } from "./moteurs/meditation.js";
-import { voixDisponible, lire, arreterVoix } from "./voix.js";
+import { voixDisponible, lire, arreterVoix, listeVoix, voixChoisie, choisirVoix, quandVoixPretes } from "./voix.js";
 import { MELODIES, GROUPES, NATURES, contexte, cloche, volumeMelodie, volumeNature, jouerMelodie, jouerNature, toutArreter, sonEnCours } from "./meditation-sons.js";
 
 const form = document.getElementById("form");
@@ -50,6 +50,19 @@ boutonEssai.addEventListener("click", () => {
 const caseVoix = form.querySelector("[name=voix]");
 if (!voixDisponible) caseVoix.closest("label").style.display = "none";
 caseVoix.addEventListener("change", () => { if (!caseVoix.checked) arreterVoix(); });
+// Choix de la voix (la plus naturelle est proposée en premier)
+const blocVoix = document.getElementById("bloc-voix");
+const choixVoix = document.getElementById("choix-voix");
+quandVoixPretes(() => {
+  const liste = listeVoix();
+  if (!liste.length) return;
+  const actuelle = voixChoisie()?.name;
+  choixVoix.innerHTML = liste.map((v) => `<option value="${v.name.replace(/"/g, "&quot;")}"${v.name === actuelle ? " selected" : ""}>${v.name.replace(/</g, "&lt;")} (${v.lang})</option>`).join("");
+  blocVoix.hidden = false;
+});
+choixVoix.addEventListener("change", () => choisirVoix(choixVoix.value));
+document.getElementById("essayer-voix").addEventListener("click", () =>
+  lire(["Bonjour. Installez-vous confortablement, et laissez-vous guider."]));
 document.getElementById("tester-cloche").addEventListener("click", () => { try { cloche(); } catch { /* sans son */ } });
 
 // Écran allumé pendant la séance (si l’appareil le permet)
@@ -107,7 +120,7 @@ function tic() {
     texte.textContent = e.etape.texte;
     if (form.querySelector("[name=voix]")?.checked) {
       document.dispatchEvent(new CustomEvent("stell-voix", { detail: "seance" }));
-      lire([e.etape.titre + ".", e.etape.texte], { vitesse: 0.85 });
+      lire([e.etape.titre + ".", e.etape.texte], { vitesse: 0.92 });
     }
   }
 }
@@ -118,7 +131,7 @@ bouton.addEventListener("click", () => {
   s = seance(d.get("theme"), d.get("duree"));
   form.querySelectorAll("input, select").forEach((i) => { i.disabled = true; });
   // la cloche, la mélodie, la nature et les volumes restent réglables pendant la séance
-  ["cloche", "voix", "melodie", "nature", "volume-melodie", "volume-nature"].forEach((n) => { form.querySelector(`[name=${n}]`).disabled = false; });
+  ["cloche", "voix", "choix-voix", "melodie", "nature", "volume-melodie", "volume-nature"].forEach((n) => { form.querySelector(`[name=${n}]`).disabled = false; });
   bouton.textContent = "Arrêter";
   cercle.classList.add("meditation__cercle--actif");
   garderEcran();

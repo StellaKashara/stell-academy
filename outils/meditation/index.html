@@ -112,6 +112,21 @@
           <input type="range" id="volume-nature" name="volume-nature" min="0" max="100" step="5" value="40">
         </div>
         <label class="choix"><input type="checkbox" name="voix" checked><span>Lire les consignes à voix haute</span></label>
+        <div class="champ" id="bloc-voix" hidden>
+          <label for="choix-voix">Voix de lecture</label>
+          <select id="choix-voix" name="choix-voix"></select>
+          <p><button type="button" class="bouton-lien" id="essayer-voix">Écouter cette voix</button></p>
+          <details class="details">
+            <summary>Une voix plus naturelle&nbsp;?</summary>
+            <p class="note">La voix vient de votre appareil. Les voix « améliorées » sont beaucoup plus naturelles et gratuites&nbsp;:</p>
+            <ul class="note">
+              <li><strong>iPhone et iPad</strong>&nbsp;: Réglages › Accessibilité › Contenu énoncé › Voix › Français, puis téléchargez une voix « améliorée » ou « premium » (par exemple Amélie ou Thomas).</li>
+              <li><strong>Mac</strong>&nbsp;: Réglages Système › Accessibilité › Contenu énoncé › Voix du système › Gérer les voix › Français.</li>
+              <li><strong>Ordinateur Windows</strong>&nbsp;: ouvrez le site avec Microsoft Edge, qui propose des voix naturelles (par exemple « Denise »).</li>
+            </ul>
+            <p class="note">Rechargez ensuite cette page et choisissez la nouvelle voix dans la liste.</p>
+          </details>
+        </div>
         <label class="choix"><input type="checkbox" name="cloche" checked><span>Cloche douce au début, entre les étapes et à la fin</span></label>
         <div class="actions">
           <button type="button" class="bouton bouton--trait" id="essayer-son">Écouter</button>
@@ -153,7 +168,7 @@
   </div>
 </section>
 
-<script type="module" src="../../assets/outils/meditation.js?v=ff78efe2e6"></script>
+<script type="module" src="../../assets/outils/meditation.js?v=02dcaf4cb0"></script>
 <script type="module" src="../../assets/outils/meditation-texte.js?v=c2c32be60f"></script>
 <div hidden data-sauvegarde data-outil="meditation" data-nom="Stell’ Méditation" data-racine="../../" data-apercu=""></div>
 <script type="module" src="../../assets/js/compte/sauvegarde.js?v=e3e29a0e0b"></script>
