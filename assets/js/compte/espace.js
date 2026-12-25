@@ -468,24 +468,47 @@ function placerSectionsAGauche() {
 }
 placerSectionsAGauche();
 
-/** Ordinateur et iPad : à droite, une seule partie à la fois (celle choisie dans « Aller directement à »),
- *  sous le profil. Sur un écran étroit, toutes les parties restent affichées les unes sous les autres. */
+/** Ordinateur et iPad : l’accueil à droite montre le profil, « À faire », les outils bien-être et « Mes inscriptions ».
+ *  Un lien de « Aller directement à » ouvre la partie choisie comme une nouvelle page à droite (seule, avec « Retour »).
+ *  Sur un écran étroit, toutes les parties restent affichées les unes sous les autres. */
 const ONGLET_PAR_DEFAUT = "inscriptions";
 let ongletOuvert = ONGLET_PAR_DEFAUT;
+let enPage = false;
+const ecranLarge = () => window.matchMedia("(min-width: 901px)").matches;
 function sectionsOnglets() {
   return [...document.querySelectorAll('[data-etat="tableau"] > .espace__section:not(.espace__section--premiere):not(.espace__section--toujours):not([data-a-gauche])')];
 }
-function ouvrirOnglet(cible, defiler = false) {
+function boutonRetour() {
+  let b = $("[data-retour-espace]");
+  if (!b) {
+    b = h("button", { class: "bouton-lien espace__retour", type: "button", "data-retour-espace": "" }, "← Retour à mon espace");
+    b.addEventListener("click", () => history.state?.ongletEspace ? history.back() : ouvrirOnglet(ONGLET_PAR_DEFAUT, { page: false }));
+  }
+  return b;
+}
+function ouvrirOnglet(cible, { page = false, historique = false } = {}) {
   const sections = sectionsOnglets();
   const section = typeof cible === "string" ? sections.find((sec) => sec.id === cible || sec.querySelector(`#${CSS.escape(cible)}`)) : cible;
   if (!section) return false;
-  ongletOuvert = section.id || section.getAttribute("aria-labelledby");
+  ongletOuvert = section.id;
+  enPage = page;
+  const tableau = $('[data-etat="tableau"]');
+  tableau.classList.toggle("espace--page", page);
   sections.forEach((sec) => sec.classList.toggle("est-ouvert", sec === section));
+  if (page) {
+    section.prepend(boutonRetour());
+    section.classList.remove("espace__apparition");
+    void section.offsetWidth; // relance l’animation d’ouverture
+    section.classList.add("espace__apparition");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (historique) history.pushState({ ongletEspace: section.id }, "", `#${section.id}`);
+  } else {
+    $("[data-retour-espace]")?.remove();
+  }
   document.querySelectorAll(".espace__resume-liens a").forEach((a) => {
-    const cibleLien = a.getAttribute("href").slice(1);
-    a.toggleAttribute("aria-current", Boolean(section.id === cibleLien || section.querySelector(`#${CSS.escape(cibleLien)}`)));
+    const id = a.getAttribute("href").slice(1);
+    a.toggleAttribute("aria-current", page && Boolean(section.id === id || section.querySelector(`#${CSS.escape(id)}`)));
   });
-  if (defiler) $("[data-etat=\"tableau\"]")?.scrollIntoView({ behavior: "smooth", block: "start" });
   return true;
 }
 function brancherOnglets() {
@@ -496,7 +519,8 @@ function brancherOnglets() {
   const large = window.matchMedia("(min-width: 901px)");
   const appliquer = () => {
     tableau.classList.toggle("espace--onglets", large.matches);
-    if (large.matches) ouvrirOnglet(ongletOuvert);
+    if (large.matches) ouvrirOnglet(ongletOuvert, { page: enPage });
+    else { tableau.classList.remove("espace--page"); $("[data-retour-espace]")?.remove(); }
   };
   appliquer();
   large.addEventListener?.("change", appliquer);
@@ -506,15 +530,21 @@ function brancherOnglets() {
     const repli = $("[data-repli-sessions]");
     if (a && repli) repli.open = true;
   });
-  // Tout lien interne vers une partie (raccourcis, « À faire », « Renoncer au contrat ici »…) ouvre cette partie.
+  // Tout lien interne vers une partie (raccourcis, « À faire », « Renoncer au contrat ici »…) l’ouvre comme une page.
   document.addEventListener("click", (e) => {
     const a = e.target.closest('a[href^="#"]');
     if (!a || !large.matches) return;
     const id = a.getAttribute("href").slice(1);
-    if (id && ouvrirOnglet(id, true)) e.preventDefault();
+    if (id && ouvrirOnglet(id, { page: true, historique: true })) e.preventDefault();
+  });
+  // Bouton « précédent » du navigateur : revient à la partie d’avant, ou à l’accueil de l’espace.
+  window.addEventListener("popstate", (e) => {
+    if (!large.matches) return;
+    if (e.state?.ongletEspace) ouvrirOnglet(e.state.ongletEspace, { page: true });
+    else ouvrirOnglet(ONGLET_PAR_DEFAUT, { page: false });
   });
   const depuisAdresse = location.hash.slice(1);
-  if (depuisAdresse && large.matches) ouvrirOnglet(depuisAdresse);
+  if (depuisAdresse && large.matches && ouvrirOnglet(depuisAdresse, { page: true })) history.replaceState({ ongletEspace: ongletOuvert }, "", location.hash);
 }
 
 /** Colonne de gauche (ordinateur et iPad) : l’essentiel en un coup d’œil, des raccourcis et la méditation du jour. */
@@ -1446,7 +1476,7 @@ async function afficherTableau() {
   const resume = $("[data-resume]");
   if (resume) { resume.replaceChildren(...blocResume(inscriptions, parId, adhesion)); resume.hidden = false; }
   brancherOnglets();
-  if (window.matchMedia("(min-width: 901px)").matches) ouvrirOnglet(ongletOuvert);
+  if (ecranLarge()) ouvrirOnglet(ongletOuvert, { page: enPage });
 }
 
 // --- Aiguillage ------------------------------------------------------------------------------------

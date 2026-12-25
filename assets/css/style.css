@@ -2039,3 +2039,11 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
 .espace__repli > summary::after { content: "Afficher ▾"; font-size: 14px; font-weight: 700; white-space: nowrap; }
 .espace__repli[open] > summary::after { content: "Masquer ▴"; }
 .espace__repli[open] > summary { margin-bottom: 16px; }
+/* « Nouvelle page » à droite : seule la partie choisie s’affiche, avec « Retour à mon espace ». */
+.espace--page > .espace__section--premiere, .espace--page > .espace__section--toujours, .espace--page > [data-a-faire], .espace--page > .espace__raccourcis { display: none; }
+.espace__retour { display: inline-block; margin: 0 0 18px; font-weight: 700; }
+.espace__apparition { animation: espace-page .35s ease-out; }
+@keyframes espace-page { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .espace__apparition { animation: none; } }
+.espace--page > .espace__section.est-ouvert { border-top: 0; padding-top: 0; margin-top: 0; }
+.espace__retour { display: block; width: fit-content; margin: 0 auto 18px 0; text-align: left; }
