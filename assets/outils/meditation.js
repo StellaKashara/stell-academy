@@ -1,5 +1,6 @@
 // Stell’ A-cademy — interface « Stell’ Méditation ». Rien n’est enregistré ni envoyé.
 import { THEMES, seance, etapeA, minutesSecondes } from "./moteurs/meditation.js";
+import { FONDS, contexte, cloche, volume, jouerFond, arreterFond, fondEnCours } from "./meditation-sons.js";
 
 const form = document.getElementById("form");
 const blocThemes = document.getElementById("themes");
@@ -15,30 +16,26 @@ const bouton = document.getElementById("demarrer");
 blocThemes.innerHTML = Object.entries(THEMES).map(([id, t], i) =>
   `<label class="choix"><input type="radio" name="theme" value="${id}"${i === 0 ? " checked" : ""}><span><strong>${t.nom}</strong><small>${t.resume}</small></span></label>`).join("");
 
-// Cloche douce, fabriquée par le navigateur (aucun fichier son)
-let audio = null;
-function cloche() {
-  if (!form.querySelector("[name=cloche]").checked) return;
-  try {
-    // iPhone et iPad : jouer le son même quand le bouton « silencieux » est activé (Safari 17 et plus).
-    try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch { /* ancien Safari */ }
-    audio = audio || new (window.AudioContext || window.webkitAudioContext)();
-    if (audio.state === "suspended") audio.resume();
-    const maintenant = audio.currentTime;
-    [[528, 0.32], [1056, 0.12], [1584, 0.06]].forEach(([frequence, volume]) => {
-      const o = audio.createOscillator();
-      const g = audio.createGain();
-      o.type = "sine";
-      o.frequency.value = frequence;
-      g.gain.setValueAtTime(0.0001, maintenant);
-      g.gain.exponentialRampToValueAtTime(volume, maintenant + 0.02);
-      g.gain.exponentialRampToValueAtTime(0.0001, maintenant + 4);
-      o.connect(g).connect(audio.destination);
-      o.start(maintenant);
-      o.stop(maintenant + 4.1);
-    });
-  } catch { /* sans son */ }
-}
+// Sons : cloche douce et fond sonore continu (voir meditation-sons.js)
+const choixFond = document.getElementById("fond");
+const curseurVolume = document.getElementById("volume");
+const boutonEssai = document.getElementById("essayer-fond");
+choixFond.innerHTML = Object.entries(FONDS).map(([id, nom]) => `<option value="${id}"${id === "pluie" ? " selected" : ""}>${nom}</option>`).join("");
+const sonner = () => { if (form.querySelector("[name=cloche]").checked) { try { cloche(); } catch { /* sans son */ } } };
+const majEssai = () => { boutonEssai.textContent = fondEnCours() && !minuteur ? "Arrêter l’écoute" : "Écouter le fond sonore"; };
+function appliquerVolume() { try { contexte(); volume(Number(curseurVolume.value) / 100); } catch { /* sans son */ } }
+curseurVolume.addEventListener("input", appliquerVolume);
+choixFond.addEventListener("change", () => {
+  if (minuteur || fondEnCours()) { appliquerVolume(); try { jouerFond(choixFond.value); } catch { /* sans son */ } }
+  majEssai();
+});
+boutonEssai.addEventListener("click", () => {
+  if (minuteur) return;
+  appliquerVolume();
+  try { fondEnCours() ? arreterFond() : jouerFond(choixFond.value); } catch { /* sans son */ }
+  majEssai();
+});
+document.getElementById("tester-cloche").addEventListener("click", () => { try { cloche(); } catch { /* sans son */ } });
 
 // Écran allumé pendant la séance (si l’appareil le permet)
 let verrouEcran = null;
@@ -73,7 +70,9 @@ function arreter(fin = false) {
   libererEcran();
   bouton.textContent = "Commencer";
   form.querySelectorAll("input, select").forEach((i) => { i.disabled = false; });
-  if (fin) cloche();
+  if (fin) sonner();
+  arreterFond();
+  majEssai();
   afficherRepos(fin);
 }
 
@@ -84,7 +83,7 @@ function tic() {
   temps.textContent = minutesSecondes(e.restant);
   barre.style.width = `${(e.progression * 100).toFixed(1)}%`;
   if (e.index !== indexCourant) {
-    if (indexCourant !== -1) cloche();
+    if (indexCourant !== -1) sonner();
     indexCourant = e.index;
     const total = s.etapes.length;
     numero.textContent = total > 1 ? `Étape ${e.index + 1} sur ${total}` : "";
@@ -98,23 +97,20 @@ bouton.addEventListener("click", () => {
   const d = new FormData(form);
   s = seance(d.get("theme"), d.get("duree"));
   form.querySelectorAll("input, select").forEach((i) => { i.disabled = true; });
-  form.querySelector("[name=cloche]").disabled = false; // la cloche peut être coupée pendant la séance
+  // la cloche, le fond sonore et le volume restent réglables pendant la séance
+  ["cloche", "fond", "volume"].forEach((n) => { form.querySelector(`[name=${n}]`).disabled = false; });
   bouton.textContent = "Arrêter";
   cercle.classList.add("meditation__cercle--actif");
   garderEcran();
-  cloche();
+  appliquerVolume();
+  sonner();
+  try { arreterFond(); jouerFond(choixFond.value); } catch { /* sans son */ }
+  majEssai();
   debut = performance.now();
   tic();
   minuteur = setInterval(tic, 250);
 });
 form.addEventListener("submit", (e) => e.preventDefault());
-document.getElementById("tester-cloche").addEventListener("click", () => {
-  const caseCloche = form.querySelector("[name=cloche]");
-  const avant = caseCloche.checked;
-  caseCloche.checked = true;
-  cloche();
-  caseCloche.checked = avant;
-});
 // Retour sur l’onglet : on redemande que l’écran reste allumé.
 document.addEventListener("visibilitychange", () => { if (!document.hidden && minuteur) garderEcran(); });
 afficherRepos();

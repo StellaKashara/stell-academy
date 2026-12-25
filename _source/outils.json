@@ -1556,9 +1556,9 @@
         "Indépendants",
         "Entreprises"
       ],
-      "description": "Des méditations guidées de 3 à 15 minutes : respiration, scan corporel, gratitude, avant un examen ou simple silence, avec une cloche douce.",
-      "chapeau": "Des méditations guidées de 3 à 15 minutes, étape par étape, avec une cloche douce. Choisissez votre séance, installez-vous et laissez-vous guider.",
-      "mots_cles": "méditation méditer pleine conscience calme stress détente scan corporel gratitude bienveillance examen silence cloche",
+      "description": "Des méditations guidées de 3 à 15 minutes : respiration, scan corporel, gratitude, avant un examen ou simple silence, avec un fond sonore continu et une cloche douce.",
+      "chapeau": "Des méditations guidées de 3 à 15 minutes, étape par étape, avec un fond sonore continu (pluie, vagues, nappe, souffle) et une cloche douce. Choisissez votre séance, installez-vous et laissez-vous guider.",
+      "mots_cles": "méditation méditer pleine conscience calme stress détente scan corporel gratitude bienveillance examen silence cloche pluie vagues fond sonore",
       "titre_resultats": "Votre séance"
     }
   ],

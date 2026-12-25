@@ -1,6 +1,6 @@
 chemin: outils/meditation/
 titre: Stell’ Méditation — méditations guidées de 3 à 15 minutes — Stell’ A-cademy
-description: Méditations guidées gratuites de 3 à 15 minutes : ancrage par la respiration, scan corporel, gratitude, avant un examen ou simple silence, avec une cloche douce.
+description: Méditations guidées gratuites de 3 à 15 minutes : ancrage par la respiration, scan corporel, gratitude, avant un examen ou simple silence, avec un fond sonore continu (pluie, vagues, nappe apaisante, souffle doux) et une cloche douce.
 menu: outils
 outil: meditation
 ---
@@ -26,9 +26,20 @@ outil: meditation
             <label><input type="radio" name="duree" value="15"><span>15 min</span></label>
           </span>
         </fieldset>
+        <div class="champ">
+          <label for="fond">Fond sonore continu</label>
+          <select id="fond" name="fond"></select>
+        </div>
+        <div class="champ">
+          <label for="volume">Volume du fond sonore</label>
+          <input type="range" id="volume" name="volume" min="0" max="100" step="5" value="50">
+        </div>
         <label class="choix"><input type="checkbox" name="cloche" checked><span>Cloche douce au début, entre les étapes et à la fin</span></label>
-        <p><button type="button" class="bouton bouton--trait" id="tester-cloche">Écouter la cloche</button></p>
-        <p class="note">La cloche sonne seulement au changement d’étape (pas de musique continue). Si vous ne l’entendez pas, montez le volume ; sur iPhone, désactivez aussi le mode silencieux. L’écran reste allumé pendant la séance quand l’appareil le permet.</p>
+        <div class="actions">
+          <button type="button" class="bouton bouton--trait" id="essayer-fond">Écouter le fond sonore</button>
+          <button type="button" class="bouton bouton--trait" id="tester-cloche">Écouter la cloche</button>
+        </div>
+        <p class="note">Le fond sonore et le volume se changent aussi pendant la séance. Si vous n’entendez rien, montez le volume de l’appareil ; sur un iPhone ancien, désactivez aussi le mode silencieux. L’écran reste allumé pendant la séance quand l’appareil le permet.</p>
       </form>
       <div class="respiration meditation" id="meditation">
         <div class="meditation__cercle" id="cercle" aria-hidden="true"><span class="respiration__compte" id="temps"></span></div>
