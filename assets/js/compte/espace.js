@@ -449,6 +449,25 @@ function libellePaiement(i) {
   return `À régler · ${libellePrix(Number(i.montant))}`;
 }
 
+/** Ordinateur et iPad (deux colonnes) : « Prochaines sessions » et l’adhésion passent dans la colonne de gauche ;
+ *  sur un écran étroit, elles reprennent leur place d’origine. */
+function placerSectionsAGauche() {
+  const gauche = $("[data-gauche]");
+  if (!gauche) return;
+  const sections = [...document.querySelectorAll("[data-a-gauche]")];
+  sections.forEach((sec) => {
+    if (!sec.repere) { sec.repere = document.createComment("place d’origine"); sec.before(sec.repere); }
+  });
+  const large = window.matchMedia("(min-width: 901px)");
+  const appliquer = () => sections.forEach((sec) => {
+    if (large.matches) gauche.append(sec);
+    else sec.repere.after(sec);
+  });
+  appliquer();
+  large.addEventListener?.("change", appliquer);
+}
+placerSectionsAGauche();
+
 /** Colonne de gauche (ordinateur et iPad) : l’essentiel en un coup d’œil, des raccourcis et la méditation du jour. */
 function blocResume(inscriptions, parId, adhesion) {
   const aVenir = inscriptions
