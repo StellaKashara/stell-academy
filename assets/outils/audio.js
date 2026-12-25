@@ -3,7 +3,7 @@
 import { AUDIO_DISPONIBLE } from "./moteurs/audio-manifeste.js";
 
 export const VOIX_ENREGISTREES = {
-  feminine: { nom: "Voix de Stell’ A-cademy" },
+  feminine: { nom: "Voix féminine de Stell’ A-cademy" },
 };
 
 /** Empreinte FNV-1a 32 bits, en hexadécimal (identique à celle de _source/audio/generer.py). */

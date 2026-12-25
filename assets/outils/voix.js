@@ -25,11 +25,16 @@ function voixAppareil() {
   return speechSynthesis.getVoices().filter((v) => /^fr/i.test(v.lang) && note(v) > -10).sort((a, b) => note(b) - note(a) || a.name.localeCompare(b.name));
 }
 
-/** Toutes les voix proposées : { id, nom } (les voix enregistrées d’abord). */
+/** Voix proposées (décision de la fondatrice du 25/12/2026) : la voix enregistrée de Stell’ A-cademy (féminine)
+ *  et « Thomas », la voix masculine des appareils Apple, quand l’appareil l’a. */
+function thomas() {
+  return voixAppareil().filter((v) => /thomas/i.test(v.name))[0] || null; // la plus naturelle d’abord (version améliorée)
+}
 export function listeVoix() {
+  const t = thomas();
   return [
     ...Object.entries(VOIX_ENREGISTREES).map(([id, v]) => ({ id: `enreg:${id}`, nom: v.nom })),
-    ...voixAppareil().map((v) => ({ id: v.name, nom: `${v.name} (voix de l’appareil, ${v.lang})` })),
+    ...(t ? [{ id: t.name, nom: "Thomas (voix masculine de votre appareil)" }] : []),
   ];
 }
 
