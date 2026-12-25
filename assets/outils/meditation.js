@@ -13,7 +13,7 @@ const bouton = document.getElementById("demarrer");
 
 // Choix de la méditation
 blocThemes.innerHTML = Object.entries(THEMES).map(([id, t], i) =>
-  `<label class="choix"><input type="radio" name="theme" value="${id}"${i === 0 ? " checked" : ""}><span><strong>${t.nom}</strong> · ${t.resume}</span></label>`).join("");
+  `<label class="choix"><input type="radio" name="theme" value="${id}"${i === 0 ? " checked" : ""}><span><strong>${t.nom}</strong><small>${t.resume}</small></span></label>`).join("");
 
 // Cloche douce, fabriquée par le navigateur (aucun fichier son)
 let audio = null;

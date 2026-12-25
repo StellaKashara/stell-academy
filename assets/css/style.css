@@ -1973,3 +1973,5 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
 .meditation__barre { width: min(100%, 320px); height: 4px; background: var(--fond-alt); border-radius: 2px; overflow: hidden; }
 .meditation__barre span { display: block; height: 100%; width: 0; background: var(--lien); transition: width .25s linear; }
 @media (prefers-reduced-motion: reduce) { .meditation__cercle--actif { animation: none; } }
+.meditation-themes .choix span { flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; text-align: left; }
+.meditation-themes .choix small { font-size: 14px; line-height: 1.4; opacity: .85; }
