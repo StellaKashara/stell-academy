@@ -567,6 +567,24 @@ function brancherOnglets() {
   if (depuisAdresse && ouvrirOnglet(depuisAdresse, { page: true })) history.replaceState({ ongletEspace: ongletOuvert }, "", location.hash);
 }
 
+/** La méditation du jour, lue directement dans l’espace (même présentation que dans Stell’ Méditation). */
+const typo = (t) => t.replace(/« /g, "«\u00a0").replace(/ (»|:|;|\?|!)/g, "\u00a0$1");
+function blocMeditationJour() {
+  const m = MEDITATIONS[indexDuJour()];
+  if (!m) return h("p", { class: "note" }, "La méditation du jour arrive bientôt.");
+  return h("div", {},
+    h("p", { class: "note" }, new Date().toLocaleDateString("fr-BE", { weekday: "long", day: "numeric", month: "long" })),
+    h("article", { class: "texte-du-jour" },
+      h("div", { class: "texte-du-jour__tete" },
+        h("p", { class: "texte-du-jour__theme" }, m.theme),
+        h("p", { class: "texte-du-jour__signature" }, h("span", { class: "texte-du-jour__by" }, "by"), " Stella K.")),
+      h("h3", { class: "texte-du-jour__titre" }, typo(m.titre)),
+      h("p", { class: "texte-du-jour__situation" }, typo(m.situation)),
+      h("div", { class: "texte-du-jour__regard" }, h("h4", {}, "Un autre regard"), h("p", {}, typo(m.regard))),
+      h("div", { class: "texte-du-jour__lecon" }, h("h4", {}, "À retenir"), h("p", {}, typo(m.lecon)))),
+    h("p", {}, h("a", { class: "lien-fleche", href: lienSite("outils/meditation/") }, "Méditer quelques minutes avec Stell’ Méditation")));
+}
+
 /** Colonne de gauche (ordinateur et iPad) : l’essentiel en un coup d’œil, des raccourcis et la méditation du jour. */
 function blocResume(inscriptions, parId, adhesion) {
   const aVenir = inscriptions
@@ -598,7 +616,7 @@ function blocResume(inscriptions, parId, adhesion) {
     m ? h("div", { class: "espace__resume-bloc espace__resume-meditation" },
       h("p", { class: "surtitre" }, "Méditation du jour"),
       h("p", { class: "espace__resume-theme" }, m.theme),
-      h("p", {}, h("a", { class: "lien-fleche", href: lienSite("outils/meditation/") + "#meditation-du-jour" }, `« ${m.titre} »`))) : null,
+      h("p", {}, h("a", { class: "lien-fleche", href: "#titre-meditation-jour" }, `« ${m.titre} »`))) : null,
     h("a", { class: "bouton bouton--trait", href: lienSite("consultation-decouverte/") }, "Prendre un rendez-vous"),
   ].filter(Boolean);
 }
@@ -1355,6 +1373,7 @@ async function afficherTableau() {
   // Outils, simulations, Permis, ressources (gratuits, pour tout le monde)
   $("[data-mes-outils]").replaceChildren(blocOutils());
   $("[data-bien-etre]")?.replaceChildren(blocBienEtre());
+  $("[data-meditation-jour]")?.replaceChildren(blocMeditationJour());
   $("[data-simulations]").replaceChildren(blocSimulations(simulations, rafraichir));
   blocPermis().then((bloc) => $("[data-permis]").replaceChildren(bloc));
   $("[data-ressources]").replaceChildren(blocRessources(ressources, inscriptions, parId));
