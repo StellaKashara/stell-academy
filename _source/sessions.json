@@ -1,7 +1,7 @@
 {
   "_lisezmoi": "Source unique des prochaines sessions : tableaux des pages de pôle ({{sessions:N}}) et script SQL de la base (python3 _source/supabase/generer_sessions.py). Prix en euros, sans TVA (régime de la franchise) ; null = pas de tarif particulier. Places : capacité indicative, modifiable.",
   "poles_dates_a_confirmer": [2],
-  "_poles_dates_a_confirmer": "Pôles dont les dates ne sont pas encore fixées : le tableau affiche la date avec « date à confirmer » et « Être prévenu·e » au lieu de l’inscription (décision de la fondatrice du 13/12/2026 ; rencontres du pôle 2 avancées au samedi, identifiants inchangés).",
+  "_poles_dates_a_confirmer": "Pôles dont les dates ne sont pas encore fixées : le tableau affiche la date avec « date à confirmer » et « Être prévenu/e » au lieu de l’inscription (décision de la fondatrice du 13/12/2026 ; rencontres du pôle 2 avancées au samedi, identifiants inchangés).",
   "sessions": [
     {"id": "2027-02-06-p1-etudes", "pole": 1, "date": "2027-02-06", "debut": "10:00", "fin": "13:00", "titre": "Organiser ses études et gérer son temps", "format": "Atelier collectif", "lieu": "En ligne", "places": 12, "prix": 45, "prix_membre": 36, "prix_etudiant": 25},
     {"id": "2027-02-13-p1-budget", "pole": 1, "date": "2027-02-13", "debut": "10:00", "fin": "13:00", "titre": "Gérer son budget d’étudiant", "format": "Atelier collectif", "lieu": "En ligne", "places": 12, "prix": 45, "prix_membre": 36, "prix_etudiant": 25},

@@ -24,7 +24,7 @@ export default [
   {
     theme: "Recommencer",
     titre: "La pâte à pain ratée",
-    situation: "Vous avez essayé une recette de pain. La pâte n’a pas levé, le résultat est dur et plat. Vous êtes déçu·e et vous pensez ne jamais y arriver.",
+    situation: "Vous avez essayé une recette de pain. La pâte n’a pas levé, le résultat est dur et plat. Vous êtes déçu/e et vous pensez ne jamais y arriver.",
     regard: "Les boulangers expérimentés ont tous raté des dizaines de pains. Chaque essai leur a appris quelque chose : la température de l’eau, le temps de repos, la qualité de la farine. Recommencer n’est pas un retour à zéro : c’est repartir avec l’expérience de la dernière fois. Chaque nouvelle tentative est un peu plus juste que la précédente. Ce qui compte, c’est d’oser remettre les mains dans la pâte.",
     lecon: "Recommencer, ce n’est pas repartir de rien, c’est repartir avec tout ce que vous avez appris.",
   },
@@ -50,7 +50,7 @@ export default [
     lecon: "Votre timidité est partagée par beaucoup. Une seule question suffit souvent à créer un lien.",
   },
   {
-    theme: "Se sentir dépassé·e",
+    theme: "Se sentir dépassé/e",
     titre: "La liste interminable",
     situation: "Votre liste de choses à faire déborde : travail, maison, papiers, rendez-vous. Vous ne savez plus par où commencer et vous avez envie de tout laisser tomber.",
     regard: "Quand tout semble urgent, plus rien ne l’est vraiment. Prenez une feuille et écrivez tout ce qui vous occupe l’esprit : déjà, il y a moins de bruit dans votre tête. Ensuite, choisissez une seule chose, la plus importante ou la plus simple, et faites-la. Puis une autre. Personne ne peut tout faire en même temps, et personne ne vous le demande vraiment.",
@@ -73,15 +73,15 @@ export default [
   {
     theme: "Le nouveau départ",
     titre: "Le premier jour",
-    situation: "C’est votre premier jour dans un nouvel endroit : une école, un travail, une ville. Vous ne connaissez personne, vous ne savez pas où sont les choses. Vous vous sentez perdu·e.",
-    regard: "Chaque lieu qui vous est aujourd’hui familier a été, un jour, nouveau et étranger. Vous avez déjà traversé ce sentiment, et vous vous êtes adapté·e. Les débuts sont inconfortables parce qu’ils nous demandent d’apprendre beaucoup en peu de temps. Mais ils sont aussi pleins de promesses : de nouvelles rencontres, de nouvelles habitudes, une nouvelle version de vous-même.",
+    situation: "C’est votre premier jour dans un nouvel endroit : une école, un travail, une ville. Vous ne connaissez personne, vous ne savez pas où sont les choses. Vous vous sentez perdu/e.",
+    regard: "Chaque lieu qui vous est aujourd’hui familier a été, un jour, nouveau et étranger. Vous avez déjà traversé ce sentiment, et vous vous êtes adapté/e. Les débuts sont inconfortables parce qu’ils nous demandent d’apprendre beaucoup en peu de temps. Mais ils sont aussi pleins de promesses : de nouvelles rencontres, de nouvelles habitudes, une nouvelle version de vous-même.",
     lecon: "Le malaise des débuts est le signe que vous grandissez. Bientôt, ce nouveau lieu sera le vôtre.",
   },
   {
     theme: "Le temps pour soi",
     titre: "L’heure volée",
     situation: "Entre le travail, la famille et les obligations, vous n’avez plus une minute à vous. Vous vous sentez coupable rien qu’à l’idée de prendre une heure pour vous.",
-    regard: "On ne peut pas verser de l’eau d’une cruche vide. Prendre du temps pour soi n’est pas de l’égoïsme : c’est ce qui permet de rester disponible et bienveillant·e pour les autres. Une heure pour lire, marcher, créer ou simplement ne rien faire recharge vos réserves. Les personnes qui vous aiment préfèrent vous voir reposé·e et souriant·e plutôt qu’épuisé·e et irritable.",
+    regard: "On ne peut pas verser de l’eau d’une cruche vide. Prendre du temps pour soi n’est pas de l’égoïsme : c’est ce qui permet de rester disponible et bienveillant/e pour les autres. Une heure pour lire, marcher, créer ou simplement ne rien faire recharge vos réserves. Les personnes qui vous aiment préfèrent vous voir reposé/e et souriant/e plutôt qu’épuisé/e et irritable.",
     lecon: "Prendre soin de vous, c’est aussi prendre soin de ceux que vous aimez.",
   },
   {
@@ -94,7 +94,7 @@ export default [
   {
     theme: "La nature",
     titre: "Les mains dans la terre",
-    situation: "Après une semaine passée devant les écrans, vous vous sentez vidé·e. Un ami vous propose une balade en forêt. Vous hésitez : vous avez tant à faire.",
+    situation: "Après une semaine passée devant les écrans, vous vous sentez vidé/e. Un ami vous propose une balade en forêt. Vous hésitez : vous avez tant à faire.",
     regard: "La nature a un effet apaisant que la science confirme : quelques minutes au milieu des arbres font baisser le stress et éclaircissent l’esprit. Le vent, les oiseaux, l’odeur de la terre nous ramènent au présent. Dans la nature, rien ne se presse et pourtant tout s’accomplit. Les saisons nous rappellent que chaque chose a son temps : semer, attendre, récolter, se reposer.",
     lecon: "Quand l’esprit est encombré, sortez. La nature sait remettre les choses à leur juste place.",
   },

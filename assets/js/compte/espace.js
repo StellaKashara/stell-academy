@@ -597,7 +597,7 @@ async function blocPermis() {
   const r = resumePermis(choix.donnees);
   if (!r.questions && !r.examens) {
     return h("div", {},
-      h("p", { class: "texte-2" }, "Vous n’avez pas encore commencé la théorie du permis. Leçons, exercices et examens blancs sont gratuits ; connecté·e, votre progression vous suit sur tous vos appareils."),
+      h("p", { class: "texte-2" }, "Vous n’avez pas encore commencé la théorie du permis. Leçons, exercices et examens blancs sont gratuits ; connecté/e, votre progression vous suit sur tous vos appareils."),
       h("a", { class: "bouton bouton--trait", href: lienSite("permis/") }, "Commencer la théorie du permis"));
   }
   return h("div", {},
@@ -708,7 +708,7 @@ function blocAide(niveau) {
     return h("div", { class: "aide aide--douce" }, h("p", {}, conseil), h("a", { class: "bouton-lien", href: lienRdv(1, "Faire le point avec quelqu’un") }, "Prendre un moment pour en parler avec nous"));
   }
   return h("div", { class: "aide", role: "note" },
-    h("p", {}, h("strong", {}, "Vous traversez peut-être une période difficile. Vous n’avez pas à la porter seul·e.")),
+    h("p", {}, h("strong", {}, "Vous traversez peut-être une période difficile. Vous n’avez pas à la porter seul/e.")),
     h("p", {}, conseil),
     h("ul", { class: "aide__liste" }, AIDE.map((a) => h("li", {}, h("a", { href: `tel:${a.tel.replace(/\s/g, "")}` }, `${a.nom} : ${a.tel}`), ` · ${a.detail}`))),
     h("a", { class: "bouton bouton--trait", href: lienRdv(1, "Faire le point avec quelqu’un") }, "Demander un rendez-vous avec nous"));
@@ -805,7 +805,7 @@ function blocBatterie(historique, rafraichir) {
   return h("div", { class: "espace__carte batterie" }, enfants);
 }
 
-// --- Mes droits d’étudiant·e (profil étudiant uniquement) -------------------------------------
+// --- Mes droits d’étudiant/e (profil étudiant uniquement) -------------------------------------
 function blocDroits() {
   const d = droitsEtudiants;
   if (!d || !Array.isArray(d.droits)) return null;
@@ -1268,7 +1268,7 @@ async function afficherTableau() {
         },
       }, places[s.id] <= 0 ? "Complet" : "M’inscrire"),
     })))
-    : h("p", { class: "texte-2" }, "Vous êtes inscrit·e à toutes les sessions annoncées. Les prochaines dates arrivent bientôt."));
+    : h("p", { class: "texte-2" }, "Vous êtes inscrit/e à toutes les sessions annoncées. Les prochaines dates arrivent bientôt."));
   if (aVenir.length > visibles.length) {
     zoneAVenir.append(h("button", {
       class: "bouton-lien espace__plus", type: "button",

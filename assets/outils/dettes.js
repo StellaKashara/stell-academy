@@ -63,7 +63,7 @@ function recalculer() {
   const p = o.plan;
   const h = [];
   h.push(chiffres([
-    chiffre("Libéré·e de vos dettes", p.termine ? dateFin(p.mois) : "—", p.termine ? `dans ${duree(p.mois)}` : "budget insuffisant", "chiffre--principal"),
+    chiffre("Libéré/e de vos dettes", p.termine ? dateFin(p.mois) : "—", p.termine ? `dans ${duree(p.mois)}` : "budget insuffisant", "chiffre--principal"),
     chiffre("Intérêts à payer", euros(p.interets), `sur ${euros(o.totalDu)} restant dû`),
     chiffre("Économie d’intérêts", o.economie != null ? euros(o.economie) : "—", o.moisGagnes != null ? `et ${duree(o.moisGagnes)} de moins qu’en payant seulement les minimums` : "les minimums seuls ne suffisent pas à tout rembourser"),
     chiffre("Votre effort en plus", euros(o.supplement), `par mois, au-dessus des minimums (${euros(o.sommeMinimums)})`),

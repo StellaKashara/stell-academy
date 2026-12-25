@@ -3,8 +3,8 @@
   "verifie_le": "2026-12-22",
   "perimetre": "Enseignement supérieur en Fédération Wallonie-Bruxelles (Bruxelles et Wallonie francophones), année académique 2026-2027.",
   "onglets": {
-    "ue": "Étudiant·e belge ou de l’Union européenne",
-    "hors-ue": "Étudiant·e hors Union européenne"
+    "ue": "Étudiant/e belge ou de l’Union européenne",
+    "hors-ue": "Étudiant/e hors Union européenne"
   },
   "droits": [
     {
@@ -59,7 +59,7 @@
       "id": "sante-tous",
       "pour": ["ue", "hors-ue"],
       "theme": "Santé",
-      "titre": "Être couvert·e pour les soins de santé",
+      "titre": "Être couvert/e pour les soins de santé",
       "texte": "En Belgique, chaque étudiant doit être couvert par une assurance soins de santé. Une mutualité rembourse une grande partie de vos frais médicaux : sans couverture, vous paieriez tout vous-même. Le service social ou le service santé de votre établissement peut vous aider dans les démarches.",
       "sources": [
         { "nom": "UCLouvain — étudiants internationaux", "url": "https://www.uclouvain.be/fr/inscriptions/bienvenue-aux-etudiants-internationaux" }
@@ -71,7 +71,7 @@
       "pour": ["ue"],
       "theme": "Séjour",
       "titre": "Séjourner plus de 3 mois : s’enregistrer à la commune",
-      "texte": "Si vous êtes citoyen·ne d’un autre pays de l’Union et que vous restez plus de 3 mois, demandez une attestation d’enregistrement (annexe 19) à la commune où vous habitez. Depuis le 1er septembre 2025, le dossier doit être complet dès la demande, sinon il n’est pas pris en compte : préparez votre attestation d’inscription et vos justificatifs avant le rendez-vous.",
+      "texte": "Si vous êtes citoyen/ne d’un autre pays de l’Union et que vous restez plus de 3 mois, demandez une attestation d’enregistrement (annexe 19) à la commune où vous habitez. Depuis le 1er septembre 2025, le dossier doit être complet dès la demande, sinon il n’est pas pris en compte : préparez votre attestation d’inscription et vos justificatifs avant le rendez-vous.",
       "sources": [
         { "nom": "Office des étrangers — citoyens de l’Union", "url": "https://dofi.ibz.be/fr/themes/citizens-european-union/droit-dentrer-et-de-sejourner" },
         { "nom": "Office des étrangers — changement au 1er septembre 2025", "url": "https://dofi.ibz.be/fr/news/changement-pour-les-demandes-de-sejour-de-citoyens-eu" }
@@ -82,7 +82,7 @@
       "id": "travail-ue",
       "pour": ["ue"],
       "theme": "Travail",
-      "titre": "Travailler sans permis, comme un·e étudiant·e belge",
+      "titre": "Travailler sans permis, comme un/e étudiant/e belge",
       "texte": "Les étudiants de l’Espace économique européen et de Suisse n’ont pas besoin de permis de travail. Ils bénéficient du même régime de job étudiant que les Belges, avec les 650 heures à cotisations réduites.",
       "sources": [
         { "nom": "Bruxelles-J — étudiants étrangers et contrat étudiant", "url": "https://www.bruxelles-j.be/travailler/travailler-pendant-tes-etudes/les-etudiants-etrangers-peuvent-ils-conclure-un-contrat-doccupation-etudiant/" }
@@ -94,7 +94,7 @@
       "pour": ["ue"],
       "theme": "Santé",
       "titre": "Votre carte européenne d’assurance maladie (CEAM)",
-      "texte": "Si vous êtes assuré·e dans un autre pays de l’Union, demandez gratuitement votre carte européenne d’assurance maladie à votre organisme : elle prouve votre couverture pendant vos études en Belgique. Vous pouvez aussi vous inscrire dans une mutualité belge pour faciliter les remboursements.",
+      "texte": "Si vous êtes assuré/e dans un autre pays de l’Union, demandez gratuitement votre carte européenne d’assurance maladie à votre organisme : elle prouve votre couverture pendant vos études en Belgique. Vous pouvez aussi vous inscrire dans une mutualité belge pour faciliter les remboursements.",
       "sources": [
         { "nom": "L’Europe est à vous — CEAM", "url": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/ehic/index_fr.htm" },
         { "nom": "Commission européenne — étudier dans un autre pays de l’UE", "url": "https://op.europa.eu/webpub/grow/factsheets/studying-abroad/fr" }
@@ -142,7 +142,7 @@
       "pour": ["hors-ue"],
       "theme": "Santé",
       "titre": "S’inscrire à une mutualité dès votre titre de séjour",
-      "texte": "Une assurance santé est exigée pour le visa. Une fois votre titre de séjour obtenu à la commune, inscrivez-vous dans une mutualité belge de votre choix, ou à la CAAMI (caisse publique), pour être remboursé·e de vos soins.",
+      "texte": "Une assurance santé est exigée pour le visa. Une fois votre titre de séjour obtenu à la commune, inscrivez-vous dans une mutualité belge de votre choix, ou à la CAAMI (caisse publique), pour être remboursé/e de vos soins.",
       "sources": [
         { "nom": "UCLouvain — mutuelle pour les étudiants hors UE", "url": "https://www.uclouvain.be/fr/aide/students-hors-ue-mutuelle" },
         { "nom": "UCLouvain — assurance soins de santé", "url": "https://www.uclouvain.be/fr/welcome-desk/health-insurance-0" }

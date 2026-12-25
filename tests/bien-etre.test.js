@@ -10,14 +10,14 @@ test("boussole : pistes classées par la personne, points d’attention, questio
   const r = boussole.calculer({
     aime: "le contact humain\n- aider\n", forces: "écouter", valeurs: "", pese: "les maths", contraintes: "pas plus de 3 ans",
     pistes: [
-      { nom: "Assistant·e social·e", envie: "5", forces: "4", faisable: "4", pas: "Contacter une haute école" },
+      { nom: "Assistant/e social/e", envie: "5", forces: "4", faisable: "4", pas: "Contacter une haute école" },
       { nom: "Médecine", envie: "4", forces: "3", faisable: "1", pas: "" },
       { nom: "", envie: "", forces: "", faisable: "" },
     ],
   });
   assert.ok(r.ok);
   assert.deepEqual(r.output.reflexion.aime, ["le contact humain", "aider"]);
-  assert.deepEqual(r.output.pistes.map((p) => [p.nom, p.total]), [["Assistant·e social·e", 13], ["Médecine", 8]]);
+  assert.deepEqual(r.output.pistes.map((p) => [p.nom, p.total]), [["Assistant/e social/e", 13], ["Médecine", 8]]);
   assert.deepEqual(r.output.pistes[1].attention, ["faisable"]);
   assert.ok(r.output.questions.some((q) => /renseigner/.test(q)));
   assert.ok(r.output.questions.length <= 3);

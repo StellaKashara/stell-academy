@@ -82,6 +82,6 @@ export function texteAccuse(r) {
     `Nous avons bien reçu votre rétractation le ${horodatageLettres(r.recue_le)}.`,
     `Contrat : ${r.libelle}.`,
     `Déclarée par : ${r.nom} (${r.email}).`,
-    "Si vous avez déjà payé, vous êtes remboursé·e dans les 14 jours, par virement sur le compte qui a servi au paiement (moins la partie déjà suivie, si la session avait commencé à votre demande).",
+    "Si vous avez déjà payé, vous êtes remboursé/e dans les 14 jours, par virement sur le compte qui a servi au paiement (moins la partie déjà suivie, si la session avait commencé à votre demande).",
   ];
 }

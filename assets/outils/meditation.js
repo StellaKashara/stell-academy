@@ -63,7 +63,7 @@ let indexCourant = -1;
 
 function afficherRepos(fin = false) {
   numero.textContent = "";
-  titre.textContent = fin ? "C’est terminé." : "Prêt·e ?";
+  titre.textContent = fin ? "C’est terminé." : "Prêt/e ?";
   texte.textContent = fin
     ? "Prenez un instant pour remarquer comment vous vous sentez. Vous pouvez recommencer quand vous voulez."
     : "Choisissez votre séance, installez-vous, puis touchez « Commencer ».";

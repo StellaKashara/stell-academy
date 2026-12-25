@@ -35,9 +35,9 @@ export const THEMES = {
     nom: "Gratitude et bienveillance",
     resume: "Penser à ce qui va bien et envoyer de la bienveillance à soi et aux autres.",
     etapes: [
-      { titre: "Trois mercis", texte: "Pensez à trois choses, même toutes petites, pour lesquelles vous êtes reconnaissant·e aujourd’hui. Prenez le temps de bien les revoir.", poids: 3 },
+      { titre: "Trois mercis", texte: "Pensez à trois choses, même toutes petites, pour lesquelles vous êtes reconnaissant/e aujourd’hui. Prenez le temps de bien les revoir.", poids: 3 },
       { titre: "Pour vous-même", texte: "Dites-vous intérieurement : « Que je sois en paix. Que je sois en bonne santé. Que je prenne soin de moi. »", poids: 2 },
-      { titre: "Pour une personne chère", texte: "Pensez à une personne que vous aimez. Souhaitez-lui intérieurement : « Que tu sois en paix. Que tu sois heureux·se. »", poids: 2 },
+      { titre: "Pour une personne chère", texte: "Pensez à une personne que vous aimez. Souhaitez-lui intérieurement : « Que tu sois en paix. Que tu sois heureux/se. »", poids: 2 },
       { titre: "Pour tout le monde", texte: "Élargissez ce souhait à votre entourage, puis à toutes les personnes que vous croiserez aujourd’hui.", poids: 2 },
     ],
   },

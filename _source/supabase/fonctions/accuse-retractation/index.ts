@@ -109,7 +109,7 @@ Deno.serve(async (req) => {
     `• Déclarée par : ${r.nom} (${r.email})`,
     `• Reçue le : ${quand} (heure de Bruxelles)`,
     "",
-    "Votre inscription ou votre adhésion est annulée. Si vous avez déjà payé, vous êtes remboursé·e dans les 14 jours,",
+    "Votre inscription ou votre adhésion est annulée. Si vous avez déjà payé, vous êtes remboursé/e dans les 14 jours,",
     "par virement sur le compte qui a servi au paiement (moins la partie déjà suivie, si la session avait commencé à votre demande).",
     "",
     "Gardez cet e-mail : il vaut accusé de réception.",
@@ -125,7 +125,7 @@ Deno.serve(async (req) => {
     intro: "Nous avons bien reçu votre rétractation (« Renoncer au contrat ici »). Votre inscription ou votre adhésion est annulée.",
     lignes: [["Contrat", r.libelle], ["Déclarée par", `${r.nom} (${r.email})`], ["Reçue le", `${quand} (heure de Bruxelles)`]],
     apres: [
-      "Si vous avez déjà payé, vous êtes remboursé·e dans les 14 jours, par virement sur le compte qui a servi au paiement (moins la partie déjà suivie, si la session avait commencé à votre demande).",
+      "Si vous avez déjà payé, vous êtes remboursé/e dans les 14 jours, par virement sur le compte qui a servi au paiement (moins la partie déjà suivie, si la session avait commencé à votre demande).",
       "Gardez cet e-mail : il vaut accusé de réception.",
     ],
     pied: "Vous recevez cet e-mail parce que vous avez utilisé « Renoncer au contrat ici » dans votre espace.",

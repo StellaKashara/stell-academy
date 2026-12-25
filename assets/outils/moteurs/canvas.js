@@ -26,7 +26,7 @@ export const MODELES = {
       ["probleme", "Problème", "Les 1 à 3 problèmes principaux de vos clients."],
       ["solution", "Solution", "Votre réponse à chaque problème."],
       ["indicateurs", "Indicateurs clés", "Ce que vous mesurez pour savoir si cela marche."],
-      ["valeur", "Proposition de valeur unique", "Un message simple et clair qui dit pourquoi vous êtes différent·e."],
+      ["valeur", "Proposition de valeur unique", "Un message simple et clair qui dit pourquoi vous êtes différent/e."],
       ["avantage", "Avantage déloyal", "Ce qui ne peut pas être facilement copié ou acheté."],
       ["canaux", "Canaux", "Le chemin vers vos clients."],
       ["segments", "Segments de clientèle", "Vos clients cibles, et vos premiers clients."],

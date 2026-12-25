@@ -3,8 +3,8 @@ export default [
   {
     theme: "La douceur envers soi",
     titre: "La voix intérieure",
-    situation: "Vous avez oublié un rendez-vous. Aussitôt, une petite voix intérieure vous traite d’idiot·e, d’incapable, de bon·ne à rien.",
-    regard: "Parleriez-vous ainsi à un ami qui aurait fait la même erreur ? Sûrement pas. Vous lui diriez : « Ce n’est pas grave, ça arrive, on va trouver une solution. » Cette même douceur, vous la méritez aussi. Être dur·e avec soi-même n’aide pas à progresser ; cela décourage. La bienveillance envers soi, au contraire, donne l’énergie de réparer et de faire mieux la prochaine fois.",
+    situation: "Vous avez oublié un rendez-vous. Aussitôt, une petite voix intérieure vous traite d’idiot/e, d’incapable, de bon/ne à rien.",
+    regard: "Parleriez-vous ainsi à un ami qui aurait fait la même erreur ? Sûrement pas. Vous lui diriez : « Ce n’est pas grave, ça arrive, on va trouver une solution. » Cette même douceur, vous la méritez aussi. Être dur/e avec soi-même n’aide pas à progresser ; cela décourage. La bienveillance envers soi, au contraire, donne l’énergie de réparer et de faire mieux la prochaine fois.",
     lecon: "Parlez-vous comme vous parleriez à quelqu’un que vous aimez. Vous en avez le droit.",
   },
   {
@@ -24,8 +24,8 @@ export default [
   {
     theme: "La vulnérabilité",
     titre: "Les larmes au bureau",
-    situation: "Une émotion vous submerge au travail et les larmes montent. Vous vous précipitez aux toilettes, honteux·se de ne pas avoir su vous retenir.",
-    regard: "Nous avons appris à cacher nos émotions, comme si elles étaient des faiblesses. Pourtant, elles sont simplement humaines. Montrer sa vulnérabilité demande du courage, et cela crée souvent des liens plus vrais : quand quelqu’un ose dire « Je ne vais pas bien », il permet aux autres d’être sincères à leur tour. Vos émotions ne vous rendent pas moins compétent·e ; elles vous rendent vivant·e.",
+    situation: "Une émotion vous submerge au travail et les larmes montent. Vous vous précipitez aux toilettes, honteux/se de ne pas avoir su vous retenir.",
+    regard: "Nous avons appris à cacher nos émotions, comme si elles étaient des faiblesses. Pourtant, elles sont simplement humaines. Montrer sa vulnérabilité demande du courage, et cela crée souvent des liens plus vrais : quand quelqu’un ose dire « Je ne vais pas bien », il permet aux autres d’être sincères à leur tour. Vos émotions ne vous rendent pas moins compétent/e ; elles vous rendent vivant/e.",
     lecon: "Vos émotions ne sont pas des faiblesses. Les accueillir, c’est déjà prendre soin de vous.",
   },
   {
@@ -46,13 +46,13 @@ export default [
     theme: "La curiosité",
     titre: "La question de l’enfant",
     situation: "Un enfant vous demande pourquoi le ciel est bleu. Vous ouvrez la bouche pour répondre, et vous vous rendez compte que vous ne savez pas vraiment.",
-    regard: "Les enfants posent des centaines de questions par jour. En grandissant, nous perdons souvent cette habitude, par peur de paraître ignorant·e ou par manque de temps. Pourtant, la curiosité garde l’esprit jeune et ouvert. Chaque question est une porte vers un monde nouveau. Dire « Je ne sais pas, cherchons ensemble » n’est pas un aveu de faiblesse : c’est une invitation à apprendre, à tout âge.",
-    lecon: "Restez curieux·se. Une question bien posée est le début de toute découverte.",
+    regard: "Les enfants posent des centaines de questions par jour. En grandissant, nous perdons souvent cette habitude, par peur de paraître ignorant/e ou par manque de temps. Pourtant, la curiosité garde l’esprit jeune et ouvert. Chaque question est une porte vers un monde nouveau. Dire « Je ne sais pas, cherchons ensemble » n’est pas un aveu de faiblesse : c’est une invitation à apprendre, à tout âge.",
+    lecon: "Restez curieux/se. Une question bien posée est le début de toute découverte.",
   },
   {
     theme: "La simplicité",
     titre: "Le sac trop lourd",
-    situation: "Avant de partir en week-end, vous remplissez votre sac de tout ce qui pourrait servir. Arrivé·e sur place, vous vous rendez compte que vous n’en utilisez qu’une petite partie, et que votre dos vous fait mal.",
+    situation: "Avant de partir en week-end, vous remplissez votre sac de tout ce qui pourrait servir. Arrivé/e sur place, vous vous rendez compte que vous n’en utilisez qu’une petite partie, et que votre dos vous fait mal.",
     regard: "Nous accumulons des objets, des engagements, des soucis, comme si plus était toujours mieux. La simplicité propose l’inverse : garder l’essentiel, et laisser le reste. Un emploi du temps moins chargé, une maison moins encombrée, un esprit moins agité. Ce que l’on enlève libère de la place pour ce qui compte vraiment : les personnes, les moments, la tranquillité.",
     lecon: "Allégez votre sac. Moins de choses, c’est souvent plus de liberté.",
   },
@@ -80,7 +80,7 @@ export default [
   {
     theme: "L’entraide entre collègues",
     titre: "Le dossier partagé",
-    situation: "Un collègue nouvellement arrivé galère avec un logiciel que vous maîtrisez. Vous êtes pressé·e, et vous vous dites qu’il finira bien par comprendre seul.",
+    situation: "Un collègue nouvellement arrivé galère avec un logiciel que vous maîtrisez. Vous êtes pressé/e, et vous vous dites qu’il finira bien par comprendre seul.",
     regard: "Vous souvenez-vous de vos propres débuts ? Quelqu’un, peut-être, vous a pris sous son aile et vous a fait gagner des semaines. Dix minutes de votre temps peuvent épargner des heures à un autre, et créer une relation de confiance durable. Une équipe où l’on s’entraide avance plus vite et plus sereinement qu’une équipe où chacun garde son savoir pour soi.",
     lecon: "Partager ce que l’on sait ne nous appauvrit jamais. Cela renforce tout le monde, vous y compris.",
   },
@@ -96,7 +96,7 @@ export default [
     titre: "« Oh, ce n’est rien »",
     situation: "Quelqu’un vous félicite pour votre travail. Aussitôt, vous minimisez : « Oh, ce n’est rien, j’ai eu de la chance. »",
     regard: "Refuser un compliment, c’est un peu comme refuser un cadeau. La personne qui vous l’offre est sincère, et votre réponse peut la laisser perplexe. Accepter un compliment ne fait pas de vous quelqu’un de prétentieux. Un simple « Merci, ça me fait plaisir » suffit. C’est aussi une façon de reconnaître vos propres efforts, que vous avez peut-être tendance à oublier.",
-    lecon: "Quand on vous complimente, dites simplement merci. Vous avez le droit d’être fier·e de vous.",
+    lecon: "Quand on vous complimente, dites simplement merci. Vous avez le droit d’être fier/e de vous.",
   },
   {
     theme: "Un nouveau jour",

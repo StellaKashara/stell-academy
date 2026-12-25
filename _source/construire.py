@@ -741,7 +741,7 @@ def sessions_tableau(m):
                 f'            <td>{e(s["format"])}</td>\n'
                 f'            <td>{e(s["lieu"]) if s.get("lieu") else "À confirmer"}</td>\n'
                 f"            <td>{prix_session(s)}</td>\n"
-                f'            <td class="tableau__action"><a href="{{{{racine}}}}contact/">Être prévenu·e<span class="visuellement-cache"> de la date de « {e(s["titre"])} »</span> →</a></td>\n'
+                f'            <td class="tableau__action"><a href="{{{{racine}}}}contact/">Être prévenu/e<span class="visuellement-cache"> de la date de « {e(s["titre"])} »</span> →</a></td>\n'
                 "          </tr>"
             )
             continue
@@ -764,7 +764,7 @@ def sessions_tableau(m):
         "        <thead>\n"
         f'          <tr><th scope="col">Date</th><th scope="col">{theme}</th><th scope="col">Format</th><th scope="col">Lieu</th><th scope="col">Prix</th><th scope="col"><span class="visuellement-cache">Inscription</span></th></tr>\n'
         "        </thead>\n        <tbody>\n" + "\n".join(lignes) + "\n        </tbody>\n      </table>\n    </div>\n"
-        + ('    <p class="note sessions__note">Prix sans TVA (régime de la franchise). Les dates seront annoncées ici : écrivez-nous pour être prévenu·e dès qu’elles sont fixées.</p>\n'
+        + ('    <p class="note sessions__note">Prix sans TVA (régime de la franchise). Les dates seront annoncées ici : écrivez-nous pour être prévenu/e dès qu’elles sont fixées.</p>\n'
            if a_confirmer else
            '    <p class="note sessions__note">Prix sans TVA (régime de la franchise). L’inscription se fait avec un compte gratuit, créé en une minute avec votre e-mail.</p>\n')
         +

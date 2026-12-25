@@ -19,7 +19,7 @@ function arreter(fin = false) {
   zone.dataset.phase = "";
   bouton.textContent = "Commencer";
   form.querySelectorAll("input").forEach((i) => { i.disabled = false; });
-  consigne.textContent = fin ? "C’est terminé." : "Prêt·e ?";
+  consigne.textContent = fin ? "C’est terminé." : "Prêt/e ?";
   compte.textContent = "";
   etat.textContent = fin ? "Prenez un instant pour remarquer comment vous vous sentez. Vous pouvez recommencer quand vous voulez." : "Installez-vous, épaules relâchées.";
 }

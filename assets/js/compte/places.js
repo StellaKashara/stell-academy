@@ -18,7 +18,7 @@ function ligne(s, restantes, lienInscription, aConfirmer = false) {
   const d = celluleDate(s);
   const p = cellulePrix(s);
   if (aConfirmer) {
-    // Dates pas encore fixées : pas d’inscription, on propose d’être prévenu·e.
+    // Dates pas encore fixées : pas d’inscription, on propose d’être prévenu/e.
     return h("tr", {},
       h("td", { class: "tableau__date" }, d.jour, h("br"), h("span", { class: "note" }, `${String(s.date).slice(0, 4)} · date à confirmer`)),
       h("td", {}, h("strong", {}, s.titre)),
@@ -26,7 +26,7 @@ function ligne(s, restantes, lienInscription, aConfirmer = false) {
       h("td", {}, s.lieu || "À confirmer"),
       h("td", {}, p.prix, p.details ? [h("br"), h("span", { class: "note" }, p.details)] : null),
       h("td", { class: "tableau__action" },
-        h("a", { href: lienInscription.contact }, "Être prévenu·e", h("span", { class: "visuellement-cache" }, ` de la date de « ${s.titre} »`), " →")));
+        h("a", { href: lienInscription.contact }, "Être prévenu/e", h("span", { class: "visuellement-cache" }, ` de la date de « ${s.titre} »`), " →")));
   }
   const complet = restantes != null && restantes <= 0;
   const action = complet

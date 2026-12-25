@@ -3,7 +3,7 @@ export default [
   {
     theme: "La critique",
     titre: "Le commentaire en marge",
-    situation: "Votre responsable vous rend un dossier couvert de remarques. Votre premier réflexe : vous sentir attaqué·e, avoir envie de vous justifier ligne par ligne.",
+    situation: "Votre responsable vous rend un dossier couvert de remarques. Votre premier réflexe : vous sentir attaqué/e, avoir envie de vous justifier ligne par ligne.",
     regard: "Une critique peut piquer, mais elle contient souvent un cadeau caché. Elle vient de quelqu’un qui a pris le temps de lire votre travail, et qui voit ce que vous ne pouvez pas voir parce que vous êtes trop proche. Séparez le ton du contenu : même maladroite, une remarque peut être juste. Gardez ce qui vous fait avancer, laissez le reste. Avec le temps, vous verrez que les personnes qui vous ont le plus corrigé sont souvent celles qui vous ont le plus fait progresser.",
     lecon: "Une critique n’est pas un rejet de vous, c’est un regard sur votre travail. Prenez ce qui vous aide à grandir.",
   },
@@ -18,21 +18,21 @@ export default [
     theme: "Le stress des examens",
     titre: "La veille de l’épreuve",
     situation: "C’est la veille de l’examen. Vous relisez vos notes pour la dixième fois, le cœur battant. Vous avez l’impression de tout avoir oublié.",
-    regard: "Ce sentiment de vide est trompeur : il est causé par le stress, pas par un manque de connaissances. Tout ce que vous avez étudié est là, rangé quelque part. Ce soir, votre meilleur allié n’est pas une révision de plus, mais une bonne nuit de sommeil, qui aide le cerveau à mettre de l’ordre. Le trac, lui, montre que l’examen compte pour vous. Bien canalisé, il vous rendra plus attentif·ve demain.",
+    regard: "Ce sentiment de vide est trompeur : il est causé par le stress, pas par un manque de connaissances. Tout ce que vous avez étudié est là, rangé quelque part. Ce soir, votre meilleur allié n’est pas une révision de plus, mais une bonne nuit de sommeil, qui aide le cerveau à mettre de l’ordre. Le trac, lui, montre que l’examen compte pour vous. Bien canalisé, il vous rendra plus attentif/ve demain.",
     lecon: "Vous en savez plus que vous ne le croyez. Faites confiance au travail déjà accompli et reposez-vous.",
   },
   {
     theme: "Dire non",
     titre: "Le service de trop",
-    situation: "Un collègue vous demande encore un service. Vous êtes déjà débordé·e, mais le « oui » sort tout seul. Le soir, vous vous en voulez.",
+    situation: "Un collègue vous demande encore un service. Vous êtes déjà débordé/e, mais le « oui » sort tout seul. Le soir, vous vous en voulez.",
     regard: "Dire oui à tout, c’est souvent dire non à soi-même : à son temps, à son repos, à ses priorités. Un « non » posé avec gentillesse n’est pas un manque de générosité. C’est une façon honnête de dire : « Je veux pouvoir bien faire ce que j’accepte. » Les relations solides supportent très bien les refus clairs. Ce qu’elles supportent mal, ce sont les oui forcés qui se transforment en rancune.",
     lecon: "Chaque « non » respectueux protège la qualité de vos « oui ».",
   },
   {
     theme: "Demander de l’aide",
     titre: "Le meuble à monter",
-    situation: "Depuis une heure, vous essayez de monter un meuble seul·e. Les pièces ne s’emboîtent pas. Votre voisin bricoleur habite juste à côté, mais vous n’osez pas frapper à sa porte.",
-    regard: "Beaucoup d’entre nous ont appris que demander de l’aide était un signe de faiblesse. C’est l’inverse : il faut du courage pour reconnaître qu’on ne peut pas tout faire seul·e. Et la plupart des gens aiment aider : cela leur donne le sentiment d’être utiles. En demandant, vous offrez à l’autre une occasion de faire du bien. Peut-être qu’un jour, ce sera lui qui frappera à votre porte.",
+    situation: "Depuis une heure, vous essayez de monter un meuble seul/e. Les pièces ne s’emboîtent pas. Votre voisin bricoleur habite juste à côté, mais vous n’osez pas frapper à sa porte.",
+    regard: "Beaucoup d’entre nous ont appris que demander de l’aide était un signe de faiblesse. C’est l’inverse : il faut du courage pour reconnaître qu’on ne peut pas tout faire seul/e. Et la plupart des gens aiment aider : cela leur donne le sentiment d’être utiles. En demandant, vous offrez à l’autre une occasion de faire du bien. Peut-être qu’un jour, ce sera lui qui frappera à votre porte.",
     lecon: "Demander de l’aide, ce n’est pas échouer : c’est choisir d’avancer ensemble.",
   },
   {
@@ -89,7 +89,7 @@ export default [
     titre: "L’erreur du chef",
     situation: "En réunion, votre responsable reconnaît devant tout le monde : « Je me suis trompé, vous aviez raison. » Un silence étonné s’installe, puis l’ambiance se détend.",
     regard: "Reconnaître une erreur ne diminue pas une personne : cela la grandit. L’humilité, ce n’est pas se rabaisser, c’est voir les choses telles qu’elles sont, y compris ses propres limites. Elle rend les autres plus confiants, plus libres de parler, plus prêts à apprendre ensemble. Les personnes humbles progressent souvent plus vite, car elles restent curieuses de ce qu’elles ne savent pas encore.",
-    lecon: "Dire « je me suis trompé·e » est une force. C’est la porte d’entrée de tout apprentissage.",
+    lecon: "Dire « je me suis trompé/e » est une force. C’est la porte d’entrée de tout apprentissage.",
   },
   {
     theme: "La persévérance",

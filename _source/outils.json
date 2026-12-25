@@ -524,7 +524,7 @@
       "id": "H5",
       "slug": "entrepreneur",
       "nom": "Stell’ Entrepreneur",
-      "accroche": "Êtes-vous prêt·e à vous lancer ?",
+      "accroche": "Êtes-vous prêt/e à vous lancer ?",
       "categorie": "methodes",
       "poles": [
         3,
@@ -1377,12 +1377,12 @@
       "statut": "test",
       "sensibilite": "moyenne",
       "version": "1.0.0",
-      "description": "Listez vos crédits et vos dettes : l’outil propose un ordre de remboursement (avalanche ou boule de neige), la date à laquelle vous serez libéré·e et les intérêts économisés.",
+      "description": "Listez vos crédits et vos dettes : l’outil propose un ordre de remboursement (avalanche ou boule de neige), la date à laquelle vous serez libéré/e et les intérêts économisés.",
       "mots_cles": "dettes crédit remboursement rembourser avalanche boule de neige intérêts mensualité carte de crédit prêt surendettement",
       "rubriques": [
         "vie-quotidienne"
       ],
-      "chapeau": "Listez vos crédits et vos dettes, indiquez ce que vous pouvez rembourser chaque mois : voyez dans quel ordre rembourser, quand vous serez libéré·e et combien d’intérêts vous économisez.",
+      "chapeau": "Listez vos crédits et vos dettes, indiquez ce que vous pouvez rembourser chaque mois : voyez dans quel ordre rembourser, quand vous serez libéré/e et combien d’intérêts vous économisez.",
       "titre_resultats": "Votre plan de remboursement",
       "saisie": "réponses"
     },

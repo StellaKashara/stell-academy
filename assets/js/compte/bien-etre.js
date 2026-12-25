@@ -9,7 +9,7 @@ export const POINTS = {
     reponses: {
       bien: { libelle: "Tout va bien, je suis à ma place", message: "Super ! Gardez ce cap : de bonnes méthodes et une préparation régulière font la différence aux examens.", outils: ["learning", "exam", "methods"] },
       hesite: { libelle: "J’hésite entre plusieurs options", message: "Hésiter, c’est normal et même sain. Comparez vos options pas à pas, puis parlons-en ensemble si vous le souhaitez.", outils: ["boussole", "decision"], pole: 1 },
-      difficulte: { libelle: "J’ai du mal avec mon orientation actuelle", message: "Vous n’êtes pas seul·e : beaucoup d’étudiants passent par là, et ça se travaille. Un échange peut vous aider à y voir plus clair.", outils: ["boussole", "vide-tete"], pole: 1 },
+      difficulte: { libelle: "J’ai du mal avec mon orientation actuelle", message: "Vous n’êtes pas seul/e : beaucoup d’étudiants passent par là, et ça se travaille. Un échange peut vous aider à y voir plus clair.", outils: ["boussole", "vide-tete"], pole: 1 },
       reorientation: { libelle: "Je pense à me réorienter", message: "Se réorienter est une vraie décision, pas un échec. Elle se prépare : vos envies, vos forces, les formations possibles.", outils: ["boussole", "decision"], pole: 1 },
       suite: { libelle: "Je prépare la suite (master, stage, premier emploi)", message: "Belle étape ! Apprenez à vous présenter en quelques phrases et activez votre réseau, dès maintenant.", outils: ["pitch", "mon-reseau"], pole: 2 },
     },
@@ -31,7 +31,7 @@ export const POINTS = {
     reponses: {
       bien: { libelle: "Tout roule", message: "Bravo ! C’est le bon moment pour gagner du temps et entretenir votre réseau.", outils: ["temps-gagne", "mon-reseau"] },
       clients: { libelle: "Je manque de clients", message: "Ça arrive à tous les indépendants. Travaillons votre présentation, votre marché et votre réseau.", outils: ["pitch", "market", "mon-reseau"], pole: 2 },
-      deborde: { libelle: "Je suis débordé·e, je manque de temps", message: "Débordé·e, c’est le signe qu’il faut alléger : repérez ce qui peut être simplifié ou automatisé.", outils: ["vide-tete", "temps-gagne"], pole: 6 },
+      deborde: { libelle: "Je suis débordé/e, je manque de temps", message: "Débordé/e, c’est le signe qu’il faut alléger : repérez ce qui peut être simplifié ou automatisé.", outils: ["vide-tete", "temps-gagne"], pole: 6 },
       tresorerie: { libelle: "J’ai des soucis de trésorerie ou d’organisation", message: "Mieux vaut le regarder tôt : vos entrées et sorties, votre seuil de rentabilité, vos prix.", outils: ["cash-flow", "break-even", "pricing"], pole: 3 },
       developper: { libelle: "Je veux développer ou changer d’activité", message: "Belle ambition ! Posez votre projet à plat avant de vous lancer.", outils: ["business-plan", "swot", "hiring"], pole: 3 },
     },
@@ -88,7 +88,7 @@ export const OUTILS_BATTERIE = {
 export const CONSEIL_BAS = {
   etudiant: "Le service d’aide aux étudiants de votre école peut aussi vous écouter et vous orienter.",
   particulier: "Parler à un proche ou à votre médecin traitant peut déjà alléger les choses.",
-  independant: "Être indépendant·e peut être lourd à porter seul·e : un échange avec un expert peut aider à alléger la charge.",
+  independant: "Être indépendant/e peut être lourd à porter seul/e : un échange avec un expert peut aider à alléger la charge.",
   entreprise: "Diriger, c’est aussi prendre soin de soi : déléguer ou se faire accompagner n’est pas un luxe.",
 };
 

@@ -22,13 +22,13 @@ const liste = listeDynamique({
 
 const EXEMPLE = {
   aime: "Le contact avec les gens\nOrganiser des événements\nLes langues",
-  pese: "Les longues heures seul·e devant l’ordinateur\nLes cours très théoriques",
-  forces: "J’écoute bien\nJe suis organisé·e\nJe parle trois langues",
+  pese: "Les longues heures seul/e devant l’ordinateur\nLes cours très théoriques",
+  forces: "J’écoute bien\nJe suis organisé/e\nJe parle trois langues",
   valeurs: "Être utile aux autres\nAvoir un peu d’indépendance",
   contraintes: "Pas plus de 3 ans d’études\nRester à Bruxelles",
   pistes: [
     { nom: "Bachelier en communication", envie: "4", forces: "4", faisable: "5", pas: "Assister à une journée portes ouvertes" },
-    { nom: "Assistant·e social·e", envie: "5", forces: "5", faisable: "4", pas: "Parler à une assistante sociale en poste" },
+    { nom: "Assistant/e social/e", envie: "5", forces: "5", faisable: "4", pas: "Parler à une assistante sociale en poste" },
     { nom: "Tourisme à l’étranger", envie: "5", forces: "3", faisable: "2", pas: "" },
   ],
 };

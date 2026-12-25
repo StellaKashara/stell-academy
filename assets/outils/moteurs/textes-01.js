@@ -3,9 +3,9 @@ export default [
   {
     theme: "La solitude",
     titre: "Le banc du parc",
-    situation: "Un dimanche après-midi, vous êtes assis·e seul·e sur un banc. Autour de vous, des familles, des groupes d’amis qui rient. Une petite voix murmure : « Tout le monde a quelqu’un, sauf moi. »",
-    regard: "Regardez mieux ce banc. Il n’est pas un lieu d’abandon : c’est une halte. La solitude n’est pas toujours un manque, elle peut être un espace. Un espace pour entendre ses propres pensées, pour savoir ce que l’on aime vraiment, sans le bruit des avis des autres. Les arbres du parc poussent chacun à leur place, et pourtant leurs racines se touchent sous la terre. Vous êtes relié·e à bien plus de monde que vous ne le croyez : à ceux qui pensent à vous en ce moment, à ceux que vous avez aidés un jour, à ceux que vous rencontrerez demain.",
-    lecon: "Être seul·e un moment ne veut pas dire être seul·e au monde. Apprenez à être une bonne compagnie pour vous-même : c’est la plus fidèle des amitiés.",
+    situation: "Un dimanche après-midi, vous êtes assis/e seul/e sur un banc. Autour de vous, des familles, des groupes d’amis qui rient. Une petite voix murmure : « Tout le monde a quelqu’un, sauf moi. »",
+    regard: "Regardez mieux ce banc. Il n’est pas un lieu d’abandon : c’est une halte. La solitude n’est pas toujours un manque, elle peut être un espace. Un espace pour entendre ses propres pensées, pour savoir ce que l’on aime vraiment, sans le bruit des avis des autres. Les arbres du parc poussent chacun à leur place, et pourtant leurs racines se touchent sous la terre. Vous êtes relié/e à bien plus de monde que vous ne le croyez : à ceux qui pensent à vous en ce moment, à ceux que vous avez aidés un jour, à ceux que vous rencontrerez demain.",
+    lecon: "Être seul/e un moment ne veut pas dire être seul/e au monde. Apprenez à être une bonne compagnie pour vous-même : c’est la plus fidèle des amitiés.",
   },
   {
     theme: "La bienveillance",
@@ -39,7 +39,7 @@ export default [
     theme: "La comparaison",
     titre: "Les vitrines des autres",
     situation: "En faisant défiler votre téléphone, vous voyez des vacances parfaites, des promotions, des couples souriants. Vous posez le téléphone avec l’impression que votre vie est en retard.",
-    regard: "Vous comparez vos coulisses aux vitrines des autres. Personne ne publie ses doutes du lundi matin, ses factures en attente, ses disputes. Chaque vie a son propre rythme, ses saisons, ses détours. Un pommier ne se compare pas à un cerisier : il fleurit quand c’est son moment. Votre parcours n’est pas une course où il faudrait arriver avant les autres. C’est un chemin qui vous appartient, avec des étapes que vous seul·e pouvez franchir.",
+    regard: "Vous comparez vos coulisses aux vitrines des autres. Personne ne publie ses doutes du lundi matin, ses factures en attente, ses disputes. Chaque vie a son propre rythme, ses saisons, ses détours. Un pommier ne se compare pas à un cerisier : il fleurit quand c’est son moment. Votre parcours n’est pas une course où il faudrait arriver avant les autres. C’est un chemin qui vous appartient, avec des étapes que vous seul/e pouvez franchir.",
     lecon: "La seule comparaison utile est celle entre la personne que vous étiez hier et celle que vous êtes aujourd’hui.",
   },
   {
@@ -61,7 +61,7 @@ export default [
     titre: "La main levée",
     situation: "En réunion ou en classe, vous connaissez la réponse. Mais vous gardez la main baissée, de peur de vous tromper ou de paraître ridicule. Quelqu’un d’autre donne la réponse, et elle est applaudie.",
     regard: "La confiance en soi ne tombe pas du ciel. Elle se construit, comme un muscle, à force de petits gestes : lever la main une fois, donner son avis une fois, oser une fois. Chaque essai, même imparfait, envoie au cerveau un message : « Je peux le faire. » Les personnes qui paraissent sûres d’elles ont souvent peur, elles aussi. Elles ont simplement décidé de ne pas laisser la peur décider.",
-    lecon: "Vous n’avez pas besoin d’être sûr·e de vous pour agir. C’est en agissant que l’assurance arrive.",
+    lecon: "Vous n’avez pas besoin d’être sûr/e de vous pour agir. C’est en agissant que l’assurance arrive.",
   },
   {
     theme: "Le changement",
@@ -80,8 +80,8 @@ export default [
   {
     theme: "La fatigue",
     titre: "La batterie à 3 %",
-    situation: "Vous enchaînez les journées sans pause. Le soir, vous vous en voulez de ne pas avoir tout fait. Le matin, vous vous levez déjà épuisé·e.",
-    regard: "Votre téléphone affiche un signal quand sa batterie est faible, et vous le branchez sans culpabilité. Pourquoi seriez-vous plus dur·e avec vous-même qu’avec un appareil ? La fatigue est un message, pas un défaut. Se reposer n’est pas du temps perdu : c’est ce qui rend le reste possible. Une heure de sommeil en plus, une soirée sans écran, une promenade sans but peuvent faire plus pour votre efficacité que trois heures de travail forcé.",
+    situation: "Vous enchaînez les journées sans pause. Le soir, vous vous en voulez de ne pas avoir tout fait. Le matin, vous vous levez déjà épuisé/e.",
+    regard: "Votre téléphone affiche un signal quand sa batterie est faible, et vous le branchez sans culpabilité. Pourquoi seriez-vous plus dur/e avec vous-même qu’avec un appareil ? La fatigue est un message, pas un défaut. Se reposer n’est pas du temps perdu : c’est ce qui rend le reste possible. Une heure de sommeil en plus, une soirée sans écran, une promenade sans but peuvent faire plus pour votre efficacité que trois heures de travail forcé.",
     lecon: "Le repos fait partie du travail. Rechargez-vous sans vous excuser.",
   },
   {
@@ -95,14 +95,14 @@ export default [
     theme: "La procrastination",
     titre: "La montagne de linge",
     situation: "Il y a une tâche que vous repoussez depuis des jours. Plus vous attendez, plus elle paraît énorme. Vous faites tout le reste, sauf elle.",
-    regard: "Souvent, ce n’est pas la tâche qui nous bloque, c’est l’image que nous en avons. Dans notre tête, elle devient une montagne. Dans la réalité, elle commence par un seul geste : ouvrir le document, plier un vêtement, écrire la première phrase. Accordez-vous seulement cinq minutes. La plupart du temps, une fois lancé·e, vous continuerez. Et si ce n’est pas le cas, ces cinq minutes seront déjà faites.",
+    regard: "Souvent, ce n’est pas la tâche qui nous bloque, c’est l’image que nous en avons. Dans notre tête, elle devient une montagne. Dans la réalité, elle commence par un seul geste : ouvrir le document, plier un vêtement, écrire la première phrase. Accordez-vous seulement cinq minutes. La plupart du temps, une fois lancé/e, vous continuerez. Et si ce n’est pas le cas, ces cinq minutes seront déjà faites.",
     lecon: "On ne gravit pas une montagne d’un bond, mais pas à pas. Faites le premier, maintenant.",
   },
   {
     theme: "La fin d’une relation",
     titre: "La tasse en double",
     situation: "Une relation vient de se terminer : une amitié, un couple, une collaboration. Dans votre cuisine, il reste une tasse qui ne vous appartient pas. Elle vous serre le cœur à chaque fois que vous la voyez.",
-    regard: "La tristesse que vous ressentez dit l’importance de ce que vous avez partagé. Il n’y a rien à cacher ni à précipiter : le cœur a besoin de temps, comme une blessure qui cicatrise. Mais une fin n’efface pas ce qui a été beau. Vous avez appris, aimé, grandi. Ces trésors-là vous restent. Un jour, la tasse ne sera plus qu’un souvenir, et vous serez étonné·e de la force que vous aurez découverte en traversant ce moment.",
+    regard: "La tristesse que vous ressentez dit l’importance de ce que vous avez partagé. Il n’y a rien à cacher ni à précipiter : le cœur a besoin de temps, comme une blessure qui cicatrise. Mais une fin n’efface pas ce qui a été beau. Vous avez appris, aimé, grandi. Ces trésors-là vous restent. Un jour, la tasse ne sera plus qu’un souvenir, et vous serez étonné/e de la force que vous aurez découverte en traversant ce moment.",
     lecon: "Une histoire qui se termine laisse des leçons et de la place. Accordez-vous le temps de guérir.",
   },
 ];

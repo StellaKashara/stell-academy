@@ -13,7 +13,7 @@ export const QUADRANTS = {
 export const MODELES = {
   vierge: { libelle: "Vierge", facteurs: {} },
   commerce: { libelle: "Commerce de proximité (exemple fictif)", facteurs: { forces: ["Accueil personnalisé", "Emplacement passant"], faiblesses: ["Horaires limités", "Peu de visibilité en ligne"], opportunites: ["Achats locaux en hausse", "Retrait en magasin"], menaces: ["Vente en ligne à bas prix", "Hausse des loyers commerciaux"] } },
-  service: { libelle: "Indépendant·e de services (exemple fictif)", facteurs: { forces: ["Expertise reconnue", "Souplesse"], faiblesses: ["Temps limité", "Dépendance à quelques clients"], opportunites: ["Demande de formations courtes", "Réseaux professionnels"], menaces: ["Plateformes à bas prix", "Ralentissement économique"] } },
+  service: { libelle: "Indépendant/e de services (exemple fictif)", facteurs: { forces: ["Expertise reconnue", "Souplesse"], faiblesses: ["Temps limité", "Dépendance à quelques clients"], opportunites: ["Demande de formations courtes", "Réseaux professionnels"], menaces: ["Plateformes à bas prix", "Ralentissement économique"] } },
   formation: { libelle: "Projet d’études ou de carrière (exemple fictif)", facteurs: { forces: ["Motivation", "Bonnes bases en gestion"], faiblesses: ["Peu d’expérience pratique"], opportunites: ["Stages proposés", "Formations en ligne"], menaces: ["Concurrence pour les places", "Manque de temps"] } },
 };
 

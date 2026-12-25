@@ -1983,7 +1983,11 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
 .texte-du-jour__situation { font-style: italic; }
 .texte-du-jour h4 { font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; margin: 20px 0 6px; }
 .texte-du-jour p { line-height: 1.7; }
-.texte-du-jour__lecon { margin-top: 20px; padding: 14px 18px; border-left: 3px solid var(--lien); background: var(--fond-alt); }
+.texte-du-jour__regard { margin-top: 20px; padding: 14px 18px; border-left: 3px solid #A3BC97; background: color-mix(in srgb, #A3BC97 18%, var(--surface)); }
+.texte-du-jour__regard h4 { margin-top: 0; }
+.texte-du-jour__regard p { margin: 0; }
+.texte-du-jour__lecon { margin-top: 16px; padding: 14px 18px; border-left: 3px solid var(--lien); background: color-mix(in srgb, #D9B9A0 30%, var(--surface)); }
+.texte-du-jour__ecoute { margin: 0 0 16px; }
 .texte-du-jour__lecon h4 { margin-top: 0; }
 .texte-du-jour__lecon p { margin: 0; font-weight: 600; }
 .texte-du-jour__liste ul { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-direction: column; gap: 6px; max-height: 60vh; overflow: auto; }

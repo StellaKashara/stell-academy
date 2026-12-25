@@ -10,9 +10,9 @@ const NB = " ";
 export const nomCourt = (nom) => String(nom || "").replace(/^Stell[’'] /, "");
 
 export const PROFILS = {
-  etudiant: "Étudiant·e",
+  etudiant: "Étudiant/e",
   particulier: "Particulier",
-  independant: "Indépendant·e",
+  independant: "Indépendant/e",
   entreprise: "Entreprise ou organisation",
 };
 
@@ -191,7 +191,7 @@ export const SECTEURS = {
   nettoyage: "Nettoyage et services",
   autre: "Autre secteur",
 };
-export const SITUATIONS = { "sans-emploi": "Sans emploi ou en recherche", retraite: "Retraité·e" };
+export const SITUATIONS = { "sans-emploi": "Sans emploi ou en recherche", retraite: "Retraité/e" };
 
 export function domainesPour(profil) {
   if (profil === "etudiant") return { libelle: "Votre domaine d’études", choix: ETUDES };

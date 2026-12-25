@@ -26,7 +26,7 @@ export const QUESTIONNAIRES = {
   entrepreneur: {
     titre: "Stell’ Entrepreneur",
     themes: {
-      motivation: { libelle: "Motivation", questions: ["Je sais pourquoi je veux entreprendre.", "Mon entourage est informé de mon projet.", "Je suis prêt·e à traverser des périodes d'incertitude.", "Mon projet correspond à mes valeurs."], ressources: ["consultation-decouverte/"] },
+      motivation: { libelle: "Motivation", questions: ["Je sais pourquoi je veux entreprendre.", "Mon entourage est informé de mon projet.", "Je suis prêt/e à traverser des périodes d'incertitude.", "Mon projet correspond à mes valeurs."], ressources: ["consultation-decouverte/"] },
       competences: { libelle: "Compétences", questions: ["Je maîtrise le métier que je veux exercer.", "Je sais vendre mon offre.", "J'ai des bases en gestion.", "Je sais où me former sur ce qui me manque."], ressources: ["outils/diagnostic/", "poles/formation-coaching/"] },
       organisation: { libelle: "Organisation", questions: ["J'ai identifié les grandes étapes du lancement.", "Je sais combien de temps je peux y consacrer.", "J'ai listé les démarches à vérifier auprès d'un guichet d'entreprises.", "Je sais quels professionnels consulter (comptable, notaire…)."], ressources: ["outils/start/", "poles/project-facility-management/"] },
       ressources: { libelle: "Ressources", questions: ["J'ai estimé le budget de lancement.", "J'ai prévu une réserve pour les premiers mois.", "J'ai identifié mes sources de financement possibles.", "J'ai le matériel ou l'espace nécessaire, ou je sais comment l'obtenir."], ressources: ["outils/start/", "outils/saving/"] },

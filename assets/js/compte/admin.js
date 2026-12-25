@@ -207,7 +207,7 @@ function ligneInscrit(i) {
   const present = h("label", { class: "case case--petite" }, h("input", {
     type: "checkbox", checked: i.present === true,
     onchange: (ev) => agir(ev.target, () => service.majInscription(i.id, { present: ev.target.checked })),
-  }), h("span", {}, "Présent·e"));
+  }), h("span", {}, "Présent/e"));
   return h("tr", {},
     h("td", {}, h("strong", {}, nomCompte(c)), h("br"), h("span", { class: "note" }, libelleProfil(c))),
     h("td", {}, c?.email ? h("a", { href: `mailto:${c.email}` }, c.email) : "—", c?.telephone ? [h("br"), h("a", { href: `tel:${c.telephone.replace(/\s/g, "")}` }, c.telephone)] : null),
