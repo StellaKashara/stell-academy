@@ -1530,6 +1530,36 @@
       "chapeau": "Préparez quand ça va votre trousse pour les jours plus difficiles : ce qui vous fait du bien, à relire et à garder sur vous.",
       "mots_cles": "bien-être prendre soin de soi ressources moral jours difficiles trousse soutien",
       "titre_resultats": "Ma trousse"
+    },
+    {
+      "niveau": "Débutant",
+      "acces": "Gratuit",
+      "statut": "test",
+      "sensibilite": "faible",
+      "version": "1.0.0",
+      "poles": [
+        1
+      ],
+      "categorie": "bien-etre",
+      "rubriques": [
+        "bien-etre"
+      ],
+      "type": "bien-etre",
+      "saisie": "réponses",
+      "id": "W5",
+      "slug": "meditation",
+      "nom": "Stell’ Méditation",
+      "accroche": "Méditer de 3 à 15 minutes",
+      "publics": [
+        "Étudiants",
+        "Particuliers",
+        "Indépendants",
+        "Entreprises"
+      ],
+      "description": "Des méditations guidées de 3 à 15 minutes : respiration, scan corporel, gratitude, avant un examen, méditation biblique ou simple silence, avec une cloche douce.",
+      "chapeau": "Des méditations guidées de 3 à 15 minutes, étape par étape, avec une cloche douce. Choisissez votre séance, installez-vous et laissez-vous guider.",
+      "mots_cles": "méditation méditer pleine conscience calme stress détente scan corporel gratitude bienveillance examen prière bible verset silence cloche",
+      "titre_resultats": "Votre séance"
     }
   ],
   "statuts_apercu": [

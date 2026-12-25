@@ -15,7 +15,7 @@ export const NIVEAUX = {
 
 /** Simulateurs de chaque niveau (identifiant = dossier dans /outils/). */
 export const OUTILS_PAR_NIVEAU = {
-  gratuit: ["boussole", "respiration", "vide-tete", "trousse", "panorama-ia"],
+  gratuit: ["boussole", "respiration", "vide-tete", "trousse", "panorama-ia", "meditation"],
   petit: ["partage", "exam", "decision", "methods", "pitch", "mon-reseau", "prompt", "niveau-ia",
     "maturite-numerique", "entrepreneur", "business-check", "diagnostic", "finance-lab", "accounting-lab"],
   essentiel: ["budget", "saving", "pricing", "freelance", "break-even", "start", "formation", "learning", "temps-gagne",

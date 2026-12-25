@@ -1,0 +1,59 @@
+chemin: outils/meditation/
+titre: Stell’ Méditation — méditations guidées de 3 à 15 minutes — Stell’ A-cademy
+description: Méditations guidées gratuites de 3 à 15 minutes : ancrage par la respiration, scan corporel, gratitude, avant un examen, méditation biblique ou simple silence, avec une cloche douce.
+menu: outils
+outil: meditation
+---
+{{outil-hero:meditation}}
+
+<section class="bloc outil-bloc" aria-label="Méditation">
+  <div class="conteneur">
+    {{avertissement-bien-etre}}
+    <noscript><p class="avertissement">Cette méditation guidée a besoin de JavaScript pour fonctionner.</p></noscript>
+    <div class="respiration-grille">
+      <form class="outil__saisie" id="form" aria-labelledby="titre-saisie">
+        <h2 id="titre-saisie" class="outil__titre">Ma séance</h2>
+        <fieldset class="groupe">
+          <legend>Méditation</legend>
+          <div class="choix-colonne" id="themes"></div>
+        </fieldset>
+        <div class="champ" id="bloc-verset" hidden>
+          <label for="verset">Verset</label>
+          <select id="verset" name="verset"></select>
+          <p class="note">Traduction Louis Segond 1910.</p>
+        </div>
+        <fieldset class="segment">
+          <legend>Durée</legend>
+          <span>
+            <label><input type="radio" name="duree" value="3"><span>3 min</span></label>
+            <label><input type="radio" name="duree" value="5" checked><span>5 min</span></label>
+            <label><input type="radio" name="duree" value="10"><span>10 min</span></label>
+            <label><input type="radio" name="duree" value="15"><span>15 min</span></label>
+          </span>
+        </fieldset>
+        <label class="choix"><input type="checkbox" name="cloche" checked><span>Cloche douce au début, entre les étapes et à la fin</span></label>
+        <p class="note">Sur téléphone, montez un peu le volume et désactivez le mode silencieux pour entendre la cloche. L’écran reste allumé pendant la séance quand l’appareil le permet.</p>
+      </form>
+      <div class="respiration meditation" id="meditation">
+        <div class="meditation__cercle" id="cercle" aria-hidden="true"><span class="respiration__compte" id="temps"></span></div>
+        <p class="surtitre" id="etape-num"></p>
+        <p class="respiration__consigne" id="titre-etape" aria-live="polite">Prêt·e ?</p>
+        <p class="meditation__texte" id="texte-etape"></p>
+        <blockquote class="meditation__verset" id="verset-texte" hidden></blockquote>
+        <div class="meditation__barre" aria-hidden="true"><span id="barre"></span></div>
+        <button type="button" class="bouton bouton--plein" id="demarrer">Commencer</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc beige guide" aria-labelledby="titre-guide">
+  <div class="conteneur">
+    <div class="tete"><div class="empile"><p class="surtitre">Guide essentiel</p><h2 id="titre-guide">Méditer, <em>simplement.</em></h2></div></div>
+    <div class="guide__grille">
+      <article class="guide__bloc"><h3>Comment faire</h3><p>Installez-vous dans un endroit calme, assis·e confortablement. Lancez la séance et laissez-vous guider : une consigne courte s’affiche à chaque étape, et une cloche douce annonce le changement.</p></article><article class="guide__bloc"><h3>Les pensées qui reviennent</h3><p>L’esprit s’égare : c’est normal, même pour les personnes qui méditent depuis longtemps. Méditer, c’est justement remarquer qu’on est parti, puis revenir, sans se juger.</p></article><article class="guide__bloc"><h3>Bon à savoir</h3><p>Quelques minutes chaque jour valent mieux qu’une longue séance de temps en temps. C’est un exercice de détente, pas un soin : si le stress ou la tristesse durent, parlez-en à votre médecin traitant ou à quelqu’un de confiance.</p></article>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="{{racine}}assets/outils/meditation.js"></script>
