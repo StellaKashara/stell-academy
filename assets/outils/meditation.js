@@ -16,7 +16,9 @@ const barre = document.getElementById("barre");
 const bouton = document.getElementById("demarrer");
 
 // Choix des méditations et des versets
-blocThemes.innerHTML = Object.entries(THEMES).map(([id, t], i) =>
+// La méditation biblique n’apparaît que lorsque des versets vérifiés sont disponibles.
+const themesProposes = Object.entries(THEMES).filter(([id]) => id !== "biblique" || VERSETS.length);
+blocThemes.innerHTML = themesProposes.map(([id, t], i) =>
   `<label class="choix"><input type="radio" name="theme" value="${id}"${i === 0 ? " checked" : ""}><span><strong>${t.nom}</strong> · ${t.resume}</span></label>`).join("");
 choixVerset.innerHTML = `<option value="hasard">Un verset au hasard</option>` +
   VERSETS.map((v, i) => `<option value="${i}">${v.reference} · ${v.theme}</option>`).join("");
