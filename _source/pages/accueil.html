@@ -14,7 +14,7 @@ menu: accueil
   </div>
   <div class="conteneur hero__grille">
     <div class="hero__texte">
-      <h1 id="titre-accueil">Une académie,<br><em>six pôles</em><br>pour avancer.</h1>
+      <h1 id="titre-accueil">Une académie,<br><em>six pôles</em><br> pour avancer.</h1>
       <p class="chapeau">Accompagnement, formation, mise en relation et solutions pratiques, au même endroit. Pour les particuliers, les étudiants, les indépendants et les organisations qui veulent avancer avec méthode.</p>
       <div class="actions">
         <a class="bouton bouton--nude" href="#poles">Explorer les pôles</a>
@@ -155,26 +155,32 @@ menu: accueil
       </div>
       <a class="lien-fleche" href="{{racine}}services-phares/">Voir les services phares</a>
     </div>
-    <div class="colonnes">
-      <article class="filet">
-        <span class="lettre">Pôle 3</span>
-        <h3>Le bras droit administratif des indépendants</h3>
-        <p>Classement, courriers, dossiers, échéances et préparation des pièces pour votre comptable. Une aide ponctuelle d’abord, puis un suivi mensuel selon le volume de vos documents.</p>
-        <a class="lien-fleche" href="{{racine}}services-phares/#bras-droit">En savoir plus</a>
-      </article>
-      <article class="filet">
-        <span class="lettre">Pôle 4</span>
-        <h3>Digitalisation &amp; Organisation des entreprises</h3>
-        <p>Formulaire professionnel, agenda de réservation, tableaux de suivi et rappels, pour que les demandes de vos clients arrivent au bon endroit. À l’unité ou en pack.</p>
-        <a class="lien-fleche" href="{{racine}}services-phares/#digitalisation">En savoir plus</a>
-      </article>
-      <article class="filet">
-        <span class="lettre">Pôles 1 et 2</span>
-        <h3>Étudiants-Profs <span class="signature">by Stell’ A-cademy</span></h3>
-        <p>La mise en relation entre familles et étudiants-profs, pour le soutien scolaire et la préparation aux examens. Premier échange gratuit, premier cours à l’unité, frais présentés clairement.</p>
-        <a class="lien-fleche" href="{{racine}}services-phares/#etudiants-profs">En savoir plus</a>
-      </article>
-    </div>
+    <ul class="cartes-phares">
+      <li><a class="carte-phare" href="{{racine}}services-phares/#bras-droit">
+        {{photo:15}}
+        <span class="carte-phare__corps">
+          <span class="carte-phare__public">Pour les indépendants</span>
+          <strong class="carte-phare__titre">Le bras droit administratif</strong>
+          <span class="carte-phare__texte">Classement, courriers, échéances et pièces prêtes pour votre comptable.</span>
+          <span class="carte-phare__pied"><span>dès 45&nbsp;€ l’heure</span><span aria-hidden="true">→</span></span>
+        </span></a></li>
+      <li><a class="carte-phare" href="{{racine}}services-phares/#digitalisation">
+        {{photo:16}}
+        <span class="carte-phare__corps">
+          <span class="carte-phare__public">Pour les entreprises</span>
+          <strong class="carte-phare__titre">Digitalisation &amp; organisation</strong>
+          <span class="carte-phare__texte">Formulaire, agenda de réservation, tableaux de suivi et rappels.</span>
+          <span class="carte-phare__pied"><span>dès 149&nbsp;€</span><span aria-hidden="true">→</span></span>
+        </span></a></li>
+      <li><a class="carte-phare" href="{{racine}}services-phares/#etudiants-profs">
+        {{photo:13}}
+        <span class="carte-phare__corps">
+          <span class="carte-phare__public">Pour les familles et les élèves</span>
+          <strong class="carte-phare__titre">Étudiants-Profs <span class="signature">by Stell’ A-cademy</span></strong>
+          <span class="carte-phare__texte">Soutien scolaire et préparation aux examens, premier échange gratuit.</span>
+          <span class="carte-phare__pied"><span>dès 20&nbsp;€ le cours</span><span aria-hidden="true">→</span></span>
+        </span></a></li>
+    </ul>
   </div>
 </section>
 

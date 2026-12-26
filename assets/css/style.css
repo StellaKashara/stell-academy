@@ -2115,3 +2115,22 @@ section[id] { scroll-margin-top: 80px; }
 .recherche-meditation .note:empty { display: none; }
 .recherche-meditation__hier { margin: 10px 0 0; }
 .recherche-meditation .champ input { border: 1px solid var(--texte); padding: 12px 14px; margin-top: 8px; background: var(--surface); -webkit-appearance: none; appearance: none; border-radius: 0; }
+
+/* Accueil : les 3 services phares en cartes cliquables (photo, public, titre, prix) */
+.cartes-phares { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.carte-phare { display: flex; flex-direction: column; height: 100%; background: var(--surface); border: 1px solid var(--filet-clair); color: var(--texte); text-decoration: none; transition: border-color .2s, transform .2s; }
+.carte-phare:hover { border-color: var(--texte); transform: translateY(-2px); }
+.carte-phare .photo { margin: 0; aspect-ratio: 16 / 10; overflow: hidden; }
+.carte-phare .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.carte-phare__corps { display: flex; flex-direction: column; gap: 8px; padding: 20px 22px 22px; flex: 1; }
+.carte-phare__public { font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--lien); }
+.carte-phare__titre { font-family: var(--police-titre); font-weight: 400; font-size: clamp(24px, 2.2vw, 28px); line-height: 1.15; }
+.carte-phare__titre .signature { display: block; font-size: 0.6em; font-style: italic; margin-top: 2px; }
+.carte-phare__texte { line-height: 1.6; color: var(--texte); opacity: .85; }
+.carte-phare__pied { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--filet-clair); display: flex; justify-content: space-between; align-items: center; font-weight: 700; }
+.carte-phare__pied span:last-child { font-size: 20px; }
+@media (max-width: 900px) {
+  .cartes-phares { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(82%, 340px); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; margin-right: calc(-1 * var(--marge, 20px)); }
+  .cartes-phares > li { scroll-snap-align: start; }
+}
+@media (prefers-reduced-motion: reduce) { .carte-phare { transition: none; } .carte-phare:hover { transform: none; } }
