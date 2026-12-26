@@ -2102,3 +2102,16 @@ section[id] { scroll-margin-top: 80px; }
 #reglages .segment legend { margin-bottom: 12px; }
 @media (max-width: 480px) { #reglages .segment { grid-template-columns: 1fr 1fr; } #reglages .segment label > span { font-size: 15px; padding: 8px 10px; } }
 @media (max-width: 480px) { #reglages .segment label:last-of-type:nth-of-type(odd) { grid-column: 1 / -1; } }
+
+/* Permis : annonce « en cours de préparation » en haut de chaque page */
+.annonce-permis { background: var(--fond-alt); border-bottom: 1px solid var(--filet-clair); border-top: 3px solid var(--lien); }
+.annonce-permis p { margin: 0; padding: 14px 0; font-size: 16px; line-height: 1.5; color: var(--texte); }
+
+/* Méditation du jour : recherche d’un mot + méditation d’hier */
+.recherche-meditation { margin: 4px 0 24px; max-width: 560px; }
+.recherche-meditation .champ input { font-size: 17px; }
+.recherche-meditation__resultats { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-direction: column; gap: 4px; border-left: 3px solid var(--lien); padding-left: 14px; }
+.recherche-meditation__resultats button { text-align: left; padding: 6px 0; }
+.recherche-meditation .note:empty { display: none; }
+.recherche-meditation__hier { margin: 10px 0 0; }
+.recherche-meditation .champ input { border: 1px solid var(--texte); padding: 12px 14px; margin-top: 8px; background: var(--surface); -webkit-appearance: none; appearance: none; border-radius: 0; }

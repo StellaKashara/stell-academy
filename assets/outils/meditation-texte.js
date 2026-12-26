@@ -14,7 +14,7 @@ function afficher(index, defiler = false) {
   if (!t) return;
   dateDuJour.textContent = index === aujourdHui
     ? `Aujourd’hui, ${new Date().toLocaleDateString("fr-BE", { weekday: "long", day: "numeric", month: "long" })}`
-    : "Méditation choisie dans la liste";
+    : index === indexHier ? "Méditation d’hier" : "Méditation choisie";
   carte.innerHTML = `<div class="texte-du-jour__tete">
       <p class="texte-du-jour__theme"><span class="visuellement-cache">Thème du jour : </span>${echapper(t.theme)}</p>
       <p class="texte-du-jour__signature"><span class="texte-du-jour__by">by</span> Stella K.</p>
@@ -29,11 +29,48 @@ function afficher(index, defiler = false) {
   if (defiler) carte.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
-// La bibliothèque : tous les thèmes déjà écrits, par ordre alphabétique.
-const tous = TEXTES.map((t, i) => ({ ...t, i })).sort((a, b) => a.theme.localeCompare(b.theme, "fr"));
+// La bibliothèque : tous les thèmes déjà écrits, par ordre alphabétique (sans tenir compte de « La », « Le », « L’ »…).
+const sansArticle = (t) => t.replace(/^(la |le |les |l’|l')/i, "");
+const tous = TEXTES.map((t, i) => ({ ...t, i })).sort((a, b) => sansArticle(a.theme).localeCompare(sansArticle(b.theme), "fr"));
 liste.innerHTML = tous.map((t) => `<li><button type="button" class="bouton-lien" data-index="${t.i}">${echapper(t.theme)} · <em>${echapper(t.titre)}</em></button></li>`).join("");
 liste.addEventListener("click", (e) => {
   const b = e.target.closest("button[data-index]");
   if (b) afficher(Number(b.dataset.index), true);
 });
+// Recherche d’un mot (thème, titre ou texte), sans tenir compte des accents ni des majuscules.
+const simplifier = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/’/g, "'");
+const champ = document.getElementById("cherche-texte");
+const resultats = document.getElementById("resultats-textes");
+const statut = document.getElementById("statut-recherche");
+function chercher() {
+  const mots = simplifier(champ.value).split(/\s+/).filter((m) => m.length > 1);
+  if (!mots.length) { resultats.hidden = true; resultats.innerHTML = ""; statut.textContent = ""; return; }
+  const trouves = TEXTES.map((t, i) => {
+    const theme = simplifier(t.theme), titre = simplifier(t.titre), corps = simplifier(`${t.situation} ${t.regard} ${t.lecon}`);
+    let score = 0;
+    for (const m of mots) {
+      if (theme.includes(m)) score += 10; else if (titre.includes(m)) score += 5; else if (corps.includes(m)) score += 1; else return null;
+    }
+    return { t, i, score };
+  }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 8);
+  resultats.innerHTML = trouves.map(({ t, i }) => `<li><button type="button" class="bouton-lien" data-index="${i}"><strong>${echapper(t.theme)}</strong> · <em>${echapper(t.titre)}</em></button></li>`).join("");
+  resultats.hidden = !trouves.length;
+  statut.textContent = trouves.length
+    ? `${trouves.length} méditation${trouves.length > 1 ? "s" : ""} trouvée${trouves.length > 1 ? "s" : ""}.`
+    : "Pas encore de méditation sur ce mot. De nouvelles arrivent chaque semaine : essayez un mot proche.";
+}
+champ.addEventListener("input", chercher);
+champ.addEventListener("keydown", (e) => {
+  if (e.key === "Enter") { e.preventDefault(); resultats.querySelector("button")?.click(); }
+});
+resultats.addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-index]");
+  if (b) afficher(Number(b.dataset.index), true);
+});
+
+// Méditation d’hier
+const hier = new Date(); hier.setDate(hier.getDate() - 1);
+const indexHier = indexDuJour(hier);
+document.getElementById("texte-hier").addEventListener("click", () => afficher(indexHier, true));
+
 afficher(aujourdHui < 0 ? 0 : aujourdHui);

@@ -16,7 +16,7 @@
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../../assets/fonts/bodoni-moda-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/style.css?v=eda89be7ec">
+<link rel="stylesheet" href="../../assets/css/style.css?v=2fd5e211ba">
 <script>document.documentElement.classList.add("js");</script>
 <script src="../../assets/js/site.js?v=1614660206" defer></script>
 </head>
@@ -146,10 +146,17 @@
         <p class="surtitre">À lire</p>
         <h2 id="titre-texte-jour" class="outil__titre">Méditation <em>du jour.</em></h2>
         <p id="date-texte" class="note"></p>
+        <div class="recherche-meditation" role="search">
+          <label class="champ" for="cherche-texte">Chercher une méditation
+            <input type="search" id="cherche-texte" placeholder="Ex. : solitude, bienveillance, confiance…" autocomplete="off" enterkeyhint="search"></label>
+          <ul class="recherche-meditation__resultats" id="resultats-textes" hidden></ul>
+          <p class="note" id="statut-recherche" role="status"></p>
+          <p class="recherche-meditation__hier"><button type="button" class="bouton-lien" id="texte-hier">← Relire la méditation d’hier</button></p>
+        </div>
         <article class="texte-du-jour" id="texte-du-jour" aria-live="polite"></article>
         <details class="details texte-du-jour__liste">
           <summary>Tous les thèmes</summary>
-          <p class="note">Une nouvelle méditation chaque jour, sans répétition pendant un an. Vous pouvez aussi relire un thème qui vous parle.</p>
+          <p class="note">Une nouvelle méditation chaque jour, sans répétition pendant un an. Les méditations des jours passés ne disparaissent pas : elles restent toutes ici, à relire quand vous voulez.</p>
           <ul id="liste-textes"></ul>
         </details>
       </section>
@@ -168,7 +175,7 @@
 </section>
 
 <script type="module" src="../../assets/outils/meditation.js?v=b206662167"></script>
-<script type="module" src="../../assets/outils/meditation-texte.js?v=e5fa854cc6"></script>
+<script type="module" src="../../assets/outils/meditation-texte.js?v=957644836b"></script>
 <div hidden data-sauvegarde data-outil="meditation" data-nom="Stell’ Méditation" data-racine="../../" data-apercu=""></div>
 <script type="module" src="../../assets/js/compte/sauvegarde.js?v=e3e29a0e0b"></script>
 <script type="module" src="../../assets/js/compte/acces-outils.js?v=0d76a574d3"></script>
