@@ -335,7 +335,7 @@ def pastille_prix(o):
     if not prix:
         return f'<p class="prix-pastille prix-pastille--gratuit">{e(o["acces"])}</p>'
     montant = f"{prix:.2f}".replace(".", ",") + f"{NBSP}€"
-    return f'<p class="prix-pastille"><strong>{montant}</strong> · ou inclus dans le pass</p>'
+    return f'<p class="prix-pastille"><strong>{montant}</strong><span class="prix-pastille__pass"> · ou inclus dans le pass</span></p>'
 
 
 def note_acces(o):

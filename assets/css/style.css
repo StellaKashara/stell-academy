@@ -1258,8 +1258,9 @@ legend.visuellement-cache { top: 0; left: 0; }
 .lecon-regle h3 { font-size: 17px; }
 .lecon-regle blockquote { margin: 8px 0 0; padding: 10px 14px; background: var(--fond-alt); font-size: 15px; }
 .panneaux { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 10px; }
-.panneau { display: flex; gap: 14px; align-items: flex-start; padding: 12px 14px; border: 1px solid var(--filet-clair); background: var(--surface); }
-.panneau[hidden] { display: none; }
+/* (panneaux de signalisation du Permis : limité à la liste, pour ne pas toucher aux panneaux des pôles) */
+.panneaux .panneau { display: flex; gap: 14px; align-items: flex-start; padding: 12px 14px; border: 1px solid var(--filet-clair); background: var(--surface); }
+.panneaux .panneau[hidden] { display: none; }
 .panneau__code { flex: 0 0 auto; min-width: 52px; text-align: center; font-weight: 700; padding: 4px 8px; border: 2px solid var(--texte); border-radius: 6px; }
 .permis-grand-texte .permis-quiz__enonce { font-size: clamp(26px, 4vw, 34px); }
 .permis-grand-texte .permis-option span, .permis-grand-texte .permis-correction, .permis-grand-texte .lecon-regle { font-size: 20px; }
@@ -2057,3 +2058,37 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
 /* Profil en haut sur téléphone : sans le trait de séparation des parties */
 .espace__profil-haut { border-top: 0; padding-top: 0; margin-top: 4px; }
 [data-meditation-jour] .texte-du-jour { margin: 8px 0 16px; }
+
+/* Téléphone : grands titres de page sur 2 lignes au plus (décision de la fondatrice du 26/12/2026) */
+@media (max-width: 600px) {
+  h1 { font-size: min(46px, 9.2vw); }
+  .hero h1.grand { font-size: min(44px, 9.2vw); }
+  #titre-accueil { font-size: min(46px, 8.4vw); }
+  #titre-accueil br:last-of-type { display: none; }
+  #titre-pole { font-size: min(46px, 7.4vw); line-height: 1.08; }
+  .offre__texte h2 { font-size: min(34px, 7.4vw); }
+}
+
+/* Téléphone : cartes d’outils épurées partout (pôles, catalogue) — icône, nom, accroche et prix, sur deux colonnes */
+@media (max-width: 640px) {
+  .cartes-outils { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .cartes-outils .carte-outil { padding: 14px 12px; gap: 6px; }
+  .cartes-outils .carte-outil__cat, .cartes-outils .carte-outil__meta, .cartes-outils .carte-outil > p:not([class]) { display: none; }
+  .cartes-outils .carte-outil__tete { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .cartes-outils .carte-outil__tete h3 { font-size: 22px; }
+  .cartes-outils .carte-outil h3 a::after { font-size: 15px; }
+  .cartes-outils .carte-outil__accroche { font-size: 14px; margin: 2px 0 0; line-height: 1.35; }
+  .cartes-outils .illustration-outil svg { width: 64px; height: auto; }
+  .cartes-outils .prix-pastille { font-size: 11px; padding: 3px 9px; margin-top: auto; }
+  .cartes-outils .prix-pastille strong { font-size: 13px; }
+}
+/* Services phares : les trois offres en un coup d’œil */
+.bloc--serre { padding-block: clamp(20px, 3vw, 36px); }
+.sommaire-offres__liste { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 10px; }
+.sommaire-offres__liste a { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 14px; padding: 14px 16px; background: var(--surface); border: 1px solid var(--filet-clair); color: var(--texte); text-decoration: none; height: 100%; }
+.sommaire-offres__liste a:hover { border-color: var(--texte); }
+.sommaire-offres__liste strong { display: block; font-size: 16px; }
+.sommaire-offres__liste .note { display: block; margin: 2px 0 0; }
+.sommaire-offres__num { font-family: var(--police-titre); font-size: 30px; line-height: 1; color: var(--lien); }
+section[id] { scroll-margin-top: 80px; }
+@media (max-width: 640px) { .cartes-outils .prix-pastille__pass { display: none; } }
