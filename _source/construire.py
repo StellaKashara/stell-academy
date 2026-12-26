@@ -802,7 +802,8 @@ def construire_page(gabarit, page):
     if chemin == "permis" or chemin.startswith("permis/"):
         # Rubrique Permis encore en préparation : annonce tout en haut de chaque page.
         contenu = ('<div class="annonce-permis" role="note"><div class="conteneur"><p><strong>En cours de préparation.</strong> '
-                   'Le Permis de conduire – Théorie sera disponible à partir du <strong>15&nbsp;janvier&nbsp;2027</strong>.</p></div></div>\n'
+                   'Tout le Permis de conduire – Théorie sera disponible à partir du <strong>15&nbsp;janvier&nbsp;2027</strong>. '
+                   'En attendant, tu peux déjà t’exercer avec les leçons et les questions en ligne.</p></div></div>\n'
                    + contenu)
     html = html.replace("{{contenu}}", contenu)
     if "{{permis-donnees}}" in html:
