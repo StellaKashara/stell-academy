@@ -25,7 +25,6 @@ function afficher(index, defiler = false) {
     <p class="texte-du-jour__situation">${echapper(t.situation)}</p>
     <div class="texte-du-jour__regard"><h4>Un autre regard</h4><p>${echapper(t.regard)}</p></div>
     <div class="texte-du-jour__lecon"><h4>À retenir</h4><p>${echapper(t.lecon)}</p></div>
-    <p class="texte-du-jour__actions"><button type="button" class="bouton bouton--trait" data-telecharger>⬇ Télécharger la méditation</button></p>
     ${index === aujourdHui ? "" : `<p><button type="button" class="bouton-lien" data-retour>Revenir à la méditation du jour</button></p>`}`;
   carte.querySelectorAll("[data-telecharger]").forEach((bouton) => bouton.addEventListener("click", async (e) => {
     const b = e.currentTarget; b.disabled = true; b.textContent = "Préparation…";
