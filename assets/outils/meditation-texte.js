@@ -20,16 +20,17 @@ function afficher(index, defiler = false) {
       <p class="texte-du-jour__theme"><span class="visuellement-cache">Thème du jour : </span>${echapper(t.theme)}</p>
       <p class="texte-du-jour__signature"><span class="texte-du-jour__by">by</span> Stella K.</p>
     </div>
+    <p class="texte-du-jour__actions texte-du-jour__actions--haut"><button type="button" class="bouton bouton--trait" data-telecharger>⬇ Télécharger la méditation</button></p>
     <h3 class="texte-du-jour__titre">${echapper(t.titre)}</h3>
     <p class="texte-du-jour__situation">${echapper(t.situation)}</p>
     <div class="texte-du-jour__regard"><h4>Un autre regard</h4><p>${echapper(t.regard)}</p></div>
     <div class="texte-du-jour__lecon"><h4>À retenir</h4><p>${echapper(t.lecon)}</p></div>
-    <p class="texte-du-jour__actions"><button type="button" class="bouton bouton--trait" data-telecharger>Télécharger la méditation</button></p>
+    <p class="texte-du-jour__actions"><button type="button" class="bouton bouton--trait" data-telecharger>⬇ Télécharger la méditation</button></p>
     ${index === aujourdHui ? "" : `<p><button type="button" class="bouton-lien" data-retour>Revenir à la méditation du jour</button></p>`}`;
-  carte.querySelector("[data-telecharger]").addEventListener("click", async (e) => {
+  carte.querySelectorAll("[data-telecharger]").forEach((bouton) => bouton.addEventListener("click", async (e) => {
     const b = e.currentTarget; b.disabled = true; b.textContent = "Préparation…";
-    try { await telechargerMeditation(t); } finally { b.disabled = false; b.textContent = "Télécharger la méditation"; }
-  });
+    try { await telechargerMeditation(t); } finally { b.disabled = false; b.textContent = "⬇ Télécharger la méditation"; }
+  }));
   carte.querySelector("[data-retour]")?.addEventListener("click", () => afficher(aujourdHui, true));
   liste.querySelectorAll("button").forEach((b) => b.setAttribute("aria-current", String(Number(b.dataset.index) === index)));
   if (defiler) carte.scrollIntoView({ behavior: "smooth", block: "start" });

@@ -84,11 +84,34 @@ export async function telechargerMeditation(t) {
   const blob = await new Promise((ok) => canvas.toBlob(ok, "image/png"));
   const nom = nomFichier(t);
   const fichier = new File([blob], nom, { type: "image/png" });
-  if (navigator.canShare?.({ files: [fichier] }) && /iPhone|iPad|Macintosh|Android/.test(navigator.userAgent) && "ontouchend" in document) {
-    try { await navigator.share({ files: [fichier], title: `Méditation : ${t.theme}` }); return; } catch (e) { if (e.name === "AbortError") return; }
-  }
   const url = URL.createObjectURL(blob);
+  // Téléphone et tablette : l’image s’affiche, puis un toucher l’enregistre dans Photos (Apple n’autorise pas un site
+  // à écrire dans la galerie sans ce geste). Ordinateur : téléchargement direct.
+  if ("ontouchend" in document || navigator.maxTouchPoints > 0) { afficherImage(url, fichier, t); return; }
   const a = Object.assign(document.createElement("a"), { href: url, download: nom });
   document.body.append(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 4000);
+}
+
+function afficherImage(url, fichier, t) {
+  const fenetre = document.createElement("dialog");
+  fenetre.className = "image-meditation";
+  fenetre.setAttribute("aria-label", "Votre méditation en image");
+  const partage = navigator.canShare?.({ files: [fichier] });
+  fenetre.innerHTML = `<div class="image-meditation__boite">
+      <img src="${url}" alt="Méditation : ${t.theme.replace(/"/g, "&quot;")}">
+      ${partage ? `<button type="button" class="bouton bouton--plein" data-enregistrer>Enregistrer dans Photos</button>
+      <p class="note">Touchez le bouton, puis «&nbsp;Enregistrer l’image&nbsp;».</p>`
+        : `<p class="note">Appuyez longuement sur l’image, puis «&nbsp;Enregistrer dans Photos&nbsp;».</p>`}
+      <button type="button" class="bouton bouton--trait" data-fermer>Fermer</button>
+    </div>`;
+  document.body.append(fenetre);
+  const fermer = () => { fenetre.close(); fenetre.remove(); URL.revokeObjectURL(url); };
+  fenetre.querySelector("[data-fermer]").addEventListener("click", fermer);
+  fenetre.addEventListener("cancel", fermer);
+  fenetre.querySelector("[data-enregistrer]")?.addEventListener("click", async () => {
+    // Appel immédiat dans le toucher : Safari ouvre alors le menu de partage (« Enregistrer l’image » → Photos).
+    try { await navigator.share({ files: [fichier] }); fermer(); } catch { /* menu fermé : l’image reste affichée */ }
+  });
+  fenetre.showModal();
 }

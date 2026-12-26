@@ -2154,3 +2154,12 @@ h1.surtitre { font-family: inherit; font-size: 15px; line-height: 1.4; margin: 0
   .partenaire:not(.est-ouvert) .partenaire__ouvrir::after { content: ""; position: absolute; inset: 0; }
 }
 .texte-du-jour__actions { margin: 26px 0 0 !important; }
+.texte-du-jour__actions--haut { margin: 0 0 10px !important; }
+.texte-du-jour__actions .bouton { min-height: 44px; padding: 8px 18px; font-size: 15px; }
+[data-meditation-jour] .texte-du-jour__actions { margin: 4px 0 0 !important; }
+/* Méditation en image : aperçu avant « Enregistrer dans Photos » (téléphone, tablette) */
+.image-meditation { border: 0; padding: 0; background: transparent; max-width: min(92vw, 520px); max-height: 92vh; }
+.image-meditation::backdrop { background: rgba(20, 14, 10, .78); }
+.image-meditation__boite { display: flex; flex-direction: column; gap: 12px; align-items: stretch; background: var(--surface); padding: 16px; max-height: 92vh; overflow: auto; }
+.image-meditation img { width: 100%; height: auto; max-height: 62vh; object-fit: contain; display: block; border: 1px solid var(--filet-clair); -webkit-touch-callout: default; }
+.image-meditation .note { margin: 0; text-align: center; }

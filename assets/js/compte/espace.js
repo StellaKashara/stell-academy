@@ -7,6 +7,7 @@ import {
 } from "./logique.js";
 import { serviceSupabase, serviceDemo } from "./service.js";
 import { TEXTES as MEDITATIONS, indexDuJour } from "../../outils/moteurs/meditations-du-jour.js";
+import { telechargerMeditation } from "../../outils/meditation-image.js";
 import { segmenterLiens, erreurMessage, debutQuestion, horodatage } from "./messages-logique.js";
 import { communicationStructuree, aFaire, fichierIcs, lienGoogleAgenda, attestationDisponible, AVANTAGES, libelleFormule } from "./suivi.js";
 import { creerCertificat } from "./certificat.js";
@@ -563,11 +564,18 @@ function brancherOnglets() {
 
 /** La méditation du jour, lue directement dans l’espace (même présentation que dans Stell’ Méditation). */
 const typo = (t) => t.replace(/« /g, "«\u00a0").replace(/ (»|:|;|\?|!)/g, "\u00a0$1");
+function boutonTelecharger(m) {
+  return h("p", { class: "texte-du-jour__actions" }, h("button", { type: "button", class: "bouton bouton--trait", onclick: async (e) => {
+    const b = e.currentTarget; b.disabled = true; b.textContent = "Préparation…";
+    try { await telechargerMeditation(m); } finally { b.disabled = false; b.textContent = "⬇ Télécharger la méditation"; }
+  } }, "⬇ Télécharger la méditation"));
+}
 function blocMeditationJour() {
   const m = MEDITATIONS[indexDuJour()];
   if (!m) return h("p", { class: "note" }, "La méditation du jour arrive bientôt.");
   return h("div", {},
     h("p", { class: "note" }, new Date().toLocaleDateString("fr-BE", { weekday: "long", day: "numeric", month: "long" })),
+    boutonTelecharger(m),
     h("article", { class: "texte-du-jour" },
       h("div", { class: "texte-du-jour__tete" },
         h("p", { class: "texte-du-jour__theme" }, m.theme),
