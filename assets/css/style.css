@@ -2153,3 +2153,4 @@ h1.surtitre { font-family: inherit; font-size: 15px; line-height: 1.4; margin: 0
   .partenaire__ouvrir { display: block; margin-top: auto; background: none; border: 0; padding: 4px; font: inherit; font-size: 14px; font-weight: 700; color: var(--texte); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
   .partenaire:not(.est-ouvert) .partenaire__ouvrir::after { content: ""; position: absolute; inset: 0; }
 }
+.texte-du-jour__actions { margin: 26px 0 0 !important; }
