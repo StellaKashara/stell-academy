@@ -799,6 +799,12 @@ def construire_page(gabarit, page):
                     '<script type="module" src="{{racine}}assets/js/compte/sauvegarde.js"></script>\n'
                     '<script type="module" src="{{racine}}assets/js/compte/acces-outils.js"></script>')
 
+    if slug_outil and outil_par_slug(slug_outil)[0].get("categorie") == "compta-fiscalite":
+        # Simulateurs fiscaux et sociaux encore en préparation : même annonce que le Permis.
+        contenu = ('<div class="annonce-permis" role="note"><div class="conteneur"><p><strong>En cours de préparation.</strong> '
+                   'Les simulateurs fiscaux et sociaux seront prêts à partir du <strong>15&nbsp;janvier&nbsp;2027</strong>. '
+                   'En attendant, vous pouvez déjà découvrir celui-ci.</p></div></div>\n'
+                   + contenu)
     if chemin == "permis" or chemin.startswith("permis/"):
         # Rubrique Permis encore en préparation : annonce tout en haut de chaque page.
         contenu = ('<div class="annonce-permis" role="note"><div class="conteneur"><p><strong>En cours de préparation.</strong> '
