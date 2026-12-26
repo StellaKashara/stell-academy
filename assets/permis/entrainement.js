@@ -24,9 +24,14 @@ const pct = (x) => (x === null ? "données insuffisantes" : `${Math.round(x)} %`
 let serie = [], i = 0, journal = [], courante = null, ordre = [], valide = false;
 let debutQuestion = 0, tempsActif = 0, enPause = false, chronoId = null, debutSerie = 0;
 
-/** Questions utilisables pour la région choisie. */
+/** « Toute la Belgique » : les questions des trois régions réunies (demande de la fondatrice du 26/12/2026). */
+const TOUTE_LA_BELGIQUE = "BE";
+/** Questions utilisables pour la région choisie (ou pour toute la Belgique, sans doublon). */
 function banque(region) {
-  return banqueDe(D, region, aujourdhui(), { questionsApplicables, dansPeriode });
+  if (region !== TOUTE_LA_BELGIQUE) return banqueDe(D, region, aujourdhui(), { questionsApplicables, dansPeriode });
+  const vues = new Map();
+  for (const r of D.regions) for (const q of banqueDe(D, r.code, aujourdhui(), { questionsApplicables, dansPeriode })) vues.set(q.id, q);
+  return [...vues.values()];
 }
 
 // ---------- Réglages ----------
@@ -39,7 +44,8 @@ $("ecouter").addEventListener("click", () => {
 $("bandeau-demo").hidden = !BANDEAUX[CONTEXTE];
 if (BANDEAUX[CONTEXTE]) $("bandeau-demo").innerHTML = BANDEAUX[CONTEXTE];
 const memo = lire();
-$("regions").innerHTML = D.regions.map((r) => `<label><input type="radio" name="region" value="${r.code}"${r.code === memo.region ? " checked" : ""}><span>${esc(r.nom)}</span></label>`).join("");
+$("regions").innerHTML = [{ code: TOUTE_LA_BELGIQUE, nom: "Toute la Belgique" }, ...D.regions]
+  .map((r) => `<label><input type="radio" name="region" value="${r.code}"${r.code === memo.region ? " checked" : ""}><span>${esc(r.nom)}</span></label>`).join("");
 $("chapitre").innerHTML = D.chapitres.map((c) => `<option value="${c.slug}">${c.numero}. ${esc(c.titre)}</option>`).join("");
 const params = new URLSearchParams(location.search);
 if (params.get("mode") === "illustrees") form.elements.mode.value = "illustrees";
@@ -55,7 +61,7 @@ function majReglages() {
   const n = region ? banque(region).length : 0;
   const aRevoir = aReviser(lire().revision, aujourdhui()).length;
   $("info-reglages").textContent = region
-    ? `${n} question${n > 1 ? "s" : ""} disponible${n > 1 ? "s" : ""} pour cette région · ${aRevoir} erreur${aRevoir > 1 ? "s" : ""} à revoir aujourd’hui.`
+    ? `${n} question${n > 1 ? "s" : ""} disponible${n > 1 ? "s" : ""} ${region === TOUTE_LA_BELGIQUE ? "pour toute la Belgique" : "pour cette région"} · ${aRevoir} erreur${aRevoir > 1 ? "s" : ""} à revoir aujourd’hui.`
     : "Choisis ta région.";
 }
 form.addEventListener("change", (ev) => {

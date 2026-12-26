@@ -2092,3 +2092,13 @@ li.pieces__ligne > .pieces__actions[hidden] { display: none; }
 .sommaire-offres__num { font-family: var(--police-titre); font-size: 30px; line-height: 1; color: var(--lien); }
 section[id] { scroll-margin-top: 80px; }
 @media (max-width: 640px) { .cartes-outils .prix-pastille__pass { display: none; } }
+
+/* Permis — « Ta série » : choix en tuiles égales, bien alignées (surtout sur téléphone) */
+#reglages .segment { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); gap: 8px; margin-bottom: 26px; }
+#reglages .segment > span { display: grid; grid-column: 1 / -1; grid-template-columns: inherit; gap: 8px; }
+#reglages .segment label { display: flex; }
+#reglages .segment label > span { flex: 1; justify-content: center; text-align: center; line-height: 1.25; min-height: 52px; padding: 10px 12px; border: 1px solid var(--texte); }
+#reglages .segment label + label > span { border-left: 1px solid var(--texte); }
+#reglages .segment legend { margin-bottom: 12px; }
+@media (max-width: 480px) { #reglages .segment { grid-template-columns: 1fr 1fr; } #reglages .segment label > span { font-size: 15px; padding: 8px 10px; } }
+@media (max-width: 480px) { #reglages .segment label:last-of-type:nth-of-type(odd) { grid-column: 1 / -1; } }
