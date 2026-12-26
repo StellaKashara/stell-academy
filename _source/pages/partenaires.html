@@ -26,6 +26,24 @@ menu: partenaires
     {{partenaires}}
   </div>
 </section>
+<script>
+// Téléphone : mur de logos ; toucher un partenaire ouvre sa présentation et ses liens.
+document.querySelectorAll(".partenaire").forEach((carte) => {
+  const nom = carte.querySelector("h2")?.textContent || "";
+  const bouton = document.createElement("button");
+  bouton.type = "button";
+  bouton.className = "partenaire__ouvrir";
+  bouton.setAttribute("aria-expanded", "false");
+  bouton.innerHTML = `<span>Découvrir</span><span class="visuellement-cache"> ${nom}</span>`;
+  bouton.addEventListener("click", () => {
+    const ouvert = carte.classList.toggle("est-ouvert");
+    bouton.setAttribute("aria-expanded", String(ouvert));
+    bouton.firstChild.textContent = ouvert ? "Fermer" : "Découvrir";
+    if (ouvert) carte.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  });
+  carte.append(bouton);
+});
+</script>
 
 <section class="sombre appel" aria-labelledby="titre-appel">
   <div class="conteneur">

@@ -2134,3 +2134,22 @@ section[id] { scroll-margin-top: 80px; }
   .cartes-phares > li { scroll-snap-align: start; }
 }
 @media (prefers-reduced-motion: reduce) { .carte-phare { transition: none; } .carte-phare:hover { transform: none; } }
+
+/* À propos : « Qui sommes-nous » comme seul titre en haut */
+h1.surtitre { font-family: inherit; font-size: 15px; line-height: 1.4; margin: 0; }
+
+/* Partenaires sur téléphone : mur de logos, la présentation s’ouvre au toucher */
+.partenaire__ouvrir { display: none; }
+@media (max-width: 640px) {
+  .partenaires { grid-template-columns: 1fr 1fr; gap: 12px; grid-auto-flow: dense; }
+  .partenaire { display: flex; position: relative; gap: 10px; padding: 18px 12px 14px; background: var(--surface); border: 1px solid var(--filet-clair); }
+  .partenaire__logo { height: 84px; }
+  .partenaire h2 { font-size: 19px; line-height: 1.2; }
+  .partenaire:not(.est-ouvert) .partenaire__poles,
+  .partenaire:not(.est-ouvert) > p,
+  .partenaire:not(.est-ouvert) .partenaire__liens { display: none; }
+  .partenaire.est-ouvert { grid-column: 1 / -1; padding: 22px 18px 18px; border-color: var(--texte); }
+  .partenaire.est-ouvert .partenaire__logo { height: 110px; }
+  .partenaire__ouvrir { display: block; margin-top: auto; background: none; border: 0; padding: 4px; font: inherit; font-size: 14px; font-weight: 700; color: var(--texte); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .partenaire:not(.est-ouvert) .partenaire__ouvrir::after { content: ""; position: absolute; inset: 0; }
+}
