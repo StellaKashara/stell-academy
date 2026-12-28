@@ -2224,3 +2224,12 @@ h1.surtitre { font-family: inherit; font-size: 15px; line-height: 1.4; margin: 0
   .entete__actions .connexion-bouton:hover { background: transparent; color: var(--creme); }
 }
 @media (max-width: 640px) { .entete__inner { row-gap: 6px; } }
+
+/* Mon espace sur téléphone : l’accueil ne montre que l’essentiel ; chaque partie s’ouvre depuis « Aller directement à » (pas de doublon) */
+@media (max-width: 900px) {
+  .espace--onglets:not(.espace--page) > .espace__section:not(.espace__section--premiere):not(.espace__section--toujours) { display: none; }
+  .espace--page > [data-a-gauche].est-ouvert { display: block; }
+}
+/* Profil : actions en simples liens, plus légères */
+.espace__actions--liens { display: flex; flex-wrap: wrap; gap: 10px 24px; margin-top: 14px; }
+.espace__actions--liens .bouton-lien { font-weight: 700; }

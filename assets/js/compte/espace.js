@@ -496,8 +496,11 @@ placerProfil();
 const ONGLET_PAR_DEFAUT = "inscriptions";
 let ongletOuvert = ONGLET_PAR_DEFAUT;
 let enPage = false;
+// Téléphone : « Prochaines sessions » et l’adhésion s’ouvrent aussi comme une page (sur grand écran, elles sont à gauche).
+const ecranEtroit = window.matchMedia("(max-width: 900px)");
 function sectionsOnglets() {
-  return [...document.querySelectorAll('[data-etat="tableau"] > .espace__section:not(.espace__section--premiere):not(.espace__section--toujours):not([data-a-gauche])')];
+  const exclure = ecranEtroit.matches ? "" : ":not([data-a-gauche])";
+  return [...document.querySelectorAll(`[data-etat="tableau"] > .espace__section:not(.espace__section--premiere):not(.espace__section--toujours)${exclure}`)];
 }
 function boutonRetour() {
   let b = $("[data-retour-espace]");
@@ -610,7 +613,7 @@ function blocResume(inscriptions, parId, adhesion) {
       // Raccourcis classés par thème
       [["Au quotidien", [[nbAFaire ? `À faire (${nbAFaire})` : "À faire", "#titre-a-faire"], ["Méditation du jour", "#titre-meditation-jour"],
           ["Comment allez-vous\u00a0?", "#titre-point"]]],
-        ["Ateliers et sessions", [["Mes inscriptions", "#titre-inscriptions"], ["Prochaines sessions", "#titre-a-venir"]]],
+        ["Ateliers et adhésion", [["Mes inscriptions", "#titre-inscriptions"], ["Prochaines sessions", "#titre-a-venir"], ["Mon adhésion", "#titre-adhesion"]]],
         ["Mes outils", [["Mes simulations", "#titre-simulations"], ["Mes outils", "#titre-mes-outils"],
           ["Ma progression Permis", "#titre-permis"], ["Mes ressources", "#titre-ressources"]]],
         ["Échanges et documents", [["Mes messages", "#titre-messages"],
