@@ -188,6 +188,9 @@ document.addEventListener("DOMContentLoaded", function () {
       connexion.className = "connexion-bouton";
       connexion.href = lienCompte.getAttribute("href");
       connexion.innerHTML = lienCompte.querySelector("svg").outerHTML + "<span>" + (connecte ? "Mon espace" : "Se connecter") + "</span>";
+      // Même mot partout (ordinateur, menu) : « Se connecter » tant que la personne n'est pas connectée
+      var texteCompte = lienCompte.querySelector("span");
+      if (texteCompte && !connecte) texteCompte.textContent = "Se connecter";
       actions.appendChild(connexion);
     }
 
