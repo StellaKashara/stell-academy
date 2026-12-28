@@ -271,7 +271,7 @@ def partenaires(_m):
         <div class="partenaire__logo">{logo}</div>
         <div class="partenaire__poles">{poles}</div>
         <h2>{e(p["nom"])}</h2>
-        <p>{e(p["presentation"])}</p>
+        <p>{e(p["presentation"])}{(f'<span class="partenaire__adresse">{e(p["adresse"])}</span>' if p.get("adresse") else "")}</p>
         {lien}
       </article>''')
     return '<div class="partenaires">\n      ' + "\n      ".join(cartes) + "\n    </div>"

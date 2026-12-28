@@ -2250,3 +2250,4 @@ h1.surtitre { font-family: inherit; font-size: 15px; line-height: 1.4; margin: 0
 .espace__intro h1.espace__bonjour { white-space: nowrap; max-width: 100%; }
 .espace__bonjour > span { min-width: 0; }
 .espace__grille > * { min-width: 0; }
+.partenaire__adresse { display: block; margin-top: 8px; font-size: 14px; color: var(--texte-3); }
