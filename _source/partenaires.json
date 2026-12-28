@@ -30,6 +30,20 @@
     "adresse": "08, avenue Photo-Pao, Mbudi (CPA / Mushie), commune de Mont-Ngafula, Kinshasa"
   },
   {
+    "nom": "wecko.ai",
+    "poles": [
+      6
+    ],
+    "presentation": "Un accompagnement en intelligence artificielle sur mesure pour les entreprises : wecko.ai installe des agents IA sur vos mails, votre CRM, votre ERP et vos devis, avec un suivi en option. Vous gardez toujours la validation finale.",
+    "liens": [
+      {
+        "texte": "Voir le site",
+        "url": "https://wecko.ai/fr/"
+      }
+    ],
+    "logo": "wecko.png"
+  },
+  {
     "nom": "SOH & CO institut",
     "poles": [
       5
@@ -140,19 +154,5 @@
         "url": "https://www.instagram.com/dar_icc_liege/"
       }
     ]
-  },
-  {
-    "nom": "wecko.ai",
-    "poles": [
-      6
-    ],
-    "presentation": "Un accompagnement en intelligence artificielle sur mesure pour les entreprises : wecko.ai installe des agents IA sur vos mails, votre CRM, votre ERP et vos devis, avec un suivi en option. Vous gardez toujours la validation finale.",
-    "liens": [
-      {
-        "texte": "Voir le site",
-        "url": "https://wecko.ai/fr/"
-      }
-    ],
-    "logo": "wecko.png"
   }
 ]
