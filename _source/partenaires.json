@@ -14,6 +14,21 @@
     ]
   },
   {
+    "nom": "Collège Christ-Sauveur",
+    "poles": [
+      1,
+      2
+    ],
+    "presentation": "Un établissement scolaire de Mont-Ngafula, à Kinshasa (RDC), qui accompagne les enfants avec pour devise : travail, discipline, excellence.",
+    "logo": "college-christ-sauveur.png",
+    "liens": [
+      {
+        "texte": "Suivre sur TikTok",
+        "url": "https://www.tiktok.com/@collegechristsauveur"
+      }
+    ]
+  },
+  {
     "nom": "SOH & CO institut",
     "poles": [
       5
@@ -122,21 +137,6 @@
       {
         "texte": "Suivre sur Instagram",
         "url": "https://www.instagram.com/dar_icc_liege/"
-      }
-    ]
-  },
-  {
-    "nom": "Collège Christ-Sauveur",
-    "poles": [
-      1,
-      2
-    ],
-    "presentation": "Un établissement scolaire de Mont-Ngafula, à Kinshasa (RDC), qui accompagne les enfants avec pour devise : travail, discipline, excellence.",
-    "logo": "college-christ-sauveur.png",
-    "liens": [
-      {
-        "texte": "Suivre sur TikTok",
-        "url": "https://www.tiktok.com/@collegechristsauveur"
       }
     ]
   }
