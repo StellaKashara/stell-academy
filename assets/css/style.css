@@ -2244,3 +2244,6 @@ h1.surtitre { font-family: inherit; font-size: 15px; line-height: 1.4; margin: 0
 .espace__resume > .espace__resume-bloc { background: transparent; border: 0; }
 .espace__resume > .espace__resume-bloc + .espace__resume-bloc { border-top: 1px solid var(--filet-clair); }
 .espace__resume > .espace__rdv { margin: 0 20px 20px; align-self: stretch; }
+/* « Bonjour Prénom. » sur une seule ligne */
+.espace__intro h1.espace__bonjour { font-size: clamp(30px, 3.1vw, 44px); line-height: 1.1; }
+@media (max-width: 600px) { .espace__intro h1.espace__bonjour { font-size: min(38px, 8.6vw); } }
