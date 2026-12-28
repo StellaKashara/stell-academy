@@ -2208,3 +2208,19 @@ h1.surtitre { font-family: inherit; font-size: 15px; line-height: 1.4; margin: 0
 @media print { .connexion-bouton { display: none !important; } }
 /* Mon espace : « Prendre un rendez-vous » bien visible */
 .espace__rdv { align-self: stretch; justify-content: center; text-align: center; }
+
+/* Mon espace : raccourcis classés par thème */
+.espace__resume-groupe + .espace__resume-groupe { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--filet-clair); }
+.espace__resume-groupe-titre { margin: 0 0 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--texte-3); }
+
+/* Téléphone : en-tête épuré, sans cadres (lune, Menu, Rechercher, Se connecter) */
+@media (max-width: 640px) {
+  .entete .theme-bouton, .entete__inner .menu-bouton, .entete__actions .recherche-bouton, .entete__actions .connexion-bouton { border: 0; background: transparent; }
+  .entete .theme-bouton { min-width: 40px; margin-left: auto; }
+  .entete__inner .menu-bouton { margin-left: 0; padding-inline: 8px 0; }
+  .entete__actions .recherche-bouton, .entete__actions .connexion-bouton { min-height: 40px; padding: 0; color: var(--creme); }
+  .entete__actions .recherche-bouton { justify-content: flex-start; }
+  .entete__actions .connexion-bouton { justify-content: flex-end; color: var(--nude); }
+  .entete__actions .connexion-bouton:hover { background: transparent; color: var(--creme); }
+}
+@media (max-width: 640px) { .entete__inner { row-gap: 6px; } }

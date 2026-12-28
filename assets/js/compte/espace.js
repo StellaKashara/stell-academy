@@ -607,15 +607,19 @@ function blocResume(inscriptions, parId, adhesion) {
         ligne("Adhésion", adhesionTexte || ["Pas encore membre · ", lien("découvrir", "#titre-adhesion")]))),
     h("nav", { class: "espace__resume-bloc", "aria-label": "Aller à une partie de mon espace" },
       h("p", { class: "surtitre" }, "Aller directement à"),
-      h("ul", { class: "espace__resume-liens" },
-        [[nbAFaire ? `À faire (${nbAFaire})` : "À faire", "#titre-a-faire"], ["Méditation du jour", "#titre-meditation-jour"],
-          ["Mes inscriptions", "#titre-inscriptions"], ["Prochaines sessions", "#titre-a-venir"], ["Mes simulations", "#titre-simulations"],
-          ["Mes outils", "#titre-mes-outils"], ["Ma progression Permis", "#titre-permis"], ["Mes messages", "#titre-messages"],
-          ["Mes ressources", "#titre-ressources"], ["Comment allez-vous\u00a0?", "#titre-point"],
+      // Raccourcis classés par thème
+      [["Au quotidien", [[nbAFaire ? `À faire (${nbAFaire})` : "À faire", "#titre-a-faire"], ["Méditation du jour", "#titre-meditation-jour"],
+          ["Comment allez-vous\u00a0?", "#titre-point"]]],
+        ["Ateliers et sessions", [["Mes inscriptions", "#titre-inscriptions"], ["Prochaines sessions", "#titre-a-venir"]]],
+        ["Mes outils", [["Mes simulations", "#titre-simulations"], ["Mes outils", "#titre-mes-outils"],
+          ["Ma progression Permis", "#titre-permis"], ["Mes ressources", "#titre-ressources"]]],
+        ["Échanges et documents", [["Mes messages", "#titre-messages"],
           ...($("[data-raccourci-pieces]") && !$("[data-raccourci-pieces]").hidden ? [["Tickets et factures", "#titre-pieces"]] : []),
           ...($("[data-section-droits]") && !$("[data-section-droits]").hidden ? [["Mes droits d’étudiant/e", "#titre-droits"]] : []),
-          ["Renoncer à un contrat", "#titre-renoncer"]]
-          .map(([t, a]) => h("li", {}, lien(t, a))))),
+          ["Renoncer à un contrat", "#titre-renoncer"]]]]
+        .map(([groupe, liens]) => h("div", { class: "espace__resume-groupe" },
+          h("p", { class: "espace__resume-groupe-titre" }, groupe),
+          h("ul", { class: "espace__resume-liens" }, liens.map(([t, a]) => h("li", {}, lien(t, a))))))),
     h("a", { class: "bouton bouton--nude espace__rdv", href: lienSite("consultation-decouverte/") }, "Prendre un rendez-vous"),
   ].filter(Boolean);
 }
