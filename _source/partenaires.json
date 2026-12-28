@@ -140,5 +140,18 @@
         "url": "https://www.instagram.com/dar_icc_liege/"
       }
     ]
+  },
+  {
+    "nom": "Wecko",
+    "poles": [
+      6
+    ],
+    "presentation": "Une entreprise qui conçoit des outils d’intelligence artificielle et montre comment bâtir de vrais projets avec l’IA : applications, sites internet, vidéos et outils pour développeurs.",
+    "liens": [
+      {
+        "texte": "Voir le site",
+        "url": "https://wecko.ai/fr/"
+      }
+    ]
   }
 ]
