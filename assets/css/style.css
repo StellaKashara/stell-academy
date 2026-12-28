@@ -2233,3 +2233,14 @@ h1.surtitre { font-family: inherit; font-size: 15px; line-height: 1.4; margin: 0
 /* Profil : actions en simples liens, plus légères */
 .espace__actions--liens { display: flex; flex-wrap: wrap; gap: 10px 24px; margin-top: 14px; }
 .espace__actions--liens .bouton-lien { font-weight: 700; }
+
+/* Mon espace : initiales à côté de « Bonjour », profil sans soulignement, un seul encadré pour le résumé */
+.espace__bonjour { display: flex; align-items: center; gap: 16px; }
+.espace__bonjour .avatar-initiales { width: 52px; height: 52px; font-size: 21px; }
+.espace__profil-court { margin-top: 10px; }
+.espace__profil-details > summary { text-decoration: none; font-weight: 600; font-size: 15px; }
+.espace__profil-details > summary:hover { text-decoration: underline; }
+.espace__resume { gap: 0; padding: 0; background: var(--surface); border: 1px solid var(--filet-clair); align-items: stretch; }
+.espace__resume > .espace__resume-bloc { background: transparent; border: 0; }
+.espace__resume > .espace__resume-bloc + .espace__resume-bloc { border-top: 1px solid var(--filet-clair); }
+.espace__resume > .espace__rdv { margin: 0 20px 20px; align-self: stretch; }

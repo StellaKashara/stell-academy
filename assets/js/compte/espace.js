@@ -1303,7 +1303,11 @@ async function afficherTableau() {
   const rafraichir = () => afficherTableau();
 
   $("[data-titre]").innerHTML = "";
-  $("[data-titre]").append("Bonjour ", h("em", {}, `${profilCourant.prenom}.`));
+  // Les initiales à côté de « Bonjour », et pas de petit titre « Mon espace » en double avec l’en-tête
+  $("[data-titre]").classList.add("espace__bonjour");
+  $("[data-titre]").append(avatarInitiales(profilCourant), h("span", {}, "Bonjour ", h("em", {}, `${profilCourant.prenom}.`)));
+  const surtitreEspace = $(".espace__intro > .surtitre");
+  if (surtitreEspace) surtitreEspace.hidden = true;
   $("[data-intro]").textContent = "Vos outils, vos simulations, votre progression au permis et vos inscriptions, au même endroit.";
 
   // Confirmation d’une inscription demandée depuis un tableau de sessions
@@ -1466,7 +1470,7 @@ async function afficherTableau() {
   // Adhésion et profil
   $("[data-adhesion]").replaceChildren(blocAdhesion(adhesion, rafraichir));
   const p = profilCourant;
-  $("[data-profil-court]").replaceChildren(avatarInitiales(p),
+  $("[data-profil-court]").replaceChildren(
     h("span", {}, [PROFILS[p.profil], libelleDomaine(p.profil, p.domaine), p.metier].filter(Boolean).join(" · ")));
   $("[data-resume-profil]").replaceChildren(h("dl", { class: "espace__profil" },
     h("dt", {}, "Nom"), h("dd", {}, `${p.prenom} ${p.nom}`),
