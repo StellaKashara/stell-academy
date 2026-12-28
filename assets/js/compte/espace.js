@@ -573,6 +573,21 @@ function boutonTelecharger(m) {
     try { await telechargerMeditation(m); } finally { b.disabled = false; b.textContent = "⬇ Télécharger la méditation"; }
   } }, "⬇ Télécharger la méditation"));
 }
+/** « Bonjour Prénom. » toujours sur une seule ligne : la taille diminue si le prénom est long. */
+function ajusterBonjour() {
+  const titre = $("[data-titre]");
+  if (!titre) return;
+  titre.style.fontSize = "";
+  let taille = parseFloat(getComputedStyle(titre).fontSize);
+  const place = () => Math.min(titre.clientWidth, titre.parentElement?.clientWidth || Infinity);
+  while (titre.scrollWidth > place() + 1 && taille > 14) {
+    taille -= 1;
+    titre.style.fontSize = `${taille}px`;
+  }
+}
+window.addEventListener("resize", () => ajusterBonjour());
+document.fonts?.ready?.then(() => ajusterBonjour());
+
 function blocMeditationJour() {
   const m = MEDITATIONS[indexDuJour()];
   if (!m) return h("p", { class: "note" }, "La méditation du jour arrive bientôt.");
@@ -1306,6 +1321,7 @@ async function afficherTableau() {
   $("[data-titre]").append(avatarInitiales(profilCourant), h("span", {}, "Bonjour ", h("em", {}, `${profilCourant.prenom}.`)));
   const surtitreEspace = $(".espace__intro > .surtitre");
   if (surtitreEspace) surtitreEspace.hidden = true;
+  ajusterBonjour();
   $("[data-intro]").textContent = "Vos outils, vos simulations, votre progression au permis et vos inscriptions, au même endroit.";
 
   // Confirmation d’une inscription demandée depuis un tableau de sessions
