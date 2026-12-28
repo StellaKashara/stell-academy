@@ -607,7 +607,7 @@ function blocResume(inscriptions, parId, adhesion) {
         // L’adhésion figure dans le profil (souhait de la fondatrice), pas ici
         )),
     h("nav", { class: "espace__resume-bloc", "aria-label": "Aller à une partie de mon espace" },
-      h("p", { class: "surtitre" }, "Aller directement à"),
+      h("p", { class: "surtitre" }, "Aller directement à\u00a0:"),
       // Raccourcis classés par thème
       [["Au quotidien", [[nbAFaire ? `À faire (${nbAFaire})` : "À faire", "#titre-a-faire"], ["Méditation du jour", "#titre-meditation-jour"],
           ["Comment allez-vous\u00a0?", "#titre-point"]]],
