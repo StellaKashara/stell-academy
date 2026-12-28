@@ -174,6 +174,23 @@ document.addEventListener("DOMContentLoaded", function () {
     var nav = entete.querySelector(".menu");
     if (nav) nav.appendChild(btn2);
 
+    // Téléphone et tablette : « Se connecter » (ou « Mon espace » si déjà connecté/e) visible sans ouvrir le menu
+    var lienCompte = entete.querySelector(".menu__compte");
+    if (lienCompte) {
+      var connecte = false;
+      try {
+        for (var k = 0; k < localStorage.length; k++) {
+          var cle = localStorage.key(k) || "";
+          if (/^sb-.*-auth-token$/.test(cle) && localStorage.getItem(cle)) connecte = true;
+        }
+      } catch (e) { /* navigation privée */ }
+      var connexion = document.createElement("a");
+      connexion.className = "connexion-bouton";
+      connexion.href = lienCompte.getAttribute("href");
+      connexion.innerHTML = lienCompte.querySelector("svg").outerHTML + "<span>" + (connecte ? "Mon espace" : "Se connecter") + "</span>";
+      actions.appendChild(connexion);
+    }
+
     // Touche lune/soleil : mode clair ou sombre pour ce site seulement (choix gardé sur l'appareil)
     var racineHtml = document.documentElement;
     var sombreAppareil = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;

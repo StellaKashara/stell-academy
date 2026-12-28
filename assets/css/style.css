@@ -2196,3 +2196,15 @@ h1.surtitre { font-family: inherit; font-size: 15px; line-height: 1.4; margin: 0
 @media (max-width: 1180px) { .theme-bouton--menu { display: none; } }
 @media print { .theme-bouton { display: none !important; } }
 @media (min-width: 1181px) { .theme-bouton--menu { position: absolute; top: 14px; right: 150px; min-width: 40px; min-height: 40px; margin: 0; } }
+
+/* Téléphone et tablette : « Se connecter » visible dès l’en-tête */
+.connexion-bouton { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 10px 14px; border: 1px solid var(--nude); background: var(--nude); color: var(--espresso); font: 600 14px var(--police-texte); text-decoration: none; white-space: nowrap; }
+.connexion-bouton:hover { background: var(--creme); border-color: var(--creme); color: var(--espresso); }
+@media (min-width: 1181px) { .connexion-bouton { display: none; } }
+@media (max-width: 640px) {
+  .entete__actions .recherche-bouton { flex: 1 1 0; }
+  .entete__actions .connexion-bouton { order: 2; flex: 1 1 0; min-height: 44px; }
+}
+@media print { .connexion-bouton { display: none !important; } }
+/* Mon espace : « Prendre un rendez-vous » bien visible */
+.espace__rdv { align-self: stretch; justify-content: center; text-align: center; }

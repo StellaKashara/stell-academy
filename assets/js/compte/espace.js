@@ -616,7 +616,7 @@ function blocResume(inscriptions, parId, adhesion) {
           ...($("[data-section-droits]") && !$("[data-section-droits]").hidden ? [["Mes droits d’étudiant/e", "#titre-droits"]] : []),
           ["Renoncer à un contrat", "#titre-renoncer"]]
           .map(([t, a]) => h("li", {}, lien(t, a))))),
-    h("a", { class: "bouton bouton--trait", href: lienSite("consultation-decouverte/") }, "Prendre un rendez-vous"),
+    h("a", { class: "bouton bouton--nude espace__rdv", href: lienSite("consultation-decouverte/") }, "Prendre un rendez-vous"),
   ].filter(Boolean);
 }
 
