@@ -606,14 +606,15 @@ function blocResume(inscriptions, parId, adhesion) {
     h("div", { class: "espace__resume-bloc" },
       h("p", { class: "surtitre" }, "En un coup d’œil"),
       h("ul", { class: "espace__resume-liste" },
-        ligne("Prochaine séance", prochaine ? [`${libelleDate(prochaine)}`, h("br"), h("strong", {}, prochaine.titre)] : ["Aucune séance prévue · ", lien("voir les sessions", "#titre-a-venir")]),
-        ligne("Adhésion", adhesionTexte || ["Pas encore membre · ", lien("découvrir", "#titre-adhesion")]))),
+        ligne("Prochaine séance", prochaine ? [`${libelleDate(prochaine)}`, h("br"), h("strong", {}, prochaine.titre)] : ["Aucune séance prévue"]),
+        // L’adhésion n’apparaît qu’ici : toucher la ligne ouvre la carte d’adhésion
+        ligne("Adhésion", adhesionTexte ? lien(adhesionTexte, "#titre-adhesion") : ["Pas encore membre · ", lien("découvrir", "#titre-adhesion")]))),
     h("nav", { class: "espace__resume-bloc", "aria-label": "Aller à une partie de mon espace" },
       h("p", { class: "surtitre" }, "Aller directement à"),
       // Raccourcis classés par thème
       [["Au quotidien", [[nbAFaire ? `À faire (${nbAFaire})` : "À faire", "#titre-a-faire"], ["Méditation du jour", "#titre-meditation-jour"],
           ["Comment allez-vous\u00a0?", "#titre-point"]]],
-        ["Ateliers et adhésion", [["Mes inscriptions", "#titre-inscriptions"], ["Prochaines sessions", "#titre-a-venir"], ["Mon adhésion", "#titre-adhesion"]]],
+        ["Ateliers et sessions", [["Mes inscriptions", "#titre-inscriptions"], ["Prochaines sessions", "#titre-a-venir"]]],
         ["Mes outils", [["Mes simulations", "#titre-simulations"], ["Mes outils", "#titre-mes-outils"],
           ["Ma progression Permis", "#titre-permis"], ["Mes ressources", "#titre-ressources"]]],
         ["Échanges et documents", [["Mes messages", "#titre-messages"],
