@@ -2,6 +2,43 @@
   "nos_nouvelles": [],
   "semaines": [
     {
+      "semaine": "2026-12-28",
+      "articles": [
+        {
+          "pole": 1,
+          "titre": "Wallonie : la réforme de la formation continue démarre le 1er janvier",
+          "resume": "Adoptée par le Parlement wallon le 18 novembre, la réforme « Wallonie Formation Continue » entre progressivement en vigueur à partir du 1er janvier 2027. Elle remplace le congé-éducation payé, le chèque-formation, le crédit-adaptation et le Fonds de l’expérience professionnelle par deux outils : « Mon Capital Formation », à l’initiative du travailleur, et « Capital Formation Entreprise ». Ces nouveaux droits seront utilisables à partir du 1er septembre 2027.",
+          "date": "2026-11-18",
+          "source": "Acerta",
+          "url": "https://www.acerta.be/fr/inspiration/vers-la-fin-du-conge-education-paye-en-wallonie"
+        },
+        {
+          "pole": 2,
+          "titre": "Namur : le Meet & Greet des entrepreneurs revient le 28 janvier",
+          "resume": "La cinquième édition du Meet & Greet réunira indépendants, dirigeants de PME et acteurs économiques de la province de Namur le jeudi 28 janvier 2027 au Domaine d’Achêne, à Ciney. La soirée est organisée par le BEP, Namur Invest, Square by New et l’UCM, avec un walking dinner compris dans l’inscription.",
+          "date": "2026-12-28",
+          "source": "UCM",
+          "url": "https://www.ucm.be/formations/meet-greet-2027"
+        },
+        {
+          "pole": 3,
+          "titre": "1er janvier 2027 : le SPF Finances liste les nouveautés fiscales",
+          "resume": "Le seuil de la franchise de TVA pour les petites entreprises passe de 25 000 à 26 000 euros de chiffre d’affaires annuel, puis augmentera de 1 000 euros par an jusqu’à 30 000 euros en 2031. Certaines professions libérales ne seront plus obligées de tenir un carnet de reçus ni un journal des recettes et des dépenses.",
+          "date": "2026-12-24",
+          "source": "SPF Finances",
+          "url": "https://fin.belgium.be/fr/news/nouveautes-fiscales-partir-du-1er-janvier-2027"
+        },
+        {
+          "pole": 5,
+          "titre": "Publicité Meta : l’assistant Muse pourra nourrir le ciblage",
+          "resume": "Meta a présenté une fonction « Centres d’intérêt » : son assistant Muse pourra transmettre à Facebook et Instagram un résumé des goûts tirés des conversations, sans les sujets sensibles. Meta s’engage à ne pas utiliser ces informations pour la publicité avant le 31 mars 2027. Pour les PME qui font de la publicité sur ces réseaux, le ciblage pourrait donc évoluer au printemps.",
+          "date": "2026-12-22",
+          "source": "Les Actus du Net",
+          "url": "https://www.lesactusdunet.com/2026/12/22/vos-conversations-avec-l-ia-de-meta-vont-nourrir-vos-pubs-facebook-et-instagram/"
+        }
+      ]
+    },
+    {
       "semaine": "2026-12-21",
       "articles": [
         {
@@ -157,59 +194,6 @@
           "date": "2026-12-03",
           "source": "La Libre (d’après Statbel)",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/03/une-entreprise-belge-sur-deux-utilise-lintelligence-artificielle-P7DZLOH76VERFI4AVEUT5HVNQ4/"
-        }
-      ]
-    },
-    {
-      "semaine": "2026-11-30",
-      "articles": [
-        {
-          "pole": 1,
-          "titre": "Wallonie : la formation continue simplifiée à partir de 2027",
-          "resume": "La réforme « Wallonie Formation Continue » a été adoptée par le Parlement wallon. Elle remplace le congé-éducation payé, le chèque-formation, le crédit-adaptation et le Fonds de l’expérience professionnelle par deux dispositifs : « Mon Capital Formation » et « Capital Formation Entreprise », accessibles à partir du 1er septembre 2027.",
-          "date": "2026-11-30",
-          "source": "UO-FWB – Formation continue en Wallonie",
-          "url": "https://www.uo-fwb.be/formation-continue-wallonie/"
-        },
-        {
-          "pole": 2,
-          "titre": "La Bulle : deux rencontres d’entrepreneurs début décembre",
-          "resume": "Le réseau d’entrepreneurs La Bulle organise un petit-déjeuner à Nivelles le 1er décembre et un afterwork de réseautage à Bruxelles le 3 décembre. Sa dernière rencontre de l’année est prévue le 16 décembre.",
-          "date": "2026-11-30",
-          "source": "La Bulle Networking",
-          "url": "https://labulle-networking.pro/"
-        },
-        {
-          "pole": 3,
-          "titre": "Fisc : un projet de loi pour une nouvelle direction d’enquête",
-          "resume": "Le gouvernement fédéral a déposé le 17 novembre un projet de loi créant une Direction d’investigations fiscales au sein de l’Inspection spéciale des impôts. L’intelligence artificielle fait partie des outils envisagés pour détecter la fraude. Le texte doit encore être examiné par la Chambre.",
-          "date": "2026-11-26",
-          "source": "Tinynews (d’après L’Echo)",
-          "url": "https://www.tinynews.be/fisc-belge-intelligence-artificielle-fraude-fiscale/"
-        },
-        {
-          "pole": 4,
-          "titre": "Projets en facility management : garder tout le monde sur la même ligne",
-          "resume": "Le magazine américain FacilitiesNet explique que les projets de bâtiment déraillent souvent quand chacun comprend les priorités à sa façon. Il recommande de clarifier dès le départ les objectifs et les rôles de chaque partie.",
-          "date": "2026-11-23",
-          "source": "FacilitiesNet (États-Unis)",
-          "url": "https://www.facilitiesnet.com/maintenanceoperations/tip/How-Facility-Managers-Can-Keep-Projects-38mdash-and-People-38mdash-on-Track--57340"
-        },
-        {
-          "pole": 5,
-          "titre": "Instagram : une Story peut désormais être modifiée après publication",
-          "resume": "Instagram permet maintenant de corriger une Story déjà publiée, sans devoir la supprimer et la republier. Pratique pour rectifier une faute ou une information sans perdre les vues déjà obtenues.",
-          "date": "2026-11-19",
-          "source": "Blog du Modérateur",
-          "url": "https://www.blogdumoderateur.com/social/"
-        },
-        {
-          "pole": 6,
-          "titre": "Plus d’un Belge sur deux utilise l’IA",
-          "resume": "Selon Statbel, l’office belge de statistique, plus de la moitié des 16-74 ans ont utilisé l’intelligence artificielle en 2026, surtout à titre privé. Chez les 75-89 ans, seuls 10 % y ont recours.",
-          "date": "2026-11-25",
-          "source": "La Libre (d’après Statbel)",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/11/25/plus-dun-belge-sur-deux-utilise-lintelligence-artificielle-FJFVS4HR7BEKRM7OXBZM7EVF7E/"
         }
       ]
     }

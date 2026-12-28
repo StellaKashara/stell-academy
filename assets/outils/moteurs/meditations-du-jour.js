@@ -4,8 +4,9 @@ import serie1 from "./textes-01.js";
 import serie2 from "./textes-02.js";
 import serie3 from "./textes-03.js";
 import serie4 from "./textes-04.js";
+import serie5 from "./textes-05.js";
 
-export const TEXTES = [...serie1, ...serie2, ...serie3, ...serie4];
+export const TEXTES = [...serie1, ...serie2, ...serie3, ...serie4, ...serie5];
 export const OBJECTIF = 365;
 /** Premier jour : le texte n° 1 est celui du 25 décembre 2026. */
 export const DEBUT = Date.UTC(2026, 11, 25);
