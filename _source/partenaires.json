@@ -142,16 +142,17 @@
     ]
   },
   {
-    "nom": "Wecko",
+    "nom": "wecko.ai",
     "poles": [
       6
     ],
-    "presentation": "Une entreprise qui conçoit des outils d’intelligence artificielle et montre comment bâtir de vrais projets avec l’IA : applications, sites internet, vidéos et outils pour développeurs.",
+    "presentation": "Un accompagnement en intelligence artificielle sur mesure pour les entreprises : wecko.ai installe des agents IA sur vos mails, votre CRM, votre ERP et vos devis, avec un suivi en option. Vous gardez toujours la validation finale.",
     "liens": [
       {
         "texte": "Voir le site",
         "url": "https://wecko.ai/fr/"
       }
-    ]
+    ],
+    "logo": "wecko.png"
   }
 ]
