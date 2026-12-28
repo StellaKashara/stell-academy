@@ -70,7 +70,7 @@
 
 /* Thème sombre : suit le réglage de l’appareil du visiteur */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --fond: #1A130F;
     --fond-alt: #241A14;
     --surface: #221812;
@@ -84,11 +84,31 @@
     --erreur: #F2A08F;
     color-scheme: dark;
   }
-  .panneau .bouton--plein { background: var(--espresso); color: var(--creme); }
-  .panneau .bouton--plein:hover { background: var(--marron); }
-  .sombre, .entete, .pied { border-color: var(--filet-sombre); }
-  img { filter: brightness(0.92); }
+  :root:not([data-theme="light"]) .panneau .bouton--plein { background: var(--espresso); color: var(--creme); }
+  :root:not([data-theme="light"]) .panneau .bouton--plein:hover { background: var(--marron); }
+  :root:not([data-theme="light"]) .sombre, :root:not([data-theme="light"]) .entete, :root:not([data-theme="light"]) .pied { border-color: var(--filet-sombre); }
+  :root:not([data-theme="light"]) img { filter: brightness(0.92); }
 }
+/* Mode sombre choisi avec la touche lune/soleil */
+:root[data-theme="dark"] {
+    --fond: #1A130F;
+    --fond-alt: #241A14;
+    --surface: #221812;
+    --fond-sombre: #2C211A;
+    --texte: #F3EADF;
+    --lien: #D9B9A0;
+    --texte-2: #E3D5C6;
+    --texte-3: #CDBBA9;
+    --filet-clair: #3D2E24;
+    --filet-sombre: #3A2B21;
+    --erreur: #F2A08F;
+    color-scheme: dark;
+  }
+:root[data-theme="dark"] .panneau .bouton--plein { background: var(--espresso); color: var(--creme); }
+:root[data-theme="dark"] .panneau .bouton--plein:hover { background: var(--marron); }
+:root[data-theme="dark"] .sombre, :root[data-theme="dark"] .entete, :root[data-theme="dark"] .pied { border-color: var(--filet-sombre); }
+:root[data-theme="dark"] img { filter: brightness(0.92); }
+
 
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -1025,7 +1045,7 @@ legend.visuellement-cache { top: 0; left: 0; }
 /* Impression / PDF simple */
 @media print {
   @page { margin: 16mm; }
-  :root { --fond: #fff; --surface: #fff; --fond-alt: #F6F0E6; --texte: #2E211A; --texte-2: #4A362A; --texte-3: #5E4636; --lien: #6B4A36; --filet-clair: #D8CBB8; --fond-sombre: #2E211A; --erreur: #8A2E1E; color-scheme: light; }
+  :root:is([data-theme], :not([data-theme])) { --fond: #fff; --surface: #fff; --fond-alt: #F6F0E6; --texte: #2E211A; --texte-2: #4A362A; --texte-3: #5E4636; --lien: #6B4A36; --filet-clair: #D8CBB8; --fond-sombre: #2E211A; --erreur: #8A2E1E; color-scheme: light; }
   body { background: #fff; font-size: 12pt; }
   .entete, .pied, .appel, .hero, .guide, .evitement, .outil__saisie, .sans-impression, noscript { display: none !important; }
   .outil-bloc { padding: 0; }
@@ -1324,9 +1344,13 @@ svg.permis-panneau-img { max-width: 120px; }
 .panneau[id^="panneau-"] .bouton--plein { background: #FFFFFF; color: #2E211A; }
 .panneau[id^="panneau-"] .bouton--plein:hover { background: #F6F0E6; color: #2E211A; }
 @media (prefers-color-scheme: dark) {
-  .panneau[id^="panneau-"] .bouton--plein { background: #FFFFFF; color: #2E211A; }
-  .panneau[id^="panneau-"] .bouton--plein:hover { background: #F6F0E6; color: #2E211A; }
+  :root:not([data-theme="light"]) .panneau[id^="panneau-"] .bouton--plein { background: #FFFFFF; color: #2E211A; }
+  :root:not([data-theme="light"]) .panneau[id^="panneau-"] .bouton--plein:hover { background: #F6F0E6; color: #2E211A; }
 }
+/* Mode sombre choisi avec la touche lune/soleil */
+:root[data-theme="dark"] .panneau[id^="panneau-"] .bouton--plein { background: #FFFFFF; color: #2E211A; }
+:root[data-theme="dark"] .panneau[id^="panneau-"] .bouton--plein:hover { background: #F6F0E6; color: #2E211A; }
+
 
 /* Actualités : étiquettes des pôles toujours lisibles (texte brun foncé sur fond clair, y compris en mode sombre) */
 .actu .etiquette-pole, .etiquette-pole { color: #2E211A !important; }
@@ -2163,3 +2187,12 @@ h1.surtitre { font-family: inherit; font-size: 15px; line-height: 1.4; margin: 0
 .image-meditation__boite { display: flex; flex-direction: column; gap: 12px; align-items: stretch; background: var(--surface); padding: 16px; max-height: 92vh; overflow: auto; }
 .image-meditation img { width: 100%; height: auto; max-height: 62vh; object-fit: contain; display: block; border: 1px solid var(--filet-clair); -webkit-touch-callout: default; }
 .image-meditation .note { margin: 0; text-align: center; }
+
+/* Touche lune/soleil : mode clair ou sombre pour ce site seulement */
+.theme-bouton { display: inline-flex; align-items: center; justify-content: center; min-width: 48px; min-height: 48px; padding: 0; background: transparent; border: 1px solid var(--taupe); color: var(--creme); cursor: pointer; }
+.theme-bouton:hover { border-color: var(--creme); }
+.theme-bouton svg { width: 20px; height: 20px; }
+.theme-bouton--menu { margin-left: 8px; }
+@media (max-width: 1180px) { .theme-bouton--menu { display: none; } }
+@media print { .theme-bouton { display: none !important; } }
+@media (min-width: 1181px) { .theme-bouton--menu { position: absolute; top: 14px; right: 150px; min-width: 40px; min-height: 40px; margin: 0; } }

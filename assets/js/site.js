@@ -174,6 +174,50 @@ document.addEventListener("DOMContentLoaded", function () {
     var nav = entete.querySelector(".menu");
     if (nav) nav.appendChild(btn2);
 
+    // Touche lune/soleil : mode clair ou sombre pour ce site seulement (choix gardé sur l'appareil)
+    var racineHtml = document.documentElement;
+    var sombreAppareil = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+    var estSombre = function () {
+      return racineHtml.dataset.theme ? racineHtml.dataset.theme === "dark" : !!(sombreAppareil && sombreAppareil.matches);
+    };
+    var LUNE = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+    var SOLEIL = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+    var touches = [];
+    var majTouches = function () {
+      var sombre = estSombre();
+      touches.forEach(function (b) {
+        b.innerHTML = sombre ? SOLEIL : LUNE;
+        b.setAttribute("aria-label", sombre ? "Passer en mode clair" : "Passer en mode sombre");
+        b.title = sombre ? "Mode clair" : "Mode sombre";
+      });
+    };
+    var basculer = function () {
+      var theme = estSombre() ? "light" : "dark";
+      racineHtml.dataset.theme = theme;
+      try { localStorage.setItem("stell-theme", theme); } catch (e) { /* navigation privée */ }
+      majTouches();
+    };
+    [actions, nav].forEach(function (lieu, i) {
+      if (!lieu) return;
+      var t = document.createElement("button");
+      t.type = "button";
+      t.className = "theme-bouton" + (i ? " theme-bouton--menu" : "");
+      t.addEventListener("click", basculer);
+      touches.push(t);
+      if (i) lieu.appendChild(t); else lieu.insertBefore(t, lieu.firstChild);
+    });
+    majTouches();
+    if (sombreAppareil && sombreAppareil.addEventListener) sombreAppareil.addEventListener("change", majTouches);
+    // Grand écran : la touche se place juste à gauche de « Mon espace », en haut à droite
+    var compte = entete.querySelector(".menu__compte");
+    var placer = function () {
+      var t = entete.querySelector(".theme-bouton--menu");
+      if (t && compte) t.style.right = (compte.offsetWidth + 10) + "px";
+    };
+    placer();
+    window.addEventListener("resize", placer);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(placer);
+
     // Fenêtre de recherche
     var fond = document.createElement("div");
     fond.className = "recherche";
