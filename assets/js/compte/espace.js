@@ -598,17 +598,14 @@ function blocResume(inscriptions, parId, adhesion) {
   const prochaine = aVenir[0] && parId[aVenir[0].session_id];
   const ligne = (titre, ...contenu) => h("li", {}, h("span", { class: "espace__resume-titre" }, titre), h("span", {}, ...contenu));
   const lien = (texte, ancre) => h("a", { href: ancre }, texte);
-  const adhesionTexte = adhesion?.statut === "active"
-    ? `${libelleFormule(adhesion)}${adhesion.fin ? ` · jusqu’au ${new Date(adhesion.fin).toLocaleDateString("fr-BE", { day: "numeric", month: "long", year: "numeric" })}` : ""}`
-    : adhesion?.statut === "demandee" ? "Demande en attente de paiement" : null;
   const nbAFaire = document.querySelectorAll("[data-a-faire] li").length;
   return [
     h("div", { class: "espace__resume-bloc" },
       h("p", { class: "surtitre" }, "En un coup d’œil"),
       h("ul", { class: "espace__resume-liste" },
         ligne("Prochaine séance", prochaine ? [`${libelleDate(prochaine)}`, h("br"), h("strong", {}, prochaine.titre)] : ["Aucune séance prévue"]),
-        // L’adhésion n’apparaît qu’ici : toucher la ligne ouvre la carte d’adhésion
-        ligne("Adhésion", adhesionTexte ? lien(adhesionTexte, "#titre-adhesion") : ["Pas encore membre · ", lien("découvrir", "#titre-adhesion")]))),
+        // L’adhésion figure dans le profil (souhait de la fondatrice), pas ici
+        )),
     h("nav", { class: "espace__resume-bloc", "aria-label": "Aller à une partie de mon espace" },
       h("p", { class: "surtitre" }, "Aller directement à"),
       // Raccourcis classés par thème
@@ -1480,7 +1477,11 @@ async function afficherTableau() {
     h("dt", {}, "Métier / études"), h("dd", {}, p.metier || "—"),
     h("dt", {}, "E-mail"), h("dd", {}, (await service.utilisateur())?.email || "—"),
     h("dt", {}, "Téléphone"), h("dd", {}, p.telephone || "—"),
-    h("dt", {}, "Actualités"), h("dd", {}, p.newsletter ? "Oui" : "Non")));
+    h("dt", {}, "Actualités"), h("dd", {}, p.newsletter ? "Oui" : "Non"),
+    h("dt", {}, "Adhésion"), h("dd", {}, ...(adhesion?.statut === "active"
+      ? [`${libelleFormule(adhesion)}${adhesion.fin ? ` · jusqu’au ${new Date(adhesion.fin).toLocaleDateString("fr-BE", { day: "numeric", month: "long", year: "numeric" })}` : ""} · `, h("a", { href: "#titre-adhesion" }, "voir ma carte")]
+      : adhesion?.statut === "demandee" ? ["Demande en attente de paiement · ", h("a", { href: "#titre-adhesion" }, "voir")]
+        : ["Pas encore membre · ", h("a", { href: "#titre-adhesion" }, "découvrir l’adhésion")]))));
 
   await chargerMessages();
   $("[data-a-faire]").replaceChildren(...[blocAFaire(aFaire({
